@@ -2,7 +2,7 @@ theme: blueprint
 book: A Random Walk Down Wall Street
 author: Burton G. Malkiel
 voice: bf_emma
-speed: "+3%"
+speed: "-2%"
 upload:
   title: "A Random Walk Down Wall Street: Full Summary and Action Plan"
   description: >
@@ -261,6 +261,47 @@ scenes:
   say: >-
     Your mix should change with your life. A young person with a steady wage has decades to recover from a fall, and can hold more in stocks. Someone about to retire has less time, and needs more that is stable.
     Malkiel also separates your attitude to risk from your actual ability to bear it.
+- type: list
+  title: "Where other assets fit"
+  items:
+  - {art: bank, label: "Bonds", detail: "Income and a cushion"}
+  - {art: house, label: "Property", detail: "A home, or a property fund"}
+  - {art: coins, label: "Cash", detail: "For needs that are close"}
+  - {art: warning, label: "Gold and crypto", detail: "No profits to value: go carefully"}
+  say: >-
+    What about everything besides shares? Bonds give income and can cushion a fall, though inflation and rising interest rates hurt them. Property, through your own home or a low cost property fund, can add variety.
+    Cash is for money you will need soon. Assets such as gold or crypto produce no profits or interest, which makes a firm foundation value very hard to estimate. If you hold them at all, keep the amount small.
+- type: list
+  title: "Spotting the next castle in the air"
+  items:
+  - {art: phone, label: "Everyone is talking about it"}
+  - {art: fire, label: "The price has risen very fast"}
+  - {art: brain, label: "People say the old rules no longer apply"}
+  - {art: coins, label: "Buyers borrow to get in"}
+  say: >-
+    No one can time a bubble, but the warning signs rhyme. Everyone is suddenly talking about the same thing. The price has risen very quickly. You hear that this time is different, and that old ways of measuring value no longer matter. People borrow to join in.
+    When you notice several of these together, you do not have to predict the top. You only have to decline to stake money you cannot afford to lose.
+- type: list
+  title: "Questions people ask"
+  items:
+  - {art: magnifier, label: "Can anyone beat the market?", detail: "Some do. Spotting them early is hard"}
+  - {art: clock, label: "Should I get out before a crash?", detail: "You would need to be right twice"}
+  - {art: check, label: "Is indexing giving up?", detail: "It is choosing the odds in your favour"}
+  say: >-
+    Three questions often follow. Can anyone beat the market? Some do, but picking them in advance is the hard part. Should I get out before a crash? To gain, you must be right twice, when to leave and when to return.
+    And is indexing a way of giving up? Not at all. It is deciding to stop paying for a contest you are unlikely to win, and putting your effort into saving and patience instead.
+- type: list
+  title: "The whole book in one minute"
+  items:
+  - {art: dice, label: "Short term prices are very hard to predict"}
+  - {art: umbrella, label: "Crowds build castles in the air"}
+  - {art: magnifier, label: "Most experts trail the index over time"}
+  - {art: scale, label: "Diversify and rebalance"}
+  - {art: brain, label: "Watch your own behaviour"}
+  - {art: chart, label: "Own the market at low cost"}
+  say: >-
+    To recap. Short term price moves are very hard to predict. Crowds sometimes push prices far beyond any reasonable value. Charts and forecasts rarely give a lasting edge after costs, and most professionals trail the index over long periods.
+    What you can control is how widely you spread your money, what you pay, how you react, and how much risk fits your life. Get those right, and you do not need to guess the next move.
 - type: compare
   title: "A fair critique"
   left: {art: check, name: "Holds up"}

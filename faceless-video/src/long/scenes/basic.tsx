@@ -20,7 +20,7 @@ export const Cover: React.FC<SceneProps> = ({ p, f, T }) => {
       <Text
         x={W / 2}
         y={470}
-        size={76}
+        size={p.sub.length > 36 ? 62 : 76}
         color={T.ink}
         font={T.head}
         weight={900}
@@ -31,7 +31,7 @@ export const Cover: React.FC<SceneProps> = ({ p, f, T }) => {
       </Text>
       <Text
         x={W / 2}
-        y={580}
+        y={p.sub.length > 36 ? 608 : 580}
         size={38}
         color={T.accent}
         max={70}
@@ -443,7 +443,7 @@ export const Donut: React.FC<SceneProps> = ({ p, f, at, T }) => {
             rx={8}
             fill={colors[i]}
           />
-          <Text x={-245} y={0} size={34} anchor="start" color={T.ink} max={30}>
+          <Text x={-245} y={0} size={29} anchor="start" color={T.ink} max={28}>
             {it.label}
           </Text>
           <Text

@@ -104,7 +104,7 @@ function draw(T: Theme, f: number) {
     case "trail":
       return (
         <>
-          <circle cx={1650} cy={190} r={80} fill={T.accent} opacity={0.22} />
+          <circle cx={1825} cy={175} r={54} fill={T.accent} opacity={0.22} />
           {[
             [760, 260, 0.12, 0.35],
             [860, 190, 0.28, 0.55],
