@@ -1,0 +1,1368 @@
+1
+00:00:00,044 --> 00:00:01,669
+In 1949,
+
+2
+00:00:01,669 --> 00:00:04,194
+a professor and fund manager named Benjamin
+
+3
+00:00:04,194 --> 00:00:07,194
+Graham published a book about how to invest
+
+4
+00:00:07,194 --> 00:00:09,144
+without fooling yourself.
+
+5
+00:00:09,144 --> 00:00:10,269
+Warren Buffett,
+
+6
+00:00:10,269 --> 00:00:11,619
+who studied under him,
+
+7
+00:00:11,619 --> 00:00:13,894
+has called it the best book on investing
+
+8
+00:00:13,894 --> 00:00:14,919
+ever written.
+
+9
+00:00:14,919 --> 00:00:17,395
+It is called The Intelligent Investor.
+
+10
+00:00:17,539 --> 00:00:19,689
+Graham knew what it was to lose money.
+
+11
+00:00:19,689 --> 00:00:21,689
+His family fell into hardship after his
+
+12
+00:00:21,689 --> 00:00:22,914
+father died.
+
+13
+00:00:22,914 --> 00:00:23,564
+Later,
+
+14
+00:00:23,564 --> 00:00:25,489
+as a successful money manager,
+
+15
+00:00:25,489 --> 00:00:27,814
+he suffered heavy losses in the crash that
+
+16
+00:00:27,814 --> 00:00:30,339
+began in 1929.
+
+17
+00:00:30,339 --> 00:00:31,964
+So his method is not about getting
+
+18
+00:00:31,964 --> 00:00:33,189
+rich quickly.
+
+19
+00:00:33,189 --> 00:00:35,239
+It is about not being destroyed,
+
+20
+00:00:35,239 --> 00:00:37,789
+and earning a satisfactory return with your
+
+21
+00:00:37,789 --> 00:00:38,859
+eyes open.
+
+22
+00:00:39,003 --> 00:00:40,028
+By intelligent,
+
+23
+00:00:40,028 --> 00:00:42,053
+Graham did not mean a high IQ.
+
+24
+00:00:42,403 --> 00:00:43,628
+He meant patient,
+
+25
+00:00:43,628 --> 00:00:44,528
+disciplined,
+
+26
+00:00:44,528 --> 00:00:45,678
+willing to learn,
+
+27
+00:00:45,678 --> 00:00:47,103
+and able to keep your emotions
+
+28
+00:00:47,103 --> 00:00:48,528
+under control.
+
+29
+00:00:48,528 --> 00:00:49,478
+In his view,
+
+30
+00:00:49,478 --> 00:00:51,953
+an ordinary person with that temperament can
+
+31
+00:00:51,953 --> 00:00:53,678
+do better than a brilliant person
+
+32
+00:00:53,678 --> 00:00:54,626
+without it.
+
+33
+00:00:55,238 --> 00:00:56,153
+Part one.
+
+34
+00:00:56,153 --> 00:00:57,453
+Before anything else,
+
+35
+00:00:57,453 --> 00:00:59,250
+know which game you are playing.
+
+36
+00:00:59,394 --> 00:01:02,219
+Graham gave a definition with three parts.
+
+37
+00:01:02,219 --> 00:01:05,019
+An investment rests on thorough analysis.
+
+38
+00:01:05,019 --> 00:01:06,944
+It promises safety for the money you
+
+39
+00:01:06,944 --> 00:01:07,819
+put in.
+
+40
+00:01:07,819 --> 00:01:10,119
+And it offers an adequate return.
+
+41
+00:01:10,119 --> 00:01:11,944
+Anything that fails that test
+
+42
+00:01:11,944 --> 00:01:13,289
+is speculation.
+
+43
+00:01:13,412 --> 00:01:15,687
+The investor sees a share as part ownership
+
+44
+00:01:15,687 --> 00:01:16,862
+of a real business,
+
+45
+00:01:16,862 --> 00:01:19,137
+and asks what that business is worth.
+
+46
+00:01:19,137 --> 00:01:21,462
+The speculator sees a price that moves,
+
+47
+00:01:21,462 --> 00:01:23,712
+and tries to guess where it goes next.
+
+48
+00:01:23,712 --> 00:01:24,562
+To the investor,
+
+49
+00:01:24,562 --> 00:01:26,762
+a falling price may be a bargain.
+
+50
+00:01:26,762 --> 00:01:27,887
+To the speculator,
+
+51
+00:01:27,887 --> 00:01:29,337
+it is a disaster.
+
+52
+00:01:29,337 --> 00:01:31,437
+Speculating is not forbidden.
+
+53
+00:01:31,437 --> 00:01:33,237
+Just never call it investing,
+
+54
+00:01:33,237 --> 00:01:35,087
+and only risk a small sum you can
+
+55
+00:01:35,087 --> 00:01:36,459
+afford to lose.
+
+56
+00:01:37,050 --> 00:01:37,945
+Part two.
+
+57
+00:01:37,945 --> 00:01:39,770
+This is the most famous idea in
+
+58
+00:01:39,770 --> 00:01:40,570
+the book.
+
+59
+00:01:40,570 --> 00:01:42,420
+Imagine you own a small share of a
+
+60
+00:01:42,420 --> 00:01:43,645
+private business,
+
+61
+00:01:43,645 --> 00:01:45,445
+and you have a very strange partner
+
+62
+00:01:45,445 --> 00:01:46,695
+called Mr.
+
+63
+00:01:46,695 --> 00:01:47,641
+Market.
+
+64
+00:01:47,835 --> 00:01:48,785
+Every single day,
+
+65
+00:01:48,785 --> 00:01:49,435
+Mr.
+
+66
+00:01:49,435 --> 00:01:51,085
+Market turns up and names a price at
+
+67
+00:01:51,085 --> 00:01:52,485
+which he will buy your share,
+
+68
+00:01:52,485 --> 00:01:54,010
+or sell you more of his.
+
+69
+00:01:54,010 --> 00:01:55,360
+Some days he is thrilled,
+
+70
+00:01:55,360 --> 00:01:57,085
+sees nothing but blue skies,
+
+71
+00:01:57,085 --> 00:01:59,035
+and asks a silly high price.
+
+72
+00:01:59,035 --> 00:02:00,470
+Other days he is terrified,
+
+73
+00:02:00,470 --> 00:02:01,770
+and offers to sell to you for
+
+74
+00:02:01,770 --> 00:02:02,870
+almost nothing.
+
+75
+00:02:02,870 --> 00:02:04,520
+Meanwhile the business itself has
+
+76
+00:02:04,520 --> 00:02:05,795
+hardly changed.
+
+77
+00:02:05,795 --> 00:02:07,145
+The beauty is that you can ignore
+
+78
+00:02:07,145 --> 00:02:08,270
+him completely.
+
+79
+00:02:08,270 --> 00:02:09,695
+He will be back tomorrow.
+
+80
+00:02:09,695 --> 00:02:11,170
+He is there to be your servant,
+
+81
+00:02:11,170 --> 00:02:12,344
+not your guide.
+
+82
+00:02:12,488 --> 00:02:14,613
+Graham gives a real example:
+
+83
+00:02:14,613 --> 00:02:17,263
+the Great Atlantic and Pacific Tea Company,
+
+84
+00:02:17,263 --> 00:02:19,413
+a huge grocery chain.
+
+85
+00:02:19,413 --> 00:02:23,888
+Its shares reached 494 in 1929.
+
+86
+00:02:23,888 --> 00:02:27,632
+By 1938 they had fallen to 36.
+
+87
+00:02:27,632 --> 00:02:28,282
+At that low,
+
+88
+00:02:28,282 --> 00:02:30,257
+the market valued the whole business at less
+
+89
+00:02:30,257 --> 00:02:33,232
+than its cash and other short term assets.
+
+90
+00:02:33,232 --> 00:02:34,007
+In effect,
+
+91
+00:02:34,007 --> 00:02:34,957
+the stores,
+
+92
+00:02:34,957 --> 00:02:37,582
+the brand and the future profits came free.
+
+93
+00:02:37,782 --> 00:02:39,457
+Later the price soared again,
+
+94
+00:02:39,457 --> 00:02:42,107
+far beyond reason in the other direction.
+
+95
+00:02:42,107 --> 00:02:43,257
+The same company,
+
+96
+00:02:43,257 --> 00:02:44,157
+two moods,
+
+97
+00:02:44,157 --> 00:02:45,983
+wildly different prices.
+
+98
+00:02:46,152 --> 00:02:47,777
+So a lower price does not prove you
+
+99
+00:02:47,777 --> 00:02:48,977
+made a mistake,
+
+100
+00:02:48,977 --> 00:02:50,502
+and a higher one does not prove you
+
+101
+00:02:50,502 --> 00:02:51,702
+are a genius.
+
+102
+00:02:51,702 --> 00:02:52,877
+Watch the business,
+
+103
+00:02:52,877 --> 00:02:54,977
+its earnings and its dividends.
+
+104
+00:02:54,977 --> 00:02:57,152
+Treat panics as sales and manias
+
+105
+00:02:57,152 --> 00:02:58,377
+as warnings.
+
+106
+00:02:58,377 --> 00:02:59,652
+Graham's image,
+
+107
+00:02:59,652 --> 00:03:01,327
+often repeated by Buffett,
+
+108
+00:03:01,327 --> 00:03:03,002
+is that in the short run the market
+
+109
+00:03:03,002 --> 00:03:04,327
+is a voting machine,
+
+110
+00:03:04,327 --> 00:03:05,952
+but in the long run it is a
+
+111
+00:03:05,952 --> 00:03:07,126
+weighing machine.
+
+112
+00:03:07,716 --> 00:03:08,641
+Part three.
+
+113
+00:03:08,696 --> 00:03:11,646
+Graham splits investors into two types.
+
+114
+00:03:11,646 --> 00:03:12,371
+First,
+
+115
+00:03:12,371 --> 00:03:13,946
+the defensive investor,
+
+116
+00:03:13,946 --> 00:03:16,071
+who wants good results with little effort
+
+117
+00:03:16,071 --> 00:03:17,301
+and few worries.
+
+118
+00:03:17,445 --> 00:03:18,365
+For this person,
+
+119
+00:03:18,365 --> 00:03:20,440
+Graham suggests splitting money between high
+
+120
+00:03:20,440 --> 00:03:22,565
+quality bonds and strong stocks,
+
+121
+00:03:22,565 --> 00:03:24,340
+starting around half and half.
+
+122
+00:03:24,340 --> 00:03:25,415
+You may shift it,
+
+123
+00:03:25,415 --> 00:03:27,515
+but never below a quarter or above three
+
+124
+00:03:27,515 --> 00:03:29,040
+quarters in stocks.
+
+125
+00:03:29,040 --> 00:03:30,565
+Then you rebalance.
+
+126
+00:03:30,565 --> 00:03:32,840
+After a big rise you sell some shares,
+
+127
+00:03:32,840 --> 00:03:35,015
+and after a big fall you buy some.
+
+128
+00:03:35,015 --> 00:03:36,740
+That forces you to do the opposite of
+
+129
+00:03:36,740 --> 00:03:37,640
+the crowd,
+
+130
+00:03:37,640 --> 00:03:39,211
+without any forecasting.
+
+131
+00:03:39,355 --> 00:03:40,430
+Why hold both?
+
+132
+00:03:40,430 --> 00:03:42,105
+Bonds pay a fixed amount and are
+
+133
+00:03:42,105 --> 00:03:43,355
+usually steadier,
+
+134
+00:03:43,355 --> 00:03:45,680
+but rising prices quietly eat what those
+
+135
+00:03:45,680 --> 00:03:47,155
+payments can buy.
+
+136
+00:03:47,155 --> 00:03:49,055
+Stocks can offer some protection,
+
+137
+00:03:49,055 --> 00:03:51,580
+because company sales and profits can rise
+
+138
+00:03:51,580 --> 00:03:52,755
+with prices.
+
+139
+00:03:52,755 --> 00:03:55,380
+But Graham warns that the protection is far
+
+140
+00:03:55,380 --> 00:03:56,680
+from automatic.
+
+141
+00:03:56,680 --> 00:03:58,905
+Since neither one is safe in every world,
+
+142
+00:03:58,905 --> 00:04:00,781
+he wants you to own some of each.
+
+143
+00:04:00,925 --> 00:04:02,400
+If defensive investors pick
+
+144
+00:04:02,400 --> 00:04:03,700
+individual stocks,
+
+145
+00:04:03,700 --> 00:04:05,525
+Graham wants strict tests.
+
+146
+00:04:05,525 --> 00:04:06,975
+The company should be large and
+
+147
+00:04:06,975 --> 00:04:08,475
+financially strong.
+
+148
+00:04:08,475 --> 00:04:09,875
+It should have earned a profit in each
+
+149
+00:04:09,875 --> 00:04:11,250
+of the past ten years,
+
+150
+00:04:11,250 --> 00:04:13,075
+and paid dividends without a break
+
+151
+00:04:13,075 --> 00:04:14,175
+for twenty.
+
+152
+00:04:14,175 --> 00:04:15,800
+Its earnings should have grown by at least
+
+153
+00:04:15,800 --> 00:04:17,675
+a third over a decade.
+
+154
+00:04:17,675 --> 00:04:19,675
+And you should own somewhere between ten and
+
+155
+00:04:19,675 --> 00:04:21,175
+thirty such companies,
+
+156
+00:04:21,175 --> 00:04:23,650
+so that no single mistake can sink you.
+
+157
+00:04:23,794 --> 00:04:25,169
+Then comes price.
+
+158
+00:04:25,169 --> 00:04:27,194
+Do not pay more than about fifteen times
+
+159
+00:04:27,194 --> 00:04:28,319
+average earnings,
+
+160
+00:04:28,319 --> 00:04:30,019
+or more than one and a half times
+
+161
+00:04:30,019 --> 00:04:31,569
+the company's book value.
+
+162
+00:04:31,744 --> 00:04:33,119
+As a combined rule,
+
+163
+00:04:33,119 --> 00:04:34,444
+multiply the two,
+
+164
+00:04:34,469 --> 00:04:37,369
+and keep the result under 22.5.
+
+165
+00:04:37,369 --> 00:04:39,769
+The exact numbers belong to his era.
+
+166
+00:04:39,769 --> 00:04:41,694
+The principle is that even a wonderful
+
+167
+00:04:41,694 --> 00:04:44,144
+company can be a bad investment at a
+
+168
+00:04:44,144 --> 00:04:45,412
+silly price.
+
+169
+00:04:45,556 --> 00:04:48,206
+Graham also praised investing a fixed amount
+
+170
+00:04:48,206 --> 00:04:49,756
+at regular intervals.
+
+171
+00:04:49,756 --> 00:04:51,231
+When prices are high,
+
+172
+00:04:51,231 --> 00:04:53,406
+your money buys fewer shares.
+
+173
+00:04:53,406 --> 00:04:54,881
+When prices are low,
+
+174
+00:04:54,881 --> 00:04:56,131
+it buys more.
+
+175
+00:04:56,131 --> 00:04:57,256
+You do not have to guess the
+
+176
+00:04:57,256 --> 00:04:58,281
+best moment,
+
+177
+00:04:58,281 --> 00:05:00,106
+and you are protected from pouring
+
+178
+00:05:00,106 --> 00:05:01,926
+everything in at the top.
+
+179
+00:05:02,520 --> 00:05:03,595
+Part four.
+
+180
+00:05:03,595 --> 00:05:05,820
+The enterprising investor is willing to
+
+181
+00:05:05,820 --> 00:05:08,595
+treat investing like a serious business,
+
+182
+00:05:08,595 --> 00:05:10,570
+with real time and study,
+
+183
+00:05:10,570 --> 00:05:12,768
+in the hope of doing somewhat better.
+
+184
+00:05:12,912 --> 00:05:14,962
+He looked in unpopular places.
+
+185
+00:05:14,962 --> 00:05:16,687
+Large companies that had fallen out
+
+186
+00:05:16,687 --> 00:05:17,537
+of favour.
+
+187
+00:05:17,537 --> 00:05:19,637
+Firms trading for less than their solid
+
+188
+00:05:19,637 --> 00:05:21,287
+assets would justify.
+
+189
+00:05:21,287 --> 00:05:22,562
+Special situations,
+
+190
+00:05:22,562 --> 00:05:23,787
+such as mergers.
+
+191
+00:05:23,787 --> 00:05:25,487
+And he warned against hot new share
+
+192
+00:05:25,487 --> 00:05:27,637
+offerings and fashionable growth stocks
+
+193
+00:05:27,637 --> 00:05:28,987
+priced for perfection,
+
+194
+00:05:28,987 --> 00:05:31,587
+where one disappointment can be very costly.
+
+195
+00:05:31,587 --> 00:05:34,037
+Half hearted effort is the worst choice.
+
+196
+00:05:34,037 --> 00:05:35,512
+Either stay defensive,
+
+197
+00:05:35,512 --> 00:05:36,798
+or do the work.
+
+198
+00:05:36,942 --> 00:05:39,517
+Graham is sceptical of easy guidance.
+
+199
+00:05:39,517 --> 00:05:41,917
+Market forecasts sound confident and are
+
+200
+00:05:41,917 --> 00:05:43,067
+often wrong.
+
+201
+00:05:43,067 --> 00:05:44,842
+Ask anyone who recommends something how they
+
+202
+00:05:44,842 --> 00:05:45,992
+are paid for it.
+
+203
+00:05:45,992 --> 00:05:47,492
+Be especially careful with new
+
+204
+00:05:47,492 --> 00:05:48,567
+share offerings,
+
+205
+00:05:48,567 --> 00:05:50,392
+which tend to appear when sellers think
+
+206
+00:05:50,392 --> 00:05:52,167
+prices are generous.
+
+207
+00:05:52,167 --> 00:05:54,542
+And remember that even well run funds find
+
+208
+00:05:54,542 --> 00:05:56,092
+it hard to stay ahead,
+
+209
+00:05:56,092 --> 00:05:58,917
+partly because success attracts more money
+
+210
+00:05:58,917 --> 00:06:00,395
+than they can use well.
+
+211
+00:06:00,539 --> 00:06:02,214
+There is a humbling footnote.
+
+212
+00:06:02,214 --> 00:06:03,814
+In 1948,
+
+213
+00:06:03,814 --> 00:06:05,789
+Graham's firm put a large part of its
+
+214
+00:06:05,789 --> 00:06:08,964
+money into a car insurer called GEICO.
+
+215
+00:06:08,964 --> 00:06:11,414
+The company went on to grow enormously.
+
+216
+00:06:11,414 --> 00:06:13,889
+Graham admitted that this single decision
+
+217
+00:06:13,889 --> 00:06:15,689
+earned more than many of their careful
+
+218
+00:06:15,689 --> 00:06:17,564
+specialist operations.
+
+219
+00:06:17,564 --> 00:06:19,389
+Even the master said that luck and
+
+220
+00:06:19,389 --> 00:06:22,157
+preparation are hard to separate.
+
+221
+00:06:22,747 --> 00:06:23,847
+Part five.
+
+222
+00:06:23,847 --> 00:06:26,422
+If Graham had to boil sound investing down
+
+223
+00:06:26,422 --> 00:06:27,522
+to three words,
+
+224
+00:06:27,522 --> 00:06:28,447
+they would be:
+
+225
+00:06:28,522 --> 00:06:30,097
+margin of safety.
+
+226
+00:06:30,197 --> 00:06:32,241
+A bridge that must carry ten tonnes should
+
+227
+00:06:32,241 --> 00:06:33,991
+be built to hold far more.
+
+228
+00:06:33,991 --> 00:06:35,041
+In the same way,
+
+229
+00:06:35,041 --> 00:06:36,516
+if you estimate that a business is
+
+230
+00:06:36,516 --> 00:06:37,716
+worth 100,
+
+231
+00:06:37,716 --> 00:06:39,391
+do not pay 100.
+
+232
+00:06:39,391 --> 00:06:41,816
+Wait until you can pay perhaps 65
+
+233
+00:06:41,816 --> 00:06:42,966
+or 70.
+
+234
+00:06:42,966 --> 00:06:44,941
+The gap protects you if your estimate was
+
+235
+00:06:44,941 --> 00:06:45,891
+too hopeful,
+
+236
+00:06:45,891 --> 00:06:47,441
+if the economy turns,
+
+237
+00:06:47,441 --> 00:06:49,391
+or if you are simply unlucky.
+
+238
+00:06:49,391 --> 00:06:50,616
+The cheaper you buy,
+
+239
+00:06:50,616 --> 00:06:51,916
+the less you need the future to
+
+240
+00:06:51,916 --> 00:06:52,947
+be kind.
+
+241
+00:06:53,091 --> 00:06:54,716
+Here is an invented example.
+
+242
+00:06:54,716 --> 00:06:57,691
+A local bakery reliably earns 60,000 dollars
+
+243
+00:06:57,691 --> 00:06:58,616
+a year.
+
+244
+00:06:58,616 --> 00:07:00,116
+At fifteen times earnings,
+
+245
+00:07:00,116 --> 00:07:02,891
+you might call it worth about 900,000.
+
+246
+00:07:02,891 --> 00:07:05,291
+If the owner asks 1.5 million,
+
+247
+00:07:05,291 --> 00:07:06,941
+you are paying for a hope that profits
+
+248
+00:07:06,941 --> 00:07:07,866
+will soar.
+
+249
+00:07:07,866 --> 00:07:10,841
+If a gloomy owner offers it for 600,000,
+
+250
+00:07:10,841 --> 00:07:12,491
+you have room to be wrong.
+
+251
+00:07:12,491 --> 00:07:13,476
+Same bakery,
+
+252
+00:07:13,476 --> 00:07:14,626
+same ovens.
+
+253
+00:07:14,626 --> 00:07:16,326
+Only the price has changed,
+
+254
+00:07:16,326 --> 00:07:18,260
+and the price decides your risk.
+
+255
+00:07:18,404 --> 00:07:19,854
+Here is why that matters,
+
+256
+00:07:19,854 --> 00:07:21,554
+in simple arithmetic.
+
+257
+00:07:21,554 --> 00:07:23,104
+After a 10 percent loss,
+
+258
+00:07:23,104 --> 00:07:25,704
+you need about 11 percent to recover.
+
+259
+00:07:25,704 --> 00:07:27,229
+After 25 percent,
+
+260
+00:07:27,229 --> 00:07:28,604
+you need 33.
+
+261
+00:07:28,779 --> 00:07:29,979
+After losing half,
+
+262
+00:07:29,979 --> 00:07:31,604
+you need to double your money.
+
+263
+00:07:31,604 --> 00:07:33,479
+And after losing three quarters,
+
+264
+00:07:33,479 --> 00:07:35,829
+you need a 300 percent gain just to
+
+265
+00:07:35,829 --> 00:07:37,676
+get back to where you began.
+
+266
+00:07:38,266 --> 00:07:39,366
+Part six.
+
+267
+00:07:39,366 --> 00:07:40,991
+Graham wrote that the investor's
+
+268
+00:07:40,991 --> 00:07:42,066
+chief problem,
+
+269
+00:07:42,066 --> 00:07:43,616
+and even worst enemy,
+
+270
+00:07:43,616 --> 00:07:45,637
+is likely to be themselves.
+
+271
+00:07:45,781 --> 00:07:47,181
+The cycle repeats.
+
+272
+00:07:47,181 --> 00:07:49,581
+Prices rise and people feel clever.
+
+273
+00:07:49,581 --> 00:07:51,356
+The mania arrives and any price
+
+274
+00:07:51,356 --> 00:07:52,681
+seems acceptable.
+
+275
+00:07:52,681 --> 00:07:54,131
+Then comes the crash,
+
+276
+00:07:54,131 --> 00:07:56,031
+and people sell exactly when things
+
+277
+00:07:56,031 --> 00:07:57,056
+are cheap.
+
+278
+00:07:57,056 --> 00:07:59,456
+The intelligent investor tries to stand
+
+279
+00:07:59,456 --> 00:08:00,706
+slightly apart,
+
+280
+00:08:00,706 --> 00:08:02,656
+and is prepared to buy when others are
+
+281
+00:08:02,656 --> 00:08:04,199
+selling in despair.
+
+282
+00:08:04,343 --> 00:08:06,843
+Graham ends by saying investment is most
+
+283
+00:08:06,843 --> 00:08:09,218
+intelligent when it is most businesslike.
+
+284
+00:08:09,218 --> 00:08:10,668
+Know what you are doing.
+
+285
+00:08:10,668 --> 00:08:11,668
+As a part owner,
+
+286
+00:08:11,668 --> 00:08:13,293
+pay attention to how management
+
+287
+00:08:13,293 --> 00:08:14,743
+treats shareholders.
+
+288
+00:08:14,743 --> 00:08:16,718
+Do not take a risk unless the numbers
+
+289
+00:08:16,718 --> 00:08:19,143
+give you a reasonable chance of profit.
+
+290
+00:08:19,143 --> 00:08:21,568
+And once your facts and reasoning are sound,
+
+291
+00:08:21,568 --> 00:08:23,018
+have the courage to act,
+
+292
+00:08:23,018 --> 00:08:24,993
+even when the crowd disagrees.
+
+293
+00:08:24,993 --> 00:08:27,168
+You are not right or wrong because others
+
+294
+00:08:27,168 --> 00:08:28,193
+agree with you.
+
+295
+00:08:28,358 --> 00:08:29,043
+To be fair,
+
+296
+00:08:29,043 --> 00:08:31,018
+parts of the book show their age.
+
+297
+00:08:31,018 --> 00:08:32,393
+The exact ratios,
+
+298
+00:08:32,393 --> 00:08:34,818
+bond examples and tax details belong to
+
+299
+00:08:34,818 --> 00:08:35,843
+another time,
+
+300
+00:08:35,843 --> 00:08:38,593
+and obvious bargains are harder to find now.
+
+301
+00:08:38,593 --> 00:08:40,518
+It is also a dense read.
+
+302
+00:08:40,518 --> 00:08:42,168
+Look for the modern commentary by
+
+303
+00:08:42,168 --> 00:08:43,393
+Jason Zweig,
+
+304
+00:08:43,393 --> 00:08:44,868
+and if time is short,
+
+305
+00:08:44,868 --> 00:08:46,393
+start with the chapters on Mr.
+
+306
+00:08:46,393 --> 00:08:48,493
+Market and margin of safety,
+
+307
+00:08:48,493 --> 00:08:50,569
+which Buffett has singled out.
+
+308
+00:08:51,163 --> 00:08:52,688
+Here is how to use this.
+
+309
+00:08:52,688 --> 00:08:53,214
+First,
+
+310
+00:08:53,214 --> 00:08:55,364
+decide honestly whether you are defensive
+
+311
+00:08:55,364 --> 00:08:56,614
+or enterprising.
+
+312
+00:08:56,614 --> 00:08:57,413
+For most people,
+
+313
+00:08:57,413 --> 00:08:59,264
+defensive is the right answer,
+
+314
+00:08:59,264 --> 00:09:01,313
+and a broad low cost index fund is
+
+315
+00:09:01,313 --> 00:09:03,438
+today's easiest way to do it.
+
+316
+00:09:03,438 --> 00:09:04,038
+Second,
+
+317
+00:09:04,038 --> 00:09:06,339
+choose your split between stocks and bonds,
+
+318
+00:09:06,339 --> 00:09:07,639
+and write it down.
+
+319
+00:09:07,639 --> 00:09:08,313
+Third,
+
+320
+00:09:08,313 --> 00:09:10,364
+automate a fixed monthly amount.
+
+321
+00:09:10,364 --> 00:09:10,913
+Fourth,
+
+322
+00:09:10,913 --> 00:09:13,315
+pick one date each year to rebalance.
+
+323
+00:09:13,459 --> 00:09:15,434
+And if you buy individual companies,
+
+324
+00:09:15,434 --> 00:09:17,959
+read the annual report and explain in two
+
+325
+00:09:17,959 --> 00:09:20,534
+sentences how the business makes money.
+
+326
+00:09:20,534 --> 00:09:22,159
+Estimate its worth before you look at
+
+327
+00:09:22,159 --> 00:09:23,134
+the price.
+
+328
+00:09:23,134 --> 00:09:25,084
+Demand a margin of safety.
+
+329
+00:09:25,084 --> 00:09:26,584
+Write down why you bought,
+
+330
+00:09:26,584 --> 00:09:28,309
+and what would change your mind.
+
+331
+00:09:28,309 --> 00:09:29,734
+And if you must speculate,
+
+332
+00:09:29,734 --> 00:09:31,409
+keep it in a separate pot,
+
+333
+00:09:31,409 --> 00:09:33,456
+no more than a tenth of your money.
+
+334
+00:09:34,071 --> 00:09:36,071
+The whole book comes down to this.
+
+335
+00:09:36,071 --> 00:09:37,481
+Price is what Mr.
+
+336
+00:09:37,481 --> 00:09:38,981
+Market shouts at you.
+
+337
+00:09:39,031 --> 00:09:40,756
+Value is what you work out calmly
+
+338
+00:09:40,756 --> 00:09:41,806
+for yourself.
+
+339
+00:09:41,806 --> 00:09:43,681
+Keep a margin between the two.
+
+340
+00:09:43,756 --> 00:09:45,206
+This was education,
+
+341
+00:09:45,206 --> 00:09:47,531
+not personal financial advice.
+
+342
+00:09:47,531 --> 00:09:49,000
+Thank you for watching.
+

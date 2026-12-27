@@ -16,6 +16,10 @@ for slug in "${books[@]}"; do
   .venv/bin/python scripts/long.py "$slug"
   props="{\"slug\":\"$slug\"}"
   npx remotion render LongBook "out/$slug/$slug.mp4" --props="$props" --crf=26 --audio-bitrate=128k "${browser[@]}" --log=warn
+  # Even out loudness between books; the picture is copied untouched.
+  ffmpeg -v error -y -i "out/$slug/$slug.mp4" -c:v copy -af loudnorm=I=-15:TP=-1.5:LRA=11 \
+    -ar 48000 -c:a aac -b:a 128k -movflags +faststart "out/$slug/loud.mp4"
+  mv "out/$slug/loud.mp4" "out/$slug/$slug.mp4"
   npx remotion still Thumbnail "out/$slug/thumbnail.jpg" --props="$props" --scale=0.6667 --image-format=jpeg "${browser[@]}" --log=warn
   echo "DONE $slug $(du -h "out/$slug/$slug.mp4" | cut -f1)"
 done

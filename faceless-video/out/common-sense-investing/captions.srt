@@ -1,0 +1,1224 @@
+1
+00:00:00,094 --> 00:00:02,019
+What if the best way to invest was
+
+2
+00:00:02,019 --> 00:00:03,294
+also the dullest,
+
+3
+00:00:03,294 --> 00:00:04,194
+the cheapest,
+
+4
+00:00:04,194 --> 00:00:05,594
+and the easiest?
+
+5
+00:00:05,594 --> 00:00:07,319
+That is the argument of The Little Book
+
+6
+00:00:07,319 --> 00:00:09,169
+of Common Sense Investing,
+
+7
+00:00:09,169 --> 00:00:10,569
+by John Bogle.
+
+8
+00:00:10,720 --> 00:00:12,345
+Bogle founded Vanguard,
+
+9
+00:00:12,345 --> 00:00:16,320
+and in 1976 offered ordinary savers a fund
+
+10
+00:00:16,320 --> 00:00:18,520
+that simply bought the stocks in the S
+
+11
+00:00:18,520 --> 00:00:20,245
+and P 500.
+
+12
+00:00:20,245 --> 00:00:22,295
+It did not try to be clever.
+
+13
+00:00:22,295 --> 00:00:24,670
+Rivals mocked it as Bogle's folly,
+
+14
+00:00:24,670 --> 00:00:26,820
+and the first sale of shares raised only
+
+15
+00:00:26,820 --> 00:00:29,195
+a small fraction of what was hoped.
+
+16
+00:00:29,195 --> 00:00:32,267
+Today index funds hold trillions of dollars.
+
+17
+00:00:32,982 --> 00:00:34,282
+Idea one.
+
+18
+00:00:34,282 --> 00:00:36,057
+Bogle begins with a story,
+
+19
+00:00:36,057 --> 00:00:37,707
+adapted from Warren Buffett,
+
+20
+00:00:37,707 --> 00:00:39,801
+about a family called the Gotrocks.
+
+21
+00:00:39,978 --> 00:00:42,578
+Imagine one huge family that owns every
+
+22
+00:00:42,578 --> 00:00:44,303
+business in the country.
+
+23
+00:00:44,303 --> 00:00:46,453
+Each year they collect all the profits and
+
+24
+00:00:46,453 --> 00:00:47,658
+all the dividends,
+
+25
+00:00:47,658 --> 00:00:49,433
+and grow richer together.
+
+26
+00:00:49,433 --> 00:00:51,433
+Then clever helpers arrive,
+
+27
+00:00:51,433 --> 00:00:53,483
+persuading some cousins that they can beat
+
+28
+00:00:53,483 --> 00:00:55,883
+the other cousins by trading with them.
+
+29
+00:00:55,883 --> 00:00:57,983
+The family as a whole still owns the
+
+30
+00:00:57,983 --> 00:00:59,408
+same businesses.
+
+31
+00:00:59,408 --> 00:01:01,183
+But now the helpers take a cut of
+
+32
+00:01:01,183 --> 00:01:02,033
+every move,
+
+33
+00:01:02,033 --> 00:01:03,777
+so the family keeps less.
+
+34
+00:01:03,996 --> 00:01:06,021
+That is the whole logic.
+
+35
+00:01:06,021 --> 00:01:07,571
+All investors together earn the
+
+36
+00:01:07,571 --> 00:01:08,681
+market's return,
+
+37
+00:01:08,681 --> 00:01:10,156
+before costs.
+
+38
+00:01:10,156 --> 00:01:11,916
+After fees and trading costs,
+
+39
+00:01:11,916 --> 00:01:13,841
+they must together earn less.
+
+40
+00:01:13,841 --> 00:01:16,401
+So for every investor who beats the market,
+
+41
+00:01:16,401 --> 00:01:17,826
+another falls behind,
+
+42
+00:01:17,826 --> 00:01:19,926
+and both pay for the attempt.
+
+43
+00:01:19,926 --> 00:01:21,526
+This is not an opinion.
+
+44
+00:01:21,526 --> 00:01:22,853
+It is subtraction.
+
+45
+00:01:23,547 --> 00:01:24,497
+Idea two.
+
+46
+00:01:24,522 --> 00:01:26,597
+Returns compound over time.
+
+47
+00:01:26,597 --> 00:01:27,447
+Unfortunately,
+
+48
+00:01:27,447 --> 00:01:28,659
+so do costs.
+
+49
+00:01:28,828 --> 00:01:31,378
+Picture 10,000 dollars invested once and
+
+50
+00:01:31,378 --> 00:01:32,853
+left for fifty years,
+
+51
+00:01:32,853 --> 00:01:35,828
+with an assumed market return of 7 percent.
+
+52
+00:01:35,828 --> 00:01:37,053
+With no costs,
+
+53
+00:01:37,053 --> 00:01:40,728
+it grows to nearly 295,000 dollars.
+
+54
+00:01:40,728 --> 00:01:42,253
+Now take 2 percent a year in
+
+55
+00:01:42,253 --> 00:01:43,578
+total costs.
+
+56
+00:01:43,578 --> 00:01:45,078
+You earn 5 percent,
+
+57
+00:01:45,078 --> 00:01:48,003
+and finish with around 115,000.
+
+58
+00:01:48,003 --> 00:01:50,478
+A fee that sounded tiny has taken well
+
+59
+00:01:50,478 --> 00:01:52,405
+over half of your final wealth.
+
+60
+00:01:52,607 --> 00:01:54,062
+Now a saver's version,
+
+61
+00:01:54,062 --> 00:01:55,637
+using our own numbers.
+
+62
+00:01:55,637 --> 00:01:57,437
+Put in 500 dollars a month for
+
+63
+00:01:57,437 --> 00:01:58,612
+forty years.
+
+64
+00:01:58,612 --> 00:02:00,262
+With costs of a tenth of a percent,
+
+65
+00:02:00,262 --> 00:02:01,837
+on a 7 percent market,
+
+66
+00:02:01,837 --> 00:02:05,062
+you finish with around 1.3 million dollars.
+
+67
+00:02:05,062 --> 00:02:07,402
+Pay just one extra percent a year,
+
+68
+00:02:07,402 --> 00:02:10,652
+and you finish with roughly 960,000.
+
+69
+00:02:10,652 --> 00:02:12,677
+That single percent costs hundreds of
+
+70
+00:02:12,677 --> 00:02:14,152
+thousands of dollars.
+
+71
+00:02:14,152 --> 00:02:15,852
+You never receive a bill for it,
+
+72
+00:02:15,852 --> 00:02:17,277
+which is why it is so easy
+
+73
+00:02:17,277 --> 00:02:18,234
+to ignore.
+
+74
+00:02:18,432 --> 00:02:20,207
+Think of your savings as water in a
+
+75
+00:02:20,207 --> 00:02:21,582
+bucket with holes.
+
+76
+00:02:21,582 --> 00:02:23,132
+There is the management fee.
+
+77
+00:02:23,257 --> 00:02:25,107
+There are sales charges paid when you buy
+
+78
+00:02:25,107 --> 00:02:26,157
+a fund.
+
+79
+00:02:26,157 --> 00:02:28,332
+There are trading costs inside the fund,
+
+80
+00:02:28,332 --> 00:02:30,707
+which rarely appear in the headline fee.
+
+81
+00:02:31,007 --> 00:02:32,282
+And there are taxes,
+
+82
+00:02:32,282 --> 00:02:34,657
+triggered when a manager trades often.
+
+83
+00:02:34,657 --> 00:02:36,182
+You put up all the money and take
+
+84
+00:02:36,182 --> 00:02:37,157
+all the risk,
+
+85
+00:02:37,157 --> 00:02:39,307
+yet the holes can drain a large share
+
+86
+00:02:39,307 --> 00:02:40,401
+of the reward.
+
+87
+00:02:41,092 --> 00:02:42,142
+Idea three.
+
+88
+00:02:42,227 --> 00:02:43,477
+Surely you can just pick the
+
+89
+00:02:43,477 --> 00:02:44,702
+excellent funds?
+
+90
+00:02:44,702 --> 00:02:46,332
+Bogle checked the record.
+
+91
+00:02:46,530 --> 00:02:48,630
+Costs are not the only leak.
+
+92
+00:02:48,630 --> 00:02:51,205
+Bogle shows that investors in funds often
+
+93
+00:02:51,205 --> 00:02:53,880
+earn less than the funds themselves report.
+
+94
+00:02:53,880 --> 00:02:54,955
+How can that be?
+
+95
+00:02:55,205 --> 00:02:57,280
+Money tends to flood in after a strong
+
+96
+00:02:57,280 --> 00:02:59,205
+run and flee after a fall.
+
+97
+00:02:59,205 --> 00:03:01,280
+So the typical dollar buys high and
+
+98
+00:03:01,280 --> 00:03:02,430
+sells low.
+
+99
+00:03:02,430 --> 00:03:04,080
+The answer is not to be cleverer
+
+100
+00:03:04,080 --> 00:03:05,280
+about timing.
+
+101
+00:03:05,280 --> 00:03:06,830
+It is to stop trying,
+
+102
+00:03:06,830 --> 00:03:08,521
+and let your money stay put.
+
+103
+00:03:08,718 --> 00:03:13,643
+In 1970 there were 355 American stock funds.
+
+104
+00:03:13,643 --> 00:03:15,293
+By 2016,
+
+105
+00:03:15,293 --> 00:03:17,768
+281 of them had disappeared,
+
+106
+00:03:17,768 --> 00:03:21,143
+usually merged or shut after poor results.
+
+107
+00:03:21,143 --> 00:03:22,368
+Of the survivors,
+
+108
+00:03:22,368 --> 00:03:24,493
+only a tiny handful beat the market by
+
+109
+00:03:24,493 --> 00:03:27,293
+a wide margin and kept doing it.
+
+110
+00:03:27,293 --> 00:03:29,468
+Choosing those few in advance was close
+
+111
+00:03:29,468 --> 00:03:30,695
+to impossible.
+
+112
+00:03:30,914 --> 00:03:32,714
+Hot funds tend to cool.
+
+113
+00:03:32,714 --> 00:03:34,844
+A fund has a brilliant run,
+
+114
+00:03:34,844 --> 00:03:36,794
+and savers rush in after most of the
+
+115
+00:03:36,794 --> 00:03:38,719
+gain has already happened.
+
+116
+00:03:38,719 --> 00:03:39,844
+Then size,
+
+117
+00:03:39,844 --> 00:03:42,044
+luck running out and changing markets pull
+
+118
+00:03:42,044 --> 00:03:43,444
+it back toward average,
+
+119
+00:03:43,444 --> 00:03:44,669
+or below.
+
+120
+00:03:44,669 --> 00:03:47,044
+Buying last year's champion is often a way
+
+121
+00:03:47,044 --> 00:03:48,271
+of buying high.
+
+122
+00:03:48,472 --> 00:03:50,697
+Outside tax sheltered accounts there is
+
+123
+00:03:50,697 --> 00:03:51,972
+another drag.
+
+124
+00:03:51,972 --> 00:03:53,997
+When a fund manager sells winners,
+
+125
+00:03:53,997 --> 00:03:55,897
+the gains can be passed on to you,
+
+126
+00:03:55,947 --> 00:03:58,072
+and you may owe tax this year.
+
+127
+00:03:58,072 --> 00:04:00,647
+Money paid in tax today can never compound
+
+128
+00:04:00,647 --> 00:04:02,022
+for you tomorrow.
+
+129
+00:04:02,022 --> 00:04:04,397
+An index fund rarely needs to sell,
+
+130
+00:04:04,397 --> 00:04:07,345
+so it usually creates fewer taxable gains.
+
+131
+00:04:07,445 --> 00:04:09,492
+A well known test came from outside
+
+132
+00:04:09,492 --> 00:04:10,492
+the book.
+
+133
+00:04:10,492 --> 00:04:13,217
+Warren Buffett bet that a plain index fund
+
+134
+00:04:13,217 --> 00:04:15,092
+would beat a selection of funds of hedge
+
+135
+00:04:15,092 --> 00:04:17,017
+funds over ten years.
+
+136
+00:04:17,017 --> 00:04:20,617
+The index fund gained about 126 percent.
+
+137
+00:04:20,617 --> 00:04:22,667
+The expensive funds averaged about
+
+138
+00:04:22,667 --> 00:04:24,264
+36 percent.
+
+139
+00:04:24,933 --> 00:04:26,108
+Idea four.
+
+140
+00:04:26,108 --> 00:04:27,958
+Bogle separates stock returns into
+
+141
+00:04:27,958 --> 00:04:28,983
+two parts.
+
+142
+00:04:29,155 --> 00:04:31,605
+The first part is the investment return:
+
+143
+00:04:31,605 --> 00:04:32,405
+dividends,
+
+144
+00:04:32,405 --> 00:04:34,755
+plus the growth of company profits.
+
+145
+00:04:34,755 --> 00:04:36,580
+The second is speculative:
+
+146
+00:04:36,580 --> 00:04:38,505
+whether people are willing to pay more or
+
+147
+00:04:38,505 --> 00:04:40,830
+less for each dollar of profit.
+
+148
+00:04:40,830 --> 00:04:41,865
+Over a few years,
+
+149
+00:04:41,865 --> 00:04:43,340
+mood can dominate.
+
+150
+00:04:43,340 --> 00:04:44,490
+Over many decades,
+
+151
+00:04:44,490 --> 00:04:45,940
+it tends to wash out,
+
+152
+00:04:45,940 --> 00:04:48,415
+and what businesses earn is what matters.
+
+153
+00:04:48,415 --> 00:04:50,240
+So do not expect a recent boom to
+
+154
+00:04:50,240 --> 00:04:51,565
+continue forever.
+
+155
+00:04:52,281 --> 00:04:53,256
+Idea five,
+
+156
+00:04:53,256 --> 00:04:54,620
+and the heart of the book.
+
+157
+00:04:54,818 --> 00:04:56,668
+Do not search for the needle.
+
+158
+00:04:56,668 --> 00:04:59,318
+Bogle's answer is to buy the haystack.
+
+159
+00:04:59,318 --> 00:05:01,943
+A total market index fund owns a little
+
+160
+00:05:01,943 --> 00:05:04,393
+of essentially every listed company.
+
+161
+00:05:04,393 --> 00:05:06,468
+You are guaranteed to hold the great winners
+
+162
+00:05:06,468 --> 00:05:07,918
+of the coming decades,
+
+163
+00:05:07,918 --> 00:05:10,043
+without having to name them today.
+
+164
+00:05:10,043 --> 00:05:12,043
+And because nobody is paid to pick,
+
+165
+00:05:12,043 --> 00:05:14,099
+it can be extraordinarily cheap.
+
+166
+00:05:14,268 --> 00:05:17,093
+The idea had distinguished supporters.
+
+167
+00:05:17,093 --> 00:05:20,018
+The Nobel winning economist Paul Samuelson
+
+168
+00:05:20,018 --> 00:05:21,768
+had called for someone to create such
+
+169
+00:05:21,768 --> 00:05:22,693
+a fund,
+
+170
+00:05:22,693 --> 00:05:24,818
+and later compared Bogle's creation to
+
+171
+00:05:24,818 --> 00:05:28,168
+inventions like the wheel and the alphabet.
+
+172
+00:05:28,168 --> 00:05:30,668
+Warren Buffett wrote that Bogle had probably
+
+173
+00:05:30,668 --> 00:05:33,193
+done more for American investors than any
+
+174
+00:05:33,193 --> 00:05:34,475
+other individual.
+
+175
+00:05:34,672 --> 00:05:35,647
+Look for breadth:
+
+176
+00:05:35,647 --> 00:05:36,597
+the total market,
+
+177
+00:05:36,597 --> 00:05:37,797
+or close to it.
+
+178
+00:05:37,797 --> 00:05:40,502
+Look for a very low annual expense ratio,
+
+179
+00:05:40,502 --> 00:05:42,302
+and no sales charge.
+
+180
+00:05:42,302 --> 00:05:43,652
+Look for low turnover,
+
+181
+00:05:43,652 --> 00:05:46,127
+which keeps costs and taxes down.
+
+182
+00:05:46,127 --> 00:05:47,402
+Then hold it.
+
+183
+00:05:47,402 --> 00:05:49,802
+Bogle warned that exchange traded funds can
+
+184
+00:05:49,802 --> 00:05:50,902
+be excellent,
+
+185
+00:05:50,902 --> 00:05:52,802
+but that the ability to trade them every
+
+186
+00:05:52,802 --> 00:05:55,471
+second tempts people to do exactly that.
+
+187
+00:05:55,640 --> 00:05:56,740
+What about bonds?
+
+188
+00:05:56,740 --> 00:05:58,090
+They usually earn less,
+
+189
+00:05:58,090 --> 00:06:00,015
+but they cushion the falls.
+
+190
+00:06:00,015 --> 00:06:01,515
+As a rough starting point,
+
+191
+00:06:01,515 --> 00:06:03,590
+Bogle liked holding a share of bonds
+
+192
+00:06:03,590 --> 00:06:05,115
+somewhere near your age,
+
+193
+00:06:05,115 --> 00:06:07,540
+then adjusting to your circumstances.
+
+194
+00:06:07,540 --> 00:06:09,940
+Someone aged thirty might begin around 70
+
+195
+00:06:09,940 --> 00:06:12,815
+percent stocks and 30 percent bonds.
+
+196
+00:06:12,815 --> 00:06:15,441
+Use low cost index funds for both.
+
+197
+00:06:15,681 --> 00:06:16,256
+Finally,
+
+198
+00:06:16,256 --> 00:06:18,031
+his favourite instruction.
+
+199
+00:06:18,031 --> 00:06:19,256
+Stay the course.
+
+200
+00:06:19,256 --> 00:06:20,431
+There will be crashes,
+
+201
+00:06:20,431 --> 00:06:23,481
+scary headlines and brilliant new products.
+
+202
+00:06:23,481 --> 00:06:25,706
+Most of the damage investors suffer comes
+
+203
+00:06:25,706 --> 00:06:27,206
+from reacting to them.
+
+204
+00:06:27,206 --> 00:06:28,901
+Build a sensible plan,
+
+205
+00:06:28,901 --> 00:06:30,426
+and then leave it alone long enough
+
+206
+00:06:30,426 --> 00:06:31,235
+to work.
+
+207
+00:06:31,429 --> 00:06:33,204
+What if you love picking things?
+
+208
+00:06:33,204 --> 00:06:35,129
+Bogle understood the urge.
+
+209
+00:06:35,129 --> 00:06:37,079
+He suggested keeping a small funny
+
+210
+00:06:37,079 --> 00:06:38,129
+money account,
+
+211
+00:06:38,129 --> 00:06:39,904
+no more than about 5 percent of
+
+212
+00:06:39,904 --> 00:06:41,059
+your investments,
+
+213
+00:06:41,059 --> 00:06:42,559
+and putting the serious money in
+
+214
+00:06:42,559 --> 00:06:44,009
+index funds.
+
+215
+00:06:44,009 --> 00:06:46,059
+Enjoy the game if you must.
+
+216
+00:06:46,059 --> 00:06:47,934
+Just make sure that losing it would not
+
+217
+00:06:47,934 --> 00:06:49,173
+change your life.
+
+218
+00:06:49,346 --> 00:06:51,371
+He was also wary of fashion.
+
+219
+00:06:51,371 --> 00:06:53,746
+Funds that bet on one narrow industry,
+
+220
+00:06:53,746 --> 00:06:55,296
+funds that use borrowed money to
+
+221
+00:06:55,296 --> 00:06:56,546
+magnify moves,
+
+222
+00:06:56,546 --> 00:06:58,771
+and clever new formulas that look wonderful
+
+223
+00:06:58,771 --> 00:07:00,371
+on past data.
+
+224
+00:07:00,371 --> 00:07:02,896
+Many are index funds in name only.
+
+225
+00:07:02,896 --> 00:07:03,971
+Before you buy,
+
+226
+00:07:03,971 --> 00:07:05,696
+ask two plain questions:
+
+227
+00:07:05,696 --> 00:07:06,746
+how broad is it,
+
+228
+00:07:06,746 --> 00:07:08,021
+and what does it cost?
+
+229
+00:07:08,021 --> 00:07:09,771
+And remember that in investing,
+
+230
+00:07:09,771 --> 00:07:11,896
+doing something and making progress are not
+
+231
+00:07:11,896 --> 00:07:12,749
+the same.
+
+232
+00:07:12,946 --> 00:07:15,071
+Three questions come up again and again.
+
+233
+00:07:15,071 --> 00:07:16,771
+What if the market crashes just after
+
+234
+00:07:16,771 --> 00:07:17,496
+I buy?
+
+235
+00:07:17,496 --> 00:07:18,796
+That is why money you need in the
+
+236
+00:07:18,796 --> 00:07:21,171
+next few years should not be in stocks.
+
+237
+00:07:21,171 --> 00:07:22,996
+Should I wait for a better price?
+
+238
+00:07:22,996 --> 00:07:24,711
+Nobody rings a bell at the bottom,
+
+239
+00:07:24,711 --> 00:07:27,511
+and waiting often costs more than it saves.
+
+240
+00:07:27,511 --> 00:07:29,411
+And is average really good enough?
+
+241
+00:07:29,411 --> 00:07:30,086
+Here,
+
+242
+00:07:30,086 --> 00:07:32,086
+average is a misleading word.
+
+243
+00:07:32,086 --> 00:07:33,661
+Getting the market's return,
+
+244
+00:07:33,661 --> 00:07:35,261
+minus very small costs,
+
+245
+00:07:35,261 --> 00:07:36,861
+puts you ahead of most people who paid
+
+246
+00:07:36,861 --> 00:07:37,751
+to do better.
+
+247
+00:07:37,927 --> 00:07:39,327
+Let us put it together.
+
+248
+00:07:39,327 --> 00:07:40,852
+All investors together earn the
+
+249
+00:07:40,852 --> 00:07:42,052
+market's return,
+
+250
+00:07:42,052 --> 00:07:43,977
+minus what they pay to get it.
+
+251
+00:07:43,977 --> 00:07:45,552
+Those costs compound,
+
+252
+00:07:45,552 --> 00:07:47,077
+year after year.
+
+253
+00:07:47,077 --> 00:07:50,152
+Yesterday's star funds rarely stay on top.
+
+254
+00:07:50,152 --> 00:07:51,352
+Over long periods,
+
+255
+00:07:51,352 --> 00:07:53,427
+what businesses earn matters far more than
+
+256
+00:07:53,427 --> 00:07:54,827
+the market's mood.
+
+257
+00:07:54,827 --> 00:07:56,677
+So buy the whole haystack at the lowest
+
+258
+00:07:56,677 --> 00:07:57,827
+cost you can,
+
+259
+00:07:57,827 --> 00:07:59,352
+choose a mix you can live with,
+
+260
+00:07:59,352 --> 00:08:00,665
+and stay the course.
+
+261
+00:08:00,765 --> 00:08:02,284
+A few cautions.
+
+262
+00:08:02,284 --> 00:08:04,129
+The data are mostly American,
+
+263
+00:08:04,129 --> 00:08:06,329
+and many investors may want international
+
+264
+00:08:06,329 --> 00:08:07,354
+stocks too.
+
+265
+00:08:07,679 --> 00:08:09,204
+The book repeats its point,
+
+266
+00:08:09,204 --> 00:08:10,454
+deliberately.
+
+267
+00:08:10,454 --> 00:08:12,479
+And an index fund protects you from high
+
+268
+00:08:12,479 --> 00:08:14,234
+costs and bad picks,
+
+269
+00:08:14,234 --> 00:08:15,984
+not from market crashes.
+
+270
+00:08:15,984 --> 00:08:18,059
+Those you must be ready to sit through.
+
+271
+00:08:18,703 --> 00:08:20,028
+Here is your plan.
+
+272
+00:08:20,028 --> 00:08:20,513
+First,
+
+273
+00:08:20,513 --> 00:08:22,638
+look up the expense ratio of every fund
+
+274
+00:08:22,638 --> 00:08:23,713
+you already own,
+
+275
+00:08:23,713 --> 00:08:25,638
+including in your pension.
+
+276
+00:08:25,638 --> 00:08:26,338
+Second,
+
+277
+00:08:26,338 --> 00:08:28,713
+clear expensive debt and keep emergency
+
+278
+00:08:28,713 --> 00:08:30,413
+savings in cash.
+
+279
+00:08:30,413 --> 00:08:31,113
+Third,
+
+280
+00:08:31,113 --> 00:08:32,113
+choose a broad,
+
+281
+00:08:32,113 --> 00:08:34,488
+low cost index fund that is available where
+
+282
+00:08:34,488 --> 00:08:35,538
+you live.
+
+283
+00:08:35,538 --> 00:08:36,138
+Fourth,
+
+284
+00:08:36,138 --> 00:08:37,963
+pick a mix of stocks and bonds that
+
+285
+00:08:37,963 --> 00:08:39,588
+would let you sleep through a fall of
+
+286
+00:08:39,588 --> 00:08:40,473
+a third.
+
+287
+00:08:40,645 --> 00:08:42,320
+Then automate your contributions
+
+288
+00:08:42,320 --> 00:08:43,445
+every month.
+
+289
+00:08:43,445 --> 00:08:45,470
+Use any tax advantaged retirement
+
+290
+00:08:45,470 --> 00:08:46,520
+account first,
+
+291
+00:08:46,520 --> 00:08:48,770
+especially where an employer matches you.
+
+292
+00:08:49,070 --> 00:08:50,670
+Rebalance once a year.
+
+293
+00:08:50,670 --> 00:08:53,120
+Ignore league tables and hot tips.
+
+294
+00:08:53,120 --> 00:08:55,820
+And before you sell an old expensive fund,
+
+295
+00:08:55,820 --> 00:08:58,045
+check for exit fees and taxes,
+
+296
+00:08:58,045 --> 00:08:59,995
+so that switching does not cost more than
+
+297
+00:08:59,995 --> 00:09:01,019
+it saves.
+
+298
+00:09:01,713 --> 00:09:02,673
+In investing,
+
+299
+00:09:02,673 --> 00:09:04,073
+as Bogle liked to say,
+
+300
+00:09:04,073 --> 00:09:06,023
+you get what you do not pay for.
+
+301
+00:09:06,023 --> 00:09:06,923
+Own the market,
+
+302
+00:09:06,923 --> 00:09:08,173
+keep costs low,
+
+303
+00:09:08,173 --> 00:09:09,748
+and give it decades.
+
+304
+00:09:09,748 --> 00:09:11,198
+This was education,
+
+305
+00:09:11,198 --> 00:09:13,598
+not personal financial advice.
+
+306
+00:09:13,598 --> 00:09:14,928
+Thank you for watching.
+

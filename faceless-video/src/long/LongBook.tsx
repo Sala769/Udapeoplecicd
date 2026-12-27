@@ -295,7 +295,7 @@ export const Thumbnail: React.FC<{ data: BookData | null; slug: string }> = ({
           position: "absolute",
           left: 120,
           top: 150,
-          width: 1080,
+          width: 980,
           height: 780,
           display: "flex",
           flexDirection: "column",
@@ -307,7 +307,7 @@ export const Thumbnail: React.FC<{ data: BookData | null; slug: string }> = ({
             color: T.ink,
             fontFamily: T.head,
             fontWeight: 900,
-            fontSize: 150,
+            fontSize: 130,
             lineHeight: 1.05,
           }}
         >
@@ -320,7 +320,7 @@ export const Thumbnail: React.FC<{ data: BookData | null; slug: string }> = ({
             background: T.accent,
             color: T.onAccent,
             fontWeight: 700,
-            fontSize: 52,
+            fontSize: 48,
             padding: "16px 34px",
             borderRadius: T.radius,
           }}
