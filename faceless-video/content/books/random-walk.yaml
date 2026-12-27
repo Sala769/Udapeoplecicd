@@ -1,0 +1,295 @@
+theme: blueprint
+book: A Random Walk Down Wall Street
+author: Burton G. Malkiel
+voice: bf_emma
+speed: "+3%"
+upload:
+  title: "A Random Walk Down Wall Street: Full Summary and Action Plan"
+  description: >
+    Burton Malkiel's classic explained: random walks, castles in the air, famous bubbles, why charts and
+    forecasts struggle, diversification, behaviour traps, and a practical action plan.
+  hashtags: ["#RandomWalk", "#Malkiel", "#IndexInvesting", "#BookSummary", "#StockMarket"]
+scenes:
+- type: cover
+  chapter: "Intro: the monkey and the experts"
+  title: ""
+  art: monkey
+  sub: "A Random Walk Down Wall Street"
+  by: "Burton G. Malkiel · the big ideas in 10 minutes"
+  thumb: {headline: "Can a monkey beat the experts?", art: monkey}
+  say: >-
+    In 1973, a Princeton economist made a cheeky claim. A blindfolded monkey throwing darts at the stock pages could pick shares about as well as the experts.
+    The book was A Random Walk Down Wall Street, by Burton Malkiel.
+- type: walk
+  title: "What is a random walk?"
+  seed: "intro"
+  items:
+  - {label: "Next step not set by the last"}
+  - {label: "Short term moves are very hard to predict", at: "short"}
+  say: >-
+    A random walk is a path where the next step cannot be predicted from the steps before. Malkiel argues that short term share prices behave much like that.
+    It does not mean prices are meaningless, or that markets never make mistakes. It means that in the short term, it is very hard to know which way the next move will go.
+- type: chapter
+  chapter: "1. Two theories of value"
+  title: "What is a share worth?"
+  num: "01"
+  art: scale
+  say: >-
+    Section one. Investors have long followed two very different ideas about value.
+- type: compare
+  title: "Foundations and castles"
+  left: {art: house, name: "Firm foundation"}
+  right: {art: umbrella, name: "Castle in the air"}
+  rows:
+  - ["A share has a true underlying value", "Worth is what the next buyer pays"]
+  - ["Study earnings and dividends", "Study the mood of the crowd"]
+  - ["Buy below that value", "Buy before the crowd does"]
+  say: >-
+    The firm foundation theory says each share has a real value, based on what the business will earn and pay out. Buy when the price is below it.
+    The castle in the air theory says a thing is worth whatever someone else will pay. So guess what the crowd will love next, and get there first.
+- type: story
+  title: "Keynes's beauty contest"
+  arrows: true
+  items:
+  - {art: people, label: "A newspaper contest to pick the prettiest faces"}
+  - {art: brain, label: "You win by picking what others will pick", color: alt}
+  - {art: magnifier, label: "Soon everyone guesses what everyone guesses"}
+  say: >-
+    The economist Keynes compared the market to a newspaper beauty contest, where you win by choosing the faces that most other people will choose.
+    So you stop judging beauty, and start guessing what others will think.
+    Soon you are guessing what others think that others think. That works, until there is nobody left willing to pay more.
+- type: chapter
+  chapter: "2. The madness of crowds"
+  title: "The madness of crowds"
+  num: "02"
+  art: fire
+  say: >-
+    Section two. When the castles grow large enough, we call them bubbles.
+- type: bubble
+  title: "Tulip mania, 1630s"
+  art: tulip
+  items:
+  - {label: "Rare bulbs become a craze"}
+  - {label: "Prices rival the cost of houses", at: "house"}
+  - {label: "1637: buyers vanish", at: "vanished"}
+  say: >-
+    In the Netherlands of the 1630s, rare tulip bulbs became a craze. People borrowed and traded contracts for bulbs still in the ground. At the height, a single prized bulb could cost as much as a fine house.
+    Then, in early 1637, the buyers vanished, and prices collapsed.
+- type: list
+  title: "Manias of the 1960s and 70s"
+  items:
+  - {art: phone, label: "The tronics boom", detail: "A technical sounding name lifted prices"}
+  - {art: fire, label: "New issue craze", detail: "Untested firms rushed to sell shares"}
+  - {art: shield, label: "The Nifty Fifty", detail: "Great firms bought at any price"}
+  - {art: warning, label: "The fall", detail: "Good companies, poor investments"}
+  say: >-
+    Modern professionals were not immune. In the early 1960s, a company could lift its share price with an electronic sounding name, a craze nicknamed the tronics boom. Untested firms rushed to sell shares.
+    Around 1970, big institutions piled into the Nifty Fifty, admired companies to be bought at any price. Many stayed fine businesses, yet their shares fell heavily, because the price had assumed too much.
+- type: timeline
+  title: "Same story, new costume"
+  events:
+  - {art: ship, label: "1720", detail: "South Sea Bubble in England"}
+  - {art: chart, label: "1929", detail: "Borrowed money fuels a crash"}
+  - {art: bank, label: "1989", detail: "Japan's share and land peak"}
+  - {art: phone, label: "2000", detail: "Internet stock collapse"}
+  - {art: house, label: "2008", detail: "Housing bubble bursts"}
+  say: >-
+    The pattern returns. In 1720, England went wild for the South Sea Company. In 1929, shares bought with borrowed money came crashing down. Japan's market peaked in 1989, and needed more than thirty years to get back there.
+    Internet stocks collapsed in 2000, and the American housing bubble burst a few years later.
+- type: quote
+  title: ""
+  art: warning
+  text: "A great invention can still be a terrible investment."
+  say: >-
+    Notice that many bubbles begin with something real: a new technology, or a new market. The internet did change the world. But a great invention can still be a terrible investment, if you pay a price that assumes perfection.
+    Later editions apply the same scepticism to crypto assets and meme shares.
+- type: chapter
+  chapter: "3. Can experts see the future?"
+  title: "Charts and forecasts"
+  num: "03"
+  art: chart
+  say: >-
+    Section three. Can careful study beat the random walk? Malkiel tests two schools.
+- type: walk
+  title: "A chart made from coin flips"
+  seed: "coins"
+  items:
+  - {label: "Heads: the price goes up"}
+  - {label: "Tails: it goes down", at: "tails"}
+  - {label: "Patterns appear anyway", at: "patterns"}
+  say: >-
+    The first school, technical analysis, reads patterns in past price charts. Malkiel had students build a chart by flipping a coin, moving up for heads and down for tails.
+    The result showed what looked like trends and patterns. A chart reader, shown it, wanted to buy at once. Our brains find shapes in pure chance. And after trading costs, chart rules have struggled to beat simply holding.
+- type: compare
+  title: "Chart signals versus holding"
+  left: {art: phone, name: "Trading signals"}
+  right: {art: clock, name: "Buy and hold"}
+  rows:
+  - ["Many trades", "Few trades"]
+  - ["Costs and taxes add up", "Costs stay low"]
+  - ["Can miss sharp rebounds", "Present for every rebound"]
+  say: >-
+    Malkiel examines many trading rules: moving averages, breakouts, buying recent winners. Some show small patterns on paper. But once you subtract trading costs and taxes, little reliable advantage is usually left.
+    And someone who jumps in and out can miss the sudden rebounds, which often arrive when the news still looks terrible.
+- type: list
+  title: "Why forecasts struggle"
+  items:
+  - {art: dice, label: "Random events", detail: "New laws, inventions, disasters"}
+  - {art: book, label: "Messy accounts", detail: "Reported profits can mislead"}
+  - {art: brain, label: "Human error", detail: "Analysts make mistakes too"}
+  - {art: briefcase, label: "Conflicts of interest", detail: "Research can serve the seller"}
+  say: >-
+    The second school, fundamental analysis, studies the business itself. It is more sensible, but forecasting earnings is very hard. Surprising events intervene. Accounts can mislead. Analysts make mistakes.
+    And some research is coloured by the interests of the firm that publishes it.
+- type: stat
+  title: "The scorecard"
+  art: magnifier
+  value: 9
+  suffix: " in 10"
+  label: "Roughly how many large US active funds trail the index over 15 years"
+  say: >-
+    The result shows up in the numbers. S and P publishes regular scorecards comparing professional fund managers with plain indexes. Over fifteen years, roughly nine in ten large American stock funds have done worse than their index.
+    Some managers do win. The problem is knowing which ones, in advance.
+- type: chapter
+  chapter: "4. Risk and diversification"
+  title: "The one free lunch"
+  num: "04"
+  art: umbrella
+  say: >-
+    Section four. You cannot forecast reliably, but you can manage risk.
+- type: list
+  title: "Two kinds of risk"
+  items:
+  - {art: house, label: "Company risk", detail: "Can be diversified away"}
+  - {art: warning, label: "Market risk", detail: "Cannot be diversified away"}
+  - {art: scale, label: "Risk and reward", detail: "Higher returns come with bigger swings"}
+  say: >-
+    First, separate two risks. One belongs to a single company: a failed product, a scandal, a fire. The other hits nearly everything at once: a recession, or a panic.
+    Owning many shares can largely remove the first, but not the second. You should not expect to be rewarded for a risk you could easily have removed. And higher long run returns generally come only with bigger swings.
+- type: compare
+  title: "The island economy"
+  left: {art: umbrella, name: "Umbrella maker"}
+  right: {art: ship, name: "Beach resort"}
+  rows:
+  - ["Thrives in rainy years", "Thrives in sunny years"]
+  - ["Suffers when it is dry", "Suffers when it pours"]
+  say: >-
+    Malkiel imagines an island with two businesses: a beach resort and an umbrella maker. The resort does well in sunny seasons and badly in wet ones. The umbrella maker is the reverse.
+    Own both, and your return is far steadier, whatever the weather. That is diversification: owning things that do not all fall at the same time.
+- type: bars
+  title: "Dollar cost averaging: 100 dollars a month"
+  suffix: " shares"
+  items:
+  - {label: "Month 1: price 10", value: 10}
+  - {label: "Month 2: price 5", value: 20}
+  - {label: "Month 3: price 10", value: 10}
+  say: >-
+    Time diversification is easy to see. Invest 100 dollars each month. At a price of 10, you buy ten shares. When the price halves to 5, you buy twenty. When it returns to 10, you buy ten again.
+    You now own forty shares for 300 dollars, an average of 7.50 each, although the average price was higher. It cannot prevent losses, but it takes the guesswork out.
+- type: list
+  title: "Spread your money across"
+  items:
+  - {art: people, label: "Many companies", detail: "So one failure cannot ruin you"}
+  - {art: ship, label: "Many countries", detail: "So one economy cannot sink you"}
+  - {art: scale, label: "Several asset types", detail: "Stocks, bonds, property, cash"}
+  - {art: calendar, label: "Many dates", detail: "Invest regularly over time"}
+  say: >-
+    So spread across many companies, several countries, different types of assets, and many points in time. Diversification cannot remove the risk that everything falls together, as happens in a crisis. But it removes much of the risk that comes from being wrong about any one thing.
+- type: chapter
+  chapter: "5. Your own brain"
+  title: "Behaviour traps"
+  num: "05"
+  art: brain
+  say: >-
+    Section five. Even with a good plan, our own minds get in the way.
+- type: flow
+  title: "Rebalancing in action"
+  steps:
+  - {art: scale, label: "Start at 60% stocks"}
+  - {art: chart, label: "A boom pushes it to 70%"}
+  - {art: coin, label: "Sell some stocks, buy bonds"}
+  - {art: shield, label: "Back to the risk you chose"}
+  say: >-
+    A second habit is rebalancing. Suppose you choose 60 percent in stocks. After a boom, they might make up 70 percent, so you are taking more risk than you intended.
+    Move some back into bonds, or send new money there. It controls risk, and it gently has you trimming what has become expensive.
+- type: list
+  title: "Four traps"
+  items:
+  - {art: ladder, label: "Overconfidence", detail: "We think we know more than we do"}
+  - {art: people, label: "Herding", detail: "We buy because others are buying"}
+  - {art: heart, label: "Loss aversion", detail: "Losses hurt more than gains please"}
+  - {art: dice, label: "Illusion of control", detail: "We see skill in chance"}
+  say: >-
+    Overconfidence makes us trade too much. Herding pulls us into what is already popular. Loss aversion makes us cling to losers, hoping to get even. And the illusion of control makes us see skill where there is only luck.
+    The defence is to have rules, and to trade very little.
+
+- type: chapter
+  chapter: "6. The practical plan"
+  title: "What to do"
+  num: "06"
+  art: check
+  say: >-
+    Section six. What should an ordinary person actually do?
+- type: list
+  title: "If you must pick shares"
+  items:
+  - {art: chart, label: "Look for lasting growth", detail: "Above average for five years or more"}
+  - {art: scale, label: "Do not overpay", detail: "Stay near firm foundation value"}
+  - {art: book, label: "A story others will believe", detail: "Room for castles to be built"}
+  - {art: clock, label: "Trade little", detail: "Cut costs and taxes"}
+  say: >-
+    For those who cannot resist, he offers four rules. Buy only companies that look able to grow faster than average for at least five years. Never pay much more than a firm foundation would justify.
+    It helps if the company has a story that others may come to love. And trade as little as possible. Even then, he treats it as a sideline to an indexed core.
+- type: flow
+  title: "Build from the ground up"
+  steps:
+  - {art: coins, label: "Emergency reserve"}
+  - {art: shield, label: "Proper insurance"}
+  - {art: bank, label: "Tax advantaged accounts"}
+  - {art: chart, label: "Low cost index funds"}
+  say: >-
+    First protect yourself, with cash for emergencies and proper insurance. Then use whatever tax advantaged accounts you have. Then make low cost, broad index funds the core of your investing.
+    If you enjoy picking shares, do it at the edges, with money you can afford to see do poorly.
+- type: compare
+  title: "Match risk to your life"
+  left: {art: ladder, name: "Young"}
+  right: {art: umbrella, name: "Near retirement"}
+  rows:
+  - ["Decades to recover", "Little time to recover"]
+  - ["More in stocks", "More in bonds and income"]
+  - ["Wages are your cushion", "Savings are your cushion"]
+  say: >-
+    Your mix should change with your life. A young person with a steady wage has decades to recover from a fall, and can hold more in stocks. Someone about to retire has less time, and needs more that is stable.
+    Malkiel also separates your attitude to risk from your actual ability to bear it.
+- type: compare
+  title: "A fair critique"
+  left: {art: check, name: "Holds up"}
+  right: {art: magnifier, name: "Debated"}
+  rows:
+  - ["Costs and diversification", "How efficient markets really are"]
+  - ["Scepticism about forecasts", "Whether some factors persist"]
+  say: >-
+    Economists still argue about how efficient markets are. Behavioural researchers point to real mispricing, and some investors have beaten the market for long periods.
+    But Malkiel's practical conclusion does not require markets to be perfect. It only requires that beating them is hard and costly.
+- type: action
+  chapter: "Your action plan"
+  title: "Your action plan"
+  kicker: "Action plan"
+  items:
+  - "Build a cash reserve and check your insurance"
+  - "Open or fill a tax advantaged account"
+  - "Choose broad index funds at home and abroad"
+  - "Invest the same amount every month"
+  - "Rebalance yearly and ignore forecasts"
+  - "Cap any stock picking at a small share"
+  say: >-
+    So here is your plan. Build a cash reserve and check your insurance. Use your tax advantaged accounts. Choose broad, cheap index funds covering your home market and abroad.
+    Invest the same amount every month. Rebalance once a year, and ignore market forecasts. If you must pick shares, cap it at a small part of your money.
+- type: quote
+  chapter: "Closing"
+  title: ""
+  art: monkey
+  text: "You do not need to beat the market. You need to own it."
+  say: >-
+    You do not need to outguess the crowd. Own the market cheaply, stay diversified, and let time work.
+    This was education, not personal financial advice. Thank you for watching.

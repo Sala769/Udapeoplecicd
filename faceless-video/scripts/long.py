@@ -1,0 +1,138 @@
+#!/usr/bin/env python3
+"""content/books/<slug>.yaml -> voice, timings and text files for the long (16:9) format.
+
+    .venv/bin/python scripts/long.py <slug> [--draft]
+"""
+import asyncio
+import hashlib
+import json
+import os
+import re
+import sys
+import tempfile
+from pathlib import Path
+
+import yaml
+
+import tts
+from tts import RATE, ROOT, align, chunk_words, ffmpeg, norm, srt_time
+
+GAP, CHAPTER_GAP, TAIL = 0.45, 0.9, 2.5
+LIST_KEYS = ("items", "actors", "series", "events", "steps", "rows")
+
+
+async def speak(text, book, tmp):
+    """One scene of narration, cached so that edits only re-voice what changed."""
+    engine = "draft" if "--draft" in sys.argv else os.environ.get("TTS_ENGINE", "kokoro")
+    fn = {"edge-tts": tts.edge, "elevenlabs": tts.eleven, "kokoro": tts.kokoro, "draft": tts.draft}[engine]
+    key = hashlib.sha1(json.dumps([engine, text, book.get("voice"), book.get("speed")]).encode()).hexdigest()
+    cache = ROOT / "models/cache"
+    cache.mkdir(parents=True, exist_ok=True)
+    pcm_file, words_file = cache / f"{key}.pcm", cache / f"{key}.json"
+    if pcm_file.exists() and words_file.exists():
+        return pcm_file.read_bytes(), json.loads(words_file.read_text())
+    settings = {"kokoroVoice": book.get("voice", "am_michael"), "kokoroRate": book.get("speed", "+0%"),
+                "voice": book.get("edgeVoice", "en-US-AndrewNeural"), "rate": book.get("speed", "+0%")}
+    pcm, words = await fn(text, settings, tmp)
+    pcm_file.write_bytes(pcm)
+    words_file.write_text(json.dumps(words))
+    return pcm, words
+
+
+def reveal_times(scene, tokens, spans):
+    """When each on-screen item appears: at its cue word ("at"), otherwise spread
+    over the sentences of the narration."""
+    items = next((scene[k] for k in LIST_KEYS if isinstance(scene.get(k), list)), [])
+    starts = [spans[0][0]] + [spans[i + 1][0] for i, t in enumerate(tokens[:-1]) if t[-1] in ".?!:;"]
+    end = spans[-1][1]
+    out, cursor = [], 0
+    for i, item in enumerate(items):
+        cue = item.get("at") if isinstance(item, dict) else None
+        hit = None
+        if cue:
+            hit = next((j for j in range(cursor, len(tokens)) if norm(tokens[j]) == norm(str(cue))), None)
+            if hit is None:
+                sys.exit(f"cue '{cue}' not found in: {scene['say'][:80]}")
+        if hit is not None:
+            out.append(spans[hit][0])
+            cursor = hit + 1
+        elif len(starts) >= len(items):
+            out.append(starts[i * len(starts) // len(items)])
+        else:
+            out.append(spans[0][0] + (end - spans[0][0]) * i / len(items))
+    return out
+
+
+def clock(t):
+    t = int(t)
+    return f"{t // 60}:{t % 60:02}"
+
+
+async def main():
+    slug = sys.argv[1]
+    book = yaml.safe_load((ROOT / f"content/books/{slug}.yaml").read_text())
+    public, out = ROOT / "public" / slug, ROOT / "out" / slug
+    public.mkdir(parents=True, exist_ok=True)
+    out.mkdir(parents=True, exist_ok=True)
+
+    audio, words, scenes, chapters, problems = bytearray(), [], [], [], []
+    with tempfile.TemporaryDirectory() as tmp:
+        for n, scene in enumerate(book["scenes"]):
+            text = " ".join(scene["say"].split())
+            if "$" in text:
+                problems.append(f"scene {n}: write 'dollars', not '$' (the voice misreads it)")
+            pcm, timed = await speak(text, book, Path(tmp))
+            tokens = text.split()
+            spans = align(tokens, timed)
+            nxt = book["scenes"][n + 1] if n + 1 < len(book["scenes"]) else None
+            tail = TAIL if nxt is None else CHAPTER_GAP if "chapter" in nxt else GAP
+            length = int((spans[-1][1] + tail) * RATE) * 2
+            offset = len(audio) / 2 / RATE
+            audio += pcm[:length].ljust(length, b"\0")
+            if "chapter" in scene:
+                chapters.append({"at": round(offset, 3), "name": scene["chapter"]})
+            words += [{"word": t, "start": round(offset + a, 3), "end": round(offset + b, 3), "scene": n}
+                      for t, (a, b) in zip(tokens, spans)]
+            props = {k: v for k, v in scene.items() if k not in ("say", "chapter")}
+            scenes.append({"start": round(offset, 3), "end": round(len(audio) / 2 / RATE, 3),
+                           "reveals": [round(t, 3) for t in reveal_times(scene, tokens, spans)],
+                           "props": props})
+            print(f"\r  voiced {n + 1}/{len(book['scenes'])}", end="", flush=True)
+    print()
+
+    duration = len(audio) / 2 / RATE
+    ffmpeg(["-f", "s16le", "-ac", "1", "-ar", str(RATE), "-i", "-", "-af",
+            "loudnorm=I=-14:TP=-1.5:LRA=11", "-ar", str(RATE), "-b:a", "160k",
+            str(public / "voice.mp3")], bytes(audio))
+    chunks = chunk_words(words, max_words=8, max_chars=44)
+    (public / "data.json").write_text(json.dumps({
+        "slug": slug, "theme": book["theme"], "book": book["book"], "author": book["author"],
+        "duration": round(duration, 3), "music": (public / "music.mp3").exists(),
+        "chapters": chapters, "scenes": scenes, "words": words, "chunks": chunks}))
+
+    (out / "captions.srt").write_text("".join(
+        f"{i}\n{srt_time(c['start'])} --> {srt_time(c['end'])}\n"
+        f"{' '.join(words[j]['word'] for j in c['words'])}\n\n" for i, c in enumerate(chunks, 1)))
+    up = book["upload"]
+    stamps = "\n".join(f"{clock(c['at'])} {c['name']}" for c in chapters)
+    (out / "upload.txt").write_text(
+        f"TITLE\n{up['title']}\n\nDESCRIPTION\n{up['description'].strip()}\n\nCHAPTERS\n{stamps}\n\n"
+        f"Book: {book['book']} by {book['author']}. All credit to the author. This is an independent "
+        f"summary in our own words, not affiliated with or endorsed by the author or publisher.\n"
+        f"Educational content, not financial advice. The narration uses a synthetic voice.\n\n"
+        f"HASHTAGS\n{' '.join(up['hashtags'])}\n")
+    md = [f"# {book['book']} by {book['author']}"]
+    for scene in book["scenes"]:
+        if "chapter" in scene:
+            md.append(f"## {scene['chapter']}")
+        md.append(" ".join(scene["say"].split()))
+    (out / "script.md").write_text("\n\n".join(md) + "\n")
+
+    count = sum(len(s["say"].split()) for s in book["scenes"])
+    print(f"{slug}: {clock(duration)} ({duration:.0f}s), {count} words, {len(scenes)} scenes, "
+          f"longest scene {max(s['end'] - s['start'] for s in scenes):.0f}s")
+    for p in problems:
+        print("  WARNING:", p)
+
+
+asyncio.run(main())

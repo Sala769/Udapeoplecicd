@@ -1,0 +1,345 @@
+theme: night
+book: The Psychology of Money
+author: Morgan Housel
+voice: am_michael
+speed: "+5%"
+upload:
+  title: "The Psychology of Money: Full Summary and Action Plan"
+  description: >
+    A full walk through the big ideas of Morgan Housel's The Psychology of Money, told in our own words:
+    luck and risk, knowing what is enough, compounding, staying wealthy, tail events, freedom, hidden wealth,
+    room for error and more, ending with a practical action plan.
+  hashtags: ["#PsychologyOfMoney", "#PersonalFinance", "#Investing", "#BookSummary", "#MoneyMindset"]
+scenes:
+- type: cover
+  chapter: "Intro: the janitor and the executive"
+  title: ""
+  art: coins
+  sub: "The Psychology of Money"
+  by: "Morgan Housel · the big ideas in 10 minutes"
+  thumb: {headline: "Why smart people go broke", art: brain}
+  say: >-
+    Doing well with money has surprisingly little to do with how smart you are. It has a lot to do with how you behave.
+    That is the heart of The Psychology of Money, by Morgan Housel.
+- type: compare
+  title: "Two very different lives"
+  left: {art: person, name: "Ronald Read"}
+  right: {art: briefcase, name: "Richard Fuscone"}
+  rows:
+  - ["Janitor and gas station attendant", "Harvard MBA, Merrill Lynch executive"]
+  - ["Saved little by little, bought solid stocks", "Borrowed heavily to fund a huge house"]
+  - ["Left more than 8 million dollars", "Went bankrupt after 2008"]
+  say: >-
+    Housel opens with two men. Ronald Read was a janitor and gas station attendant in Vermont. Richard Fuscone had a Harvard business degree and a top job at Merrill Lynch.
+    Read saved what little he could, bought shares in solid companies, and then waited for decades. Fuscone borrowed heavily to expand an enormous home.
+    When Read died in 2014, he left more than 8 million dollars. Fuscone was wiped out by the 2008 crisis. In what other field could the janitor beat the expert?
+- type: chapter
+  chapter: "Lesson 1: nobody is crazy"
+  title: "Nobody is crazy"
+  num: "1"
+  art: brain
+  say: >-
+    Lesson one. Nobody is crazy. But everybody is shaped by what they happened to live through.
+- type: story
+  title: "Your experience is your map"
+  items:
+  - {art: chart, label: "Grew up in a booming market: stocks feel safe"}
+  - {art: warning, label: "Grew up in a crash: stocks feel like a trap", color: bad}
+  - {art: fire, label: "Grew up with high inflation: cash feels risky"}
+  - {art: people, label: "Each one is sure they are being reasonable"}
+  say: >-
+    Someone who started investing during a long boom tends to think stocks are a safe bet. Someone whose parents lost everything in a crash may see them as a casino.
+    A person raised during high inflation fears holding cash. Another person never thinks about inflation at all.
+    Each of them feels completely reasonable. So before you judge someone's money choices, or your own, ask what experience is doing the talking.
+- type: compare
+  title: "Luck and risk are twins"
+  left: {art: person, name: "Bill Gates"}
+  right: {art: mountain, name: "Kent Evans"}
+  rows:
+  - ["Went to one of very few schools with a computer", "Gates's brilliant school friend"]
+  - ["Rare good luck met real talent", "Died in a climbing accident before graduating"]
+  say: >-
+    Luck and risk are two sides of the same thing. Bill Gates went to one of the very few high schools in the world that had a computer.
+    His talent was real, and so was that stroke of luck. His school friend Kent Evans was just as gifted and ambitious, but died in a mountaineering accident before he could graduate.
+- type: quote
+  title: ""
+  art: dice
+  text: "Be careful whom you praise, and whom you look down on."
+  say: >-
+    The lesson is to be careful whom you praise and whom you look down on. Not every success comes from brilliance, and not every failure comes from laziness.
+    Study broad patterns, not extreme individuals. And when things go well for you, stay humble enough to see the part that luck played.
+- type: chapter
+  chapter: "Lesson 2: know what is enough"
+  title: "Know what is enough"
+  num: "2"
+  art: scale
+  say: >-
+    Lesson two. Learn to say: this is enough.
+- type: story
+  title: "Already rich, still reaching"
+  items:
+  - {art: briefcase, label: "Rajat Gupta: led McKinsey, worth a fortune"}
+  - {art: cross, label: "Convicted of insider trading", color: bad}
+  - {art: bank, label: "Bernie Madoff: had a real, profitable business"}
+  - {art: cross, label: "Ran a giant Ponzi scheme anyway", color: bad}
+  say: >-
+    Rajat Gupta rose from a hard childhood to run McKinsey, one of the most respected firms on earth, and became enormously wealthy. He wanted to be richer still, and was convicted of insider trading.
+    Bernie Madoff already ran a legitimate and profitable trading business. He also ran the largest Ponzi scheme in history.
+    They risked what they had and needed for what they did not have and did not need.
+- type: list
+  title: "What is never worth risking"
+  items:
+  - {art: shield, label: "Reputation"}
+  - {art: key, label: "Freedom and independence"}
+  - {art: people, label: "Family and friends"}
+  - {art: heart, label: "Happiness"}
+  - {art: clock, label: "Your good name over time"}
+  - {art: ladder, label: "Stop the moving goalpost"}
+  say: >-
+    Some things are never worth gambling, no matter what the upside. Your reputation. Your freedom and independence. Your family and friends. Your happiness. The trust you have built over many years.
+    The hardest skill is getting the goalpost to stop moving, because comparing yourself with people above you is a game with no ceiling.
+- type: chapter
+  chapter: "Lesson 3: compounding"
+  title: "Confounding compounding"
+  num: "3"
+  art: tree
+  say: >-
+    Lesson three. Compounding is so strange that our intuition simply cannot keep up with it.
+- type: donut
+  title: "Buffett's fortune, by age"
+  center: "Over 96% came late"
+  items:
+  - {label: "Earned after age 65", value: 96, at: "81.5"}
+  - {label: "Earned before age 65", value: 4}
+  say: >-
+    When Housel wrote the book, Warren Buffett was worth about 84.5 billion dollars. Around 81.5 billion of it arrived after his sixty fifth birthday.
+    Buffett is a superb investor. But the real secret is that he has been a superb investor since he was a child.
+- type: growth
+  title: "Time is the engine"
+  years: 40
+  note: "Example: 300 dollars a month at an assumed 8% a year"
+  series:
+  - {label: "Invest for all 40 years", rate: 8, monthly: 300}
+  - {label: "Start 10 years late", rate: 8, monthly: 300, delay: 10}
+  - {label: "Start 20 years late", rate: 8, monthly: 300, delay: 20}
+  say: >-
+    Here is our own example. Put aside 300 dollars a month, earn an assumed 8 percent a year, and keep going for forty years. You finish with about a million dollars.
+    Start ten years later with everything else the same, and you end with less than half of that.
+    Start twenty years late, and you get less than a fifth. Returns are never this smooth in real life, but the shape of the lesson holds. Good returns held for a very long time beat great returns held briefly.
+- type: chapter
+  chapter: "Lesson 4: staying wealthy"
+  title: "Getting rich vs staying rich"
+  num: "4"
+  art: shield
+  say: >-
+    Lesson four. Getting rich and staying rich are different skills.
+- type: list
+  title: "Two opposite mindsets"
+  items:
+  - {art: ladder, label: "Getting wealthy", detail: "Take risks, be optimistic, put yourself out there"}
+  - {art: umbrella, label: "Staying wealthy", detail: "Stay humble, spend carefully, fear ruin"}
+  say: >-
+    Getting wealthy asks for risk taking and optimism. Staying wealthy asks for almost the opposite: humility, frugality, and a healthy fear that what you made can be taken away just as fast.
+- type: story
+  title: "Survive first"
+  arrows: true
+  items:
+  - {art: chart, label: "Jesse Livermore makes a fortune in the 1929 crash"}
+  - {art: fire, label: "Bets bigger and bigger"}
+  - {art: cross, label: "Loses it all within a few years", color: bad}
+  say: >-
+    Jesse Livermore was one of the greatest traders of his day, and made a fortune during the crash of 1929.
+    Flushed with success, he took larger and larger bets.
+    Within a few years it was all gone. Survival is what lets compounding work. If you are forced to sell, or go broke in a bad year, the best returns in the following decade do you no good.
+- type: chapter
+  chapter: "Lesson 5: tails, you win"
+  title: "Tails, you win"
+  num: "5"
+  art: dice
+  say: >-
+    Lesson five. A small number of events drive most of the results.
+- type: grid
+  title: "A few big winners carry everyone"
+  total: 100
+  hit: 7
+  label: "stocks drove the whole index's gains"
+  say: >-
+    Housel cites research on the Russell 3000, a broad index of American shares, going back to 1980. About 40 percent of the companies lost most of their value and never recovered.
+    Roughly 7 percent did so extraordinarily well that they produced all of the gains. So an investor can be wrong very often and still do well.
+- type: story
+  title: "The same pattern everywhere"
+  items:
+  - {art: book, label: "Art dealers: most works fade, a few become priceless"}
+  - {art: tree, label: "Walt Disney: many losses, then Snow White"}
+  - {art: brain, label: "You: a few decisions will matter most"}
+  say: >-
+    The art dealer Heinz Berggruen bought enormous numbers of works. Only a small slice needed to become masterpieces. Walt Disney made hundreds of short films and struggled, until Snow White changed everything.
+    Your own life is similar. How you behave during a handful of frightening months may matter more than everything you do in the calm years.
+- type: chapter
+  chapter: "Lesson 6: freedom"
+  title: "Money buys freedom"
+  num: "6"
+  art: key
+  say: >-
+    Lesson six. The greatest thing money buys is control over your own time.
+- type: list
+  title: "What control over time looks like"
+  items:
+  - {art: calendar, label: "Take a few days off when you are ill"}
+  - {art: briefcase, label: "Wait for the right job, not the first one"}
+  - {art: umbrella, label: "Face an emergency without panic"}
+  - {art: clock, label: "Do work you like, with people you like"}
+  say: >-
+    Every bit of savings buys a little independence. It lets you take time off when you are sick. It lets you wait for a good job instead of grabbing the first one after a layoff. It turns an emergency into an inconvenience.
+    And eventually it lets you do the work you want, when you want, with people you like.
+- type: story
+  title: "The man in the car paradox"
+  arrows: true
+  items:
+  - {art: car, label: "You see a dazzling car"}
+  - {art: person, label: "You imagine yourself inside it", mood: calm}
+  - {art: heart, label: "You hardly notice the actual driver"}
+  say: >-
+    Housel once worked parking luxury cars, and noticed something odd. When people see a dazzling car, they rarely admire the driver.
+    They imagine themselves behind the wheel, being admired.
+    Respect comes far more from kindness and humility than from horsepower.
+- type: chapter
+  chapter: "Lesson 7: wealth is what you don't see"
+  title: "Wealth is what you don't see"
+  num: "7"
+  art: piggy
+  say: >-
+    Lesson seven. Wealth is what you do not see.
+- type: iceberg
+  title: "Rich is visible. Wealth is hidden."
+  items:
+  - {label: "Cars, watches, big houses"}
+  - {label: "Money not spent", at: "Wealth"}
+  - {label: "Investments quietly growing", at: "investments"}
+  - {label: "Options for the future", at: "options"}
+  say: >-
+    Being rich shows up as income and spending. Cars, watches, renovations. Wealth is different. Wealth is the money that was not spent.
+    It sits in savings and investments where nobody can admire it. It is really a stack of options you have not used yet.
+- type: flow
+  title: "Your savings rate matters most"
+  steps:
+  - {art: coin, label: "Your income"}
+  - {art: brain, label: "Minus your ego"}
+  - {art: piggy, label: "Becomes savings"}
+  - {art: key, label: "Which becomes freedom"}
+  say: >-
+    You cannot control market returns. You can control how much you save.
+    Housel puts it neatly: past a certain point, savings is the gap between your income and your ego.
+    Lower the ego and the gap widens. You do not need a specific goal to save. Saving for the unknown is the point, because life will surprise you.
+- type: chapter
+  chapter: "Lesson 8: room for error"
+  title: "Leave room for error"
+  num: "8"
+  art: umbrella
+  say: >-
+    Lesson eight. Be reasonable, expect surprises, and leave room for error.
+- type: compare
+  title: "Reasonable beats rational"
+  left: {art: brain, name: "Coldly rational"}
+  right: {art: heart, name: "Reasonable"}
+  rows:
+  - ["Best plan on a spreadsheet", "A plan you can live with"]
+  - ["Abandoned in a panic", "Kept through bad years"]
+  say: >-
+    A plan that is mathematically perfect is useless if you abandon it in a panic.
+    A slightly less efficient plan that lets you sleep, and that you actually stick with for thirty years, will usually serve you far better.
+- type: timeline
+  title: "History is full of surprises"
+  events:
+  - {art: chart, label: "1929", detail: "The great crash"}
+  - {art: warning, label: "2001", detail: "The September 11 attacks"}
+  - {art: house, label: "2008", detail: "The global financial crisis"}
+  - {art: shield, label: "2020", detail: "A worldwide pandemic"}
+  say: >-
+    History teaches that surprises keep coming. The crash of 1929. The attacks of 2001. The financial crisis of 2008. The pandemic of 2020.
+    The biggest events are the ones that few saw coming, because they had never happened quite that way before. Use history for its general lessons about greed and fear, not as a precise map.
+- type: bridge
+  title: "Room for error"
+  items:
+  - {big: "Plan", label: "for returns lower than the past"}
+  - {big: "Keep", label: "cash for bad years"}
+  - {big: "Avoid", label: "anything that can ruin you"}
+  say: >-
+    Engineers build bridges to hold far more than the traffic they expect. Do the same with money. Plan on returns being lower than history suggests.
+    Keep enough cash that a job loss or a crash does not force you to sell. And avoid anything that could ruin you, especially heavy debt, however good the odds look. You have to survive to succeed.
+- type: chapter
+  chapter: "Lesson 9: the price of admission"
+  title: "Pay the price calmly"
+  num: "9"
+  art: coin
+  say: >-
+    Lesson nine. Nothing is free, and the market's price is paid in fear.
+- type: quote
+  title: ""
+  art: phone
+  text: "Volatility is a fee, not a fine."
+  say: >-
+    Good returns have a price, and it is volatility and doubt. Netflix returned more than 35,000 percent between 2002 and 2018, yet spent almost all that time below a previous high.
+    Treat a market drop as the fee for long term growth, not as a punishment for a mistake. People who try to get the return without paying the fee often pay much more.
+- type: list
+  title: "Four more traps"
+  items:
+  - {art: clock, label: "You will change", detail: "Avoid extreme plans you may regret"}
+  - {art: dice, label: "Others play a different game", detail: "A day trader's price is not yours"}
+  - {art: warning, label: "Pessimism sounds smart", detail: "Progress is slow, setbacks are loud"}
+  - {art: book, label: "Stories beat facts", detail: "We believe what we wish were true"}
+  say: >-
+    Four more traps. First, you will change, so avoid extreme plans that your future self may hate. Second, know your own game. A price that makes sense to a day trader can be madness for someone investing for thirty years.
+    Third, pessimism sounds clever, because setbacks are sudden and loud while progress is slow and quiet. Fourth, the more you want something to be true, the more likely you are to believe it.
+- type: list
+  chapter: "What the author does, and what to watch out for"
+  title: "What Housel himself does"
+  items:
+  - {art: house, label: "Owns his home without a mortgage", detail: "Not optimal on paper, but it helps him sleep"}
+  - {art: chart, label: "Buys low cost index funds", detail: "Regularly, and leaves them alone"}
+  - {art: piggy, label: "Keeps a high savings rate", detail: "Living below his means"}
+  say: >-
+    Near the end, Housel shares his own choices. He paid off his house, even though a cheap mortgage may make more sense on paper. He invests mostly in low cost index funds, on a regular schedule.
+    And he keeps his lifestyle modest, so that his savings stay high. His point is not that you should copy him. It is that your plan should fit your life.
+- type: compare
+  title: "A fair critique"
+  left: {art: check, name: "Strong on"}
+  right: {art: magnifier, name: "Light on"}
+  rows:
+  - ["Behaviour and temperament", "Step by step instructions"]
+  - ["Memorable stories", "Help for people with very low incomes"]
+  say: >-
+    A fair warning. This book is superb on behaviour and temperament, and its stories stick. It is light on step by step instructions, and saving is much harder on a very low income than a simple story suggests.
+    So pair its wisdom with a concrete plan. Here is one.
+- type: action
+  chapter: "Your action plan"
+  title: "This week"
+  kicker: "Action plan"
+  items:
+  - "Write down your own definition of enough"
+  - "Find your savings rate from last month"
+  - "Automate a transfer on payday, even a small one"
+  - "Start an emergency fund in an account you can reach"
+  say: >-
+    This week, do four things. Write down, in one sentence, what enough looks like for you. Work out what share of last month's income you kept.
+    Set up an automatic transfer to savings on payday, even if it is small. And start an emergency fund, aiming first for one month of expenses and then building toward three to six.
+- type: action
+  title: "For the long run"
+  kicker: "Action plan"
+  items:
+  - "Pay off high interest debt"
+  - "Invest monthly in a broad, low cost fund you understand"
+  - "Decide today what you will do in a 30% crash"
+  - "Raise your savings each time your income rises"
+  - "Review once or twice a year, not every day"
+  say: >-
+    Then, for the long run. Clear any high interest debt. Once you have a cushion, invest every month in a broad, low cost fund that you understand, for money you will not need for many years.
+    Decide now, while calm, what you will do if it falls by 30 percent. When your income rises, raise your savings before your lifestyle. And check your investments once or twice a year, not every day.
+- type: quote
+  chapter: "Closing"
+  title: ""
+  art: tree
+  text: "Behave well, stay in the game, and give it time."
+  say: >-
+    If you remember only one thing, make it this. Behave well, stay in the game, and give it time. If this helped, read the book itself, because the stories are worth your while.
+    This was education, not personal financial advice. Thank you for watching.

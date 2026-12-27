@@ -10,3 +10,4 @@ out
 public/voice.mp3
 public/words.json
 models/
+public/*/

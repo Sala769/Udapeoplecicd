@@ -1,0 +1,283 @@
+theme: grid
+book: The Little Book of Common Sense Investing
+author: John C. Bogle
+voice: af_heart
+speed: "+3%"
+upload:
+  title: "The Little Book of Common Sense Investing: Full Summary"
+  description: >
+    John C. Bogle's case for the low cost index fund: the Gotrocks parable, why costs compound,
+    why past winners fade, what drives stock returns, and a practical action plan.
+  hashtags: ["#IndexFunds", "#JohnBogle", "#PassiveInvesting", "#BookSummary", "#Investing"]
+scenes:
+- type: cover
+  chapter: "Intro: the boring idea that won"
+  title: ""
+  art: piggy
+  sub: "The Little Book of Common Sense Investing"
+  by: "John C. Bogle · the big ideas in 10 minutes"
+  thumb: {headline: "The fee that eats your future", art: piggy}
+  say: >-
+    What if the best way to invest was also the dullest, the cheapest, and the easiest? That is the argument of The Little Book of Common Sense Investing, by John Bogle.
+- type: story
+  title: "The man behind the index fund"
+  arrows: true
+  items:
+  - {art: briefcase, label: "Founded Vanguard in the 1970s"}
+  - {art: chart, label: "Launched an index fund for ordinary savers in 1976"}
+  - {art: cross, label: "Rivals mocked it as Bogle's folly", color: bad}
+  - {art: check, label: "Index funds now hold trillions"}
+  say: >-
+    Bogle founded Vanguard, and in 1976 offered ordinary savers a fund that simply bought the stocks in the S and P 500. It did not try to be clever.
+    Rivals mocked it as Bogle's folly, and the first sale of shares raised only a small fraction of what was hoped.
+    Today index funds hold trillions of dollars.
+- type: chapter
+  chapter: "1. The parable of the Gotrocks"
+  title: "One family, all the stocks"
+  num: "1"
+  art: people
+  say: >-
+    Idea one. Bogle begins with a story, adapted from Warren Buffett, about a family called the Gotrocks.
+- type: story
+  title: "The Gotrocks own everything"
+  arrows: true
+  items:
+  - {art: people, label: "One giant family owns every company"}
+  - {art: coins, label: "Together they get all the profits and dividends"}
+  - {art: briefcase, label: "Helpers persuade cousins to trade with each other", color: alt}
+  - {art: cross, label: "The helpers' fees leave the family poorer", color: bad}
+  say: >-
+    Imagine one huge family that owns every business in the country. Each year they collect all the profits and all the dividends, and grow richer together.
+    Then clever helpers arrive, persuading some cousins that they can beat the other cousins by trading with them.
+    The family as a whole still owns the same businesses. But now the helpers take a cut of every move, so the family keeps less.
+- type: flow
+  title: "The arithmetic nobody can escape"
+  steps:
+  - {art: chart, label: "The market's total return"}
+  - {art: fire, label: "Minus all fees and trading costs"}
+  - {art: people, label: "Equals what investors actually get"}
+  say: >-
+    That is the whole logic. All investors together earn the market's return, before costs. After fees and trading costs, they must together earn less.
+    So for every investor who beats the market, another falls behind, and both pay for the attempt. This is not an opinion. It is subtraction.
+- type: chapter
+  chapter: "2. The tyranny of compounding costs"
+  title: "Small fees, huge damage"
+  num: "2"
+  art: fire
+  say: >-
+    Idea two. Returns compound over time. Unfortunately, so do costs.
+- type: growth
+  title: "What a 2% fee does over 50 years"
+  years: 50
+  note: "Illustration: 10,000 dollars once, at an assumed 7% before costs"
+  series:
+  - {label: "No costs: 7% a year", rate: 7, start: 10000}
+  - {label: "After 2% costs: 5% a year", rate: 5, start: 10000, at: "Now"}
+  say: >-
+    Picture 10,000 dollars invested once and left for fifty years, with an assumed market return of 7 percent. With no costs, it grows to nearly 295,000 dollars.
+    Now take 2 percent a year in total costs. You earn 5 percent, and finish with around 115,000. A fee that sounded tiny has taken well over half of your final wealth.
+- type: growth
+  title: "What a 1% adviser fee costs a saver"
+  years: 40
+  note: "Example: 500 dollars a month, assumed 7% before fees"
+  series:
+  - {label: "Cheap fund: 6.9% after costs", rate: 6.9, monthly: 500}
+  - {label: "Extra 1% fee: 5.9%", rate: 5.9, monthly: 500, at: "Pay"}
+  say: >-
+    Now a saver's version, using our own numbers. Put in 500 dollars a month for forty years. With costs of a tenth of a percent, on a 7 percent market, you finish with around 1.3 million dollars.
+    Pay just one extra percent a year, and you finish with roughly 960,000. That single percent costs hundreds of thousands of dollars. You never receive a bill for it, which is why it is so easy to ignore.
+- type: leak
+  title: "Where the money leaks out"
+  items:
+  - {label: "Management fees", at: "management"}
+  - {label: "Sales charges", at: "sales"}
+  - {label: "Hidden trading costs", at: "trading"}
+  - {label: "Taxes from frequent trades", at: "taxes"}
+  say: >-
+    Think of your savings as water in a bucket with holes. There is the management fee. There are sales charges paid when you buy a fund. There are trading costs inside the fund, which rarely appear in the headline fee.
+    And there are taxes, triggered when a manager trades often. You put up all the money and take all the risk, yet the holes can drain a large share of the reward.
+- type: chapter
+  chapter: "3. Why chasing winners fails"
+  title: "Yesterday's winners"
+  num: "3"
+  art: ladder
+  say: >-
+    Idea three. Surely you can just pick the excellent funds? Bogle checked the record.
+- type: list
+  title: "The behaviour gap"
+  items:
+  - {art: fire, label: "Buy after a rise", detail: "Excitement pulls money in late"}
+  - {art: warning, label: "Sell after a fall", detail: "Fear pushes money out low"}
+  - {art: chart, label: "Earn less than your own fund", detail: "Timing eats the return"}
+  - {art: clock, label: "Trade less", detail: "Time in the market does the work"}
+  say: >-
+    Costs are not the only leak. Bogle shows that investors in funds often earn less than the funds themselves report. How can that be?
+    Money tends to flood in after a strong run and flee after a fall. So the typical dollar buys high and sells low. The answer is not to be cleverer about timing. It is to stop trying, and let your money stay put.
+- type: grid
+  title: "Funds that existed in 1970"
+  total: 355
+  hit: 281
+  label: "had been closed or merged away by 2016"
+  say: >-
+    In 1970 there were 355 American stock funds. By 2016, 281 of them had disappeared, usually merged or shut after poor results.
+    Of the survivors, only a tiny handful beat the market by a wide margin and kept doing it. Choosing those few in advance was close to impossible.
+- type: story
+  title: "Reversion to the mean"
+  arrows: true
+  items:
+  - {art: fire, label: "A fund has a spectacular run"}
+  - {art: people, label: "Money floods in after the gains"}
+  - {art: warning, label: "Performance falls back to average or worse", color: bad}
+  say: >-
+    Hot funds tend to cool. A fund has a brilliant run, and savers rush in after most of the gain has already happened.
+    Then size, luck running out and changing markets pull it back toward average, or below. Buying last year's champion is often a way of buying high.
+- type: flow
+  title: "Taxes: the other drag"
+  steps:
+  - {art: phone, label: "A manager trades often"}
+  - {art: coin, label: "Gains are realised"}
+  - {art: bank, label: "Tax may be due now"}
+  - {art: tree, label: "Less is left to compound"}
+  say: >-
+    Outside tax sheltered accounts there is another drag. When a fund manager sells winners, the gains can be passed on to you, and you may owe tax this year.
+    Money paid in tax today can never compound for you tomorrow. An index fund rarely needs to sell, so it usually creates fewer taxable gains.
+- type: bars
+  title: "A famous ten year bet, 2008 to 2017"
+  suffix: "%"
+  items:
+  - {label: "S and P 500 index fund", value: 126}
+  - {label: "Average of five funds of hedge funds", value: 36}
+  say: >-
+    A well known test came from outside the book. Warren Buffett bet that a plain index fund would beat a selection of funds of hedge funds over ten years.
+    The index fund gained about 126 percent. The expensive funds averaged about 36 percent.
+- type: chapter
+  chapter: "4. What really drives returns"
+  title: "Investment and speculation"
+  num: "4"
+  art: magnifier
+  say: >-
+    Idea four. Bogle separates stock returns into two parts.
+- type: compare
+  title: "Two sources of return"
+  left: {art: tree, name: "Investment return"}
+  right: {art: dice, name: "Speculative return"}
+  rows:
+  - ["Dividends plus earnings growth", "Change in what people will pay"]
+  - ["Comes from real businesses", "Comes from mood"]
+  - ["Dominates over decades", "Can dominate over a few years"]
+  say: >-
+    The first part is the investment return: dividends, plus the growth of company profits. The second is speculative: whether people are willing to pay more or less for each dollar of profit.
+    Over a few years, mood can dominate. Over many decades, it tends to wash out, and what businesses earn is what matters. So do not expect a recent boom to continue forever.
+- type: chapter
+  chapter: "5. Buy the haystack"
+  title: "Buy the haystack"
+  num: "5"
+  art: magnifier
+  say: >-
+    Idea five, and the heart of the book.
+- type: haystack
+  title: "Don't hunt for the needle"
+  items:
+  - {label: "The needle: the one winning stock"}
+  - {label: "The haystack: the whole market", at: "haystack"}
+  - {label: "Every winner is inside it", at: "guaranteed"}
+  say: >-
+    Do not search for the needle. Bogle's answer is to buy the haystack. A total market index fund owns a little of essentially every listed company.
+    You are guaranteed to hold the great winners of the coming decades, without having to name them today. And because nobody is paid to pick, it can be extraordinarily cheap.
+- type: story
+  title: "An idea that drew high praise"
+  items:
+  - {art: book, label: "Economist Paul Samuelson had urged someone to try it"}
+  - {art: key, label: "He later ranked it with history's great inventions"}
+  - {art: people, label: "Warren Buffett praised Bogle's service to savers"}
+  say: >-
+    The idea had distinguished supporters. The Nobel winning economist Paul Samuelson had called for someone to create such a fund, and later compared Bogle's creation to inventions like the wheel and the alphabet.
+    Warren Buffett wrote that Bogle had probably done more for American investors than any other individual.
+- type: list
+  title: "What a good index fund looks like"
+  items:
+  - {art: people, label: "Very broad", detail: "Total market, or close to it"}
+  - {art: coin, label: "Very cheap", detail: "A tiny annual expense ratio, no sales charge"}
+  - {art: clock, label: "Rarely trades", detail: "Low turnover means lower costs and taxes"}
+  - {art: key, label: "Held for life", detail: "Not traded in and out"}
+  say: >-
+    Look for breadth: the total market, or close to it. Look for a very low annual expense ratio, and no sales charge. Look for low turnover, which keeps costs and taxes down.
+    Then hold it. Bogle warned that exchange traded funds can be excellent, but that the ability to trade them every second tempts people to do exactly that.
+- type: donut
+  title: "Stocks and bonds"
+  center: "Example: age 30"
+  items:
+  - {label: "Stocks", value: 70}
+  - {label: "Bonds", value: 30}
+  say: >-
+    What about bonds? They usually earn less, but they cushion the falls. As a rough starting point, Bogle liked holding a share of bonds somewhere near your age, then adjusting to your circumstances.
+    Someone aged thirty might begin around 70 percent stocks and 30 percent bonds. Use low cost index funds for both.
+- type: quote
+  title: ""
+  art: shield
+  text: "Stay the course."
+  say: >-
+    Finally, his favourite instruction. Stay the course. There will be crashes, scary headlines and brilliant new products. Most of the damage investors suffer comes from reacting to them.
+    Build a sensible plan, and then leave it alone long enough to work.
+- type: donut
+  title: "Scratch the itch, safely"
+  center: "Your money"
+  items:
+  - {label: "Serious money: index funds", value: 95}
+  - {label: "Funny money: your own picks", value: 5}
+  say: >-
+    What if you love picking things? Bogle understood the urge. He suggested keeping a small funny money account, no more than about 5 percent of your investments, and putting the serious money in index funds.
+    Enjoy the game if you must. Just make sure that losing it would not change your life.
+- type: list
+  title: "Beware the shiny new product"
+  items:
+  - {art: dice, label: "Narrow sector funds", detail: "A bet on one corner of the market"}
+  - {art: fire, label: "Borrowed money funds", detail: "Magnify losses too"}
+  - {art: brain, label: "Clever formulas", detail: "Past tests may not repeat"}
+  - {art: phone, label: "Constant trading", detail: "Activity is not progress"}
+  say: >-
+    He was also wary of fashion. Funds that bet on one narrow industry, funds that use borrowed money to magnify moves, and clever new formulas that look wonderful on past data.
+    Many are index funds in name only. Before you buy, ask two plain questions: how broad is it, and what does it cost? And remember that in investing, doing something and making progress are not the same.
+- type: compare
+  title: "A fair critique"
+  left: {art: check, name: "Strong case"}
+  right: {art: magnifier, name: "Keep in mind"}
+  rows:
+  - ["Costs and diversification", "Very US focused"]
+  - ["Humble and simple", "Repeats its main point often"]
+  - ["Works with little time", "Indexing still falls in crashes"]
+  say: >-
+    A few cautions. The data are mostly American, and many investors may want international stocks too. The book repeats its point, deliberately. And an index fund protects you from high costs and bad picks, not from market crashes.
+    Those you must be ready to sit through.
+- type: action
+  chapter: "Your action plan"
+  title: "Do this first"
+  kicker: "Action plan"
+  items:
+  - "Find the expense ratio of every fund you own"
+  - "Clear expensive debt and build emergency savings"
+  - "Choose a broad, low cost index fund"
+  - "Pick a stock and bond mix you can live with"
+  say: >-
+    Here is your plan. First, look up the expense ratio of every fund you already own, including in your pension. Second, clear expensive debt and keep emergency savings in cash.
+    Third, choose a broad, low cost index fund that is available where you live. Fourth, pick a mix of stocks and bonds that would let you sleep through a fall of a third.
+- type: action
+  title: "Then keep it going"
+  kicker: "Action plan"
+  items:
+  - "Automate monthly contributions"
+  - "Use tax advantaged accounts first"
+  - "Rebalance once a year"
+  - "Ignore fund league tables and hot tips"
+  - "Check sale and tax effects before switching"
+  say: >-
+    Then automate your contributions every month. Use any tax advantaged retirement account first, especially where an employer matches you. Rebalance once a year. Ignore league tables and hot tips.
+    And before you sell an old expensive fund, check for exit fees and taxes, so that switching does not cost more than it saves.
+- type: quote
+  chapter: "Closing"
+  title: ""
+  art: piggy
+  text: "You get what you don't pay for."
+  say: >-
+    In investing, as Bogle liked to say, you get what you do not pay for. Own the market, keep costs low, and give it decades.
+    This was education, not personal financial advice. Thank you for watching.

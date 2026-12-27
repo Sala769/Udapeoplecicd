@@ -171,7 +171,7 @@ def align(tokens, timed):
     return spans
 
 
-def chunk_words(words):
+def chunk_words(words, max_words=4, max_chars=MAX_CHARS):
     """Group into captions of 2-4 words, never across scenes or sentences."""
     sentences, current = [], []
     for i, w in enumerate(words):
@@ -185,7 +185,7 @@ def chunk_words(words):
         groups = [[]]
         for i in sentence:
             size = len(" ".join(words[j]["word"] for j in groups[-1] + [i]))
-            if groups[-1] and (len(groups[-1]) == 4 or (size > MAX_CHARS and len(groups[-1]) >= 2)):
+            if groups[-1] and (len(groups[-1]) == max_words or (size > max_chars and len(groups[-1]) >= 2)):
                 groups.append([])
             groups[-1].append(i)
         if len(groups) > 1 and len(groups[-1]) == 1 and len(groups[-2]) > 2:
@@ -281,4 +281,5 @@ async def main():
         print(f"WARNING: {duration:.1f}s is outside 60-75s; change 'rate' or the narration")
 
 
-asyncio.run(main())
+if __name__ == "__main__":
+    asyncio.run(main())
