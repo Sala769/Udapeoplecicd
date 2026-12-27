@@ -11,3 +11,4 @@ public/voice.mp3
 public/words.json
 models/
 public/*/
+__pycache__/
