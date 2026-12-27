@@ -35,7 +35,7 @@ export const Iceberg: Visual = ({ frame, beats, props }) => {
         <circle cx={-48} cy={22} r={22} fill={C.white} />
         <circle cx={52} cy={22} r={22} fill={C.white} />
       </g>
-      <Tag x={665} y={90} text={props.topLabel} show={car} />
+      <Tag x={695} y={80} width={320} text={props.topLabel} show={car} />
       {props.items.map((item: string, i: number) => (
         <Tag
           key={item}

@@ -2,7 +2,7 @@
 
 ## HOOK: 96%
 
-Warren Buffett made 96% of his fortune after turning 65.
+96% of Buffett's money came after 65.
 
 ## LESSON 1: Time beats talent
 

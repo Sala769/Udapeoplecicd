@@ -3,7 +3,7 @@ import { Label, Visual } from "./shared";
 
 /** Hook: a ring counting up to a big number, then a lifetime bar. */
 export const Stat: Visual = ({ frame, beats, props }) => {
-  // starts part-filled so the very first frame already reads
+  // the number is final from frame 0 (thumbnail); only the ring keeps sweeping
   const value = props.value * (0.6 + 0.4 * ramp(frame, 0, 24));
   const r = 215;
   const length = 2 * Math.PI * r;
@@ -35,7 +35,7 @@ export const Stat: Visual = ({ frame, beats, props }) => {
         y={230}
         size={150}
         fontWeight={900}
-      >{`${Math.round(value)}${props.suffix}`}</Label>
+      >{`${props.value}${props.suffix}`}</Label>
       <Label x={430} y={340} size={40} color={C.muted}>
         {props.label}
       </Label>

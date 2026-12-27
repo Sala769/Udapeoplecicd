@@ -4,6 +4,8 @@
   "author": "Morgan Housel",
   "voice": "en-US-AndrewNeural",
   "rate": "+7%",
+  "kokoroVoice": "am_michael",
+  "kokoroRate": "+16%",
   "accent": "#FFC83D",
   "upload": {
     "title": "5 Money Lessons from The Psychology of Money",
@@ -13,15 +15,15 @@
   "scenes": [
     {
       "id": "hook",
-      "narration": "Warren Buffett made 96% of his fortune after turning 65.",
+      "narration": "96% of Buffett's money came after 65.",
       "headline": "96%",
       "visual": "A giant ring fills to 96 percent, then a lifetime bar lights up after age 65.",
       "visualType": "stat",
       "props": { "value": 96, "suffix": "%", "label": "of his fortune", "startLabel": "Age 10", "markLabel": "65", "markAt": 0.69 },
       "targetDuration": 3.5,
       "beats": [
-        { "cue": "Warren", "headline": "Warren Buffett" },
-        { "cue": "after", "headline": "Came after 65" }
+        { "cue": "96%", "headline": "Warren Buffett" },
+        { "cue": "came", "headline": "Came after 65" }
       ]
     },
     {
@@ -36,6 +38,7 @@
       "beats": [
         { "cue": "Lesson", "headline": "Time beats talent" },
         { "cue": "Buffett", "headline": "He started as a kid" },
+        { "cue": "never", "headline": "And never stopped", "extra": true },
         { "cue": "Compounding", "headline": "Boring for years" },
         { "cue": "Then", "headline": "Then it explodes" },
         { "cue": "So", "headline": "Start early. Stay in." }
@@ -52,7 +55,9 @@
       "targetDuration": 10,
       "beats": [
         { "cue": "Lesson", "headline": "Wealth is hidden" },
+        { "cue": "what", "headline": "You can't see it", "extra": true },
         { "cue": "flashy", "headline": "Spending shows" },
+        { "cue": "money", "headline": "That money is gone", "extra": true },
         { "cue": "Real", "headline": "Wealth hides" },
         { "cue": "savings", "headline": "Nobody applauds it" }
       ]
@@ -69,6 +74,7 @@
       "beats": [
         { "cue": "Lesson", "headline": "Leave room for error" },
         { "cue": "Markets", "headline": "Bad luck happens" },
+        { "cue": "Plans", "headline": "Plans break", "extra": true },
         { "cue": "cushion", "headline": "Build a cushion" },
         { "cue": "so", "headline": "Survive, then win" }
       ]
@@ -116,7 +122,8 @@
       "beats": [
         { "cue": "Getting", "headline": "Getting rich" },
         { "cue": "more", "headline": "Behavior beats brains" },
-        { "cue": "Follow", "headline": "Follow for more" }
+        { "cue": "Follow", "headline": "Follow for more" },
+        { "cue": "in", "headline": "In 60 seconds", "extra": true }
       ]
     }
   ]

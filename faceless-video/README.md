@@ -45,7 +45,8 @@ Each scene has `id`, `narration`, `headline`, `visual` (a description, for you),
 
 - `beats`: the visual changes. Each has a `cue` (a word from the narration, in
   order) and the `headline` to show from that word on. Keep them 2-3 s apart;
-  the voice step warns you if one holds too long.
+  the voice step warns you if one holds too long. Add `"extra": true` to a beat
+  that should only change the headline, not step the animation.
 - `visualType` and `props`: which animation to use and its labels.
 
 | `visualType` | Picture | `props` | Beats |
@@ -58,7 +59,7 @@ Each scene has `id`, `narration`, `headline`, `visual` (a description, for you),
 | `hours` | clock and day planner | `locked`, `free`, `slots` (4) | 4 |
 | `cta` | balance scale and follow button | `light`, `heavy`, `button`, `line` | 3 |
 
-Use the beat count shown. Keep labels about as short as the current ones. To add
+Use the beat count shown (not counting `extra` beats). Keep labels about as short as the current ones. To add
 a new picture, add a component in `src/visuals/` and register it in
 `src/visuals/index.tsx`. The top icon on the iceberg is a car.
 
@@ -66,6 +67,11 @@ a new picture, add a component in `src/visuals/` and register it in
 
 - **Music:** put a track you have the rights to at `public/music.mp3`. It plays
   about 20 dB down.
+- **Offline voice:** if edge-tts cannot connect, run `scripts/setup_kokoro.sh`
+  once, then `TTS_ENGINE=kokoro scripts/render.sh`. It uses the open-source
+  Kokoro voice (`kokoroVoice` in script.json); the model reports its own word
+  timings.
+  The first video in this repo was made this way.
 - **ElevenLabs:** set `ELEVENLABS_API_KEY` (and optionally `ELEVENLABS_VOICE_ID`).
   This path has not been run yet.
 - **Preview without a voice:** `scripts/render.sh --draft` writes a silent

@@ -2,6 +2,7 @@
 """content/script.json -> public/voice.mp3, public/words.json and the text deliverables.
 
 Engines: ElevenLabs if ELEVENLABS_API_KEY is set, else edge-tts (free).
+TTS_ENGINE=kokoro uses a local voice instead (scripts/setup_kokoro.sh first).
 --draft makes silent audio with estimated timings, to preview visuals offline.
 """
 import asyncio
@@ -71,6 +72,47 @@ def whisper(path):
     model = WhisperModel(os.environ.get("WHISPER_MODEL", "base.en"), compute_type="int8")
     segments, _ = model.transcribe(str(path), word_timestamps=True)
     return [(w.word.strip(), w.start, w.end) for s in segments for w in s.words]
+
+
+_kokoro = None
+STRESS = "ˈˌː"
+
+
+def phones(text):
+    return [c for c in text if c.isalpha() and c not in STRESS]
+
+
+async def kokoro(text, script, tmp):
+    """Offline voice. The model reports when each phoneme is spoken; match those
+    against each script word's own phonemes to get word timings."""
+    global _kokoro
+    if _kokoro is None:
+        model = ROOT / "models/kokoro"
+        if not (model / "kokoro-v1.0.onnx").exists():
+            sys.exit("Offline voice is not installed: run scripts/setup_kokoro.sh")
+        from kokoro_onnx import Kokoro
+        _kokoro = Kokoro(str(model / "kokoro-v1.0.onnx"), str(model / "voices-v1.0.bin"))
+    import soundfile
+    speed = 1 + float(script.get("kokoroRate", script.get("rate", "+0%")).rstrip("%")) / 100
+    samples, rate, timings = _kokoro.create_timed(
+        text, voice=script.get("kokoroVoice", "am_michael"), speed=speed, lang="en-us")
+    wav = tmp / "scene.wav"
+    soundfile.write(wav, samples, rate)
+
+    spoken = [(t.phoneme, t) for t in timings if phones(t.phoneme)]
+    wanted, owner = [], []
+    for i, token in enumerate(text.split()):
+        found = phones(_kokoro.tokenizer.phonemize(token, "en-us"))
+        wanted += found
+        owner += [i] * len(found)
+    hits = {}
+    matcher = difflib.SequenceMatcher(None, wanted, [p for p, _ in spoken], autojunk=False)
+    for a, b, n in matcher.get_matching_blocks():
+        for k in range(n):
+            hits.setdefault(owner[a + k], []).append(spoken[b + k][1])
+    words = [(token, hits[i][0].start, hits[i][-1].end)
+             for i, token in enumerate(text.split()) if i in hits]
+    return decode(wav), words
 
 
 async def eleven(text, script, tmp):
@@ -168,12 +210,12 @@ def srt_time(t):
 
 async def main():
     script = json.loads((ROOT / "content/script.json").read_text())
-    if "--draft" in sys.argv:
-        name, engine = "draft", draft
-    elif os.environ.get("ELEVENLABS_API_KEY"):
-        name, engine = "elevenlabs", eleven
-    else:
-        name, engine = "edge-tts", edge
+    engines = {"edge-tts": edge, "elevenlabs": eleven, "kokoro": kokoro, "draft": draft}
+    default = "elevenlabs" if os.environ.get("ELEVENLABS_API_KEY") else "edge-tts"
+    name = "draft" if "--draft" in sys.argv else os.environ.get("TTS_ENGINE") or default
+    if name not in engines:
+        sys.exit(f"TTS_ENGINE must be one of: {', '.join(engines)}")
+    engine = engines[name]
     print(f"Voice engine: {name}")
 
     audio, words, scenes = bytearray(), [], []
