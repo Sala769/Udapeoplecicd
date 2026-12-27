@@ -1,0 +1,82 @@
+# Faceless book explainers
+
+Vertical 1080x1920, 30 fps animated book summaries with word-by-word captions.
+
+## Make the next video
+
+1. Edit `content/script.json`.
+2. Run:
+
+```bash
+scripts/render.sh
+```
+
+That makes the voice, renders `out/<slug>.mp4`, and writes `out/captions.srt`,
+`out/upload.txt` and `content/script.md`. Then check the frames:
+
+```bash
+scripts/qa.sh out/<slug>.mp4      # one frame every 5 s in out/frames/
+```
+
+The first run installs the npm and Python packages.
+
+## Needs
+
+Node 22 (or 20.19+), ffmpeg, Python 3.10+ and internet access to:
+
+- `speech.platform.bing.com` (edge-tts voice)
+- `fonts.gstatic.com` (Inter font)
+- `remotion.media` (Remotion's browser, first render only)
+
+## script.json
+
+| Field | Meaning |
+|---|---|
+| `slug` | output file name |
+| `book`, `author` | used in the credits |
+| `voice`, `rate` | any edge-tts voice; speed such as `+7%` |
+| `accent` | the one accent colour |
+| `upload` | title (under 60 characters), description, hashtags |
+| `scenes[]` | one per part of the video, see below |
+
+Each scene has `id`, `narration`, `headline`, `visual` (a description, for you),
+`targetDuration` (a planning note; real length follows the voice), an optional
+`kicker` such as `LESSON 1`, plus:
+
+- `beats`: the visual changes. Each has a `cue` (a word from the narration, in
+  order) and the `headline` to show from that word on. Keep them 2-3 s apart;
+  the voice step warns you if one holds too long.
+- `visualType` and `props`: which animation to use and its labels.
+
+| `visualType` | Picture | `props` | Beats |
+|---|---|---|---|
+| `stat` | counting ring and lifetime bar | `value`, `suffix`, `label`, `startLabel`, `markLabel`, `markAt` (0-1) | 2 |
+| `curve` | compounding curve | `xStart`, `xEnd`, `startTag`, `flatTag`, `boomTag` | 5 |
+| `iceberg` | seen and unseen | `topLabel`, `bottomLabel`, `items` (3) | 4 |
+| `buffer` | shocks and a cushion | `shocks` (3), `cushionLabel`, `planLabel` | 4 |
+| `goalpost` | moving target | `amounts` (3), `youLabel`, `safeLabel` | 4 |
+| `hours` | clock and day planner | `locked`, `free`, `slots` (4) | 4 |
+| `cta` | balance scale and follow button | `light`, `heavy`, `button`, `line` | 3 |
+
+Use the beat count shown. Keep labels about as short as the current ones. To add
+a new picture, add a component in `src/visuals/` and register it in
+`src/visuals/index.tsx`. The top icon on the iceberg is a car.
+
+## Options
+
+- **Music:** put a track you have the rights to at `public/music.mp3`. It plays
+  about 20 dB down.
+- **ElevenLabs:** set `ELEVENLABS_API_KEY` (and optionally `ELEVENLABS_VOICE_ID`).
+  This path has not been run yet.
+- **Preview without a voice:** `scripts/render.sh --draft` writes a silent
+  `out/<slug>-draft.mp4` with estimated timings. It overwrites the captions and
+  `words.json`, so run the normal command before publishing.
+- **Studio:** `npm run dev`, after one run of the voice step.
+- **Own browser:** set `BROWSER_EXECUTABLE` to a Chrome headless shell.
+
+## Licences
+
+Remotion is free for individuals and companies of up to 3 people; larger ones
+need a paid licence: https://www.remotion.dev/docs/license
+edge-tts uses Microsoft's online voice service without an official API
+agreement. Check the terms before commercial use.

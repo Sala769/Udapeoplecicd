@@ -1,0 +1,123 @@
+{
+  "slug": "psychology-of-money",
+  "book": "The Psychology of Money",
+  "author": "Morgan Housel",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+7%",
+  "accent": "#FFC83D",
+  "upload": {
+    "title": "5 Money Lessons from The Psychology of Money",
+    "description": "Five ideas from \"The Psychology of Money\" by Morgan Housel, retold in my own words: compounding, hidden wealth, room for error, knowing what is enough, and buying back your time.\n\nAll credit to Morgan Housel. Read the book for the full stories. The Warren Buffett figure is as cited in the book (published 2020).\n\nEducational summary, not financial advice.",
+    "hashtags": ["#PsychologyOfMoney", "#MoneyMindset", "#BookSummary", "#PersonalFinance", "#Shorts"]
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "narration": "Warren Buffett made 96% of his fortune after turning 65.",
+      "headline": "96%",
+      "visual": "A giant ring fills to 96 percent, then a lifetime bar lights up after age 65.",
+      "visualType": "stat",
+      "props": { "value": 96, "suffix": "%", "label": "of his fortune", "startLabel": "Age 10", "markLabel": "65", "markAt": 0.69 },
+      "targetDuration": 3.5,
+      "beats": [
+        { "cue": "Warren", "headline": "Warren Buffett" },
+        { "cue": "after", "headline": "Came after 65" }
+      ]
+    },
+    {
+      "id": "compounding",
+      "kicker": "LESSON 1",
+      "narration": "Lesson one: time beats talent. Buffett started investing as a child, and never stopped. Compounding looks boring for years. Then the curve explodes. So start early, and stay in.",
+      "headline": "Time beats talent",
+      "visual": "A compounding curve draws itself: flat for years, then shooting up.",
+      "visualType": "curve",
+      "props": { "xStart": "Start", "xEnd": "Decades later", "startTag": "Age 10", "flatTag": "Slow...", "boomTag": "Boom" },
+      "targetDuration": 11,
+      "beats": [
+        { "cue": "Lesson", "headline": "Time beats talent" },
+        { "cue": "Buffett", "headline": "He started as a kid" },
+        { "cue": "Compounding", "headline": "Boring for years" },
+        { "cue": "Then", "headline": "Then it explodes" },
+        { "cue": "So", "headline": "Start early. Stay in." }
+      ]
+    },
+    {
+      "id": "iceberg",
+      "kicker": "LESSON 2",
+      "narration": "Lesson two: wealth is what you don't see. A flashy car only shows money that's already gone. Real wealth hides below the surface: savings and investments nobody applauds.",
+      "headline": "Wealth is hidden",
+      "visual": "An iceberg: a car on the small tip, savings and investments in the huge part under water.",
+      "visualType": "iceberg",
+      "props": { "topLabel": "What you see", "bottomLabel": "Real wealth", "items": ["Savings", "Investments", "Options"] },
+      "targetDuration": 10,
+      "beats": [
+        { "cue": "Lesson", "headline": "Wealth is hidden" },
+        { "cue": "flashy", "headline": "Spending shows" },
+        { "cue": "Real", "headline": "Wealth hides" },
+        { "cue": "savings", "headline": "Nobody applauds it" }
+      ]
+    },
+    {
+      "id": "buffer",
+      "kicker": "LESSON 3",
+      "narration": "Lesson three: leave room for error. Markets crash. Jobs vanish. Plans break. A cash cushion gets you through the bad year, so you're still around for the good ones.",
+      "headline": "Room for error",
+      "visual": "Shocks fall on your plan; a cash cushion absorbs them and the line recovers.",
+      "visualType": "buffer",
+      "props": { "shocks": ["Crash", "Job loss", "Surprise"], "cushionLabel": "Cash cushion", "planLabel": "Your plan" },
+      "targetDuration": 10,
+      "beats": [
+        { "cue": "Lesson", "headline": "Leave room for error" },
+        { "cue": "Markets", "headline": "Bad luck happens" },
+        { "cue": "cushion", "headline": "Build a cushion" },
+        { "cue": "so", "headline": "Survive, then win" }
+      ]
+    },
+    {
+      "id": "enough",
+      "kicker": "LESSON 4",
+      "narration": "Lesson four: know what's enough. If your goalpost moves every time you get close, no amount will ever feel like winning. Never gamble money you need to chase money you don't.",
+      "headline": "Know what's enough",
+      "visual": "A ball heads for a goalpost that keeps sliding away.",
+      "visualType": "goalpost",
+      "props": { "amounts": ["$100K", "$1M", "$10M"], "youLabel": "You", "safeLabel": "What you need" },
+      "targetDuration": 10.5,
+      "beats": [
+        { "cue": "Lesson", "headline": "Know what's enough" },
+        { "cue": "goalpost", "headline": "The goalpost moves" },
+        { "cue": "no", "headline": "Never a win" },
+        { "cue": "Never", "headline": "Protect what you need" }
+      ]
+    },
+    {
+      "id": "freedom",
+      "kicker": "LESSON 5",
+      "narration": "Lesson five: buy your freedom. The best thing money pays you isn't stuff. It's waking up and deciding how to spend your day. Every dollar you save buys back a bit of your time.",
+      "headline": "Buy your freedom",
+      "visual": "A clock and a day planner: locked work blocks turn into your own blocks.",
+      "visualType": "hours",
+      "props": { "locked": "Busy", "free": "Yours", "slots": ["Morning", "Midday", "Afternoon", "Evening"] },
+      "targetDuration": 10.5,
+      "beats": [
+        { "cue": "Lesson", "headline": "Buy your freedom" },
+        { "cue": "best", "headline": "It's not stuff" },
+        { "cue": "waking", "headline": "You choose your day" },
+        { "cue": "Every", "headline": "Savings buy time" }
+      ]
+    },
+    {
+      "id": "cta",
+      "narration": "Getting rich is less about being smart, and more about how you behave. Follow for one book in 60 seconds.",
+      "headline": "Behavior beats brains",
+      "visual": "A balance scale tips toward behavior, then a follow button pulses.",
+      "visualType": "cta",
+      "props": { "light": "Smarts", "heavy": "Behavior", "button": "Follow", "line": "One book in 60 seconds" },
+      "targetDuration": 7,
+      "beats": [
+        { "cue": "Getting", "headline": "Getting rich" },
+        { "cue": "more", "headline": "Behavior beats brains" },
+        { "cue": "Follow", "headline": "Follow for more" }
+      ]
+    }
+  ]
+}
