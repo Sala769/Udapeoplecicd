@@ -1,3 +1,4 @@
+import { useMemo } from "react";
 import {
   AbsoluteFill,
   Html5Audio,
@@ -37,6 +38,7 @@ const SCENES = {
   walk: sig.Walk,
   bubble: sig.Bubble,
   tablet: sig.Tablet,
+  series: basic.Series,
 } as const;
 
 export type BookData = {
@@ -45,7 +47,7 @@ export type BookData = {
   book: string;
   author: string;
   duration: number;
-  music: boolean;
+  music: string;
   chapters: { at: number; name: string }[];
   /* eslint-disable-next-line @typescript-eslint/no-explicit-any */
   scenes: { start: number; end: number; reveals: number[]; props: any }[];
@@ -210,10 +212,24 @@ const Captions: React.FC<{ data: BookData; T: Theme }> = ({ data, T }) => {
   );
 };
 
+// Longer silences (series card, chapter breaks, ending) let the music come up.
+const findPauses = (words: BookData["words"]) =>
+  words
+    .slice(1)
+    .map((w, i) => [words[i].end, w.start])
+    .filter(([a, b]) => b - a > 0.8)
+    .concat([[words[words.length - 1].end, 1e9]]);
+
+const musicLevel = (pauses: number[][], t: number) => {
+  const inside = Math.max(0, ...pauses.map(([a, b]) => Math.min(t - a, b - t)));
+  return 0.1 + 0.2 * Math.min(inside / 0.5, 1);
+};
+
 export const LongBook: React.FC<{ data: BookData | null; slug: string }> = ({
   data,
 }) => {
   const frame = useCurrentFrame();
+  const pauses = useMemo(() => (data ? findPauses(data.words) : []), [data]);
   if (!data) return null;
   const T = THEMES[data.theme];
   const total = Math.ceil(data.duration * 30);
@@ -270,13 +286,11 @@ export const LongBook: React.FC<{ data: BookData | null; slug: string }> = ({
         {chapter?.name}
       </div>
       <Html5Audio src={staticFile(`${data.slug}/voice.mp3`)} />
-      {data.music ? (
-        <Html5Audio
-          src={staticFile(`${data.slug}/music.mp3`)}
-          loop
-          volume={0.09}
-        />
-      ) : null}
+      <Html5Audio
+        src={staticFile(`${data.slug}/${data.music}`)}
+        loop
+        volume={(f) => musicLevel(pauses, f / 30)}
+      />
     </AbsoluteFill>
   );
 };
@@ -302,6 +316,18 @@ export const Thumbnail: React.FC<{ data: BookData | null; slug: string }> = ({
           justifyContent: "center",
         }}
       >
+        <div
+          style={{
+            color: T.muted,
+            fontWeight: 700,
+            fontSize: 36,
+            letterSpacing: 4,
+            textTransform: "uppercase",
+            marginBottom: 28,
+          }}
+        >
+          The Ten-Minute Money Shelf
+        </div>
         <div
           style={{
             color: T.ink,

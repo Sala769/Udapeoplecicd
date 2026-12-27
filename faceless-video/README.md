@@ -31,6 +31,12 @@ quote stat grid action` plus the illustrations `iceberg mrmarket bridge leak
 haystack trek walk bubble tablet`. The existing books show each one's fields.
 Themes live in `src/long/themes.ts`, drawings in `src/long/art.tsx`.
 
+**Music and series card:** `scripts/music.py` synthesises a calm track per theme and
+the chime on the series card shown after the first scene. To use your own track, save it
+as `public/<slug>/custom-music.mp3` (check you have the right to use it). `shelf:` in a
+book file is its place on the card; the titles on the spines are the `SHELF` list in
+`src/long/scenes/basic.tsx`, so add a new book there too.
+
 Before publishing: listen to the whole video, check facts and figures against
 the book, and follow your platform's rules on disclosing synthetic voices and
 on repetitive or mass-produced content.

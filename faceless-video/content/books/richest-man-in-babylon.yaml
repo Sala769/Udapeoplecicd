@@ -4,11 +4,12 @@ author: George S. Clason
 voice: bm_fable
 speed: "-2%"
 upload:
-  title: "The Richest Man in Babylon: Full Summary and Action Plan"
+  title: "Pay Yourself First: Lessons from Ancient Babylon | The Richest Man in Babylon"
   description: >
     George S. Clason's parables retold: pay yourself first, the seven cures for a lean purse, the five laws
     of gold, Dabasir's plan for escaping debt, and a practical action plan for today.
   hashtags: ["#RichestManInBabylon", "#PayYourselfFirst", "#PersonalFinance", "#BookSummary", "#Money"]
+shelf: 6
 scenes:
 - type: cover
   chapter: "Intro: a question in Babylon"
@@ -16,7 +17,7 @@ scenes:
   art: tablet
   sub: "The Richest Man in Babylon"
   by: "George S. Clason · the big ideas in 10 minutes"
-  thumb: {headline: "Money lessons from old Babylon", art: tablet}
+  thumb: {headline: "Pay yourself first", art: tablet}
   say: >-
     In the 1920s, a businessman named George Clason wrote short parables about money, set in ancient Babylon. Banks and insurance firms handed them out, and they became The Richest Man in Babylon.
     The stories are invented, but the habits in them have lasted.

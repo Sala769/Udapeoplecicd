@@ -4,11 +4,12 @@ author: Burton G. Malkiel
 voice: bf_emma
 speed: "-2%"
 upload:
-  title: "A Random Walk Down Wall Street: Full Summary and Action Plan"
+  title: "Can a Monkey Beat Wall Street? | A Random Walk Down Wall Street"
   description: >
     Burton Malkiel's classic explained: random walks, castles in the air, famous bubbles, why charts and
     forecasts struggle, diversification, behaviour traps, and a practical action plan.
   hashtags: ["#RandomWalk", "#Malkiel", "#IndexInvesting", "#BookSummary", "#StockMarket"]
+shelf: 5
 scenes:
 - type: cover
   chapter: "Intro: the monkey and the experts"
@@ -16,7 +17,7 @@ scenes:
   art: monkey
   sub: "A Random Walk Down Wall Street"
   by: "Burton G. Malkiel · the big ideas in 10 minutes"
-  thumb: {headline: "Can a monkey beat the experts?", art: monkey}
+  thumb: {headline: "Can a monkey beat Wall Street?", art: monkey}
   say: >-
     In 1973, a Princeton economist made a cheeky claim. A blindfolded monkey throwing darts at the stock pages could pick shares about as well as the experts.
     The book was A Random Walk Down Wall Street, by Burton Malkiel.

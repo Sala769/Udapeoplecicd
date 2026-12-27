@@ -807,3 +807,48 @@ export const Action: React.FC<SceneProps> = ({ p, f, at, T }) => {
     </g>
   );
 };
+
+const SHELF = [
+  "Psychology of Money",
+  "Intelligent Investor",
+  "Common Sense Investing",
+  "Simple Path to Wealth",
+  "Random Walk",
+  "Richest Man in Babylon",
+];
+
+/** Series card: a shelf of six spines with this video's book pulled forward. */
+export const Series: React.FC<SceneProps> = ({ p, f, T }) => (
+  <g>
+    {SHELF.map((name, i) => {
+      const mine = i === p.shelf - 1;
+      const e = pop(f, 4 + i * 3);
+      const lift = mine ? 46 * pop(f, 30) : 0;
+      return (
+        <g
+          key={name}
+          opacity={e}
+          transform={`translate(${390 + i * 154} ${70 + (1 - e) * 60 - lift})`}
+        >
+          <rect
+            width={130}
+            height={470}
+            rx={10}
+            fill={mine ? T.accent : T.surface}
+            stroke={T.accent}
+            strokeWidth={4}
+          />
+          <g transform="translate(65 235) rotate(-90)">
+            <Text x={0} y={0} size={32} color={mine ? T.onAccent : T.ink}>
+              {name}
+            </Text>
+          </g>
+        </g>
+      );
+    })}
+    <rect x={340} y={542} width={1000} height={16} rx={8} fill={T.ink} />
+    <Text x={840} y={615} size={38} color={T.muted}>
+      {`Book ${p.shelf} of ${SHELF.length}`}
+    </Text>
+  </g>
+);

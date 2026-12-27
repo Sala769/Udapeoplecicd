@@ -14,10 +14,12 @@ from pathlib import Path
 
 import yaml
 
+import music
 import tts
 from tts import RATE, ROOT, align, chunk_words, ffmpeg, norm, srt_time
 
 GAP, CHAPTER_GAP, TAIL = 0.45, 0.9, 2.5
+SERIES, CARD = "The Ten-Minute Money Shelf", 3.2
 LIST_KEYS = ("items", "actors", "series", "events", "steps", "rows")
 
 
@@ -97,6 +99,11 @@ async def main():
             scenes.append({"start": round(offset, 3), "end": round(len(audio) / 2 / RATE, 3),
                            "reveals": [round(t, 3) for t in reveal_times(scene, tokens, spans)],
                            "props": props})
+            if n == 0:  # series card, right after the opening hook
+                at = len(audio) / 2 / RATE
+                audio += music.chime(book["theme"], CARD, RATE)
+                scenes.append({"start": round(at, 3), "end": round(len(audio) / 2 / RATE, 3), "reveals": [],
+                               "props": {"type": "series", "title": SERIES, "shelf": book["shelf"]}})
             print(f"\r  voiced {n + 1}/{len(book['scenes'])}", end="", flush=True)
     print()
 
@@ -104,10 +111,15 @@ async def main():
     ffmpeg(["-f", "s16le", "-ac", "1", "-ar", str(RATE), "-i", "-", "-af",
             "loudnorm=I=-14:TP=-1.5:LRA=11", "-ar", str(RATE), "-b:a", "160k",
             str(public / "voice.mp3")], bytes(audio))
+    # Your own track wins: save it as public/<slug>/custom-music.mp3.
+    track = "custom-music.mp3"
+    if not (public / track).exists():
+        track = "music.mp3"
+        music.write_music(book["theme"], duration, public / track)
     chunks = chunk_words(words, max_words=8, max_chars=44)
     (public / "data.json").write_text(json.dumps({
         "slug": slug, "theme": book["theme"], "book": book["book"], "author": book["author"],
-        "duration": round(duration, 3), "music": (public / "music.mp3").exists(),
+        "duration": round(duration, 3), "music": track,
         "chapters": chapters, "scenes": scenes, "words": words, "chunks": chunks}))
 
     (out / "captions.srt").write_text("".join(
@@ -116,7 +128,7 @@ async def main():
     up = book["upload"]
     stamps = "\n".join(f"{clock(c['at'])} {c['name']}" for c in chapters)
     (out / "upload.txt").write_text(
-        f"TITLE\n{up['title']}\n\nDESCRIPTION\n{up['description'].strip()}\n\nCHAPTERS\n{stamps}\n\n"
+        f"TITLE\n{up['title']}\n\nDESCRIPTION\n{up['description'].strip()}\n\nPart of {SERIES}.\n\nCHAPTERS\n{stamps}\n\n"
         f"Book: {book['book']} by {book['author']}. All credit to the author. This is an independent "
         f"summary in our own words, not affiliated with or endorsed by the author or publisher.\n"
         f"Educational content, not financial advice. The narration uses a synthetic voice.\n\n"

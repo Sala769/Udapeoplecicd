@@ -4,12 +4,13 @@ author: Morgan Housel
 voice: am_michael
 speed: "+5%"
 upload:
-  title: "The Psychology of Money: Full Summary and Action Plan"
+  title: "Why Smart People Go Broke | The Psychology of Money"
   description: >
     A full walk through the big ideas of Morgan Housel's The Psychology of Money, told in our own words:
     luck and risk, knowing what is enough, compounding, staying wealthy, tail events, freedom, hidden wealth,
     room for error and more, ending with a practical action plan.
   hashtags: ["#PsychologyOfMoney", "#PersonalFinance", "#Investing", "#BookSummary", "#MoneyMindset"]
+shelf: 1
 scenes:
 - type: cover
   chapter: "Intro: the janitor and the executive"

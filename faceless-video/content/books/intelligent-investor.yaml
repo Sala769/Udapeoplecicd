@@ -4,11 +4,12 @@ author: Benjamin Graham
 voice: bm_george
 speed: "+5%"
 upload:
-  title: "The Intelligent Investor: Full Summary and Action Plan"
+  title: "Meet Mr. Market, Your Moodiest Business Partner | The Intelligent Investor"
   description: >
     Benjamin Graham's classic explained in plain English: investing versus speculating, Mr. Market,
     the defensive and enterprising investor, margin of safety, and a practical action plan.
   hashtags: ["#TheIntelligentInvestor", "#ValueInvesting", "#BenjaminGraham", "#BookSummary", "#Investing"]
+shelf: 2
 scenes:
 - type: cover
   chapter: "Intro: the teacher behind Buffett"

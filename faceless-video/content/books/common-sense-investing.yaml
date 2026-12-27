@@ -4,11 +4,12 @@ author: John C. Bogle
 voice: af_heart
 speed: "-2%"
 upload:
-  title: "The Little Book of Common Sense Investing: Full Summary"
+  title: "The Tiny Fee That Eats Your Future | The Little Book of Common Sense Investing"
   description: >
     John C. Bogle's case for the low cost index fund: the Gotrocks parable, why costs compound,
     why past winners fade, what drives stock returns, and a practical action plan.
   hashtags: ["#IndexFunds", "#JohnBogle", "#PassiveInvesting", "#BookSummary", "#Investing"]
+shelf: 3
 scenes:
 - type: cover
   chapter: "Intro: the boring idea that won"
@@ -16,7 +17,7 @@ scenes:
   art: piggy
   sub: "The Little Book of Common Sense Investing"
   by: "John C. Bogle · the big ideas in 10 minutes"
-  thumb: {headline: "The fee that eats your future", art: piggy}
+  thumb: {headline: "The tiny fee that eats your future", art: piggy}
   say: >-
     What if the best way to invest was also the dullest, the cheapest, and the easiest? That is the argument of The Little Book of Common Sense Investing, by John Bogle.
 - type: story

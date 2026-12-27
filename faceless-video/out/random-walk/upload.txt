@@ -1,19 +1,21 @@
 TITLE
-A Random Walk Down Wall Street: Full Summary and Action Plan
+Can a Monkey Beat Wall Street? | A Random Walk Down Wall Street
 
 DESCRIPTION
 Burton Malkiel's classic explained: random walks, castles in the air, famous bubbles, why charts and forecasts struggle, diversification, behaviour traps, and a practical action plan.
 
+Part of The Ten-Minute Money Shelf.
+
 CHAPTERS
 0:00 Intro: the monkey and the experts
-0:33 1. Two theories of value
-1:12 2. The madness of crowds
-2:41 3. Can experts see the future?
-4:03 4. Risk and diversification
-5:28 5. Your own brain
-6:07 6. The practical plan
-8:51 Your action plan
-9:11 Closing
+0:36 1. Two theories of value
+1:15 2. The madness of crowds
+2:44 3. Can experts see the future?
+4:07 4. Risk and diversification
+5:31 5. Your own brain
+6:10 6. The practical plan
+8:55 Your action plan
+9:14 Closing
 
 Book: A Random Walk Down Wall Street by Burton G. Malkiel. All credit to the author. This is an independent summary in our own words, not affiliated with or endorsed by the author or publisher.
 Educational content, not financial advice. The narration uses a synthetic voice.
