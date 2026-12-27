@@ -111,6 +111,16 @@ Each scene has `id`, `narration`, `headline`, `visual` (a description, for you),
 | `queue` | who gets paid first | `others` (3), `you`, `paid`, `empty`, `first` | 4 |
 | `gap` | spending catching up with income | `income`, `spending`, `gap` | 4 |
 | `gem` | a jewel that turns out to be glass | `savings`, `promise`, `fake`, `ask` | 4 |
+| `dots` | a crowd of 60 dots, some lit | `stages` (each `lit`, `label`; optional `pick` lights different dots) | 1 per stage |
+| `versus` | two amounts side by side | `left`, `right` (each `value`, `text`, `label`), `highlight` (0 or 1), `point` | 4 |
+| `walk` | coin flips that look like a price chart | `reveal` | 4 |
+| `bubble` | a tulip craze that pops | `before`, `after`, `when` | 4 |
+| `offset` | a sun and an umbrella business that balance | `first`, `second`, `both` | 4 |
+| `checks` | a list that gets ticked | `items` (3) | 4 |
+| `cards` | two roles compared | `left`, `right` (each `title`, `lines`), `rule` | 4 |
+| `mood` | Mr. Market's mood and price | `prices` (4), `note` | 4 |
+| `mix` | a stocks and bonds bar with limits | `top`, `bottom`, `max`, `min` | 5 |
+| `cycle` | buying high, selling low, a calm line | `top`, `bottom`, `you` | 4 |
 | `cta` | balance scale and follow button | `light`, `heavy`, `button`, `line` | 3 |
 
 Use the beat count shown (not counting `extra` beats). Keep labels about as short as the current ones. To add

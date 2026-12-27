@@ -1,0 +1,294 @@
+{
+  "slug": "random-walk",
+  "book": "A Random Walk Down Wall Street",
+  "author": "Burton G. Malkiel",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+7%",
+  "kokoroVoice": "am_michael",
+  "kokoroRate": "+16%",
+  "accent": "#4DD0E1",
+  "upload": {
+    "title": "5 Lessons from A Random Walk Down Wall Street",
+    "description": "Five ideas from \"A Random Walk Down Wall Street\" by Burton G. Malkiel, retold in my own words: random prices, bubbles, why experts struggle, spreading risk, and a simple plan.\n\nAll credit to Burton G. Malkiel. The nine-in-ten figure is for US large-cap stock funds over 15 years against the S&P 500 (S&P SPIVA scorecard, mid-2026), not from the book. The dot patterns, coin-flip line and business curves are illustrations.\n\nEducational summary, not financial advice. The narration uses a synthetic voice.",
+    "hashtags": [
+      "#RandomWalk",
+      "#IndexInvesting",
+      "#BookSummary",
+      "#PersonalFinance",
+      "#Shorts"
+    ]
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "narration": "Can a monkey with darts beat the experts?",
+      "headline": "Monkey vs. experts",
+      "visual": "Sixty dots; the experts light up six, then the monkey's darts light up six others.",
+      "visualType": "dots",
+      "props": {
+        "stages": [
+          {
+            "lit": 6,
+            "label": "Experts' picks",
+            "pick": 1
+          },
+          {
+            "lit": 6,
+            "label": "Monkey's picks",
+            "pick": 2
+          }
+        ]
+      },
+      "beats": [
+        {
+          "cue": "Can",
+          "headline": "Monkey vs. experts"
+        },
+        {
+          "cue": "darts",
+          "headline": "Who picks better?"
+        }
+      ]
+    },
+    {
+      "id": "walk",
+      "kicker": "LESSON 1",
+      "narration": "Lesson one: short-term prices are a random walk. The last move won't tell you the next. Malkiel's students flipped coins, and charted the results. It looked just like a real stock chart.",
+      "headline": "A random walk",
+      "visual": "A jagged line draws itself, one coin flip at a time.",
+      "visualType": "walk",
+      "props": {
+        "reveal": "Just coin flips"
+      },
+      "beats": [
+        {
+          "cue": "Lesson",
+          "headline": "A random walk"
+        },
+        {
+          "cue": "random",
+          "headline": "Prices wander",
+          "extra": true
+        },
+        {
+          "cue": "last",
+          "headline": "What comes next?"
+        },
+        {
+          "cue": "Malkiel's",
+          "headline": "His students' trick"
+        },
+        {
+          "cue": "charted",
+          "headline": "They charted coin flips",
+          "extra": true
+        },
+        {
+          "cue": "looked",
+          "headline": "It looked real"
+        }
+      ]
+    },
+    {
+      "id": "bubble",
+      "kicker": "LESSON 2",
+      "narration": "Lesson two: beware castles in the air. In the 1630s, people paid fortunes for tulip bulbs, hoping to sell them for even more. Then the buyers vanished, and prices collapsed.",
+      "headline": "Castles in the air",
+      "visual": "A tulip inside a swelling bubble, which pops and leaves a small tulip.",
+      "visualType": "bubble",
+      "props": {
+        "before": "Worth a fortune!",
+        "after": "Just a flower",
+        "when": "The Netherlands, 1630s"
+      },
+      "beats": [
+        {
+          "cue": "Lesson",
+          "headline": "Castles in the air"
+        },
+        {
+          "cue": "1630s,",
+          "headline": "Tulip mania"
+        },
+        {
+          "cue": "tulip",
+          "headline": "Fortunes for bulbs",
+          "extra": true
+        },
+        {
+          "cue": "hoping",
+          "headline": "Hoping to resell"
+        },
+        {
+          "cue": "Then",
+          "headline": "Then it popped"
+        },
+        {
+          "cue": "prices",
+          "headline": "Prices collapsed",
+          "extra": true
+        }
+      ]
+    },
+    {
+      "id": "experts",
+      "kicker": "LESSON 3",
+      "narration": "Lesson three: experts struggle too. Over 15 years, about nine in ten big American stock funds did worse than the index. Some do win. The hard part is naming them in advance.",
+      "headline": "Experts struggle too",
+      "visual": "Sixty dots for the funds; only six stay lit.",
+      "visualType": "dots",
+      "props": {
+        "stages": [
+          {
+            "lit": 60,
+            "label": "The funds"
+          },
+          {
+            "lit": 6,
+            "label": "Beat the index"
+          },
+          {
+            "lit": 0,
+            "label": "But which ones?"
+          }
+        ]
+      },
+      "beats": [
+        {
+          "cue": "Lesson",
+          "headline": "Experts struggle too"
+        },
+        {
+          "cue": "15",
+          "headline": "Over 15 years",
+          "extra": true
+        },
+        {
+          "cue": "nine",
+          "headline": "9 in 10 fell behind"
+        },
+        {
+          "cue": "worse",
+          "headline": "Worse than the index",
+          "extra": true
+        },
+        {
+          "cue": "Some",
+          "headline": "A few do win",
+          "extra": true
+        },
+        {
+          "cue": "hard",
+          "headline": "Which ones, though?"
+        }
+      ]
+    },
+    {
+      "id": "spread",
+      "kicker": "LESSON 4",
+      "narration": "Lesson four: spread your risk. Picture an island with a beach resort, and an umbrella maker. Sun helps one. Rain helps the other. Own both, and the ride gets much smoother.",
+      "headline": "Spread your risk",
+      "visual": "Two waves move in opposite directions; together they make a smooth line.",
+      "visualType": "offset",
+      "props": {
+        "first": "Beach resort",
+        "second": "Umbrella maker",
+        "both": "Own both"
+      },
+      "beats": [
+        {
+          "cue": "Lesson",
+          "headline": "Spread your risk"
+        },
+        {
+          "cue": "Picture",
+          "headline": "Picture an island",
+          "extra": true
+        },
+        {
+          "cue": "umbrella",
+          "headline": "Two businesses",
+          "extra": true
+        },
+        {
+          "cue": "Sun",
+          "headline": "Sun helps one"
+        },
+        {
+          "cue": "Rain",
+          "headline": "Rain helps the other"
+        },
+        {
+          "cue": "Own",
+          "headline": "Own both"
+        }
+      ]
+    },
+    {
+      "id": "plan",
+      "kicker": "LESSON 5",
+      "narration": "Lesson five: keep it simple. Buy a broad, cheap index fund. Add the same amount every month. Rebalance once a year. Then ignore the forecasts.",
+      "headline": "Keep it simple",
+      "visual": "A three-item list gets ticked off.",
+      "visualType": "checks",
+      "props": {
+        "items": ["Broad index fund", "Same sum monthly", "Rebalance yearly"]
+      },
+      "beats": [
+        {
+          "cue": "Lesson",
+          "headline": "Keep it simple"
+        },
+        {
+          "cue": "Buy",
+          "headline": "Buy the index"
+        },
+        {
+          "cue": "Add",
+          "headline": "Add every month"
+        },
+        {
+          "cue": "Rebalance",
+          "headline": "Rebalance yearly"
+        },
+        {
+          "cue": "Then",
+          "headline": "Ignore forecasts",
+          "extra": true
+        }
+      ]
+    },
+    {
+      "id": "cta",
+      "narration": "You don't have to outguess the crowd. Own the market, and stay patient. Follow for one book in 60 seconds.",
+      "headline": "Stop guessing",
+      "visual": "A balance scale tips toward patience, then a follow button pulses.",
+      "visualType": "cta",
+      "props": {
+        "light": "Guessing",
+        "heavy": "Patience",
+        "button": "Follow",
+        "line": "One book in 60 seconds"
+      },
+      "beats": [
+        {
+          "cue": "You",
+          "headline": "Stop guessing"
+        },
+        {
+          "cue": "Own",
+          "headline": "Patience wins"
+        },
+        {
+          "cue": "Follow",
+          "headline": "Follow for more"
+        },
+        {
+          "cue": "in",
+          "headline": "In 60 seconds",
+          "extra": true
+        }
+      ]
+    }
+  ]
+}

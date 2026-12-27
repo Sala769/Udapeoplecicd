@@ -178,7 +178,7 @@ def chunk_words(words, max_words=4, max_chars=MAX_CHARS):
     for i, w in enumerate(words):
         current.append(i)
         last = i + 1 == len(words) or words[i + 1]["scene"] != w["scene"]
-        if last or w["word"][-1] in ".:?!,":
+        if last or (w["word"][-1] in ".:?!," and w["word"] != "Mr."):
             sentences.append(current)
             current = []
     chunks = []

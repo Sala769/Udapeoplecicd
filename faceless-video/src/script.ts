@@ -1,6 +1,10 @@
 import { getInputProps } from "remotion";
 import psychology from "../content/script.json";
+import commonSense from "../content/shorts/common-sense-investing.json";
+import intelligent from "../content/shorts/intelligent-investor.json";
+import randomWalk from "../content/shorts/random-walk.json";
 import babylon from "../content/shorts/richest-man-in-babylon.json";
+import simplePath from "../content/shorts/simple-path-to-wealth.json";
 
 export type ShortScript = {
   accent: string;
@@ -17,6 +21,10 @@ export type ShortScript = {
 const SHORTS: Record<string, ShortScript> = {
   "psychology-of-money": psychology,
   "richest-man-in-babylon": babylon,
+  "random-walk": randomWalk,
+  "common-sense-investing": commonSense,
+  "intelligent-investor": intelligent,
+  "simple-path-to-wealth": simplePath,
 };
 
 const slug = String(getInputProps().short ?? "psychology-of-money");

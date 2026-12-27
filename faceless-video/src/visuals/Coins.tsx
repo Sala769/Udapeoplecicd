@@ -31,7 +31,7 @@ export const Coins: Visual = ({ frame, beats, props }) => {
         const kept = row === groups.length - 1;
         const x = mix(110 + (i % 5) * 160, 62 + col * 92, t);
         const y = mix(i < 5 ? 235 : 415, rowHeight * row + 135, t);
-        const r = mix(68, kept ? 52 : 40, t);
+        const r = mix(68, kept && groups[row].n < 3 ? 52 : 40, t);
         const float = Math.sin(frame / 12 + i) * 4;
         return (
           <g

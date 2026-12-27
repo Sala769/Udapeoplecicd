@@ -1,0 +1,275 @@
+{
+  "slug": "intelligent-investor",
+  "book": "The Intelligent Investor",
+  "author": "Benjamin Graham",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+7%",
+  "kokoroVoice": "am_michael",
+  "kokoroRate": "+16%",
+  "accent": "#FF8A80",
+  "upload": {
+    "title": "5 Rules from The Intelligent Investor",
+    "description": "Five ideas from \"The Intelligent Investor\" by Benjamin Graham, retold in my own words: investing versus speculating, Mr. Market, mixing stocks and bonds, the margin of safety, and mastering yourself.\n\nAll credit to Benjamin Graham. The opening line is simple arithmetic: a 50% loss needs a 100% gain to break even.\n\nEducational summary, not financial advice. The narration uses a synthetic voice.",
+    "hashtags": [
+      "#IntelligentInvestor",
+      "#BenjaminGraham",
+      "#BookSummary",
+      "#PersonalFinance",
+      "#Shorts"
+    ]
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "narration": "Lose half your money, and you need 100% to recover.",
+      "headline": "Lost half?",
+      "visual": "A full ring reads 100 percent; the second half of a bar lights up.",
+      "visualType": "stat",
+      "props": {
+        "value": 100,
+        "suffix": "%",
+        "label": "to break even",
+        "startLabel": "Down 50%",
+        "markLabel": "Gain",
+        "markAt": 0.5
+      },
+      "beats": [
+        {
+          "cue": "Lose",
+          "headline": "Lost half?"
+        },
+        {
+          "cue": "need",
+          "headline": "You must double it"
+        }
+      ]
+    },
+    {
+      "id": "game",
+      "kicker": "LESSON 1",
+      "narration": "Lesson one: know your game. An investor studies a business, and asks what it's worth. A speculator watches the price, and guesses what's next. Never confuse the two.",
+      "headline": "Know your game",
+      "visual": "Two cards: a shopfront for the investor, a jagged price for the speculator.",
+      "visualType": "cards",
+      "props": {
+        "left": {
+          "title": "Investor",
+          "lines": ["Studies value"]
+        },
+        "right": {
+          "title": "Speculator",
+          "lines": ["Guesses price"]
+        },
+        "rule": "Don't mix them up"
+      },
+      "beats": [
+        {
+          "cue": "Lesson",
+          "headline": "Know your game"
+        },
+        {
+          "cue": "investor",
+          "headline": "Investors study"
+        },
+        {
+          "cue": "asks",
+          "headline": "What is it worth?",
+          "extra": true
+        },
+        {
+          "cue": "speculator",
+          "headline": "Speculators guess"
+        },
+        {
+          "cue": "guesses",
+          "headline": "What happens next?",
+          "extra": true
+        },
+        {
+          "cue": "Never",
+          "headline": "Never confuse them"
+        }
+      ]
+    },
+    {
+      "id": "market",
+      "kicker": "LESSON 2",
+      "narration": "Lesson two: meet Mr. Market. This moody partner names a price every day. Some days he's thrilled, and asks far too much. Some days he panics, and sells cheap. You can ignore him.",
+      "headline": "Meet Mr. Market",
+      "visual": "A face in a top hat swings between joy and panic while a price tag jumps.",
+      "visualType": "mood",
+      "props": {
+        "prices": ["Today's price", "Way too high", "Very cheap", "No, thanks"],
+        "note": "The business barely changed"
+      },
+      "beats": [
+        {
+          "cue": "Lesson",
+          "headline": "Meet Mr. Market"
+        },
+        {
+          "cue": "moody",
+          "headline": "Your moody partner",
+          "extra": true
+        },
+        {
+          "cue": "thrilled,",
+          "headline": "Thrilled: too high"
+        },
+        {
+          "cue": "panics,",
+          "headline": "Panicking: cheap"
+        },
+        {
+          "cue": "You",
+          "headline": "Ignore him"
+        }
+      ]
+    },
+    {
+      "id": "mix",
+      "kicker": "LESSON 3",
+      "narration": "Lesson three: own both stocks and bonds. Graham's simple start is half and half. Never go above three quarters in stocks, and never below one quarter. Then rebalance.",
+      "headline": "Own both",
+      "visual": "A bar of stocks and bonds slides between its limits and returns to half.",
+      "visualType": "mix",
+      "props": {
+        "top": "Bonds",
+        "bottom": "Stocks",
+        "max": "Max",
+        "min": "Min"
+      },
+      "beats": [
+        {
+          "cue": "Lesson",
+          "headline": "Own both"
+        },
+        {
+          "cue": "Graham's",
+          "headline": "Graham's simple start",
+          "extra": true
+        },
+        {
+          "cue": "half",
+          "headline": "Start half and half"
+        },
+        {
+          "cue": "above",
+          "headline": "At most 75% stocks"
+        },
+        {
+          "cue": "below",
+          "headline": "At least 25%"
+        },
+        {
+          "cue": "Then",
+          "headline": "Then rebalance"
+        }
+      ]
+    },
+    {
+      "id": "safety",
+      "kicker": "LESSON 4",
+      "narration": "Lesson four: demand a margin of safety. Work out what a business is worth. Don't pay full price. Wait for a real discount. That gap protects you when you turn out to be wrong.",
+      "headline": "Margin of safety",
+      "visual": "A worth bar and a price bar; the price drops and leaves a gap.",
+      "visualType": "gap",
+      "props": {
+        "income": "Worth",
+        "spending": "Price",
+        "gap": "Safety"
+      },
+      "beats": [
+        {
+          "cue": "Lesson",
+          "headline": "Margin of safety"
+        },
+        {
+          "cue": "Work",
+          "headline": "What is it worth?"
+        },
+        {
+          "cue": "Don't",
+          "headline": "Never pay full price"
+        },
+        {
+          "cue": "Wait",
+          "headline": "Wait for a discount"
+        },
+        {
+          "cue": "gap",
+          "headline": "The gap protects you",
+          "extra": true
+        }
+      ]
+    },
+    {
+      "id": "self",
+      "kicker": "LESSON 5",
+      "narration": "Lesson five: master yourself. Graham said your worst enemy may be you. Crowds buy when they feel clever. They sell when they're scared. Write your rules down, and stick to them.",
+      "headline": "Master yourself",
+      "visual": "A crowd line peaks and crashes; a calm line rises steadily.",
+      "visualType": "cycle",
+      "props": {
+        "top": "Feeling clever",
+        "bottom": "Feeling scared",
+        "you": "Your rules"
+      },
+      "beats": [
+        {
+          "cue": "Lesson",
+          "headline": "Master yourself"
+        },
+        {
+          "cue": "worst",
+          "headline": "Your worst enemy: you",
+          "extra": true
+        },
+        {
+          "cue": "Crowds",
+          "headline": "They buy high"
+        },
+        {
+          "cue": "sell",
+          "headline": "They sell low"
+        },
+        {
+          "cue": "Write",
+          "headline": "Stick to your rules"
+        }
+      ]
+    },
+    {
+      "id": "cta",
+      "narration": "Price is what the crowd shouts. Value is what you work out calmly. Follow for one book in 60 seconds.",
+      "headline": "Price is noise",
+      "visual": "A balance scale tips toward value, then a follow button pulses.",
+      "visualType": "cta",
+      "props": {
+        "light": "Price",
+        "heavy": "Value",
+        "button": "Follow",
+        "line": "One book in 60 seconds"
+      },
+      "beats": [
+        {
+          "cue": "Price",
+          "headline": "Price is noise"
+        },
+        {
+          "cue": "Value",
+          "headline": "Value is what counts"
+        },
+        {
+          "cue": "Follow",
+          "headline": "Follow for more"
+        },
+        {
+          "cue": "in",
+          "headline": "In 60 seconds",
+          "extra": true
+        }
+      ]
+    }
+  ]
+}

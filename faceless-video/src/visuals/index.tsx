@@ -1,3 +1,13 @@
+import { Bubble } from "./Bubble";
+import { Cards } from "./Cards";
+import { Checks } from "./Checks";
+import { Cycle } from "./Cycle";
+import { Dots } from "./Dots";
+import { Mix } from "./Mix";
+import { Mood } from "./Mood";
+import { Offset } from "./Offset";
+import { Versus } from "./Versus";
+import { Walk } from "./Walk";
 import { Buffer } from "./Buffer";
 import { Coins } from "./Coins";
 import { Cta } from "./Cta";
@@ -23,5 +33,15 @@ export const VISUALS: Record<string, Visual> = {
   queue: Queue,
   gap: Gap,
   gem: Gem,
+  bubble: Bubble,
+  cards: Cards,
+  checks: Checks,
+  cycle: Cycle,
+  dots: Dots,
+  mix: Mix,
+  mood: Mood,
+  offset: Offset,
+  versus: Versus,
+  walk: Walk,
   cta: Cta,
 };

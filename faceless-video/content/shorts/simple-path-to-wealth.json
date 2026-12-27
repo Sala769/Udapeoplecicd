@@ -1,0 +1,298 @@
+{
+  "slug": "simple-path-to-wealth",
+  "book": "The Simple Path to Wealth",
+  "author": "JL Collins",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+7%",
+  "kokoroVoice": "am_michael",
+  "kokoroRate": "+16%",
+  "accent": "#B39DFF",
+  "upload": {
+    "title": "5 Steps from The Simple Path to Wealth",
+    "description": "Five ideas from \"The Simple Path to Wealth\" by JL Collins, retold in my own words: buying freedom, clearing debt, raising your savings rate, owning the whole market, and sitting through crashes.\n\nAll credit to JL Collins. The 17 and 52 year figures are my own estimates, not the book's: starting from zero, 5% yearly growth after inflation, and a goal of 25 times yearly spending. Card interest (about 21%) is the US average from the Federal Reserve, August 2026. The 10% stock return is the long-run US average before inflation; future returns are not guaranteed.\n\nEducational summary, not financial advice. The narration uses a synthetic voice.",
+    "hashtags": [
+      "#SimplePathToWealth",
+      "#FinancialFreedom",
+      "#BookSummary",
+      "#PersonalFinance",
+      "#Shorts"
+    ]
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "narration": "Save 50% of your pay, and work could be optional in 17 years.",
+      "headline": "Save half",
+      "visual": "A ring fills to 50 percent, then the years after 17 light up.",
+      "visualType": "stat",
+      "props": {
+        "value": 50,
+        "suffix": "%",
+        "label": "of your pay",
+        "startLabel": "Today",
+        "markLabel": "17 years",
+        "markAt": 0.42
+      },
+      "beats": [
+        {
+          "cue": "Save",
+          "headline": "Save half"
+        },
+        {
+          "cue": "work",
+          "headline": "Work is optional"
+        }
+      ]
+    },
+    {
+      "id": "freedom",
+      "kicker": "LESSON 1",
+      "narration": "Lesson one: buy freedom, not stuff. For Collins, that's the best thing money can get you. Savings let you leave a bad job, or take a long break. The choice is yours.",
+      "headline": "Buy freedom",
+      "visual": "A clock and a day planner: work blocks turn into your own.",
+      "visualType": "hours",
+      "props": {
+        "locked": "Work",
+        "free": "Your choice",
+        "slots": ["This month", "Next month", "This year", "Next year"]
+      },
+      "beats": [
+        {
+          "cue": "Lesson",
+          "headline": "Buy freedom"
+        },
+        {
+          "cue": "Collins,",
+          "headline": "Not more stuff",
+          "extra": true
+        },
+        {
+          "cue": "best",
+          "headline": "The best purchase"
+        },
+        {
+          "cue": "leave",
+          "headline": "Leave a bad job"
+        },
+        {
+          "cue": "choice",
+          "headline": "The choice is yours"
+        }
+      ]
+    },
+    {
+      "id": "debt",
+      "kicker": "LESSON 2",
+      "narration": "Lesson two: treat costly debt as an emergency. Credit cards charge about 21 percent a year. Stocks have averaged around 10, with no guarantee. So clear the card first.",
+      "headline": "Debt is an emergency",
+      "visual": "Two bars: card interest is twice the average stock return.",
+      "visualType": "versus",
+      "props": {
+        "left": {
+          "value": 21,
+          "text": "21%",
+          "label": "Card interest"
+        },
+        "right": {
+          "value": 10,
+          "text": "~10%",
+          "label": "Stock average"
+        },
+        "highlight": 0,
+        "point": "Clear the card first"
+      },
+      "beats": [
+        {
+          "cue": "Lesson",
+          "headline": "Debt is an emergency"
+        },
+        {
+          "cue": "emergency.",
+          "headline": "Costly debt first",
+          "extra": true
+        },
+        {
+          "cue": "Credit",
+          "headline": "Cards charge 21%"
+        },
+        {
+          "cue": "Stocks",
+          "headline": "Stocks average 10%"
+        },
+        {
+          "cue": "no",
+          "headline": "No guarantee",
+          "extra": true
+        },
+        {
+          "cue": "So",
+          "headline": "Clear it first"
+        }
+      ]
+    },
+    {
+      "id": "rate",
+      "kicker": "LESSON 3",
+      "narration": "Lesson three: raise your savings rate. Save 10 percent, and freedom takes about 52 years. Save half, and it takes about 17. That's my estimate, with 5 percent growth after inflation.",
+      "headline": "Raise your savings rate",
+      "visual": "Two bars: 52 years at a 10 percent savings rate, 17 years at 50 percent.",
+      "visualType": "versus",
+      "props": {
+        "left": {
+          "value": 52,
+          "text": "52 yrs",
+          "label": "Save 10%"
+        },
+        "right": {
+          "value": 17,
+          "text": "17 yrs",
+          "label": "Save 50%"
+        },
+        "highlight": 1,
+        "point": "35 years sooner"
+      },
+      "beats": [
+        {
+          "cue": "Lesson",
+          "headline": "Raise your savings rate"
+        },
+        {
+          "cue": "Save",
+          "headline": "Save 10%: 52 years"
+        },
+        {
+          "cue": "52",
+          "headline": "That's a whole career",
+          "extra": true
+        },
+        {
+          "cue": "half,",
+          "headline": "Save half: 17 years"
+        },
+        {
+          "cue": "estimate,",
+          "headline": "35 years sooner"
+        }
+      ]
+    },
+    {
+      "id": "fund",
+      "kicker": "LESSON 4",
+      "narration": "Lesson four: buy the whole market. Collins likes one low-cost fund that holds nearly every American stock. Weak companies fade out. New winners join. You just keep buying.",
+      "headline": "Buy the whole market",
+      "visual": "Dots for companies: all lit, some fade, new ones light up.",
+      "visualType": "dots",
+      "props": {
+        "stages": [
+          {
+            "lit": 10,
+            "label": "A few stocks"
+          },
+          {
+            "lit": 60,
+            "label": "The whole market"
+          },
+          {
+            "lit": 44,
+            "label": "Weak ones fade"
+          },
+          {
+            "lit": 60,
+            "label": "New ones join"
+          }
+        ]
+      },
+      "beats": [
+        {
+          "cue": "Lesson",
+          "headline": "Buy the whole market"
+        },
+        {
+          "cue": "one",
+          "headline": "One low-cost fund"
+        },
+        {
+          "cue": "nearly",
+          "headline": "Nearly every US stock",
+          "extra": true
+        },
+        {
+          "cue": "Weak",
+          "headline": "Weak ones fade out"
+        },
+        {
+          "cue": "New",
+          "headline": "New winners join"
+        },
+        {
+          "cue": "You",
+          "headline": "Just keep buying",
+          "extra": true
+        }
+      ]
+    },
+    {
+      "id": "storms",
+      "kicker": "LESSON 5",
+      "narration": "Lesson five: expect storms. Markets have crashed before, and they'll crash again. Don't sell at the bottom. While you're still earning, lower prices simply buy you more.",
+      "headline": "Expect storms",
+      "visual": "Past crashes fall on the line; steady buying cushions it and it recovers.",
+      "visualType": "buffer",
+      "props": {
+        "shocks": ["1987", "2000", "2008"],
+        "cushionLabel": "Keep buying",
+        "planLabel": "Your fund"
+      },
+      "beats": [
+        {
+          "cue": "Lesson",
+          "headline": "Expect storms"
+        },
+        {
+          "cue": "crashed",
+          "headline": "Crashes happen"
+        },
+        {
+          "cue": "Don't",
+          "headline": "Don't sell low"
+        },
+        {
+          "cue": "lower",
+          "headline": "Low prices buy more"
+        }
+      ]
+    },
+    {
+      "id": "cta",
+      "narration": "The path is simple. Staying on it is the hard part. Follow for one book in 60 seconds.",
+      "headline": "The path is simple",
+      "visual": "A balance scale tips toward patient, then a follow button pulses.",
+      "visualType": "cta",
+      "props": {
+        "light": "Clever",
+        "heavy": "Patient",
+        "button": "Follow",
+        "line": "One book in 60 seconds"
+      },
+      "beats": [
+        {
+          "cue": "The",
+          "headline": "The path is simple"
+        },
+        {
+          "cue": "Staying",
+          "headline": "Patience is hard"
+        },
+        {
+          "cue": "Follow",
+          "headline": "Follow for more"
+        },
+        {
+          "cue": "in",
+          "headline": "In 60 seconds",
+          "extra": true
+        }
+      ]
+    }
+  ]
+}
