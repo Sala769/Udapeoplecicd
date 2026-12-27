@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """content/script.json -> public/voice.mp3, public/words.json and the text deliverables.
+With a slug, reads content/shorts/<slug>.json and puts the text in out/shorts/<slug>/.
 
 Engines: ElevenLabs if ELEVENLABS_API_KEY is set, else edge-tts (free).
 TTS_ENGINE=kokoro uses a local voice instead (scripts/setup_kokoro.sh first).
@@ -209,7 +210,10 @@ def srt_time(t):
 # ---------------------------------------------------------------- main
 
 async def main():
-    script = json.loads((ROOT / "content/script.json").read_text())
+    slug = next((a for a in sys.argv[1:] if not a.startswith("-")), None)
+    source = ROOT / (f"content/shorts/{slug}.json" if slug else "content/script.json")
+    out = ROOT / (f"out/shorts/{slug}" if slug else "out")
+    script = json.loads(source.read_text())
     engines = {"edge-tts": edge, "elevenlabs": eleven, "kokoro": kokoro, "draft": draft}
     default = "elevenlabs" if os.environ.get("ELEVENLABS_API_KEY") else "edge-tts"
     name = "draft" if "--draft" in sys.argv else os.environ.get("TTS_ENGINE") or default
@@ -246,6 +250,7 @@ async def main():
                            "end": round(len(audio) / 2 / RATE, 3), "beats": beats})
 
     duration = len(audio) / 2 / RATE
+    (ROOT / "public").mkdir(exist_ok=True)
     ffmpeg(["-f", "s16le", "-ac", "1", "-ar", str(RATE), "-i", "-",
             "-b:a", "192k", str(ROOT / "public/voice.mp3")], bytes(audio))
     chunks = chunk_words(words)
@@ -254,8 +259,7 @@ async def main():
         "music": (ROOT / "public/music.mp3").exists(),
         "scenes": scenes, "words": words, "chunks": chunks}, indent=1))
 
-    out = ROOT / "out"
-    out.mkdir(exist_ok=True)
+    out.mkdir(parents=True, exist_ok=True)
     (out / "captions.srt").write_text("".join(
         f"{i}\n{srt_time(c['start'])} --> {srt_time(c['end'])}\n"
         f"{' '.join(words[j]['word'] for j in c['words'])}\n\n" for i, c in enumerate(chunks, 1)))
@@ -263,7 +267,7 @@ async def main():
     (out / "upload.txt").write_text(
         f"TITLE\n{up['title']}\n\nDESCRIPTION\n{up['description']}\n\n"
         f"Book: {script['book']} by {script['author']}\n\nHASHTAGS\n{' '.join(up['hashtags'])}\n")
-    (ROOT / "content/script.md").write_text(
+    ((out if slug else ROOT / "content") / "script.md").write_text(
         f"# {script['book']} by {script['author']}: narration\n\n" + "\n\n".join(
             f"## {s.get('kicker', s['id'].upper())}: {s['headline']}\n\n{s['narration']}"
             for s in script["scenes"]) + "\n")

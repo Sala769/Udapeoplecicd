@@ -63,6 +63,13 @@ scripts/qa.sh out/<slug>.mp4      # one frame every 5 s in out/frames/
 
 The first run installs the npm and Python packages.
 
+### More shorts
+
+Shorts for other books live in `content/shorts/<slug>.json`, in the same format.
+Add each new file to `SHORTS` in `src/script.ts`, then run
+`scripts/render.sh <slug>`. The video, captions, upload text and script go to
+`out/shorts/<slug>/`. Without a slug the commands above work on `content/script.json`.
+
 ## Needs
 
 Node 22 (or 20.19+), ffmpeg, Python 3.10+ and internet access to:
@@ -100,6 +107,10 @@ Each scene has `id`, `narration`, `headline`, `visual` (a description, for you),
 | `buffer` | shocks and a cushion | `shocks` (3), `cushionLabel`, `planLabel` | 4 |
 | `goalpost` | moving target | `amounts` (3), `youLabel`, `safeLabel` | 4 |
 | `hours` | clock and day planner | `locked`, `free`, `slots` (4) | 4 |
+| `coins` | ten coins sorted into groups | `groups` (2-3 of `n`, `label`; the last is the one you keep) | 2, or 1 + groups |
+| `queue` | who gets paid first | `others` (3), `you`, `paid`, `empty`, `first` | 4 |
+| `gap` | spending catching up with income | `income`, `spending`, `gap` | 4 |
+| `gem` | a jewel that turns out to be glass | `savings`, `promise`, `fake`, `ask` | 4 |
 | `cta` | balance scale and follow button | `light`, `heavy`, `button`, `line` | 3 |
 
 Use the beat count shown (not counting `extra` beats). Keep labels about as short as the current ones. To add
