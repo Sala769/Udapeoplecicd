@@ -44,6 +44,8 @@ The tales return again and again to one test: does the person giving advice actu
 
 One. Gold comes gladly to whoever saves at least a tenth. Two. It labours contentedly for the owner who finds it profitable work, and multiplies. Three. It stays with the cautious owner who invests with the advice of people wise in handling it. Four. It slips away from whoever puts it into businesses they do not understand. Five. It flees from those who chase impossible earnings, or follow tricksters.
 
+Picture a storyteller in the market of Babylon. He wants no gold from you, so keep your tenth. He asks for four smaller coins. The first is a like, if the tale was worth hearing. The second is to share it with a friend whose purse feels light. The third is a comment: what was the first thing you ever saved for? And the fourth is to subscribe, so you are here when the next tale begins. Now, back to the gold.
+
 ## 4. Lending and protection
 
 Two more tales are about protecting what you have.
@@ -80,4 +82,4 @@ Your plan. On payday, move a tenth aside before spending anything. Write a budge
 
 ## Closing
 
-If you carry one line from Babylon, carry this. A part of all you earn is yours to keep. Start with your next pay day. This was education, not personal financial advice. Thank you for watching.
+If you carry one line from Babylon, carry this. A part of all you earn is yours to keep. Start with your next pay day. This was education, not personal financial advice. And if you enjoyed the tale, subscribe for the next one. Thank you for watching.
