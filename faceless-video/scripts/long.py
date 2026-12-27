@@ -97,7 +97,7 @@ async def main():
                       for t, (a, b) in zip(tokens, spans)]
             props = {k: v for k, v in scene.items() if k not in ("say", "chapter")}
             scenes.append({"start": round(offset, 3), "end": round(len(audio) / 2 / RATE, 3),
-                           "reveals": [round(t, 3) for t in reveal_times(scene, tokens, spans)],
+                           "reveals": [round(offset + t, 3) for t in reveal_times(scene, tokens, spans)],
                            "props": props})
             if n == 0:  # series card, right after the opening hook
                 at = len(audio) / 2 / RATE

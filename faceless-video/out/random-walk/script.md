@@ -38,6 +38,8 @@ The second school, fundamental analysis, studies the business itself. It is more
 
 The result shows up in the numbers. S and P publishes regular scorecards comparing professional fund managers with plain indexes. Over fifteen years, roughly nine in ten large American stock funds have done worse than their index. Some managers do win. The problem is knowing which ones, in advance.
 
+Time for an experiment. We gave our monkey four darts. The first one hit like. Pure luck, but a good pick. The second hit share, so send this to the friend who always has a hot tip. The third hit comment. Tell us, are you team monkey, or team expert? The last dart is for subscribe, and his aim is completely random. So you had better press that one yourself.
+
 ## 4. Risk and diversification
 
 Section four. You cannot forecast reliably, but you can manage risk.
@@ -84,4 +86,4 @@ So here is your plan. Build a cash reserve and check your insurance. Use your ta
 
 ## Closing
 
-You do not need to outguess the crowd. Own the market cheaply, stay diversified, and let time work. This was education, not personal financial advice. Thank you for watching.
+You do not need to outguess the crowd. Own the market cheaply, stay diversified, and let time work. This was education, not personal financial advice. And if the monkey missed the subscribe button, it is still there. Thank you for watching.

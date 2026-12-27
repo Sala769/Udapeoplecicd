@@ -151,6 +151,19 @@ scenes:
   say: >-
     The result shows up in the numbers. S and P publishes regular scorecards comparing professional fund managers with plain indexes. Over fifteen years, roughly nine in ten large American stock funds have done worse than their index.
     Some managers do win. The problem is knowing which ones, in advance.
+- type: engage
+  title: "The monkey gets four darts"
+  guide: monkey
+  darts: true
+  items:
+  - {do: like, label: "Pure luck. Good pick.", at: "like"}
+  - {do: share, label: "Send it to the friend with the hot tips", at: "share"}
+  - {do: comment, label: "Team monkey or team expert?", at: "comment"}
+  - {do: subscribe, label: "Don't leave this one to chance", at: "subscribe"}
+  say: >-
+    Time for an experiment. We gave our monkey four darts. The first one hit like. Pure luck, but a good pick.
+    The second hit share, so send this to the friend who always has a hot tip. The third hit comment. Tell us, are you team monkey, or team expert?
+    The last dart is for subscribe, and his aim is completely random. So you had better press that one yourself.
 - type: chapter
   chapter: "4. Risk and diversification"
   title: "The one free lunch"
@@ -334,4 +347,4 @@ scenes:
   text: "You do not need to beat the market. You need to own it."
   say: >-
     You do not need to outguess the crowd. Own the market cheaply, stay diversified, and let time work.
-    This was education, not personal financial advice. Thank you for watching.
+    This was education, not personal financial advice. And if the monkey missed the subscribe button, it is still there. Thank you for watching.

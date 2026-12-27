@@ -24,6 +24,8 @@ Now a saver's version, using our own numbers. Put in 500 dollars a month for for
 
 Think of your savings as water in a bucket with holes. There is the management fee. There are sales charges paid when you buy a fund. There are trading costs inside the fund, which rarely appear in the headline fee. And there are taxes, triggered when a manager trades often. You put up all the money and take all the risk, yet the holes can drain a large share of the reward.
 
+Speaking of fees, here is ours. Pressing like costs zero percent. You can share this with someone who has never checked what their fund charges, also zero. Leave a comment and be honest: did you know your own fund's fee before today? And subscribe. There is no entry fee, no exit fee, and good habits compound too.
+
 ## 3. Why chasing winners fails
 
 Idea three. Surely you can just pick the excellent funds? Bogle checked the record.
@@ -76,4 +78,4 @@ Then automate your contributions every month. Use any tax advantaged retirement 
 
 ## Closing
 
-In investing, as Bogle liked to say, you get what you do not pay for. Own the market, keep costs low, and give it decades. This was education, not personal financial advice. Thank you for watching.
+In investing, as Bogle liked to say, you get what you do not pay for. Own the market, keep costs low, and give it decades. This was education, not personal financial advice. If this saved you a fee, subscribe, and pass it on. Thank you for watching.

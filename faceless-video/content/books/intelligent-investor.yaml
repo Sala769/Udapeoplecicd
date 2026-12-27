@@ -102,6 +102,19 @@ scenes:
   say: >-
     So a lower price does not prove you made a mistake, and a higher one does not prove you are a genius. Watch the business, its earnings and its dividends.
     Treat panics as sales and manias as warnings. Graham's image, often repeated by Buffett, is that in the short run the market is a voting machine, but in the long run it is a weighing machine.
+- type: engage
+  title: "Mr. Market would like a word"
+  guide: person
+  hat: true
+  items:
+  - {do: like, label: "Costs nothing. He calls it overpriced.", at: "like"}
+  - {do: share, label: "With the friend who checks prices ten times a day", at: "share"}
+  - {do: comment, label: "Mr. Market's mood, in one word", at: "comment"}
+  - {do: subscribe, label: "Steadier company than Mr. Market", at: "subscribe"}
+  say: >-
+    Quick interruption. Mr. Market has just burst in, shouting that a like on this video is wildly overpriced. It costs nothing. So ignore him, and judge its value for yourself.
+    Then share it with the friend who checks prices ten times a day. Leave a comment with one word for Mr. Market's mood this week.
+    And subscribe, because unlike him, we will not change our minds by tomorrow morning.
 - type: chapter
   chapter: "3. The defensive investor"
   title: "The defensive investor"
@@ -301,4 +314,4 @@ scenes:
   text: "Price is what Mr. Market shouts. Value is what you work out."
   say: >-
     The whole book comes down to this. Price is what Mr. Market shouts at you. Value is what you work out calmly for yourself.
-    Keep a margin between the two. This was education, not personal financial advice. Thank you for watching.
+    Keep a margin between the two. This was education, not personal financial advice. If Mr. Market asks, tell him you have already subscribed. Thank you for watching.

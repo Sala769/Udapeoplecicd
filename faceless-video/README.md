@@ -28,8 +28,14 @@ word you name with `at:`. Write "dollars" rather than "$".
 
 Scene types: `cover chapter story list bars growth donut compare flow timeline
 quote stat grid action` plus the illustrations `iceberg mrmarket bridge leak
-haystack trek walk bubble tablet`. The existing books show each one's fields.
+haystack trek walk bubble tablet` and `engage` (see below). The existing books show each one's fields.
 Themes live in `src/long/themes.ts`, drawings in `src/long/art.tsx`.
+
+**Like, share, comment, subscribe:** an `engage` scene asks for all four in the book's
+own style. `guide` is the drawing that hops from button to button (`hat: true` turns the
+person into Mr. Market, `darts: true` throws a dart at each button and misses the last). Each item has `do`
+(`like`, `share`, `comment` or `subscribe`), a `label`, and `at`, the word that presses it.
+Put it just before a chapter, once the video has already been useful.
 
 **Music and series card:** `scripts/music.py` synthesises a calm track per theme and
 the chime on the series card shown after the first scene. To use your own track, save it
