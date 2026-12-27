@@ -2,7 +2,7 @@ theme: desert
 book: The Richest Man in Babylon
 author: George S. Clason
 voice: bm_fable
-speed: "+3%"
+speed: "-2%"
 upload:
   title: "The Richest Man in Babylon: Full Summary and Action Plan"
   description: >
@@ -284,6 +284,17 @@ scenes:
   say: >-
     How would these tales fit into an ordinary week? Set up an automatic transfer of a tenth on payday. Write down what you owe, with rates and minimum payments.
     Look back over a month of spending and cut what you do not actually value. And begin learning one skill that could raise your pay. Small, plain steps, repeated, are the whole secret of the clay tablets.
+- type: tablet
+  title: "Babylon in one tablet"
+  items:
+  - {label: "Pay yourself at least a tenth first"}
+  - {label: "Spend less than you earn"}
+  - {label: "Put savings to work, safely"}
+  - {label: "Protect your family and your future"}
+  - {label: "Grow your skill and repay your debts"}
+  say: >-
+    Before the verdict, here is Babylon on a single tablet. Pay yourself at least a tenth, before anyone else. Spend less than you earn, and choose your wants on purpose.
+    Put your savings to work, but guard them from loss and from tricksters. Protect your family and your old age. And keep improving your skill, while paying what you owe.
 - type: compare
   title: "A fair critique"
   left: {art: check, name: "Timeless"}

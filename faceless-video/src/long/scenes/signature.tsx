@@ -57,10 +57,10 @@ export const Iceberg: React.FC<SceneProps> = ({ p, f, at, T }) => {
 /** Mr. Market: his mood swings and so does the price, while value stays calm. */
 export const MrMarket: React.FC<SceneProps> = ({ p, f, at, T }) => {
   const price = (x: number) =>
-    320 - 170 * Math.sin(x / 115) - 55 * Math.sin(x / 41);
+    290 - 135 * Math.sin(x / 115) - 45 * Math.sin(x / 41);
   const t = 120 + f * 2.2;
   const now = price(t);
-  const mood = now < 220 ? "happy" : now > 420 ? "sad" : "calm";
+  const mood = now < 210 ? "happy" : now > 380 ? "sad" : "calm";
   const pts = Array.from({ length: 120 }, (_, i) => [
     40 + i * 8,
     price(t - (119 - i) * 6),
@@ -70,13 +70,13 @@ export const MrMarket: React.FC<SceneProps> = ({ p, f, at, T }) => {
       <line
         x1={40}
         x2={992}
-        y1={320}
-        y2={320}
+        y1={290}
+        y2={290}
         stroke={T.accent2}
         strokeWidth={7}
         strokeDasharray="20 14"
       />
-      <Text x={60} y={360} size={30} color={T.accent2} anchor="start">
+      <Text x={60} y={326} size={30} color={T.accent2} anchor="start">
         What the business is worth
       </Text>
       <path d={curve(pts)} fill="none" stroke={T.ink} strokeWidth={6} />

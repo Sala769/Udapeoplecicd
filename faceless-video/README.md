@@ -1,6 +1,43 @@
 # Faceless book explainers
 
-Vertical 1080x1920, 30 fps animated book summaries with word-by-word captions.
+Animated book summaries with word-by-word captions, in two formats:
+
+- **Long (1920x1080, about 10 minutes)**, one file per book in `content/books/`.
+- **Short (1080x1920, about 60 s)**, from `content/script.json`.
+
+## Long videos
+
+```bash
+scripts/setup_kokoro.sh                  # once: offline voice
+scripts/make_books.sh                    # all books
+scripts/make_books.sh random-walk        # one book
+node scripts/stills.mjs random-walk      # one still per scene -> out/random-walk/sheet.png
+```
+
+Each book gets `out/<slug>/` with the video, `thumbnail.jpg`, `captions.srt`,
+`upload.txt` (title, description, YouTube chapters, hashtags) and `script.md`.
+Only scenes whose narration changed are re-voiced.
+
+**New book:** copy a file in `content/books/` and edit it. Top level: `theme`
+(`night`, `ledger`, `grid`, `trail`, `blueprint`, `desert`), `book`, `author`,
+`voice` (a Kokoro voice), `speed`, `upload`, `scenes`. Each scene has `say`
+(narration), `type`, `title`, and the fields that type draws; add `chapter` to
+start a YouTube chapter (the first scene needs one, and YouTube wants at least
+10 s per chapter). On-screen items appear in step with the sentences, or at a
+word you name with `at:`. Write "dollars" rather than "$".
+
+Scene types: `cover chapter story list bars growth donut compare flow timeline
+quote stat grid action` plus the illustrations `iceberg mrmarket bridge leak
+haystack trek walk bubble tablet`. The existing books show each one's fields.
+Themes live in `src/long/themes.ts`, drawings in `src/long/art.tsx`.
+
+Before publishing: listen to the whole video, check facts and figures against
+the book, and follow your platform's rules on disclosing synthetic voices and
+on repetitive or mass-produced content.
+
+---
+
+# Short videos
 
 ## Make the next video
 

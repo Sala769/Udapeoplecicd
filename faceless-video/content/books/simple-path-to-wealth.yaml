@@ -2,7 +2,7 @@ theme: trail
 book: The Simple Path to Wealth
 author: JL Collins
 voice: am_fenrir
-speed: "+3%"
+speed: "-2%"
 upload:
   title: "The Simple Path to Wealth: Full Summary and Action Plan"
   description: >
@@ -267,6 +267,39 @@ scenes:
   say: >-
     Living on your money is not a set and forget exercise. Start around 4 percent, then look again each year. If markets have fallen hard, trim your spending for a while.
     If they have done well, you can enjoy a little more, or give some away, which Collins encourages once you are secure. Flexibility is what turns a rough rule into a workable life.
+- type: growth
+  title: "Starting late? Start anyway"
+  years: 20
+  note: "Example: assumed 8% a year, starting from zero"
+  series:
+  - {label: "500 dollars a month", rate: 8, monthly: 500}
+  - {label: "1,500 dollars a month", rate: 8, monthly: 1500, at: "triple"}
+  say: >-
+    What if you are starting at forty or fifty? You have less time, so your savings rate has to do more of the work. It is still worth it.
+    In our example, 500 dollars a month for twenty years, at an assumed 8 percent, grows to nearly 300,000 dollars. If you can triple the amount, you approach 900,000.
+    You cannot go back and start earlier. You can cut costs, clear debt, earn more and begin this month.
+- type: list
+  title: "Three worries, answered"
+  items:
+  - {art: warning, label: "What if it crashes tomorrow?", detail: "Then your next purchases are cheaper"}
+  - {art: phone, label: "What if I miss a hot stock?", detail: "If it grows, the index already owns it"}
+  - {art: brain, label: "Is it really this simple?", detail: "The method is. The patience is not."}
+  say: >-
+    Three worries often stop people. What if it crashes tomorrow? If you are still saving, your next purchases are simply cheaper. Money you need soon belongs somewhere safer.
+    What if I miss the next great company? If it becomes large and listed, your total market fund will own it. And can it really be this simple? The method is. The difficult part is leaving it alone when everyone around you is excited or terrified.
+- type: list
+  title: "The whole path in one minute"
+  items:
+  - {art: key, label: "The goal is freedom"}
+  - {art: warning, label: "Clear and avoid debt"}
+  - {art: piggy, label: "Keep a large share of what you earn"}
+  - {art: chart, label: "Buy the whole market, cheaply"}
+  - {art: shield, label: "Do not panic in crashes"}
+  - {art: calendar, label: "About 25 times spending buys independence"}
+  say: >-
+    So, to recap. The point of money is freedom. Debt steals it, so clear debt first. Your savings rate sets your speed.
+    While you are building, a broad, low cost index fund can do most of the work. Crashes are part of the journey, not the end of it. Later, add bonds to steady the ride.
+    And when your investments reach roughly twenty five times what you spend in a year, work starts to become a choice.
 - type: compare
   title: "A fair critique"
   left: {art: check, name: "Great for"}

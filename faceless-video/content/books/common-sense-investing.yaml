@@ -2,7 +2,7 @@ theme: grid
 book: The Little Book of Common Sense Investing
 author: John C. Bogle
 voice: af_heart
-speed: "+3%"
+speed: "-2%"
 upload:
   title: "The Little Book of Common Sense Investing: Full Summary"
   description: >
@@ -238,6 +238,28 @@ scenes:
   say: >-
     He was also wary of fashion. Funds that bet on one narrow industry, funds that use borrowed money to magnify moves, and clever new formulas that look wonderful on past data.
     Many are index funds in name only. Before you buy, ask two plain questions: how broad is it, and what does it cost? And remember that in investing, doing something and making progress are not the same.
+- type: list
+  title: "Three questions people ask"
+  items:
+  - {art: warning, label: "What if it crashes after I buy?", detail: "Money needed soon should not be in stocks"}
+  - {art: calendar, label: "Should I wait for a better price?", detail: "Nobody rings a bell at the bottom"}
+  - {art: people, label: "Is average really good enough?", detail: "The market minus tiny costs beats most"}
+  say: >-
+    Three questions come up again and again. What if the market crashes just after I buy? That is why money you need in the next few years should not be in stocks.
+    Should I wait for a better price? Nobody rings a bell at the bottom, and waiting often costs more than it saves. And is average really good enough? Here, average is a misleading word. Getting the market's return, minus very small costs, puts you ahead of most people who paid to do better.
+- type: list
+  title: "The whole book in one minute"
+  items:
+  - {art: people, label: "Investors together earn the market, minus costs"}
+  - {art: fire, label: "Costs compound, just like returns"}
+  - {art: ladder, label: "Past winners rarely stay winners"}
+  - {art: tree, label: "Business profits drive long run returns"}
+  - {art: magnifier, label: "Buy the haystack, cheaply"}
+  - {art: shield, label: "Stay the course"}
+  say: >-
+    Let us put it together. All investors together earn the market's return, minus what they pay to get it. Those costs compound, year after year.
+    Yesterday's star funds rarely stay on top. Over long periods, what businesses earn matters far more than the market's mood.
+    So buy the whole haystack at the lowest cost you can, choose a mix you can live with, and stay the course.
 - type: compare
   title: "A fair critique"
   left: {art: check, name: "Strong case"}
