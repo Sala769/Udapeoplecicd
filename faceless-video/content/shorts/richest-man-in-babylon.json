@@ -1,0 +1,305 @@
+{
+  "slug": "richest-man-in-babylon",
+  "book": "The Richest Man in Babylon",
+  "author": "George S. Clason",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+7%",
+  "kokoroVoice": "am_michael",
+  "kokoroRate": "+16%",
+  "accent": "#FF9F45",
+  "upload": {
+    "title": "5 Money Habits from The Richest Man in Babylon",
+    "description": "Five habits from \"The Richest Man in Babylon\" by George S. Clason, retold in my own words: paying yourself first, holding down spending, putting savings to work, guarding them from bad advice, and clearing debt step by step.\n\nAll credit to George S. Clason. The Babylon stories are fictional parables from the 1920s. Read the book for the full tales.\n\nEducational summary, not financial advice. The narration uses a synthetic voice.",
+    "hashtags": [
+      "#RichestManInBabylon",
+      "#PayYourselfFirst",
+      "#BookSummary",
+      "#PersonalFinance",
+      "#Shorts"
+    ]
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "narration": "For every ten coins you earn, keep one.",
+      "headline": "Earn 10. Keep 1.",
+      "visual": "Ten coins; one is set apart and stays bright.",
+      "visualType": "coins",
+      "props": {
+        "groups": [
+          {
+            "n": 9,
+            "label": "Everything else"
+          },
+          {
+            "n": 1,
+            "label": "Yours to keep"
+          }
+        ]
+      },
+      "beats": [
+        {
+          "cue": "For",
+          "headline": "Earn 10. Keep 1."
+        },
+        {
+          "cue": "keep",
+          "headline": "Keep one"
+        }
+      ]
+    },
+    {
+      "id": "first",
+      "kicker": "LESSON 1",
+      "narration": "Lesson one: pay yourself first. The baker gets paid. The landlord gets paid. And you get whatever is left. So flip it. Move your tenth to the front of the line.",
+      "headline": "Pay yourself first",
+      "visual": "A payment line: everyone is paid before you, then you jump to the front.",
+      "visualType": "queue",
+      "props": {
+        "others": ["Baker", "Landlord", "Everyone else"],
+        "you": "You",
+        "paid": "Paid",
+        "empty": "Leftovers",
+        "first": "Paid first"
+      },
+      "beats": [
+        {
+          "cue": "Lesson",
+          "headline": "Pay yourself first"
+        },
+        {
+          "cue": "baker",
+          "headline": "Everyone gets paid"
+        },
+        {
+          "cue": "landlord",
+          "headline": "Bills come first",
+          "extra": true
+        },
+        {
+          "cue": "you",
+          "headline": "You get leftovers"
+        },
+        {
+          "cue": "So",
+          "headline": "Flip it",
+          "extra": true
+        },
+        {
+          "cue": "Move",
+          "headline": "Go to the front"
+        }
+      ]
+    },
+    {
+      "id": "gap",
+      "kicker": "LESSON 2",
+      "narration": "Lesson two: control your spending. When you earn more, your so-called needs quietly grow to match. Decide what really matters, hold the rest down, and protect the gap.",
+      "headline": "Control your spending",
+      "visual": "Income rises, spending rises to meet it, then spending is held down and a gap opens.",
+      "visualType": "gap",
+      "props": {
+        "income": "Income",
+        "spending": "Spending",
+        "gap": "Yours"
+      },
+      "beats": [
+        {
+          "cue": "Lesson",
+          "headline": "Control your spending"
+        },
+        {
+          "cue": "earn",
+          "headline": "You earn more"
+        },
+        {
+          "cue": "needs",
+          "headline": "\"Needs\" grow too"
+        },
+        {
+          "cue": "Decide",
+          "headline": "Choose what matters",
+          "extra": true
+        },
+        {
+          "cue": "hold",
+          "headline": "Protect the gap"
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "kicker": "LESSON 3",
+      "narration": "Lesson three: put your coins to work. Money sitting in a purse earns nothing. Invest it, and leave the earnings in. Over time, your earnings start earning too.",
+      "headline": "Put coins to work",
+      "visual": "A compounding curve: flat at first, then climbing.",
+      "visualType": "curve",
+      "props": {
+        "xStart": "Today",
+        "xEnd": "Decades later",
+        "startTag": "Idle",
+        "flatTag": "Invested",
+        "boomTag": "Growing"
+      },
+      "beats": [
+        {
+          "cue": "Lesson",
+          "headline": "Put coins to work"
+        },
+        {
+          "cue": "Money",
+          "headline": "Idle money sleeps"
+        },
+        {
+          "cue": "Invest",
+          "headline": "Invest it"
+        },
+        {
+          "cue": "leave",
+          "headline": "Leave earnings in",
+          "extra": true
+        },
+        {
+          "cue": "Over",
+          "headline": "Earnings earn too"
+        }
+      ]
+    },
+    {
+      "id": "guard",
+      "kicker": "LESSON 4",
+      "narration": "Lesson four: guard what you save. In the story, Arkad trusts a brickmaker to buy him jewels. He ends up with worthless glass. Before you invest, ask someone who truly knows that trade.",
+      "headline": "Guard what you save",
+      "visual": "A stack of savings becomes a bright gem, which turns grey and cracks: only glass.",
+      "visualType": "gem",
+      "props": {
+        "savings": "First savings",
+        "promise": "Rare jewels?",
+        "fake": "Just glass",
+        "ask": "Ask a real expert"
+      },
+      "beats": [
+        {
+          "cue": "Lesson",
+          "headline": "Guard what you save"
+        },
+        {
+          "cue": "story",
+          "headline": "Arkad's first mistake",
+          "extra": true
+        },
+        {
+          "cue": "Arkad",
+          "headline": "He trusts a brickmaker"
+        },
+        {
+          "cue": "jewels",
+          "headline": "To buy jewels?!",
+          "extra": true
+        },
+        {
+          "cue": "worthless",
+          "headline": "Worthless glass"
+        },
+        {
+          "cue": "Before",
+          "headline": "Before you invest",
+          "extra": true
+        },
+        {
+          "cue": "ask",
+          "headline": "Ask who knows"
+        }
+      ]
+    },
+    {
+      "id": "debt",
+      "kicker": "LESSON 5",
+      "narration": "Lesson five: face your debts. One man in the book splits his income ten ways. Seven parts to live on. Two parts to the people he owes. And one part, he still keeps.",
+      "headline": "Face your debts",
+      "visual": "Ten coins sort into rows of seven, two and one.",
+      "visualType": "coins",
+      "props": {
+        "groups": [
+          {
+            "n": 7,
+            "label": "Live on 7"
+          },
+          {
+            "n": 2,
+            "label": "Repay with 2"
+          },
+          {
+            "n": 1,
+            "label": "Keep 1"
+          }
+        ]
+      },
+      "beats": [
+        {
+          "cue": "Lesson",
+          "headline": "Face your debts"
+        },
+        {
+          "cue": "man",
+          "headline": "A plan for debt",
+          "extra": true
+        },
+        {
+          "cue": "splits",
+          "headline": "Split it ten ways",
+          "extra": true
+        },
+        {
+          "cue": "Seven",
+          "headline": "Seven to live on"
+        },
+        {
+          "cue": "Two",
+          "headline": "Two to repay"
+        },
+        {
+          "cue": "one",
+          "headline": "One to keep"
+        }
+      ]
+    },
+    {
+      "id": "cta",
+      "narration": "The tales are invented, but the habits still work. Small steps beat big wishes. Follow for one book in 60 seconds.",
+      "headline": "Habits beat wishes",
+      "visual": "A balance scale tips toward habits, then a follow button pulses.",
+      "visualType": "cta",
+      "props": {
+        "light": "Wishes",
+        "heavy": "Habits",
+        "button": "Follow",
+        "line": "One book in 60 seconds"
+      },
+      "beats": [
+        {
+          "cue": "The",
+          "headline": "Old tales"
+        },
+        {
+          "cue": "habits",
+          "headline": "Habits still work",
+          "extra": true
+        },
+        {
+          "cue": "Small",
+          "headline": "Habits beat wishes"
+        },
+        {
+          "cue": "Follow",
+          "headline": "Follow for more"
+        },
+        {
+          "cue": "in",
+          "headline": "In 60 seconds",
+          "extra": true
+        }
+      ]
+    }
+  ]
+}

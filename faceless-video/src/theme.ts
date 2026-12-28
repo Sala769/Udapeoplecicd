@@ -1,6 +1,6 @@
 import { loadFont } from "@remotion/google-fonts/Inter";
 import { interpolate, spring } from "remotion";
-import script from "../content/script.json";
+import { script } from "./script";
 import { FPS } from "./types";
 
 export const { fontFamily } = loadFont("normal", {
