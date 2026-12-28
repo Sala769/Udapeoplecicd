@@ -1,99 +1,47 @@
 # The Psychology of Money by Morgan Housel
 
-## Intro: the janitor and the executive
+## The golden carriage
 
-Doing well with money has surprisingly little to do with how smart you are. It has a lot to do with how you behave. That is the heart of The Psychology of Money, by Morgan Housel.
+The finest carriage in Lantern Bay was mine! Gold paint. Red velvet. A little bell on every wheel. I drove it along the harbour, very slowly, so that nobody could miss me. And nobody did. Every head turned! It was the happiest week of my life. There was just one small problem. I had spent everything I owned, to look rich.
 
-Housel opens with two men. Ronald Read was a janitor and gas station attendant in Vermont. Richard Fuscone had a Harvard business degree and a top job at Merrill Lynch. Read saved what little he could, bought shares in solid companies, and then waited for decades. Fuscone borrowed heavily to expand an enormous home. When Read died in 2014, he left more than 8 million dollars. Fuscone was wiped out by the 2008 crisis. In what other field could the janitor beat the expert?
+Then came the long winter. The bay froze. The boats stayed in. No trade. No coins. Nothing. By the third week, I was burning the velvet seats, just to keep warm. So I tried to sell the carriage. And in the whole town, one person could afford it. Marta. The woman who swept the quay. I had walked past her every morning, and never once said hello. So tell me. How does the man in the golden carriage go broke, while the woman with the broom can buy it from him?
 
-## Lesson 1: nobody is crazy
+Marta, sweep the snow off those, would you? Like. Comment. Share. And subscribe!
 
-Lesson one. Nobody is crazy. But everybody is shaped by what they happened to live through.
+## The book I needed
 
-Someone who started investing during a long boom tends to think stocks are a safe bet. Someone whose parents lost everything in a crash may see them as a casino. A person raised during high inflation fears holding cash. Another person never thinks about inflation at all. Each of them feels completely reasonable. So before you judge someone's money choices, or your own, ask what experience is doing the talking.
+I am Ezra Wick, and that winter I needed this book. The Psychology of Money, by Morgan Housel. It says that doing well with money has little to do with how clever you are, and a lot to do with how you behave. And it proves it with two real men.
 
-Luck and risk are two sides of the same thing. Bill Gates went to one of the very few high schools in the world that had a computer. His talent was real, and so was that stroke of luck. His school friend Kent Evans was just as gifted and ambitious, but died in a mountaineering accident before he could graduate.
+## The janitor and the banker
 
-The lesson is to be careful whom you praise and whom you look down on. Not every success comes from brilliance, and not every failure comes from laziness. Study broad patterns, not extreme individuals. And when things go well for you, stay humble enough to see the part that luck played.
+Ronald Read pumped gas, and swept floors, in Vermont. He saved what little he could, bought shares in solid companies, and left them alone for decades. Richard Fuscone went to Harvard, and became a top man at Merrill Lynch. He borrowed heavily, for an enormous house. Then came the crisis of 2008. The banker went bankrupt. And the janitor? When he died, he left more than 8 million dollars! Most of it went to his hospital, and his library.
 
-## Lesson 2: know what is enough
+## Nobody is crazy
 
-Lesson two. Learn to say: this is enough.
+So, was I just stupid? Housel is kinder than that. Nobody is crazy, he says. We all learn about money from the small piece of life that we happened to see. Grow up in a boom, and the market feels like a friend. Grow up in a crash, and it feels like a trap. I grew up poor. So I thought that rich was something you had to show. And then there is luck. Bill Gates went to one of the very few schools in the world that had a computer. So did his brilliant friend, Kent Evans. But Kent died in a climbing accident, before he finished school. The same talent. The same room. Different luck. So be kind when you judge others, and humble when you win.
 
-Rajat Gupta rose from a hard childhood to run McKinsey, one of the most respected firms on earth, and became enormously wealthy. He wanted to be richer still, and was convicted of insider trading. Bernie Madoff already ran a legitimate and profitable trading business. He also ran the largest Ponzi scheme in history. They risked what they had and needed for what they did not have and did not need.
+## The hardest word
 
-Some things are never worth gambling, no matter what the upside. Your reputation. Your freedom and independence. Your family and friends. Your happiness. The trust you have built over many years. The hardest skill is getting the goalpost to stop moving, because comparing yourself with people above you is a game with no ceiling.
+Now, the hardest word in the whole book. Two writers were at a party, at the island home of a billionaire. One of them said, our host made more money yesterday than your famous novel has made in all its years. Yes, said Joseph Heller. But I have something that he will never have. Enough. If the finish line moves every time you get close, you will run until you drop! And you may risk what you need, for something you do not need at all. Your good name. Your freedom. The people who love you. No prize is worth that bet.
 
-## Lesson 3: compounding
+## Give it time
 
-Lesson three. Compounding is so strange that our intuition simply cannot keep up with it.
+Next comes the quiet magic. Time. When the book was written, Warren Buffett was worth about 84 billion dollars. More than 80 billion of it came after his sixty fifth birthday! He is very good at this. But he has also been doing it since he was a boy. Here is an example of my own. Plant 300 dollars a month, and let it grow by eight percent a year. After forty years, you have about a million. Start ten years later, and you have less than half of that. You did nothing wrong. You only had less time. Real markets are never that smooth. But the lesson is the same.
 
-When Housel wrote the book, Warren Buffett was worth about 84.5 billion dollars. Around 81.5 billion of it arrived after his sixty fifth birthday. Buffett is a superb investor. But the real secret is that he has been a superb investor since he was a child.
+## Stay in the game
 
-Here is our own example. Put aside 300 dollars a month, earn an assumed 8 percent a year, and keep going for forty years. You finish with about a million dollars. Start ten years later with everything else the same, and you end with less than half of that. Start twenty years late, and you get less than a fifth. Returns are never this smooth in real life, but the shape of the lesson holds. Good returns held for a very long time beat great returns held briefly.
+But time can only help you if you are still in the game. Jesse Livermore made a fortune in the crash of 1929. Then he bet bigger, and bigger. Within a few years, it was all gone. So leave room for error. A good bridge can carry far more than it ever has to. Keep cash for the bad winter. Stay away from heavy debt. Never let one mistake end your story. And when the market falls, do not think of it as a fine. It is a fee. It is the price of the ride!
 
-## Lesson 4: staying wealthy
+## What you cannot see
 
-Lesson four. Getting rich and staying rich are different skills.
+Then I reached the page that made me blush. As a student, Housel parked cars at a smart hotel. When a beautiful car rolled in, he never admired the driver. He imagined himself behind the wheel. All those heads that turned, on the harbour. Not one of them was looking at me. Rich is what you can see. The gold. The velvet. Wealth is what you cannot see. It is the money that was never spent. That was Marta's secret. She kept the gap between what she earned and what she needed, and she let it grow. And the best thing it can buy is your own time. To wake up and say, today is mine.
 
-Getting wealthy asks for risk taking and optimism. Staying wealthy asks for almost the opposite: humility, frugality, and a healthy fear that what you made can be taken away just as fast.
+## How I got out
 
-Jesse Livermore was one of the greatest traders of his day, and made a fortune during the crash of 1929. Flushed with success, he took larger and larger bets. Within a few years it was all gone. Survival is what lets compounding work. If you are forced to sell, or go broke in a bad year, the best returns in the following decade do you no good.
+So, back to that winter. Marta bought my carriage. She scraped off the gold, and used it to carry fish. I asked her to teach me. She handed me a broom. First, I wrote down my enough. A warm room. A full table. And the lamp lit. Then I kept one coin in every five, before I spent the rest. Some went into a jar, for the bad winter. Some went into three small boats, and not one big one. It was slow. It was dull. Nobody turned a head. And four winters later, the bay froze again. I sat by my fire, with my lantern lit. And I burned nothing but wood.
 
-## Lesson 5: tails, you win
+## Your turn
 
-Lesson five. A small number of events drive most of the results.
+Now it is your turn. Four small things, this week. One. Finish this sentence. For me, enough is. Two. Look at last month, and find out how much you kept. Three. Set up a transfer for the day you are paid, even a small one. Four. Fill your winter jar. One month of costs first, then three, then six. After that, clear any expensive debt, and feed something simple and cheap, every month, for years. Housel himself uses index funds. And I will be fair. The book gives few instructions, and saving is hard when money is short. So start with one coin.
 
-Housel cites research on the Russell 3000, a broad index of American shares, going back to 1980. About 40 percent of the companies lost most of their value and never recovered. Roughly 7 percent did so extraordinarily well that they produced all of the gains. So an investor can be wrong very often and still do well.
-
-The art dealer Heinz Berggruen bought enormous numbers of works. Only a small slice needed to become masterpieces. Walt Disney made hundreds of short films and struggled, until Snow White changed everything. Your own life is similar. How you behave during a handful of frightening months may matter more than everything you do in the calm years.
-
-## Lesson 6: freedom
-
-Lesson six. The greatest thing money buys is control over your own time.
-
-Every bit of savings buys a little independence. It lets you take time off when you are sick. It lets you wait for a good job instead of grabbing the first one after a layoff. It turns an emergency into an inconvenience. And eventually it lets you do the work you want, when you want, with people you like.
-
-Housel once worked parking luxury cars, and noticed something odd. When people see a dazzling car, they rarely admire the driver. They imagine themselves behind the wheel, being admired. Respect comes far more from kindness and humility than from horsepower.
-
-## Lesson 7: wealth is what you don't see
-
-Lesson seven. Wealth is what you do not see.
-
-Being rich shows up as income and spending. Cars, watches, renovations. Wealth is different. Wealth is the money that was not spent. It sits in savings and investments where nobody can admire it. It is really a stack of options you have not used yet.
-
-You cannot control market returns. You can control how much you save. Housel puts it neatly: past a certain point, savings is the gap between your income and your ego. Lower the ego and the gap widens. You do not need a specific goal to save. Saving for the unknown is the point, because life will surprise you.
-
-## Lesson 8: room for error
-
-Lesson eight. Be reasonable, expect surprises, and leave room for error.
-
-A plan that is mathematically perfect is useless if you abandon it in a panic. A slightly less efficient plan that lets you sleep, and that you actually stick with for thirty years, will usually serve you far better.
-
-History teaches that surprises keep coming. The crash of 1929. The attacks of 2001. The financial crisis of 2008. The pandemic of 2020. The biggest events are the ones that few saw coming, because they had never happened quite that way before. Use history for its general lessons about greed and fear, not as a precise map.
-
-Engineers build bridges to hold far more than the traffic they expect. Do the same with money. Plan on returns being lower than history suggests. Keep enough cash that a job loss or a crash does not force you to sell. And avoid anything that could ruin you, especially heavy debt, however good the odds look. You have to survive to succeed.
-
-## Lesson 9: the price of admission
-
-Lesson nine. Nothing is free, and the market's price is paid in fear.
-
-Good returns have a price, and it is volatility and doubt. Netflix returned more than 35,000 percent between 2002 and 2018, yet spent almost all that time below a previous high. Treat a market drop as the fee for long term growth, not as a punishment for a mistake. People who try to get the return without paying the fee often pay much more.
-
-Four more traps. First, you will change, so avoid extreme plans that your future self may hate. Second, know your own game. A price that makes sense to a day trader can be madness for someone investing for thirty years. Third, pessimism sounds clever, because setbacks are sudden and loud while progress is slow and quiet. Fourth, the more you want something to be true, the more likely you are to believe it.
-
-## What the author does, and what to watch out for
-
-Near the end, Housel shares his own choices. He paid off his house, even though a cheap mortgage may make more sense on paper. He invests mostly in low cost index funds, on a regular schedule. And he keeps his lifestyle modest, so that his savings stay high. His point is not that you should copy him. It is that your plan should fit your life.
-
-A fair warning. This book is superb on behaviour and temperament, and its stories stick. It is light on step by step instructions, and saving is much harder on a very low income than a simple story suggests. So pair its wisdom with a concrete plan. Here is one.
-
-## Your action plan
-
-This week, do four things. Write down, in one sentence, what enough looks like for you. Work out what share of last month's income you kept. Set up an automatic transfer to savings on payday, even if it is small. And start an emergency fund, aiming first for one month of expenses and then building toward three to six.
-
-Then, for the long run. Clear any high interest debt. Once you have a cushion, invest every month in a broad, low cost fund that you understand, for money you will not need for many years. Decide now, while calm, what you will do if it falls by 30 percent. When your income rises, raise your savings before your lifestyle. And check your investments once or twice a year, not every day.
-
-## Closing
-
-If you remember only one thing, make it this. Behave well, stay in the game, and give it time. If this helped, read the book itself, because the stories are worth your while. This was education, not personal financial advice. Thank you for watching.
+The gold came off that carriage in a single afternoon. What Marta had, nobody could ever scrape away. Behave well. Stay in the game. And give it time. I will keep the lantern lit.

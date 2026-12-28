@@ -5,6 +5,7 @@ import makeoverSample from "./makeover-sample";
 import nextDoor from "./next-door";
 import zero from "./zero";
 import oneUp from "./one-up";
+import psychology from "./psychology";
 import richDad from "./rich-dad";
 
 export type Film = Record<string, React.FC<SceneP>>;
@@ -12,6 +13,7 @@ export type Film = Record<string, React.FC<SceneP>>;
 /** Drawings for each book, keyed by the scene ids in content/books/<slug>.yaml. */
 export const FILMS: Record<string, Film> = {
   "meet-ezra": ezra,
+  "psychology-of-money": psychology,
   "rich-dad-poor-dad": richDad,
   "total-money-makeover": makeover,
   "total-money-makeover-sample": makeoverSample,

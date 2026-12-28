@@ -40,6 +40,7 @@ scenes:
   - {line: "So tell me. How does the man in the golden carriage go broke, while the woman with the broom can buy it from him?", feel: tense}
 - id: cta
   bed: [wind]
+  hold: 1.6
   cues: ["sweep:broom", "Like:broom+pop", "Comment:broom+pop", "Share:broom+pop", "subscribe:broom+bell"]
   say:
   - {line: "Marta, sweep the snow off those, would you?", feel: wry, pause: 0.4}

@@ -14,8 +14,9 @@ export const R = (f: number, from: number, len: number, ease = io) =>
   });
 export const S = (f: number, from: number, damping = 13) =>
   f <= from ? 0 : spring({ frame: f - from, fps: 30, config: { damping, mass: 0.8 } });
+/** Keyframes. A cue that lands before the frame ahead of it (the voice ran fast) waits its turn. */
 export const kf = (f: number, at: number[], v: number[]) =>
-  interpolate(f, at, v, { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: io });
+  interpolate(f, at.reduce<number[]>((a, t) => [...a, a.length ? Math.max(t, a[a.length - 1] + 1) : t], []), v, { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: io });
 export const osc = (f: number, period: number, amp = 1, phase = 0) =>
   Math.sin((f / period + phase) * Math.PI * 2) * amp;
 export const mix = (a: string, b: string, t: number) => interpolateColors(t, [0, 1], [a, b]);

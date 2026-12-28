@@ -1,1332 +1,964 @@
 1
-00:00:00,130 --> 00:00:02,305
-Doing well with money has surprisingly
+00:00:01,700 --> 00:00:04,132
+The finest carriage in Lantern Bay was mine!
 
 2
-00:00:02,305 --> 00:00:04,955
-little to do with how smart you are.
+00:00:04,132 --> 00:00:05,020
+Gold paint.
 
 3
-00:00:04,970 --> 00:00:06,370
-It has a lot to do with how
+00:00:05,020 --> 00:00:05,908
+Red velvet.
 
 4
-00:00:06,370 --> 00:00:07,595
-you behave.
+00:00:05,908 --> 00:00:07,884
+A little bell on every wheel.
 
 5
-00:00:07,595 --> 00:00:09,520
-That is the heart of The Psychology
+00:00:07,884 --> 00:00:09,710
+I drove it along the harbour,
 
 6
-00:00:09,520 --> 00:00:10,310
-of Money,
+00:00:09,710 --> 00:00:10,480
+very slowly,
 
 7
-00:00:10,310 --> 00:00:12,057
-by Morgan Housel.
+00:00:10,480 --> 00:00:12,456
+so that nobody could miss me.
 
 8
-00:00:15,441 --> 00:00:17,716
-Housel opens with two men.
+00:00:12,456 --> 00:00:13,600
+And nobody did.
 
 9
-00:00:17,716 --> 00:00:20,391
-Ronald Read was a janitor and gas station
+00:00:13,600 --> 00:00:14,560
+Every head turned!
 
 10
-00:00:20,391 --> 00:00:22,116
-attendant in Vermont.
+00:00:14,560 --> 00:00:17,016
+It was the happiest week of my life.
 
 11
-00:00:22,116 --> 00:00:24,216
-Richard Fuscone had a Harvard business
+00:00:17,016 --> 00:00:19,120
+There was just one small problem.
 
 12
-00:00:24,216 --> 00:00:27,241
-degree and a top job at Merrill Lynch.
+00:00:19,120 --> 00:00:21,010
+I had spent everything I owned,
 
 13
-00:00:27,241 --> 00:00:29,291
-Read saved what little he could,
+00:00:21,010 --> 00:00:22,140
+to look rich.
 
 14
-00:00:29,291 --> 00:00:31,666
-bought shares in solid companies,
+00:00:22,340 --> 00:00:24,092
+Then came the long winter.
 
 15
-00:00:31,666 --> 00:00:33,670
-and then waited for decades.
+00:00:24,092 --> 00:00:25,204
+The bay froze.
 
 16
-00:00:33,679 --> 00:00:36,079
-Fuscone borrowed heavily to expand an
+00:00:25,204 --> 00:00:26,636
+The boats stayed in.
 
 17
-00:00:36,079 --> 00:00:37,554
-enormous home.
+00:00:26,636 --> 00:00:27,460
+No trade.
 
 18
-00:00:37,554 --> 00:00:40,279
-When Read died in 2014,
+00:00:27,460 --> 00:00:28,284
+No coins.
 
 19
-00:00:40,279 --> 00:00:43,129
-he left more than 8 million dollars.
+00:00:28,284 --> 00:00:28,948
+Nothing.
 
 20
-00:00:43,129 --> 00:00:46,879
-Fuscone was wiped out by the 2008 crisis.
+00:00:28,948 --> 00:00:30,166
+By the third week,
 
 21
-00:00:46,879 --> 00:00:48,979
-In what other field could the janitor beat
+00:00:30,166 --> 00:00:32,056
+I was burning the velvet seats,
 
 22
-00:00:48,979 --> 00:00:50,091
-the expert?
+00:00:32,056 --> 00:00:33,424
+just to keep warm.
 
 23
-00:00:50,792 --> 00:00:51,917
-Lesson one.
+00:00:33,424 --> 00:00:35,624
+So I tried to sell the carriage.
 
 24
-00:00:51,917 --> 00:00:53,552
-Nobody is crazy.
+00:00:35,624 --> 00:00:37,098
+And in the whole town,
 
 25
-00:00:53,552 --> 00:00:55,427
-But everybody is shaped by what they
+00:00:37,098 --> 00:00:38,882
+one person could afford it.
 
 26
-00:00:55,427 --> 00:00:56,777
-happened to live through.
+00:00:38,882 --> 00:00:39,482
+Marta.
 
 27
-00:00:56,964 --> 00:00:59,114
-Someone who started investing during a long
+00:00:39,482 --> 00:00:41,458
+The woman who swept the quay.
 
 28
-00:00:59,114 --> 00:01:00,814
-boom tends to think stocks are a
+00:00:41,458 --> 00:00:43,636
+I had walked past her every morning,
 
 29
-00:01:00,814 --> 00:01:01,914
-safe bet.
+00:00:43,636 --> 00:00:45,388
+and never once said hello.
 
 30
-00:01:01,914 --> 00:01:03,864
-Someone whose parents lost everything in a
+00:00:45,388 --> 00:00:46,404
+So tell me.
 
 31
-00:01:03,864 --> 00:01:06,089
-crash may see them as a casino.
+00:00:46,404 --> 00:00:48,708
+How does the man in the golden carriage
 
 32
-00:01:06,089 --> 00:01:08,964
-A person raised during high inflation fears
+00:00:48,708 --> 00:00:49,382
+go broke,
 
 33
-00:01:08,964 --> 00:01:10,389
-holding cash.
+00:00:49,382 --> 00:00:51,654
+while the woman with the broom can buy
 
 34
-00:01:10,389 --> 00:01:12,489
-Another person never thinks about inflation
+00:00:51,654 --> 00:00:52,752
+it from him?
 
 35
-00:01:12,489 --> 00:01:13,464
-at all.
+00:00:52,952 --> 00:00:53,402
+Marta,
 
 36
-00:01:13,464 --> 00:01:16,014
-Each of them feels completely reasonable.
+00:00:53,402 --> 00:00:54,972
+sweep the snow off those,
 
 37
-00:01:16,014 --> 00:01:18,609
-So before you judge someone's money choices,
+00:00:54,972 --> 00:00:55,548
+would you?
 
 38
-00:01:18,609 --> 00:01:20,084
-or your own,
+00:00:55,548 --> 00:00:56,116
+Like.
 
 39
-00:01:20,084 --> 00:01:22,655
-ask what experience is doing the talking.
+00:00:56,116 --> 00:00:56,780
+Comment.
 
 40
-00:01:22,867 --> 00:01:24,692
-Luck and risk are two sides of the
+00:00:56,780 --> 00:00:57,380
+Share.
 
 41
-00:01:24,692 --> 00:01:26,017
-same thing.
+00:00:57,380 --> 00:00:58,414
+And subscribe!
 
 42
-00:01:26,042 --> 00:01:27,642
-Bill Gates went to one of the very
+00:01:06,664 --> 00:01:07,786
+I am Ezra Wick,
 
 43
-00:01:27,642 --> 00:01:29,517
-few high schools in the world that had
+00:01:07,786 --> 00:01:10,082
+and that winter I needed this book.
 
 44
-00:01:29,517 --> 00:01:30,692
-a computer.
+00:01:10,082 --> 00:01:11,492
+The Psychology of Money,
 
 45
-00:01:30,692 --> 00:01:32,317
-His talent was real,
+00:01:11,492 --> 00:01:12,700
+by Morgan Housel.
 
 46
-00:01:32,317 --> 00:01:34,917
-and so was that stroke of luck.
+00:01:12,700 --> 00:01:14,972
+It says that doing well with money has
 
 47
-00:01:34,917 --> 00:01:37,417
-His school friend Kent Evans was just as
+00:01:14,972 --> 00:01:17,310
+little to do with how clever you are,
 
 48
-00:01:37,417 --> 00:01:39,242
-gifted and ambitious,
+00:01:17,310 --> 00:01:19,006
+and a lot to do with how
 
 49
-00:01:39,242 --> 00:01:41,742
-but died in a mountaineering accident before
+00:01:19,006 --> 00:01:19,894
+you behave.
 
 50
-00:01:41,742 --> 00:01:43,088
-he could graduate.
+00:01:19,894 --> 00:01:22,368
+And it proves it with two real men.
 
 51
-00:01:43,297 --> 00:01:45,097
-The lesson is to be careful whom you
+00:01:23,018 --> 00:01:24,396
+Ronald Read pumped gas,
 
 52
-00:01:45,097 --> 00:01:47,672
-praise and whom you look down on.
+00:01:24,396 --> 00:01:25,454
+and swept floors,
 
 53
-00:01:47,707 --> 00:01:50,202
-Not every success comes from brilliance,
+00:01:25,454 --> 00:01:26,342
+in Vermont.
 
 54
-00:01:50,202 --> 00:01:53,177
-and not every failure comes from laziness.
+00:01:26,342 --> 00:01:28,200
+He saved what little he could,
 
 55
-00:01:53,177 --> 00:01:54,702
-Study broad patterns,
+00:01:28,200 --> 00:01:30,026
+bought shares in solid companies,
 
 56
-00:01:54,702 --> 00:01:56,727
-not extreme individuals.
+00:01:30,026 --> 00:01:32,098
+and left them alone for decades.
 
 57
-00:01:56,727 --> 00:01:58,527
-And when things go well for you,
+00:01:32,098 --> 00:01:33,892
+Richard Fuscone went to Harvard,
 
 58
-00:01:58,577 --> 00:02:00,577
-stay humble enough to see the part that
+00:01:33,892 --> 00:01:36,412
+and became a top man at Merrill Lynch.
 
 59
-00:02:00,577 --> 00:02:01,717
-luck played.
+00:01:36,412 --> 00:01:37,566
+He borrowed heavily,
 
 60
-00:02:02,418 --> 00:02:03,368
-Lesson two.
+00:01:37,566 --> 00:01:39,062
+for an enormous house.
 
 61
-00:02:03,398 --> 00:02:04,048
-Learn to say:
+00:01:39,062 --> 00:01:41,038
+Then came the crisis of 2008.
 
 62
-00:02:04,048 --> 00:02:05,335
-this is enough.
+00:01:41,038 --> 00:01:42,630
+The banker went bankrupt.
 
 63
-00:02:05,526 --> 00:02:08,276
-Rajat Gupta rose from a hard childhood to
+00:01:42,630 --> 00:01:43,526
+And the janitor?
 
 64
-00:02:08,276 --> 00:02:09,576
-run McKinsey,
+00:01:43,526 --> 00:01:44,456
+When he died,
 
 65
-00:02:09,576 --> 00:02:12,076
-one of the most respected firms on earth,
+00:01:44,456 --> 00:01:46,504
+he left more than 8 million dollars!
 
 66
-00:02:12,076 --> 00:02:14,351
-and became enormously wealthy.
+00:01:46,504 --> 00:01:48,554
+Most of it went to his hospital,
 
 67
-00:02:14,351 --> 00:02:16,126
-He wanted to be richer still,
+00:01:48,554 --> 00:01:49,780
+and his library.
 
 68
-00:02:16,126 --> 00:02:18,851
-and was convicted of insider trading.
+00:01:50,430 --> 00:01:50,784
+So,
 
 69
-00:02:18,851 --> 00:02:21,301
-Bernie Madoff already ran a legitimate and
+00:01:50,784 --> 00:01:51,872
+was I just stupid?
 
 70
-00:02:21,301 --> 00:02:23,276
-profitable trading business.
+00:01:51,872 --> 00:01:53,656
+Housel is kinder than that.
 
 71
-00:02:23,276 --> 00:02:25,726
-He also ran the largest Ponzi scheme
+00:01:53,656 --> 00:01:54,682
+Nobody is crazy,
 
 72
-00:02:25,726 --> 00:02:26,826
-in history.
+00:01:54,682 --> 00:01:55,474
+he says.
 
 73
-00:02:26,826 --> 00:02:28,776
-They risked what they had and needed for
+00:01:55,474 --> 00:01:57,778
+We all learn about money from the small
 
 74
-00:02:28,776 --> 00:02:30,301
-what they did not have and did
+00:01:57,778 --> 00:02:00,298
+piece of life that we happened to see.
 
 75
-00:02:30,301 --> 00:02:31,449
-not need.
+00:02:00,298 --> 00:02:01,644
+Grow up in a boom,
 
 76
-00:02:31,658 --> 00:02:33,583
-Some things are never worth gambling,
+00:02:01,644 --> 00:02:03,940
+and the market feels like a friend.
 
 77
-00:02:33,583 --> 00:02:35,533
-no matter what the upside.
+00:02:03,940 --> 00:02:05,318
+Grow up in a crash,
 
 78
-00:02:35,533 --> 00:02:36,858
-Your reputation.
+00:02:05,318 --> 00:02:07,166
+and it feels like a trap.
 
 79
-00:02:36,858 --> 00:02:38,958
-Your freedom and independence.
+00:02:07,166 --> 00:02:08,438
+I grew up poor.
 
 80
-00:02:38,958 --> 00:02:40,758
-Your family and friends.
+00:02:08,438 --> 00:02:10,774
+So I thought that rich was something you
 
 81
-00:02:40,758 --> 00:02:42,033
-Your happiness.
+00:02:10,774 --> 00:02:11,822
+had to show.
 
 82
-00:02:42,033 --> 00:02:44,658
-The trust you have built over many years.
+00:02:11,822 --> 00:02:13,478
+And then there is luck.
 
 83
-00:02:44,658 --> 00:02:46,908
-The hardest skill is getting the goalpost to
+00:02:13,478 --> 00:02:15,622
+Bill Gates went to one of the very
 
 84
-00:02:46,908 --> 00:02:47,958
-stop moving,
+00:02:15,622 --> 00:02:17,606
+few schools in the world that had
 
 85
-00:02:47,958 --> 00:02:50,258
-because comparing yourself with people above
+00:02:17,606 --> 00:02:18,494
+a computer.
 
 86
-00:02:50,258 --> 00:02:52,664
-you is a game with no ceiling.
+00:02:18,494 --> 00:02:20,160
+So did his brilliant friend,
 
 87
-00:02:53,386 --> 00:02:54,511
-Lesson three.
+00:02:20,160 --> 00:02:21,048
+Kent Evans.
 
 88
-00:02:54,711 --> 00:02:57,461
-Compounding is so strange that our intuition
+00:02:21,048 --> 00:02:23,258
+But Kent died in a climbing accident,
 
 89
-00:02:57,461 --> 00:02:59,622
-simply cannot keep up with it.
+00:02:23,258 --> 00:02:24,882
+before he finished school.
 
 90
-00:02:59,806 --> 00:03:01,506
-When Housel wrote the book,
+00:02:24,882 --> 00:02:26,058
+The same talent.
 
 91
-00:03:01,506 --> 00:03:04,731
-Warren Buffett was worth about 84.5
+00:02:26,058 --> 00:02:27,170
+The same room.
 
 92
-00:03:04,731 --> 00:03:06,406
-billion dollars.
+00:02:27,170 --> 00:02:28,186
+Different luck.
 
 93
-00:03:06,441 --> 00:03:09,941
-Around 81.5 billion of it arrived after his
+00:02:28,186 --> 00:02:30,268
+So be kind when you judge others,
 
 94
-00:03:09,941 --> 00:03:11,666
-sixty fifth birthday.
+00:02:30,268 --> 00:02:32,006
+and humble when you win.
 
 95
-00:03:11,666 --> 00:03:14,251
-Buffett is a superb investor.
+00:02:32,656 --> 00:02:33,042
+Now,
 
 96
-00:03:14,251 --> 00:03:16,076
-But the real secret is that he has
+00:02:33,042 --> 00:02:35,338
+the hardest word in the whole book.
 
 97
-00:03:16,076 --> 00:03:18,001
-been a superb investor since he was
+00:02:35,338 --> 00:02:37,132
+Two writers were at a party,
 
 98
-00:03:18,001 --> 00:03:19,095
-a child.
+00:02:37,132 --> 00:02:39,460
+at the island home of a billionaire.
 
 99
-00:03:19,257 --> 00:03:20,782
-Here is our own example.
+00:02:39,460 --> 00:02:40,646
+One of them said,
 
 100
-00:03:20,782 --> 00:03:22,732
-Put aside 300 dollars a month,
+00:02:40,646 --> 00:02:43,110
+our host made more money yesterday than your
 
 101
-00:03:22,732 --> 00:03:24,657
-earn an assumed 8 percent a year,
+00:02:43,110 --> 00:02:45,662
+famous novel has made in all its years.
 
 102
-00:03:24,657 --> 00:03:26,682
-and keep going for forty years.
+00:02:45,662 --> 00:02:46,048
+Yes,
 
 103
-00:03:26,682 --> 00:03:28,882
-You finish with about a million dollars.
+00:02:46,048 --> 00:02:47,320
+said Joseph Heller.
 
 104
-00:03:28,882 --> 00:03:30,857
-Start ten years later with everything else
+00:02:47,320 --> 00:02:49,304
+But I have something that he will
 
 105
-00:03:30,857 --> 00:03:31,732
-the same,
+00:02:49,304 --> 00:02:50,192
+never have.
 
 106
-00:03:31,732 --> 00:03:33,157
-and you end with less than half
+00:02:50,192 --> 00:02:50,824
+Enough.
 
 107
-00:03:33,157 --> 00:03:34,082
-of that.
+00:02:50,824 --> 00:02:53,128
+If the finish line moves every time you
 
 108
-00:03:34,082 --> 00:03:35,282
-Start twenty years late,
+00:02:53,128 --> 00:02:53,834
+get close,
 
 109
-00:03:35,282 --> 00:03:37,157
-and you get less than a fifth.
+00:02:53,834 --> 00:02:55,498
+you will run until you drop!
 
 110
-00:03:37,157 --> 00:03:39,932
-Returns are never this smooth in real life,
+00:02:55,498 --> 00:02:57,516
+And you may risk what you need,
 
 111
-00:03:39,932 --> 00:03:42,132
-but the shape of the lesson holds.
+00:02:57,516 --> 00:03:00,004
+for something you do not need at all.
 
 112
-00:03:42,132 --> 00:03:44,657
-Good returns held for a very long time
+00:03:00,004 --> 00:03:01,148
+Your good name.
 
 113
-00:03:44,657 --> 00:03:47,001
-beat great returns held briefly.
+00:03:01,148 --> 00:03:02,100
+Your freedom.
 
 114
-00:03:47,724 --> 00:03:48,899
-Lesson four.
+00:03:02,100 --> 00:03:03,788
+The people who love you.
 
 115
-00:03:48,899 --> 00:03:50,449
-Getting rich and staying rich are
+00:03:03,788 --> 00:03:05,750
+No prize is worth that bet.
 
 116
-00:03:50,449 --> 00:03:51,869
-different skills.
+00:03:06,400 --> 00:03:08,184
+Next comes the quiet magic.
 
 117
-00:03:52,099 --> 00:03:54,299
-Getting wealthy asks for risk taking
+00:03:08,184 --> 00:03:08,752
+Time.
 
 118
-00:03:54,299 --> 00:03:55,724
-and optimism.
+00:03:08,752 --> 00:03:10,354
+When the book was written,
 
 119
-00:03:55,724 --> 00:03:57,699
-Staying wealthy asks for almost
+00:03:10,354 --> 00:03:12,210
+Warren Buffett was worth about 84
 
 120
-00:03:57,699 --> 00:03:58,874
-the opposite:
+00:03:12,210 --> 00:03:13,258
+billion dollars.
 
 121
-00:03:58,874 --> 00:03:59,824
-humility,
+00:03:13,258 --> 00:03:15,498
+More than 80 billion of it came after
 
 122
-00:03:59,824 --> 00:04:00,944
-frugality,
+00:03:15,498 --> 00:03:16,810
+his sixty fifth birthday!
 
 123
-00:04:00,944 --> 00:04:02,794
-and a healthy fear that what you made
+00:03:16,810 --> 00:03:18,626
+He is very good at this.
 
 124
-00:04:02,794 --> 00:04:05,232
-can be taken away just as fast.
+00:03:18,626 --> 00:03:20,802
+But he has also been doing it since
 
 125
-00:04:05,419 --> 00:04:07,444
-Jesse Livermore was one of the greatest
+00:03:20,802 --> 00:03:22,010
+he was a boy.
 
 126
-00:04:07,444 --> 00:04:08,794
-traders of his day,
+00:03:22,010 --> 00:03:24,114
+Here is an example of my own.
 
 127
-00:04:08,794 --> 00:04:10,394
-and made a fortune during the crash
+00:03:24,114 --> 00:03:25,716
+Plant 300 dollars a month,
 
 128
-00:04:10,394 --> 00:04:12,469
-of 1929.
+00:03:25,716 --> 00:03:27,668
+and let it grow by eight percent
 
 129
-00:04:12,469 --> 00:04:13,869
-Flushed with success,
+00:03:27,668 --> 00:03:28,428
+a year.
 
 130
-00:04:13,869 --> 00:04:16,344
-he took larger and larger bets.
+00:03:28,428 --> 00:03:29,518
+After forty years,
 
 131
-00:04:16,344 --> 00:04:18,694
-Within a few years it was all gone.
+00:03:29,518 --> 00:03:31,238
+you have about a million.
 
 132
-00:04:18,694 --> 00:04:21,544
-Survival is what lets compounding work.
+00:03:31,238 --> 00:03:32,584
+Start ten years later,
 
 133
-00:04:21,544 --> 00:04:23,044
-If you are forced to sell,
+00:03:32,584 --> 00:03:35,040
+and you have less than half of that.
 
 134
-00:04:23,044 --> 00:04:24,894
-or go broke in a bad year,
+00:03:35,040 --> 00:03:36,536
+You did nothing wrong.
 
 135
-00:04:24,894 --> 00:04:27,444
-the best returns in the following decade do
+00:03:36,536 --> 00:03:38,192
+You only had less time.
 
 136
-00:04:27,444 --> 00:04:28,558
-you no good.
+00:03:38,192 --> 00:03:40,360
+Real markets are never that smooth.
 
 137
-00:04:29,260 --> 00:04:30,435
-Lesson five.
+00:03:40,360 --> 00:03:42,322
+But the lesson is the same.
 
 138
-00:04:30,435 --> 00:04:32,685
-A small number of events drive most of
+00:03:42,972 --> 00:03:45,084
+But time can only help you if you
 
 139
-00:04:32,685 --> 00:04:33,896
-the results.
+00:03:45,084 --> 00:03:46,708
+are still in the game.
 
 140
-00:04:34,083 --> 00:04:37,208
-Housel cites research on the Russell 3000,
+00:03:46,708 --> 00:03:49,140
+Jesse Livermore made a fortune in the crash
 
 141
-00:04:37,208 --> 00:04:39,908
-a broad index of American shares,
+00:03:49,140 --> 00:03:49,932
+of 1929.
 
 142
-00:04:39,908 --> 00:04:42,658
-going back to 1980.
+00:03:49,932 --> 00:03:51,182
+Then he bet bigger,
 
 143
-00:04:42,658 --> 00:04:45,108
-About 40 percent of the companies lost most
+00:03:51,182 --> 00:03:52,070
+and bigger.
 
 144
-00:04:45,108 --> 00:04:47,683
-of their value and never recovered.
+00:03:52,070 --> 00:03:53,320
+Within a few years,
 
 145
-00:04:47,683 --> 00:04:50,383
-Roughly 7 percent did so extraordinarily
+00:03:53,320 --> 00:03:54,624
+it was all gone.
 
 146
-00:04:50,383 --> 00:04:53,108
-well that they produced all of the gains.
+00:03:54,624 --> 00:03:56,312
+So leave room for error.
 
 147
-00:04:53,108 --> 00:04:55,358
-So an investor can be wrong very often
+00:03:56,312 --> 00:03:58,552
+A good bridge can carry far more than
 
 148
-00:04:55,358 --> 00:04:56,767
-and still do well.
+00:03:58,552 --> 00:03:59,824
+it ever has to.
 
 149
-00:04:56,908 --> 00:04:59,133
-The art dealer Heinz Berggruen bought
+00:03:59,824 --> 00:04:01,800
+Keep cash for the bad winter.
 
 150
-00:04:59,133 --> 00:05:01,108
-enormous numbers of works.
+00:04:01,800 --> 00:04:03,552
+Stay away from heavy debt.
 
 151
-00:05:01,108 --> 00:05:02,858
-Only a small slice needed to
+00:04:03,552 --> 00:04:05,912
+Never let one mistake end your story.
 
 152
-00:05:02,858 --> 00:05:04,658
-become masterpieces.
+00:04:05,912 --> 00:04:07,514
+And when the market falls,
 
 153
-00:05:04,658 --> 00:05:07,008
-Walt Disney made hundreds of short films
+00:04:07,514 --> 00:04:09,746
+do not think of it as a fine.
 
 154
-00:05:07,008 --> 00:05:08,058
-and struggled,
+00:04:09,746 --> 00:04:10,922
+It is a fee.
 
 155
-00:05:08,058 --> 00:05:10,758
-until Snow White changed everything.
+00:04:10,922 --> 00:04:13,044
+It is the price of the ride!
 
 156
-00:05:10,758 --> 00:05:12,783
-Your own life is similar.
+00:04:13,694 --> 00:04:15,678
+Then I reached the page that made
 
 157
-00:05:12,783 --> 00:05:14,733
-How you behave during a handful of
+00:04:15,678 --> 00:04:16,502
+me blush.
 
 158
-00:05:14,733 --> 00:05:16,633
-frightening months may matter more than
+00:04:16,502 --> 00:04:17,432
+As a student,
 
 159
-00:05:16,633 --> 00:05:18,920
-everything you do in the calm years.
+00:04:17,432 --> 00:04:19,760
+Housel parked cars at a smart hotel.
 
 160
-00:05:19,625 --> 00:05:20,850
-Lesson six.
+00:04:19,760 --> 00:04:21,650
+When a beautiful car rolled in,
 
 161
-00:05:20,850 --> 00:05:23,075
-The greatest thing money buys is control
+00:04:21,650 --> 00:04:23,466
+he never admired the driver.
 
 162
-00:05:23,075 --> 00:05:24,663
-over your own time.
+00:04:23,466 --> 00:04:25,698
+He imagined himself behind the wheel.
 
 163
-00:05:24,922 --> 00:05:26,547
-Every bit of savings buys a
+00:04:25,698 --> 00:04:27,364
+All those heads that turned,
 
 164
-00:05:26,547 --> 00:05:28,072
-little independence.
+00:04:27,364 --> 00:04:28,508
+on the harbour.
 
 165
-00:05:28,072 --> 00:05:29,772
-It lets you take time off when you
+00:04:28,508 --> 00:04:30,900
+Not one of them was looking at me.
 
 166
-00:05:29,772 --> 00:05:30,772
-are sick.
+00:04:30,900 --> 00:04:32,748
+Rich is what you can see.
 
 167
-00:05:30,772 --> 00:05:32,497
-It lets you wait for a good job
+00:04:32,748 --> 00:04:33,572
+The gold.
 
 168
-00:05:32,497 --> 00:05:34,272
-instead of grabbing the first one after
+00:04:33,572 --> 00:04:34,460
+The velvet.
 
 169
-00:05:34,272 --> 00:05:35,637
-a layoff.
+00:04:34,460 --> 00:04:36,468
+Wealth is what you cannot see.
 
 170
-00:05:35,637 --> 00:05:39,237
-It turns an emergency into an inconvenience.
+00:04:36,468 --> 00:04:38,956
+It is the money that was never spent.
 
 171
-00:05:39,247 --> 00:05:41,122
-And eventually it lets you do the work
+00:04:38,956 --> 00:04:40,484
+That was Marta's secret.
 
 172
-00:05:41,122 --> 00:05:41,797
-you want,
+00:04:40,484 --> 00:04:42,820
+She kept the gap between what she earned
 
 173
-00:05:41,797 --> 00:05:42,672
-when you want,
+00:04:42,820 --> 00:04:44,102
+and what she needed,
 
 174
-00:05:42,672 --> 00:05:44,116
-with people you like.
+00:04:44,102 --> 00:04:45,662
+and she let it grow.
 
 175
-00:05:44,346 --> 00:05:47,061
-Housel once worked parking luxury cars,
+00:04:45,662 --> 00:04:47,742
+And the best thing it can buy is
 
 176
-00:05:47,061 --> 00:05:48,956
-and noticed something odd.
+00:04:47,742 --> 00:04:48,854
+your own time.
 
 177
-00:05:48,956 --> 00:05:51,156
-When people see a dazzling car,
+00:04:48,854 --> 00:04:50,232
+To wake up and say,
 
 178
-00:05:51,156 --> 00:05:53,506
-they rarely admire the driver.
+00:04:50,232 --> 00:04:51,394
+today is mine.
 
 179
-00:05:53,506 --> 00:05:55,731
-They imagine themselves behind the wheel,
+00:04:52,044 --> 00:04:52,398
+So,
 
 180
-00:05:55,731 --> 00:05:57,156
-being admired.
+00:04:52,398 --> 00:04:53,830
+back to that winter.
 
 181
-00:05:57,156 --> 00:05:59,681
-Respect comes far more from kindness and
+00:04:53,830 --> 00:04:55,422
+Marta bought my carriage.
 
 182
-00:05:59,681 --> 00:06:01,828
-humility than from horsepower.
+00:04:55,422 --> 00:04:56,992
+She scraped off the gold,
 
 183
-00:06:02,508 --> 00:06:03,658
-Lesson seven.
+00:04:56,992 --> 00:04:58,872
+and used it to carry fish.
 
 184
-00:06:03,658 --> 00:06:05,483
-Wealth is what you do not see.
+00:04:58,872 --> 00:05:00,688
+I asked her to teach me.
 
 185
-00:06:05,621 --> 00:06:08,671
-Being rich shows up as income and spending.
+00:05:00,688 --> 00:05:02,312
+She handed me a broom.
 
 186
-00:06:08,671 --> 00:06:09,496
-Cars,
-
-187
-00:06:09,496 --> 00:06:10,121
-watches,
-
-188
-00:06:10,121 --> 00:06:11,346
-renovations.
-
-189
-00:06:11,346 --> 00:06:12,846
-Wealth is different.
-
-190
-00:06:12,846 --> 00:06:15,246
-Wealth is the money that was not spent.
-
-191
-00:06:15,246 --> 00:06:17,571
-It sits in savings and investments where
-
-192
-00:06:17,571 --> 00:06:19,621
-nobody can admire it.
-
-193
-00:06:19,631 --> 00:06:21,556
-It is really a stack of options you
-
-194
-00:06:21,556 --> 00:06:23,146
-have not used yet.
-
-195
-00:06:23,330 --> 00:06:25,730
-You cannot control market returns.
-
-196
-00:06:25,730 --> 00:06:28,055
-You can control how much you save.
-
-197
-00:06:28,055 --> 00:06:29,705
-Housel puts it neatly:
-
-198
-00:06:29,705 --> 00:06:31,155
-past a certain point,
-
-199
-00:06:31,155 --> 00:06:33,480
-savings is the gap between your income and
-
-200
-00:06:33,480 --> 00:06:34,855
-your ego.
-
-201
-00:06:34,885 --> 00:06:37,435
-Lower the ego and the gap widens.
-
-202
-00:06:37,435 --> 00:06:39,060
-You do not need a specific goal
-
-203
-00:06:39,060 --> 00:06:40,185
-to save.
-
-204
-00:06:40,185 --> 00:06:42,405
-Saving for the unknown is the point,
-
-205
-00:06:42,405 --> 00:06:44,380
-because life will surprise you.
-
-206
-00:06:45,102 --> 00:06:46,252
-Lesson eight.
-
-207
-00:06:46,252 --> 00:06:47,272
-Be reasonable,
-
-208
-00:06:47,272 --> 00:06:48,522
-expect surprises,
-
-209
-00:06:48,522 --> 00:06:50,334
-and leave room for error.
-
-210
-00:06:50,434 --> 00:06:53,157
-A plan that is mathematically perfect is
-
-211
-00:06:53,157 --> 00:06:55,732
-useless if you abandon it in a panic.
-
-212
-00:06:55,732 --> 00:06:58,377
-A slightly less efficient plan that lets
-
-213
-00:06:58,377 --> 00:06:59,432
-you sleep,
-
-214
-00:06:59,432 --> 00:07:01,082
-and that you actually stick with for
-
-215
-00:07:01,082 --> 00:07:02,282
-thirty years,
-
-216
-00:07:02,282 --> 00:07:04,645
-will usually serve you far better.
-
-217
-00:07:04,829 --> 00:07:07,754
-History teaches that surprises keep coming.
-
-218
-00:07:07,754 --> 00:07:10,204
-The crash of 1929.
-
-219
-00:07:10,204 --> 00:07:12,329
-The attacks of 2001.
-
-220
-00:07:12,329 --> 00:07:15,179
-The financial crisis of 2008.
-
-221
-00:07:15,179 --> 00:07:17,704
-The pandemic of 2020.
-
-222
-00:07:17,704 --> 00:07:19,879
-The biggest events are the ones that few
-
-223
-00:07:19,879 --> 00:07:20,844
-saw coming,
-
-224
-00:07:20,844 --> 00:07:22,744
-because they had never happened quite that
-
-225
-00:07:22,744 --> 00:07:24,019
-way before.
-
-226
-00:07:24,019 --> 00:07:26,444
-Use history for its general lessons about
-
-227
-00:07:26,444 --> 00:07:27,794
-greed and fear,
-
-228
-00:07:27,794 --> 00:07:29,604
-not as a precise map.
-
-229
-00:07:29,820 --> 00:07:32,370
-Engineers build bridges to hold far more
-
-230
-00:07:32,370 --> 00:07:34,270
-than the traffic they expect.
-
-231
-00:07:34,270 --> 00:07:35,920
-Do the same with money.
-
-232
-00:07:35,920 --> 00:07:37,970
-Plan on returns being lower than
-
-233
-00:07:37,970 --> 00:07:39,520
-history suggests.
-
-234
-00:07:39,520 --> 00:07:41,695
-Keep enough cash that a job loss or
-
-235
-00:07:41,695 --> 00:07:44,420
-a crash does not force you to sell.
-
-236
-00:07:44,430 --> 00:07:46,755
-And avoid anything that could ruin you,
-
-237
-00:07:46,755 --> 00:07:48,230
-especially heavy debt,
-
-238
-00:07:48,230 --> 00:07:50,130
-however good the odds look.
-
-239
-00:07:50,130 --> 00:07:52,366
-You have to survive to succeed.
-
-240
-00:07:53,046 --> 00:07:54,271
-Lesson nine.
-
-241
-00:07:54,271 --> 00:07:55,296
-Nothing is free,
-
-242
-00:07:55,296 --> 00:07:57,810
-and the market's price is paid in fear.
-
-243
-00:07:57,972 --> 00:07:59,872
-Good returns have a price,
-
-244
-00:07:59,872 --> 00:08:02,297
-and it is volatility and doubt.
-
-245
-00:08:02,297 --> 00:08:05,497
-Netflix returned more than 35,000 percent
-
-246
-00:08:05,497 --> 00:08:08,772
-between 2002 and 2018,
-
-247
-00:08:08,772 --> 00:08:11,122
-yet spent almost all that time below a
-
-248
-00:08:11,122 --> 00:08:12,622
-previous high.
-
-249
-00:08:12,622 --> 00:08:14,547
-Treat a market drop as the fee for
-
-250
-00:08:14,547 --> 00:08:16,072
-long term growth,
-
-251
-00:08:16,072 --> 00:08:18,422
-not as a punishment for a mistake.
-
-252
-00:08:18,422 --> 00:08:20,322
-People who try to get the return without
-
-253
-00:08:20,322 --> 00:08:22,814
-paying the fee often pay much more.
-
-254
-00:08:23,023 --> 00:08:24,498
-Four more traps.
-
-255
-00:08:24,498 --> 00:08:24,953
+00:05:02,312 --> 00:05:02,762
 First,
 
-256
-00:08:24,953 --> 00:08:25,903
-you will change,
-
-257
-00:08:25,903 --> 00:08:28,378
-so avoid extreme plans that your future self
-
-258
-00:08:28,378 --> 00:08:29,403
-may hate.
-
-259
-00:08:29,403 --> 00:08:29,878
-Second,
-
-260
-00:08:29,878 --> 00:08:31,228
-know your own game.
-
-261
-00:08:31,228 --> 00:08:33,078
-A price that makes sense to a day
-
-262
-00:08:33,078 --> 00:08:35,378
-trader can be madness for someone investing
-
-263
-00:08:35,378 --> 00:08:37,028
-for thirty years.
-
-264
-00:08:37,028 --> 00:08:37,728
-Third,
-
-265
-00:08:37,728 --> 00:08:39,318
-pessimism sounds clever,
-
-266
-00:08:39,318 --> 00:08:41,468
-because setbacks are sudden and loud while
-
-267
-00:08:41,468 --> 00:08:43,943
-progress is slow and quiet.
-
-268
-00:08:43,943 --> 00:08:44,568
-Fourth,
-
-269
-00:08:44,568 --> 00:08:46,443
-the more you want something to be true,
-
-270
-00:08:46,443 --> 00:08:48,686
-the more likely you are to believe it.
-
-271
-00:08:49,327 --> 00:08:50,077
-Near the end,
-
-272
-00:08:50,077 --> 00:08:52,277
-Housel shares his own choices.
-
-273
-00:08:52,277 --> 00:08:53,777
-He paid off his house,
-
-274
-00:08:53,777 --> 00:08:55,902
-even though a cheap mortgage may make more
-
-275
-00:08:55,902 --> 00:08:57,377
-sense on paper.
-
-276
-00:08:57,377 --> 00:09:00,302
-He invests mostly in low cost index funds,
-
-277
-00:09:00,302 --> 00:09:02,102
-on a regular schedule.
-
-278
-00:09:02,122 --> 00:09:04,172
-And he keeps his lifestyle modest,
-
-279
-00:09:04,172 --> 00:09:06,372
-so that his savings stay high.
-
-280
-00:09:06,372 --> 00:09:07,997
-His point is not that you should
-
-281
-00:09:07,997 --> 00:09:09,022
-copy him.
-
-282
-00:09:09,022 --> 00:09:10,597
-It is that your plan should fit
-
-283
-00:09:10,597 --> 00:09:11,544
-your life.
-
-284
-00:09:11,644 --> 00:09:13,221
-A fair warning.
-
-285
-00:09:13,221 --> 00:09:15,246
-This book is superb on behaviour
-
-286
-00:09:15,246 --> 00:09:16,056
-and temperament,
-
-287
-00:09:16,056 --> 00:09:17,881
-and its stories stick.
-
-288
-00:09:17,906 --> 00:09:20,696
-It is light on step by step instructions,
-
-289
-00:09:20,696 --> 00:09:22,771
-and saving is much harder on a very
-
-290
-00:09:22,771 --> 00:09:26,141
-low income than a simple story suggests.
-
-291
-00:09:26,141 --> 00:09:29,191
-So pair its wisdom with a concrete plan.
-
-292
-00:09:29,191 --> 00:09:30,413
-Here is one.
-
-293
-00:09:31,050 --> 00:09:31,650
-This week,
-
-294
-00:09:31,650 --> 00:09:33,150
-do four things.
-
-295
-00:09:33,150 --> 00:09:33,850
-Write down,
-
-296
-00:09:33,850 --> 00:09:34,975
-in one sentence,
-
-297
-00:09:34,975 --> 00:09:36,575
-what enough looks like for you.
-
-298
-00:09:36,775 --> 00:09:38,950
-Work out what share of last month's income
-
-299
-00:09:38,950 --> 00:09:40,000
-you kept.
-
-300
-00:09:40,000 --> 00:09:42,500
-Set up an automatic transfer to savings
-
-301
-00:09:42,500 --> 00:09:43,345
-on payday,
-
-302
-00:09:43,345 --> 00:09:45,120
-even if it is small.
-
-303
-00:09:45,130 --> 00:09:47,030
-And start an emergency fund,
-
-304
-00:09:47,030 --> 00:09:49,630
-aiming first for one month of expenses and
-
-305
-00:09:49,630 --> 00:09:51,831
-then building toward three to six.
-
-306
-00:09:52,022 --> 00:09:52,347
-Then,
-
-307
-00:09:52,347 --> 00:09:53,547
-for the long run.
-
-308
-00:09:53,547 --> 00:09:55,522
-Clear any high interest debt.
-
-309
-00:09:55,522 --> 00:09:56,682
-Once you have a cushion,
-
-310
-00:09:56,682 --> 00:09:58,557
-invest every month in a broad,
-
-311
-00:09:58,557 --> 00:10:00,772
-low cost fund that you understand,
-
-312
-00:10:00,772 --> 00:10:02,247
-for money you will not need for
-
-313
-00:10:02,247 --> 00:10:03,472
-many years.
-
-314
-00:10:03,472 --> 00:10:04,272
-Decide now,
-
-315
-00:10:04,272 --> 00:10:05,322
-while calm,
-
-316
-00:10:05,322 --> 00:10:06,922
-what you will do if it falls by
-
-317
-00:10:06,922 --> 00:10:08,147
-30 percent.
-
-318
-00:10:08,147 --> 00:10:09,772
-When your income rises,
-
-319
-00:10:09,772 --> 00:10:12,672
-raise your savings before your lifestyle.
-
-320
-00:10:12,672 --> 00:10:14,522
-And check your investments once or twice
-
-321
-00:10:14,522 --> 00:10:15,122
-a year,
-
-322
-00:10:15,122 --> 00:10:16,389
-not every day.
-
-323
-00:10:17,069 --> 00:10:18,924
-If you remember only one thing,
-
-324
-00:10:18,924 --> 00:10:20,189
-make it this.
-
-325
-00:10:20,189 --> 00:10:21,099
-Behave well,
-
-326
-00:10:21,099 --> 00:10:21,999
-stay in the game,
-
-327
-00:10:21,999 --> 00:10:23,374
-and give it time.
-
-328
-00:10:23,374 --> 00:10:24,224
-If this helped,
-
-329
-00:10:24,224 --> 00:10:25,339
-read the book itself,
-
-330
-00:10:25,339 --> 00:10:27,964
-because the stories are worth your while.
-
-331
-00:10:27,964 --> 00:10:29,379
-This was education,
-
-332
-00:10:29,379 --> 00:10:31,929
-not personal financial advice.
-
-333
-00:10:31,929 --> 00:10:33,507
-Thank you for watching.
+187
+00:05:02,762 --> 00:05:04,418
+I wrote down my enough.
+
+188
+00:05:04,418 --> 00:05:05,466
+A warm room.
+
+189
+00:05:05,466 --> 00:05:06,546
+A full table.
+
+190
+00:05:06,546 --> 00:05:07,882
+And the lamp lit.
+
+191
+00:05:07,882 --> 00:05:10,156
+Then I kept one coin in every five,
+
+192
+00:05:10,156 --> 00:05:11,844
+before I spent the rest.
+
+193
+00:05:11,844 --> 00:05:13,286
+Some went into a jar,
+
+194
+00:05:13,286 --> 00:05:14,686
+for the bad winter.
+
+195
+00:05:14,686 --> 00:05:16,640
+Some went into three small boats,
+
+196
+00:05:16,640 --> 00:05:18,200
+and not one big one.
+
+197
+00:05:18,200 --> 00:05:19,248
+It was slow.
+
+198
+00:05:19,248 --> 00:05:20,296
+It was dull.
+
+199
+00:05:20,296 --> 00:05:21,760
+Nobody turned a head.
+
+200
+00:05:21,760 --> 00:05:23,138
+And four winters later,
+
+201
+00:05:23,138 --> 00:05:24,570
+the bay froze again.
+
+202
+00:05:24,570 --> 00:05:25,884
+I sat by my fire,
+
+203
+00:05:25,884 --> 00:05:27,316
+with my lantern lit.
+
+204
+00:05:27,316 --> 00:05:29,374
+And I burned nothing but wood.
+
+205
+00:05:30,024 --> 00:05:31,584
+Now it is your turn.
+
+206
+00:05:31,584 --> 00:05:32,674
+Four small things,
+
+207
+00:05:32,674 --> 00:05:33,530
+this week.
+
+208
+00:05:33,530 --> 00:05:34,066
+One.
+
+209
+00:05:34,066 --> 00:05:35,402
+Finish this sentence.
+
+210
+00:05:35,402 --> 00:05:36,012
+For me,
+
+211
+00:05:36,012 --> 00:05:36,868
+enough is.
+
+212
+00:05:36,868 --> 00:05:37,404
+Two.
+
+213
+00:05:37,404 --> 00:05:38,654
+Look at last month,
+
+214
+00:05:38,654 --> 00:05:40,822
+and find out how much you kept.
+
+215
+00:05:40,822 --> 00:05:41,422
+Three.
+
+216
+00:05:41,422 --> 00:05:43,534
+Set up a transfer for the day you
+
+217
+00:05:43,534 --> 00:05:44,208
+are paid,
+
+218
+00:05:44,208 --> 00:05:45,544
+even a small one.
+
+219
+00:05:45,544 --> 00:05:46,112
+Four.
+
+220
+00:05:46,112 --> 00:05:47,576
+Fill your winter jar.
+
+221
+00:05:47,576 --> 00:05:49,146
+One month of costs first,
+
+222
+00:05:49,146 --> 00:05:49,884
+then three,
+
+223
+00:05:49,884 --> 00:05:50,708
+then six.
+
+224
+00:05:50,708 --> 00:05:51,446
+After that,
+
+225
+00:05:51,446 --> 00:05:52,888
+clear any expensive debt,
+
+226
+00:05:52,888 --> 00:05:54,938
+and feed something simple and cheap,
+
+227
+00:05:54,938 --> 00:05:55,708
+every month,
+
+228
+00:05:55,708 --> 00:05:56,564
+for years.
+
+229
+00:05:56,564 --> 00:05:58,508
+Housel himself uses index funds.
+
+230
+00:05:58,508 --> 00:06:00,036
+And I will be fair.
+
+231
+00:06:00,036 --> 00:06:01,830
+The book gives few instructions,
+
+232
+00:06:01,830 --> 00:06:04,382
+and saving is hard when money is short.
+
+233
+00:06:04,382 --> 00:06:06,088
+So start with one coin.
+
+234
+00:06:06,288 --> 00:06:08,496
+The gold came off that carriage in a
+
+235
+00:06:08,496 --> 00:06:09,576
+single afternoon.
+
+236
+00:06:09,576 --> 00:06:10,570
+What Marta had,
+
+237
+00:06:10,570 --> 00:06:12,450
+nobody could ever scrape away.
+
+238
+00:06:12,450 --> 00:06:13,370
+Behave well.
+
+239
+00:06:13,370 --> 00:06:14,706
+Stay in the game.
+
+240
+00:06:14,706 --> 00:06:16,042
+And give it time.
+
+241
+00:06:16,042 --> 00:06:18,036
+I will keep the lantern lit.
 

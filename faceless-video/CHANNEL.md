@@ -55,7 +55,9 @@ How to run the tools is in [README.md](README.md).
 | 1 to 6 | The Psychology of Money, The Intelligent Investor, The Little Book of Common Sense Investing, The Simple Path to Wealth, A Random Walk Down Wall Street, The Richest Man in Babylon |
 | 7 to 11 | Rich Dad Poor Dad, The Total Money Makeover, One Up On Wall Street, The Millionaire Next Door, Die With Zero |
 
-All eleven were made before the voice and Ezra were chosen, so they have neither.
+All eleven were first made before the voice and Ezra were chosen. Ahmed decided on 28 December 2026
+that all of them are made again with Ezra ("we are redoing everything"), starting with *The
+Psychology of Money*, then the other older ones in the order above, then 7 to 11.
 
 ## Working details we set to follow those decisions
 
@@ -86,6 +88,7 @@ The stories take place in Lantern Bay, a harbour town with no dates and no phone
 | 28 | A trader after ten lucky trips. He puts everything on one boat and loses it in a storm. He keeps only the scarf and Nell's broken lantern. |
 | 28, days later | The lighthouse keeper gives him bread and a book. The lantern lights again. |
 | About 30 to 40 | Young Ezra, with a dark beard, makes one new mistake per book. Borrowing to start again, at about 30, is *The Total Money Makeover*. |
+| A few years after the debts | He spends everything on a golden carriage to look rich, and the bay freezes. Marta, who sweeps the quay, buys it and teaches him to live by "enough". Four winters later the bay freezes again and he is ready: *The Psychology of Money*. |
 | About 70 | Old Ezra keeps the lighthouse and its books, with Otto. He tells every story in the first person. |
 
 The lantern is dark while he is wrong and lights when the lesson lands.
@@ -115,6 +118,4 @@ The lantern is dark while he is wrong and lights when the lesson lands.
 - Use original wording, no book covers or author photos, and no copyrighted music.
 
 ## Still open
-- Which book gets the first full Ezra video. *The Black Swan* was suggested.
-- Whether videos 2 to 11 are posted as they are or remade with the new voice and Ezra.
 - The posting dates. The ones discussed so far are suggestions.

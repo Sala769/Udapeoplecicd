@@ -72,7 +72,10 @@ def perform(book, slug):
         return kept / f"{key}.flac", kept / f"{key}.json"
     todo = [pair for pair in dict.fromkeys((line, feel) for part in directed.values() for line, feel, _ in part)
             if not files(*pair)[1].exists()]
-    for pair, (samples, rate, words) in zip(todo, narrator.speak_lines(todo) if todo else []):
+    # A few lines at a time, saved as they come: a stopped recording carries on where it was.
+    todo.sort(key=lambda pair: len(pair[0]))
+    groups = [todo[i:i + narrator.BATCH] for i in range(0, len(todo), narrator.BATCH)]
+    for pair, (samples, rate, words) in ((p, r) for g in groups for p, r in zip(g, narrator.speak_lines(g))):
         sound, times = files(*pair)
         ffmpeg(["-f", "f32le", "-ac", "1", "-ar", str(rate), "-i", "-", "-sample_fmt", "s16", str(sound)],
                np.asarray(samples, "<f4").tobytes())

@@ -144,7 +144,7 @@ export const Sale: React.FC<SceneP> = ({ c, dur }) => {
     <Stage z={kf(f, [0, c[5], dur], [1.0, 1.06, 1.24])} x={kf(f, [0, c[5], dur], [-150, 60, 170])} y={kf(f, [0, dur], [0, 50])}>
       <Bay sky={WINTER} ice={1} town={0.75} lit={0.5} sun={[620, 240]} quay={850} />
       <L><Carriage x={560} y={955} s={1.32} snow velvet={false} />
-        <g transform={`translate(900 975) rotate(${-4 + osc(f, 60, 2)})`}><rect x={-8} y={-220} width={16} height={220} fill="#7B4A34" /><Paper d={rr(-150, -330, 300, 130, 12)} fill="#FFF3DC" lift={10} dir={1} /><T y={-264} size={64} font="head" fill={RED}>For sale</T><path d="M-156 -330Q-80 -362 0 -342T156 -330Z" fill="#fff" /></g>
+        <g transform={`translate(850 975) rotate(${-4 + osc(f, 60, 2)})`}><rect x={-8} y={-220} width={16} height={220} fill="#7B4A34" /><Paper d={rr(-150, -330, 300, 130, 12)} fill="#FFF3DC" lift={10} dir={1} /><T y={-264} size={64} font="head" fill={RED}>For sale</T><path d="M-156 -330Q-80 -362 0 -342T156 -330Z" fill="#fff" /></g>
         <Star who="young" x={1080} y={975} s={1.2} feel={f < c[5] - 10 ? "sad" : "wow"} look={here ? 0.9 : osc(f, 80, 0.9)} pose={{ l: [24, 100], r: [24, 100] }} />
         {here ? <><Folk who="sweep" x={mx} y={985} s={1.24} feel="happy" look={-0.8} pose={{ walk: mx > 1421 ? 1.3 : 0, l: mx > 1421 ? [24, 20] : [70, 34 * purse], r: [34, 40] }} holdL={purse > 0.02 ? <g transform={`translate(-10 60) scale(${0.72 * purse})`}><Bag /></g> : null} holdR={<g transform="translate(4 -30)"><Broom s={0.86} r={6} /></g>} />{purse > 0.3 ? <><Glow x={mx - 150} y={800} r={380 * purse} o={0.8} flicker /><Glints t={c[6] + 8} at={[[mx - 210, 720], [mx - 90, 690], [mx - 150, 880]]} /></> : null}</> : null}
       </L>
@@ -171,7 +171,7 @@ export const Memory: React.FC<SceneP> = ({ c, dur }) => {
 };
 export const Question: React.FC<SceneP> = ({ c, dur }) => {
   const f = useCurrentFrame();
-  const a = R(f, c[8] - 30, 20), b = R(f, c[9] - 26, 20);
+  const a = R(f, 2, 10), b = R(f, 12, 12);
   const tilt = kf(f, [0, c[8] - 6, c[8] + 16, c[9] - 4, c[9] + 20], [0, 0, -7, -7, 12]);
   return (
     <Stage z={kf(f, [0, c[9], dur], [1, 1.05, 1.16])}>
@@ -179,7 +179,7 @@ export const Question: React.FC<SceneP> = ({ c, dur }) => {
       <L><Paper d="M930 1010L950 300H970L990 1010Z" fill="#8C5A3A" lift={10} dir={1} /><Paper d="M800 1010H1120L1160 1060H760Z" fill="#6B432A" lift={10} dir={1} />
         <g transform={`translate(960 330) rotate(${tilt})`}><Paper d={rr(-640, -14, 1280, 28, 12)} fill={BRASS} lift={8} dir={1} /><circle r={30} fill={BRASS} stroke="#8A5A1E" strokeWidth={6} />
           {([-1, 1] as const).map((k) => <g key={k} transform={`translate(${k * 600} 0) rotate(${-tilt})`}><path d="M0 0L-230 430M0 0L230 430" stroke="#D9C79F" strokeWidth={6} /><Paper d="M-270 430H270Q250 500 130 510H-130Q-250 500 -270 430Z" fill={BRASS} lift={10} dir={1} />
-            {k < 0 ? <g opacity={0.35 + a * 0.65}><Carriage x={10} y={428} s={0.78} snow /><Star who="young" x={-150} y={430} s={0.7} feel="worry" look={0.8} pose={{ l: [100, 40], r: [100, 40] }} /></g> : <g opacity={0.35 + b * 0.65}><Folk who="sweep" x={-40} y={430} s={0.94} feel="happy" look={-0.7} pose={{ l: [20, 14], r: [40, 40] }} holdR={<g transform="translate(0 -26)"><Broom s={0.8} r={4} /></g>} /><g transform={`translate(140 428) scale(${S(f, c[9] + 4)})`}><Bag s={1.15} /></g></g>}</g>)}
+            {k < 0 ? <g opacity={a}><Carriage x={10} y={428} s={0.78} snow /><Star who="young" x={-150} y={430} s={0.7} feel="worry" look={0.8} pose={{ l: [100, 40], r: [100, 40] }} /></g> : <g opacity={b}><Folk who="sweep" x={-40} y={430} s={0.94} feel="happy" look={-0.7} pose={{ l: [20, 14], r: [40, 40] }} holdR={<g transform="translate(0 -26)"><Broom s={0.8} r={4} /></g>} /><g transform={`translate(140 428) scale(${S(f, c[9] + 4)})`}><Bag s={1.15} /></g></g>}</g>)}
         </g>
         {f > c[9] ? <Burst x={1560} y={760} q={R(f, c[9] + 6, 30)} c="#FFE27A" n={18} /> : null}
         <Big t={c[8] - 60} x={960} y={150} size={96}>How?</Big></L>
@@ -198,7 +198,7 @@ const ICON: React.ReactNode[] = [
 export const SweepSigns: React.FC<SceneP> = ({ c, dur }) => {
   const f = useCurrentFrame();
   const X = [330, 750, 1170, 1590];
-  const mx = kf(f, [0, c[1] - 6, c[2], c[3], c[4], c[4] + 26], [-160, 330, 750, 1170, 1590, 2060]);
+  const mx = kf(f, [0, c[1] - 6, c[2], c[3], c[4], c[4] + 18], [-160, 330, 750, 1170, 1590, 2200]);
   const stroke = osc(f, 12, 1);
   return (
     <Stage z={kf(f, [0, dur], [1.0, 1.07])}>
@@ -301,7 +301,7 @@ export const ThreeBoats: React.FC<SceneP> = ({ c, dur }) => {
       <L d={0.7}>{[[430, 800, 0.62, RED], [900, 770, 0.52, "#27547A"], [1330, 810, 0.62, "#E0A83E"]].map(([x, y, s, col], i) => { const e = S(f, c[10] - 14 + i * 9, 13); return <Boat key={i} x={(x as number) - (1 - e) * 900 + f * 0.3} y={(y as number) + osc(f, 60, 6, i / 3)} s={s as number} r={osc(f, 70, 3, i / 4)} c={col as string} sail="#FFF6E0"><g transform="translate(-60 -76) scale(.7)"><Coin /></g></Boat>; })}</L>
       <L d={0.8}><Water y={840} a={6} n={1} k0={4} c={["#2B6F94", "#2B6F94"]} /></L>
       <L><Quay y={900} c="#A9836E" /><Lamp x={210} y={930} s={0.9} lit={0} />
-        <Star who="young" x={960} y={985} s={1.24} feel="calm" look={0.4} pose={{ l: [50, 60 + osc(f, 28, 10)], r: [60 + osc(f, 28, 8), 40], lean: osc(f, 28, 3) }} holdR={<g transform={`translate(-4 0) rotate(${osc(f, 28, 14)})`}><Broom s={0.96} r={-8} /></g>} />
+        <Star who="young" x={680} y={985} s={1.16} feel="calm" look={0.4} pose={{ l: [50, 60 + osc(f, 28, 10)], r: [60 + osc(f, 28, 8), 40], lean: osc(f, 28, 3) }} holdR={<g transform={`translate(-4 0) rotate(${osc(f, 28, 14)})`}><Broom s={0.96} r={-8} /></g>} />
         {dull ? CROWD.map((w, i) => <Folk key={w} who={w} x={-260 + (f - c[11] + 40) * 6 + i * 260} y={1040} s={1.1} feel="calm" look={1} pose={{ walk: 1.2 }} />) : null}
       </L><L d={0.6}><Gull x={300 + f * 2} y={260} /><Gull x={1500 - f * 1.5} y={330} s={0.7} seed={3} /></L>
       <L d={0}><Drift n={16} c={["#FFF6D8"]} /></L>
