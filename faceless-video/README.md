@@ -72,6 +72,15 @@ files in `public/fonts`, all under the SIL Open Font License.
 The second scene, `cta`, is a short like, comment, share and subscribe reminder in the
 book's own world. It plays right after the opening, before the series card and its chime.
 
+**Main character options:** `src/cinema/cast.tsx` holds the candidates (Ezra, Otto, Rufus,
+Penny) as posable figures: `<Star who="ezra" feel="wow" pose={{ l: [120, 30] }} />`. Their
+design sheets, thumbnails and story clips are in `src/cinema/pitch.tsx`:
+
+```bash
+node scripts/cast_pitch.mjs             # stills -> out/cast/
+node scripts/cast_pitch.mjs ezra clips  # one character, with the clip
+```
+
 ---
 
 # Short videos
