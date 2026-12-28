@@ -82,6 +82,7 @@ async def main():
     public.mkdir(parents=True, exist_ok=True)
     out.mkdir(parents=True, exist_ok=True)
 
+    card_after = next((i for i, scene in enumerate(book["scenes"]) if scene.get("id") == "cta"), 0)
     audio, words, scenes, chapters, problems, effects, beds = bytearray(), [], [], [], [], [], []
     with tempfile.TemporaryDirectory() as tmp:
         for n, scene in enumerate(book["scenes"]):
@@ -108,8 +109,8 @@ async def main():
                 # "word:thunder" or, for two sounds at once, "word:thunder+wave"
                 effects += [(t - 0.1, kind) for kind in (cue.split(":")[1] if ":" in cue else "pop").split("+")]
             beds += [(scenes[-1]["start"], scenes[-1]["end"], kind) for kind in scene.get("bed", [])]
-            # Series card and chime: after the opening hook, or after its short "like and subscribe" reminder.
-            if n == (len(book["scenes"]) > 1 and book["scenes"][1].get("id") == "cta"):
+            # Series card and chime: after the short "like and subscribe" reminder, or without one after the opening hook.
+            if n == card_after:
                 at = len(audio) / 2 / RATE
                 audio += music.chime(book["theme"], CARD, RATE)
                 scenes.append({"start": round(at, 3), "end": round(len(audio) / 2 / RATE, 3), "reveals": [],

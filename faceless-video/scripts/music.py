@@ -180,6 +180,26 @@ def effect(kind):
         for i in range(4):
             add(out, i * 0.45, swept(0.16, 120, 60, 0.04) + 0.3 * noise(0.16, 600, 3000, lambda q: np.exp(-q * 14)), 0.5)
         return out
+    if kind == "snowsteps":
+        out = np.zeros(int(2.0 * SR))
+        for i in range(5):
+            step = noise(0.24, 700, 4500, lambda q: np.sin(np.pi * np.minimum(q * 1.6, 1)) * np.exp(-q * 3) * (0.4 + 0.6 * (np.sin(q * 75 + i) > -0.1)))
+            add(out, i * 0.36, step, 0.34 + 0.06 * (i % 2))
+        return out
+    if kind == "rumble":  # an avalanche coming down
+        swell = lambda q: np.minimum(q / 0.45, 1) ** 1.5 * np.minimum((1 - q) / 0.35, 1)  # noqa: E731
+        t = np.arange(int(4.0 * SR)) / SR
+        return 1.1 * noise(4.0, 35, 190, swell) * (0.8 + 0.2 * np.sin(2 * np.pi * 7 * t)) + 0.5 * noise(4.0, 400, 5000, lambda q: swell(q) ** 2)
+    if kind == "scratch":  # pencil on paper
+        return 0.3 * noise(1.5, 2200, 8500, lambda q: np.abs(np.sin(q * 34)) ** 1.5 * (0.6 + 0.4 * np.sin(q * 11)) * np.minimum(np.minimum(q, 1 - q) / 0.04, 1))
+    if kind == "hammer":  # on an anvil
+        t = np.arange(int(1.0 * SR)) / SR
+        return 0.22 * sum(g * np.sin(2 * np.pi * f * t) * np.exp(-t / d) for f, g, d in ((1250, 1, 0.22), (2140, 0.8, 0.16), (3370, 0.6, 0.1), (5180, 0.4, 0.05))) * np.minimum(t / 0.001, 1)
+    if kind == "smash":  # ice or packed snow breaking
+        out = 0.7 * noise(0.9, 500, 6500, lambda q: np.exp(-q * 9)) + np.pad(0.9 * swept(0.4, 120, 45, 0.12), (0, int(0.9 * SR) - int(0.4 * SR)))
+        for i in range(7):
+            add(out, 0.05 + i * 0.06, bell(rng.uniform(2200, 5200), 0.25, 0.05), 0.09)
+        return out
     if kind == "horn":
         t = np.arange(int(1.0 * SR)) / SR
         return 0.16 * sum(np.sin(2 * np.pi * f * t) for f in (311, 370, 466)) * np.minimum(t / 0.08, 1) * np.minimum((1.0 - t) / 0.3, 1)
@@ -196,6 +216,7 @@ BEDS = {
     "fire": [(200, 900, 0.012, 1.7, 0.5)],
     "night": [(3800, 4700, 0.007, 0.9, 0.9), (150, 700, 0.012, 8, 0.6)],
     "tension": [],
+    "birds": [(200, 900, 0.008, 6, 0.5)],
 }
 
 
@@ -219,6 +240,15 @@ def bed(kind, seconds, seed):
             k = int(rng.random() * (n - 900))
             pop = rng.standard_normal(700) * np.exp(-np.arange(700) / rng.uniform(25, 130)) * rng.uniform(0.02, 0.16)
             out[:, k : k + 700] += pop * rng.uniform(0.4, 1, (2, 1))
+    if kind == "birds":
+        for start in np.arange(0.3, seconds - 1.0, 0.55):
+            if rng.random() < 0.7:
+                pitch, side = rng.uniform(2600, 4300), rng.uniform(0.2, 1)
+                for k in range(rng.integers(2, 5)):
+                    t = np.arange(int(0.09 * SR)) / SR / 0.09
+                    chirp = np.sin(2 * np.pi * np.cumsum(pitch * (1 + 0.22 * np.sin(np.pi * t))) / SR) * np.sin(np.pi * t)
+                    for ch, level in enumerate((side, 1.2 - side)):
+                        add(out[ch], start + k * 0.12, chirp, 0.045 * level)
     if kind == "tension":
         out += 0.075 * (np.sin(2 * np.pi * 55 * t) + 0.6 * np.sin(2 * np.pi * 58.3 * t) + 0.3 * np.sin(2 * np.pi * 110.4 * t)) * np.minimum(t / 2, 1)
         for beat in np.arange(0.2, seconds - 0.5, 0.86):
