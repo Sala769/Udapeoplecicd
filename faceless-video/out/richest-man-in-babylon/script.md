@@ -4,6 +4,8 @@
 
 In the 1920s, a businessman named George Clason wrote short parables about money, set in ancient Babylon. Banks and insurance firms handed them out, and they became The Richest Man in Babylon. The stories are invented, but the habits in them have lasted.
 
+A quick reminder before we begin: like, share, subscribe, and leave a comment.
+
 Bansir the chariot maker and his friend Kobbi the musician have worked for years, and have almost nothing to show for it. Their boyhood friend Arkad began with no more than they did, and is now the richest man in Babylon. So they go and ask him how.
 
 It was Bansir who noticed the problem. All day he built beautiful chariots for wealthy people, yet he had never once stopped to study how wealth itself is built. He had earned a great deal over the years. It had simply passed through his hands. Many of us could say the same about everything we have been paid.

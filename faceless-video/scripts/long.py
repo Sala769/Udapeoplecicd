@@ -19,7 +19,7 @@ import narrator
 import tts
 from tts import RATE, ROOT, align, chunk_words, ffmpeg, norm, srt_time
 
-GAP, CHAPTER_GAP, TAIL = 0.45, 0.9, 2.5
+GAP, CHAPTER_GAP, REMIND_GAP, TAIL = 0.45, 0.9, 1.2, 2.5
 SERIES, CARD = "The Ten-Minute Money Shelf", 3.2
 # Drawn (cinema) books: loudness of the sound effects.
 SFX_GAIN = 0.5
@@ -49,12 +49,13 @@ async def speak(text, book, tmp):
 def reveal_times(scene, tokens, spans):
     """When each on-screen item appears: at its cue word ("at"), otherwise spread
     over the sentences of the narration."""
-    items = next((scene[k] for k in LIST_KEYS if isinstance(scene.get(k), list)), [])
+    key = next((k for k in LIST_KEYS if isinstance(scene.get(k), list)), None)
+    items = scene[key] if key else []
     starts = [spans[0][0]] + [spans[i + 1][0] for i, t in enumerate(tokens[:-1]) if t[-1] in ".?!:;"]
     end = spans[-1][1]
     out, cursor = [], 0
     for i, item in enumerate(items):
-        cue = item.get("at") if isinstance(item, dict) else item.split(":")[0] if isinstance(item, str) else None
+        cue = item.get("at") if isinstance(item, dict) else item.split(":")[0] if key == "cues" else None
         hit = None
         if cue:
             hit = next((j for j in range(cursor, len(tokens)) if norm(tokens[j]) == norm(str(cue))), None)
@@ -82,8 +83,11 @@ async def main():
     public.mkdir(parents=True, exist_ok=True)
     out.mkdir(parents=True, exist_ok=True)
 
-    card_after = next((i for i, scene in enumerate(book["scenes"]) if scene.get("id") == "cta"), 0)
     audio, words, scenes, chapters, problems, effects, beds = bytearray(), [], [], [], [], [], []
+    # The series card and chime follow the opening hook, or its short "like and subscribe"
+    # reminder: a `remind` scene in the card format, a `cta` scene in the drawn films.
+    card_after = next((i for i, scene in enumerate(book["scenes"])
+                       if scene.get("type") == "remind" or scene.get("id") == "cta"), 0)
     with tempfile.TemporaryDirectory() as tmp:
         for n, scene in enumerate(book["scenes"]):
             text = " ".join(scene["say"].split())
@@ -93,7 +97,7 @@ async def main():
             tokens = text.split()
             spans = align(tokens, timed)
             nxt = book["scenes"][n + 1] if n + 1 < len(book["scenes"]) else None
-            tail = TAIL if nxt is None else CHAPTER_GAP if "chapter" in nxt else GAP
+            tail = TAIL if nxt is None else CHAPTER_GAP if "chapter" in nxt else REMIND_GAP if scene.get("type") == "remind" else GAP
             length = int((spans[-1][1] + tail) * RATE) * 2
             offset = len(audio) / 2 / RATE
             audio += pcm[:length].ljust(length, b"\0")
@@ -109,7 +113,6 @@ async def main():
                 # "word:thunder" or, for two sounds at once, "word:thunder+wave"
                 effects += [(t - 0.1, kind) for kind in (cue.split(":")[1] if ":" in cue else "pop").split("+")]
             beds += [(scenes[-1]["start"], scenes[-1]["end"], kind) for kind in scene.get("bed", [])]
-            # Series card and chime: after the short "like and subscribe" reminder, or without one after the opening hook.
             if n == card_after:
                 at = len(audio) / 2 / RATE
                 audio += music.chime(book["theme"], CARD, RATE)

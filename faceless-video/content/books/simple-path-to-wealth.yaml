@@ -20,6 +20,15 @@ scenes:
   thumb: {headline: "How to buy your freedom", art: mountain}
   say: >-
     A father wanted to explain money to his daughter, who had no wish to spend her life thinking about it. His letters and blog posts became a book called The Simple Path to Wealth, by JL Collins.
+- type: remind
+  title: "Before we begin"
+  items:
+  - {do: like, at: "like"}
+  - {do: share, at: "share"}
+  - {do: subscribe, at: "subscribe"}
+  - {do: comment, at: "comment"}
+  say: >-
+    A quick reminder before we begin: like, share, subscribe, and leave a comment.
 - type: trek
   title: "The whole path in one view"
   items:

@@ -1,0 +1,316 @@
+{
+  "slug": "common-sense-investing",
+  "book": "The Little Book of Common Sense Investing",
+  "author": "John C. Bogle",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+7%",
+  "kokoroVoice": "am_michael",
+  "kokoroRate": "+16%",
+  "accent": "#7ED957",
+  "upload": {
+    "title": "5 Lessons from John Bogle's Little Book",
+    "description": "Five ideas from \"The Little Book of Common Sense Investing\" by John C. Bogle, retold in my own words: who pays for trading, how costs compound, why chasing winners fails, buying the whole market, and staying the course.\n\nAll credit to John C. Bogle. The fee example is arithmetic, not a forecast: $10,000 left for 50 years at 7% a year, against 5% after costs. A clear win here means beating the S&P 500 by more than one percentage point a year. The fund counts are as cited in the book's 2017 edition and cover 1970 to 2016.\n\nEducational summary, not financial advice. The narration uses a synthetic voice.",
+    "hashtags": [
+      "#JohnBogle",
+      "#IndexFunds",
+      "#BookSummary",
+      "#PersonalFinance",
+      "#Shorts"
+    ]
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "narration": "Small fees can eat 61% of your wealth.",
+      "headline": "Small fees?",
+      "visual": "A ring fills to 61 percent, then the lost part of a bar lights up.",
+      "visualType": "stat",
+      "props": {
+        "value": 61,
+        "suffix": "%",
+        "label": "lost to costs",
+        "startLabel": "Yours",
+        "markLabel": "Fees",
+        "markAt": 0.39
+      },
+      "beats": [
+        {
+          "cue": "Small",
+          "headline": "Small fees?"
+        },
+        {
+          "cue": "61%",
+          "headline": "Gone to costs"
+        }
+      ]
+    },
+    {
+      "id": "family",
+      "kicker": "LESSON 1",
+      "narration": "Lesson one: every helper takes a cut. Imagine one family owns every business, and shares all the profits. Then helpers arrive, charging for each trade. Now the family keeps less.",
+      "headline": "Helpers take a cut",
+      "visual": "Ten coins; three slide to the helpers and seven stay with the family.",
+      "visualType": "coins",
+      "props": {
+        "groups": [
+          {
+            "n": 3,
+            "label": "Helpers take a cut"
+          },
+          {
+            "n": 7,
+            "label": "The family keeps"
+          }
+        ]
+      },
+      "beats": [
+        {
+          "cue": "Lesson",
+          "headline": "Helpers take a cut"
+        },
+        {
+          "cue": "Imagine",
+          "headline": "Imagine one family",
+          "extra": true
+        },
+        {
+          "cue": "shares",
+          "headline": "All profits shared",
+          "extra": true
+        },
+        {
+          "cue": "helpers",
+          "headline": "Then helpers arrive"
+        },
+        {
+          "cue": "Now",
+          "headline": "The family keeps less"
+        }
+      ]
+    },
+    {
+      "id": "costs",
+      "kicker": "LESSON 2",
+      "narration": "Lesson two: costs compound too. Put in 10,000 dollars for fifty years, at 7 percent. You get about 295,000. Lose 2 percent a year to costs, and it's only 115,000. That's the 61%.",
+      "headline": "Costs compound too",
+      "visual": "Two bars: 295K without costs, 115K with a 2 percent yearly cost.",
+      "visualType": "versus",
+      "props": {
+        "left": {
+          "value": 295,
+          "text": "$295K",
+          "label": "No costs"
+        },
+        "right": {
+          "value": 115,
+          "text": "$115K",
+          "label": "2% yearly costs"
+        },
+        "highlight": 0,
+        "point": "61% gone"
+      },
+      "beats": [
+        {
+          "cue": "Lesson",
+          "headline": "Costs compound too"
+        },
+        {
+          "cue": "Put",
+          "headline": "$10,000 for 50 years",
+          "extra": true
+        },
+        {
+          "cue": "7",
+          "headline": "Growing 7% a year",
+          "extra": true
+        },
+        {
+          "cue": "You",
+          "headline": "No costs: $295K"
+        },
+        {
+          "cue": "Lose",
+          "headline": "Lose 2% a year"
+        },
+        {
+          "cue": "only",
+          "headline": "Only $115K",
+          "extra": true
+        },
+        {
+          "cue": "That's",
+          "headline": "61% gone"
+        }
+      ]
+    },
+    {
+      "id": "winners",
+      "kicker": "LESSON 3",
+      "narration": "Lesson three: don't chase winners. Bogle tracked 355 stock funds from 1970. By 2016, 281 were gone. Only ten clearly beat the market.",
+      "headline": "Don't chase winners",
+      "visual": "Sixty dots shrink to about a fifth, then to two.",
+      "visualType": "dots",
+      "props": {
+        "stages": [
+          {
+            "lit": 60,
+            "label": "355 funds in 1970"
+          },
+          {
+            "lit": 13,
+            "label": "74 left by 2016"
+          },
+          {
+            "lit": 2,
+            "label": "10 clear winners"
+          }
+        ]
+      },
+      "beats": [
+        {
+          "cue": "Lesson",
+          "headline": "Don't chase winners"
+        },
+        {
+          "cue": "tracked",
+          "headline": "355 stock funds",
+          "extra": true
+        },
+        {
+          "cue": "1970.",
+          "headline": "Fast forward",
+          "extra": true
+        },
+        {
+          "cue": "2016,",
+          "headline": "281 were gone"
+        },
+        {
+          "cue": "Only",
+          "headline": "Only ten clear winners"
+        }
+      ]
+    },
+    {
+      "id": "haystack",
+      "kicker": "LESSON 4",
+      "narration": "Lesson four: buy the haystack. Don't hunt for one needle. Own a small piece of nearly every company, in one low-cost index fund. You hold the winners without having to name them.",
+      "headline": "Buy the haystack",
+      "visual": "One lit dot, the needle, then every dot lights up.",
+      "visualType": "dots",
+      "props": {
+        "stages": [
+          {
+            "lit": 0,
+            "label": "Every company"
+          },
+          {
+            "lit": 1,
+            "label": "One needle"
+          },
+          {
+            "lit": 60,
+            "label": "The whole haystack"
+          }
+        ]
+      },
+      "beats": [
+        {
+          "cue": "Lesson",
+          "headline": "Buy the haystack"
+        },
+        {
+          "cue": "hunt",
+          "headline": "Skip the needle hunt"
+        },
+        {
+          "cue": "Own",
+          "headline": "Own nearly everything"
+        },
+        {
+          "cue": "one",
+          "headline": "One low-cost fund",
+          "extra": true
+        },
+        {
+          "cue": "You",
+          "headline": "Winners included",
+          "extra": true
+        }
+      ]
+    },
+    {
+      "id": "course",
+      "kicker": "LESSON 5",
+      "narration": "Lesson five: stay the course. Crashes will come. Headlines will scream. Hot new products will tempt you. Make a sensible plan, then leave it alone long enough to work.",
+      "headline": "Stay the course",
+      "visual": "Shocks fall; the plan absorbs them and the line recovers.",
+      "visualType": "buffer",
+      "props": {
+        "shocks": ["Crash", "Headlines", "Hype"],
+        "cushionLabel": "A sensible plan",
+        "planLabel": "Savings"
+      },
+      "beats": [
+        {
+          "cue": "Lesson",
+          "headline": "Stay the course"
+        },
+        {
+          "cue": "Crashes",
+          "headline": "Storms will come"
+        },
+        {
+          "cue": "Headlines",
+          "headline": "Headlines will scream",
+          "extra": true
+        },
+        {
+          "cue": "tempt",
+          "headline": "Hype will tempt you",
+          "extra": true
+        },
+        {
+          "cue": "Make",
+          "headline": "Make a plan"
+        },
+        {
+          "cue": "leave",
+          "headline": "Leave it alone"
+        }
+      ]
+    },
+    {
+      "id": "cta",
+      "narration": "Good investing is a little dull. Go broad, go cheap, and hold on. Follow for one book in 60 seconds.",
+      "headline": "Good investing",
+      "visual": "A balance scale tips toward boring, then a follow button pulses.",
+      "visualType": "cta",
+      "props": {
+        "light": "Exciting",
+        "heavy": "Boring",
+        "button": "Follow",
+        "line": "One book in 60 seconds"
+      },
+      "beats": [
+        {
+          "cue": "Good",
+          "headline": "Good investing"
+        },
+        {
+          "cue": "Go",
+          "headline": "Boring wins"
+        },
+        {
+          "cue": "Follow",
+          "headline": "Follow for more"
+        },
+        {
+          "cue": "in",
+          "headline": "In 60 seconds",
+          "extra": true
+        }
+      ]
+    }
+  ]
+}

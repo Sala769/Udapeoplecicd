@@ -21,6 +21,15 @@ scenes:
   say: >-
     In 1949, a professor and fund manager named Benjamin Graham published a book about how to invest without fooling yourself.
     Warren Buffett, who studied under him, has called it the best book on investing ever written. It is called The Intelligent Investor.
+- type: remind
+  title: "Before we begin"
+  items:
+  - {do: like, at: "like"}
+  - {do: share, at: "share"}
+  - {do: subscribe, at: "subscribe"}
+  - {do: comment, at: "comment"}
+  say: >-
+    A quick reminder before we begin: like, share, subscribe, and leave a comment.
 - type: story
   title: "Who was Benjamin Graham?"
   arrows: true

@@ -4,6 +4,8 @@
 
 What if the best way to invest was also the dullest, the cheapest, and the easiest? That is the argument of The Little Book of Common Sense Investing, by John Bogle.
 
+A quick reminder before we begin: like, share, subscribe, and leave a comment.
+
 Bogle founded Vanguard, and in 1976 offered ordinary savers a fund that simply bought the stocks in the S and P 500. It did not try to be clever. Rivals mocked it as Bogle's folly, and the first sale of shares raised only a small fraction of what was hoped. Today index funds hold trillions of dollars.
 
 ## 1. The parable of the Gotrocks

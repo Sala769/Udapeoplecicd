@@ -33,7 +33,7 @@ export const Stat: Visual = ({ frame, beats, props }) => {
       <Label
         x={430}
         y={230}
-        size={150}
+        size={props.value < 100 ? 150 : 125}
         fontWeight={900}
       >{`${props.value}${props.suffix}`}</Label>
       <Label x={430} y={340} size={40} color={C.muted}>

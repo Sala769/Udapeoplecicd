@@ -8,4 +8,4 @@ export type Timing = {
   chunks: { start: number; end: number; words: number[] }[];
 };
 
-export type Props = { timing: Timing | null };
+export type Props = { timing: Timing | null; short?: string };

@@ -55,13 +55,14 @@ const Alps: React.FC<{ sky: C3; night?: boolean; ground?: number; sun?: [number,
 const Fore: React.FC<{ c?: string }> = ({ c = "#0B1530" }) => <L d={1.6}><Pine x={-10} y={1230} s={2.7} c={c} /><Pine x={1940} y={1250} s={2.9} c={c} /></L>;
 /** A bill with one big number on it. `paid` tears it in half. */
 const Bill: React.FC<{ x?: number; y?: number; s?: number; r?: number; n?: number; c?: string; paid?: number }> = ({ x = 0, y = 0, s = 1, r = 0, n = 1, c = "#C8402F", paid = 0 }) => {
+  const face = <><Paper d="M-56 -74H42L56 -58V74H-56Z" fill="#FFF8E6" lift={7} dir={1} /><rect x={-56} y={-74} width={112} height={26} fill={c} /><path d="M-36 34H36M-36 50H14" stroke="#cdbfa2" strokeWidth={6} strokeLinecap="round" /><T y={-8} size={58} font="head" fill="#4A2A2E">{n}</T></>;
   const half = (k: 1 | -1) => (
     <g key={k} transform={`translate(${k * paid * 90} ${paid * paid * 150}) rotate(${k * paid * 48})`} opacity={1 - Math.max(0, paid - 0.6) / 0.4}>
       <clipPath id={`bl${k}${n}`}><path d={k < 0 ? "M-80 -100H6L-8 -50L8 0L-6 50L6 100H-80Z" : "M80 -100H6L-8 -50L8 0L-6 50L6 100H80Z"} /></clipPath>
-      <g clipPath={`url(#bl${k}${n})`}><Paper d="M-56 -74H42L56 -58V74H-56Z" fill="#FFF8E6" lift={7} dir={1} /><rect x={-56} y={-74} width={112} height={26} fill={c} /><path d="M-36 34H36M-36 50H14" stroke="#cdbfa2" strokeWidth={6} strokeLinecap="round" />{n ? <T y={-8} size={58} font="head" fill="#4A2A2E">{n}</T> : <path d="M-36 -22H36M-36 -2H24" stroke="#cdbfa2" strokeWidth={6} strokeLinecap="round" />}</g>
+      <g clipPath={`url(#bl${k}${n})`}>{face}</g>
     </g>
   );
-  return <g transform={at(x, y, s, r)}>{half(-1)}{half(1)}</g>;
+  return <g transform={at(x, y, s, r)}>{paid > 0 ? [half(-1), half(1)] : face}</g>;
 };
 const Ball: React.FC<{ x: number; y: number; r: number; rot?: number }> = ({ x, y, r, rot = 0 }) => (
   <g transform={at(x, y)}>
@@ -99,7 +100,7 @@ const StormOut: React.FC<SceneP> = ({ c, dur }) => {
       <L d={0}><Sky c={l > 0.3 ? ["#6E82C0", "#AFC0EC", "#D9E3FF"] : ["#0A0F2B", "#1D2C60", "#46599A"]} /></L>
       <L d={0.15}>{f >= c[0] && f < c[0] + 9 ? <path d="M560 60L500 250L556 246L470 470L640 212L580 218L650 60Z" fill="#FFF6CF" /> : null}{f >= c[0] + 52 && f < c[0] + 60 ? <path d="M1530 40L1480 200L1526 196L1456 400L1590 170L1544 174L1600 40Z" fill="#FFF6CF" /> : null}</L>
       <L d={0.22}>{([[180, 1050, 470, "a"], [1720, 1100, 560, "b"], [980, 1200, 690, "c"]] as const).map(([x, w, h, sd]) => <Mountain key={sd} x={x} y={860} w={w} h={h} c={mix("#22326A", "#8FA2DC", l * 0.7)} snow={mix("#7F93CC", "#FFFFFF", l * 0.8)} seed={"tmm" + sd} />)}</L>
-      <L d={0.3}><CloudBank y={120} c={mix("#2A3568", "#8C9BD0", l * 0.6)} lit={mix("#4A5A9A", "#F2F6FF", l)} seed="st1" flip v={1.1} r={120} /></L>
+      <L d={0.3}><CloudBank y={-20} c={mix("#2A3568", "#8C9BD0", l * 0.6)} lit={mix("#4A5A9A", "#F2F6FF", l)} seed="st1" flip v={1.1} r={210} /></L>
       <Haze y={730} c="#7E93D6" o={0.5} />
       <L d={0.6}><Hill y={770} amp={34} c="#8297D0" seed="tm1" trees="pine" tc="#1C3560" ts={0.55} n={20} /></L><Haze y={820} h={300} c="#A9B9EA" o={0.4} />
       <L>
@@ -140,7 +141,7 @@ const Doorway: React.FC<SceneP> = ({ c, dur }) => {
         <Glow x={-60} y={950} r={760} o={0.5} flicker /><Glow x={1980} y={950} r={760} o={0.5} flicker />
       </L>
       <L d={1.3}><Snow n={46} wind={7} s={2} /></L>
-      {n === 3 ? <L d={1}><Tag t={t[2] + 26} x={960} y={66} size={46} fill={BRASS}>120 coins, all of it due</Tag></L> : null}
+      {n === 3 ? <L d={1}><Tag t={t[2] + 26} x={960} y={880} size={54} max={40} fill={BRASS}>120 coins, all of it due</Tag></L> : null}
     </Stage>
   );
 };
@@ -149,8 +150,8 @@ const Shock: React.FC<SceneP> = ({ dur }) => {
   return (
     <Stage z={kf(f, [0, 12, dur], [1.3, 1.02, 1.1])}>
       <L d={0}><rect x={-100} y={-100} width={VW + 200} height={VH + 200} fill="#33213A" />{range(18).map((i) => <path key={i} d="M-40 0L-190 -1900H190L40 0Z" fill={i % 2 ? "#452B4C" : "#3B2543"} transform={`translate(960 620) rotate(${i * 20 + f * 0.3})`} />)}<Glow x={960} y={560} r={900} o={0.5} /></L>
-      <L><Star who="young" x={960} y={1450} s={2.35} feel="wow" look={osc(f, 34, 0.8)} pose={{ l: [58, 100], r: [58, 100] }} shadow={false} />
-        {range(9).map((i) => { const d = DEBTS[i % 3]; const e = S(f, i * 3); return <Bill key={i} x={960 + Math.cos(i * 0.7 + f / 60) * (690 - i * 8) * e} y={430 + Math.sin(i * 0.7 + f / 60) * 370 * e} r={i * 40 + f * 1.4} s={1.15 * e} n={d.owed} c={d.c} />; })}</L>
+      <L>{range(9).map((i) => { const d = DEBTS[i % 3]; const e = S(f, i * 3); return <Bill key={i} x={960 + Math.cos(i * 0.7 + f / 60) * (690 - i * 8) * e} y={430 + Math.sin(i * 0.7 + f / 60) * 370 * e} r={i * 40 + f * 1.4} s={1.15 * e} n={d.owed} c={d.c} />; })}
+        <Star who="young" x={960} y={1450} s={2.35} feel="wow" look={osc(f, 34, 0.8)} pose={{ l: [58, 100], r: [58, 100] }} shadow={false} /></L>
     </Stage>
   );
 };
@@ -158,15 +159,15 @@ const Shock: React.FC<SceneP> = ({ dur }) => {
 /* ================= 2. how it piled up ================= */
 const Strut: React.FC<SceneP> = ({ c, dur }) => {
   const f = useCurrentFrame();
-  const x = kf(f, [0, c[0] - 8], [330, 860]);
+  const x = kf(f, [0, c[0] - 8], [330, 790]);
   const there = f > c[0] - 8;
   return (
     <Stage z={kf(f, [0, c[0], dur], [1.05, 1.1, 1.36])} x={kf(f, [0, c[0], dur], [-200, 0, 130])} y={kf(f, [0, dur], [0, 70])}>
       <Alps sky={DAY} ground={850} />
-      <L><Shop x={1290} y={880} name="Bakery" wall="#E3A05F" awn="#D96C4C" w={560} h={520} lit={0.9} /><House x={340} y={872} s={0.9} snow smoke wall="#C98A5E" roof="#5E4470" lit={0.4} /><path d="M1010 372Q1290 330 1570 372Q1560 344 1500 336Q1290 310 1060 338Z" fill="#fff" />
-        <Folk who="baker" x={1300} y={935} s={1.12} feel="happy" look={-0.7} flip={false} pose={{ l: there ? [78, 14] : [24, 20], r: [24, 40] }} holdL={<g transform="translate(-6 -22) rotate(6)"><Loaf s={0.9} /></g>} />
+      <L><Shop x={1450} y={880} name="Bakery" wall="#E3A05F" awn="#D96C4C" w={560} h={520} lit={0.9} /><House x={340} y={872} s={0.9} snow smoke wall="#C98A5E" roof="#5E4470" lit={0.4} /><path d="M1170 372Q1450 330 1730 372Q1720 344 1660 336Q1450 310 1220 338Z" fill="#fff" />
+        <Folk who="baker" x={1215} y={935} s={1.12} feel="happy" look={-0.7} flip={false} pose={{ l: there ? [78, 14] : [24, 20], r: [24, 40] }} holdL={<g transform="translate(-6 -22) rotate(6)"><Loaf s={0.9} /></g>} />
         <Star who="young" x={x} y={940} s={1.18} feel={there ? "happy" : "smug"} look={0.8} pose={there ? { l: [44, -96], r: [74, 20] } : { walk: 1.15, lean: -3 }} />
-        <Pop t={c[0] + 14} x={1060} y={400}><Bill n={6} c={DEBTS[0].c} s={1.15} r={-7} /></Pop>
+        <Pop t={c[0] + 14} x={1010} y={350}><Bill n={6} c={DEBTS[0].c} s={1.15} r={-7} /></Pop>
       </L><L d={1.5}><Pine x={40} y={1210} s={2.2} c="#23525A" snow /></L><L d={1.5}><Snow n={40} /></L>
     </Stage>
   );
@@ -216,7 +217,7 @@ const Pile: React.FC<SceneP> = ({ c, dur }) => {
         <Star who="young" x={960} y={975 - h * 60} s={1.5} feel={h > 0.2 ? "worry" : "smug"} look={h > 0.2 ? osc(f, 26, 0.9) : 0.7} pose={h > 0.2 ? { l: [100, 40], r: [100, 40] } : { l: [44, -96], r: [70, 64] }} shadow={h === 0} />
         {h > 0 ? <g transform={`translate(0 ${(1 - h) * 420})`}>{range(46).map((i) => <Bill key={i} x={960 + rnd("qa" + i, -760, 760)} y={1090 - (1 - Math.abs(rnd("qa" + i, -1, 1))) * 190 + rnd("qy" + i, -20, 40)} r={rnd("qr" + i, -80, 80)} s={1.05} n={DEBTS[(i + 1) % 3].owed} c={DEBTS[(i + 1) % 3].c} />)}</g> : null}
         {/* the debts drift down like snow */}
-        {range(h > 0 ? 26 : 9).map((i) => { const v = h > 0 ? 9 : 2.6; const y = ((rnd("fy" + i, 0, 1200) + f * v * rnd("fv" + i, 0.8, 1.3)) % 1300) - 140; return <Bill key={i} x={rnd("fx" + i, 520, 1400) + osc(f, 70, 40, i / 5)} y={y} r={osc(f, 80, 30, i / 4)} s={h > 0 ? 0.75 : 0.42} n={DEBTS[i % 3].owed} c={DEBTS[i % 3].c} />; })}
+        {range(h > 0 ? 26 : 9).map((i) => { const v = h > 0 ? 9 : 2.6; const y = ((rnd("fy" + i, 0, 1200) + f * v * rnd("fv" + i, 0.8, 1.3)) % 1300) - 140; return <Bill key={i} x={(h > 0 ? rnd("fx" + i, 520, 1400) : i % 2 ? rnd("fx" + i, 520, 700) : rnd("fx" + i, 1230, 1420)) + osc(f, 70, 40, i / 5)} y={y} r={osc(f, 80, 30, i / 4)} s={h > 0 ? 0.75 : 0.42} n={DEBTS[i % 3].owed} c={DEBTS[i % 3].c} />; })}
       </L>
       <L d={1.5}><Snow n={60} /></L><Grade c="#5A3A78" o={0.16} />
     </Stage>
@@ -231,7 +232,7 @@ const Avalanche: React.FC<SceneP> = ({ c, dur }) => {
       <Haze y={740} c="#FFB27A" o={0.5} />
       <L d={0.8}>{range(3).map((k) => <g key={k}>{range(17).map((i) => { const x = i * 130 - 80; const y = 260 + g * (420 + k * 130) + Math.abs(i - 8) * 26 + k * 70; return <circle key={i} cx={x + osc(f, 16, 14, i / 4)} cy={y + osc(f, 11, 16, i / 3)} r={rnd(`ar${k}${i}`, 90, 150) * (0.5 + g * 0.8)} fill={["#B9C6EE", "#DCE6FB", "#FFFFFF"][k]} />; })}</g>)}
         {range(18).map((i) => <Bill key={i} x={rnd("abx" + i, 120, 1800)} y={300 + g * rnd("aby" + i, 330, 640) - Math.abs(osc(f, 22, 90, i / 5))} r={f * 9 + i * 50} s={0.95} n={DEBTS[i % 3].owed} c={DEBTS[i % 3].c} />)}</L>
-      <L><Paper d="M-300 930Q960 880 2220 930V1400H-300Z" fill="#E6ECFB" lift={18} /><Star who="young" x={960 + osc(f, 40, 60)} y={1010} s={1.4} feel="wow" look={-0.2} wind={1} pose={{ walk: 3, l: [130, 20], r: [130, 20] }} /></L>
+      <L><Paper d="M-300 930Q960 880 2220 930V1400H-300Z" fill="#E6ECFB" lift={18} /><Star who="young" x={960 + osc(f, 40, 60)} y={965} s={1.4} feel="wow" look={-0.2} wind={1} pose={{ walk: 3, l: [130, 20], r: [130, 20] }} /></L>
     </Stage>
   );
 };
@@ -245,7 +246,7 @@ const Icon: Record<string, React.ReactNode> = {
 };
 const Dig: React.FC<SceneP> = ({ c, dur }) => {
   const f = useCurrentFrame();
-  const signs: [string, number, number, number, string][] = [["Like", 420, 640, -9, "#E5484D"], ["Comment", 770, 520, -3, "#E8A24A"], ["Share", 1150, 520, 4, "#3E8FB8"], ["Subscribe", 1510, 640, 9, "#2E9A66"]];
+  const signs: [string, number, number, number, string][] = [["Like", 260, 650, -9, "#E5484D"], ["Comment", 620, 490, -3, "#E8A24A"], ["Share", 1300, 490, 4, "#3E8FB8"], ["Subscribe", 1660, 650, 9, "#2E9A66"]];
   const out = S(f, c[3] + 4, 9);
   return (
     <Stage z={kf(f, [0, dur], [1.02, 1.1])}>
@@ -297,10 +298,10 @@ const Fireside: React.FC<SceneP> = ({ c, dur }) => {
     <Stage z={kf(f, [0, c[1], dur], [1.02, 1.1, 1.24])} x={kf(f, [0, c[1], dur], [80, -40, -130])} y={kf(f, [0, dur], [0, 30])}>
       <Library>
         <L><Star who="otto" x={1290} y={905} s={0.72} feel={f > c[1] ? "happy" : "calm"} look={-0.9} />
-          <Star who="ezra" x={640} y={985} s={1.5} feel="happy" talk={f < dur - 24} look={0.7} pose={{ l: [30, 42], r: [22 + up * 74, 20 + up * 26] }} holdR={up > 0.02 ? <g transform={`translate(20 -76) scale(${up})`}><Cover s={0.62} r={5} /></g> : null} />
+          <Star who="ezra" x={640} y={985} s={1.5} feel="happy" talk={f < dur - 24} look={0.7} pose={{ l: [30, 42], r: [22 + up * 74, 20 + up * 26] }} holdR={up > 0.02 ? <g transform={`translate(96 -84) scale(${up})`}><Cover s={0.62} r={5} /></g> : null} />
           {up > 0.3 ? <Glow x={860} y={560} r={360 * up} o={0.6} /> : null}
           <g transform="translate(230 720)"><path d="M0 -720V0" stroke="#8a5a2a" strokeWidth={6} /><Lantern s={1.3} /></g>
-          <Tag t={c[0]} x={240} y={300} size={54} font="head" fill={RED} ink="#fff" out={c[1] + 60}>Ezra Wick</Tag></L>
+          <Tag t={c[0]} x={1075} y={330} size={64} font="head" fill={RED} ink="#fff" out={c[1] + 60}>Ezra Wick</Tag></L>
       </Library>
     </Stage>
   );
@@ -317,7 +318,7 @@ const PopUp: React.FC<SceneP> = ({ c, dur }) => {
         <Paper d="M960 860Q600 770 130 850V960Q600 890 960 965Q1320 890 1790 960V850Q1320 770 960 860Z" fill="#FFF6E0" lift={16} dir={1} /><path d="M960 862V964" stroke="#c9b48a" strokeWidth={6} /><path d="M230 900Q500 860 800 902M1120 902Q1420 860 1690 900" stroke="#d9c79f" strokeWidth={7} fill="none" />
         {/* the bank, and the strings that hold everything up */}
         {f > c[2] + 14 ? <g transform={`translate(960 ${250 - pull * 60 + (1 - S(f, c[2] + 14)) * -500})`}><Paper d="M-190 40V-60H190V40Z" fill="#8896B8" lift={12} dir={1} /><Paper d="M-220 -56L0 -160L220 -56Z" fill="#6E7DA4" lift={10} dir={1} />{range(5).map((i) => <rect key={i} x={-160 + i * 72} y={-50} width={30} height={84} fill="#D5DDF0" />)}<rect x={-206} y={36} width={412} height={22} fill="#5B6890" /><T y={-88} size={42} font="head" fill="#fff">BANK</T></g> : null}
-        {homes.map(([x, y, s, wall, roof], i) => { const e = S(f, c[2] - 40 + i * 9, 10); const top = y - 390 * s; const k = down > 0 ? 0 : 1; return e > 0 ? <g key={i}>{f > c[2] + 24 && k ? <path d={`M${x} ${top - pull * 40}Q${(x + 960) / 2} ${340 - pull * 40} ${830 + i * 52} ${304 - pull * 60}`} stroke={RED} strokeWidth={5} fill="none" /> : null}<g transform={`translate(${x + (down ? (i % 2 ? 60 : -60) * down : 0)} ${y + 130 - pull * 44 * (1 - down) + down * 40}) rotate(${(pull * (i % 2 ? 5 : -5) + osc(f, 9, pull * (1 - down) * 2)) + down * (i % 2 ? 84 : -84)}) scale(1 ${e * (1 - down * 0.35)})`}><House x={0} y={0} s={s} wall={wall} roof={roof} lit={1 - down} /></g></g> : null; })}
+        {homes.map(([x, y, s, wall, roof], i) => { const e = S(f, c[2] - 40 + i * 9, 10); const top = y + 130 - 405 * s, hang = 960 + (x - 960) * 0.4; const k = down > 0 ? 0 : 1; return e > 0 ? <g key={i}>{f > c[2] + 24 && k ? <path d={`M${x} ${top - pull * 40}Q${(x + hang) / 2} ${(top + 330) / 2 + 20 - pull * 60} ${hang} ${306 - pull * 60}`} stroke={RED} strokeWidth={5} fill="none" /> : null}<g transform={`translate(${x + (down ? (i % 2 ? 60 : -60) * down : 0)} ${y + 130 - pull * 44 * (1 - down) + down * 40}) rotate(${(pull * (i % 2 ? 5 : -5) + osc(f, 9, pull * (1 - down) * 2)) + down * (i % 2 ? 84 : -84)}) scale(1 ${e * (1 - down * 0.35)})`}><House x={0} y={0} s={s} wall={wall} roof={roof} lit={1 - down} /></g></g> : null; })}
         {f > c[3] - 4 && !down ? <Tag t={c[3]} x={1530} y={330} size={60} font="head" fill={RED} ink="#fff" r={6}>Pay now</Tag> : null}
         {down > 0 ? <><Burst x={960} y={760} q={R(f, c[4], 34)} c="#E9D9B4" n={34} s={1.5} /><Big t={c[4]} size={170} y={430} fill="#FFD5C8" back="#4A1420">Bankrupt</Big></> : null}
       </L><Embers n={16} />
@@ -334,11 +335,11 @@ const Seesaw: React.FC<SceneP> = ({ c, dur }) => {
     <Stage z={kf(f, [0, dur], [1.04, 1.13])} y={shake(f, c[0], 16)}>
       <Alps sky={DAY} ground={900} sun={[960, 240]} />
       <L><Paper d="M890 940L960 760L1030 940Z" fill="#7B4A34" lift={12} dir={1} />
-        <g transform={`rotate(${-tilt} 960 760)`}><Paper d={rr(420, 742, 1080, 36, 14)} fill={RED} lift={12} dir={1} />
-          <g transform="translate(1330 742)"><Paper d={rr(-86, -216, 172, 216, 18)} fill={NAVY} lift={9} dir={1} /><rect x={-64} y={-194} width={128} height={50} rx={6} fill="#CFEBD2" /><T x={30} y={-168} size={38} fill="#24413a">2+2</T>{range(9).map((i) => <rect key={i} x={-62 + (i % 3) * 45} y={-126 + Math.floor(i / 3) * 38} width={34} height={28} rx={6} fill="#F6E7C5" />)}</g>
+        <g transform={`rotate(${tilt} 960 760)`}><Paper d={rr(420, 742, 1080, 36, 14)} fill={RED} lift={12} dir={1} />
+          <g transform="translate(1330 742)"><Paper d={rr(-86, -216, 172, 216, 18)} fill={NAVY} lift={9} dir={1} /><rect x={-64} y={-194} width={128} height={50} rx={6} fill="#CFEBD2" /><T y={-168} size={38} fill="#24413a">2+2</T>{range(9).map((i) => <rect key={i} x={-62 + (i % 3) * 45} y={-126 + Math.floor(i / 3) * 38} width={34} height={28} rx={6} fill="#F6E7C5" />)}</g>
           {fall > 0 ? <g transform={`translate(590 ${742 - (1 - fall) * 900})`}><path d="M-120 0V-190Q-118 -214 -88 -214H-14Q0 -212 -2 -190V-100Q20 -84 76 -72Q116 -58 112 0Z" fill="#6B3F28" /><Paper d="M-120 -8V-190Q-118 -214 -88 -214H-14Q0 -212 -2 -190V-100Q20 -84 76 -72Q116 -58 112 -8Z" fill="#8A5433" lift={10} dir={1} /><rect x={-126} y={-14} width={244} height={24} rx={8} fill="#3A2430" /><path d="M-60 -176L-4 -164M-60 -142L-4 -130M-58 -108L6 -96" stroke="#FFE2A0" strokeWidth={8} strokeLinecap="round" /></g> : null}
         </g>
-        <Tag t={8} x={1440} y={kf(tilt, [-15, 13], [250, 690]) + 40} size={46} fill="#fff">What you know</Tag><Tag t={c[0] + 4} x={440} y={520} size={62} font="head" fill={BRASS} r={-4}>What you do</Tag>
+        <Tag t={8} x={1440} y={kf(tilt, [-15, 13], [370, 540])} size={46} fill="#fff">What you know</Tag><Tag t={c[0] + 4} x={430} y={545} size={62} font="head" fill={BRASS} r={-4}>What you do</Tag>
         <Star who="young" x={960} y={760} s={0.72} feel={f > c[0] ? "wow" : "calm"} look={f > c[0] ? -0.9 : 0.8} pose={f > c[0] ? { l: [100, 20], r: [100, 20] } : { l: [30, 90], r: [30, 90] }} shadow={false} />
         <Burst x={560} y={900} q={R(f, c[0], 26)} />
       </L><L d={1.5}><Snow n={50} /></L>
@@ -352,10 +353,10 @@ const Stairs: React.FC<SceneP> = ({ c, dur }) => {
   const i0 = Math.min(6, Math.floor(q)), hop = q - i0;
   return (
     <Stage z={kf(f, [0, dur], [1, 1.08])} x={kf(f, [0, dur], [0, -40])}>
-      <Alps sky={NIGHT} night ground={940} sun={[330, 210]} trees={false} />
+      <Alps sky={NIGHT} night ground={940} sun={[130, 240]} trees={false} />
       <L>{STEPS.map(([x, y], i) => { const e = S(f, c[1] - 12 + i * 5); return e > 0 ? <g key={i} transform={`translate(0 ${(1 - e) * 400})`}><Paper d={`M${x - 100} ${y}H${x + 101}V1300H${x - 100}Z`} fill={mix("#C6D4F4", "#7E94D0", i / 8)} lift={10} /><rect x={x - 100} y={y} width={200} height={20} fill="#fff" /><T x={x} y={y + 74} size={62} font="head" fill="#22346F" o={0.75}>{i + 1}</T><g transform={`translate(${x + 60} ${y - 82}) scale(.72)`}><Lantern lit={q >= i ? S(f, c[1] - 2 + i * 38) : 0} /></g>{q >= i ? <Glow x={x + 60} y={y - 40} r={170} o={0.6} /> : null}</g> : null; })}
-        <Star who="young" x={STEPS[i0][0] - 26 + hop * 200} y={STEPS[i0][1] - hop * 92 - Math.sin(hop * Math.PI) * 44} s={0.82} feel="grit" look={0.9} pose={{ walk: 1.5, lean: 4 }} />
-        <Big t={c[1] - 8} y={130} size={92}>Small steps, in order</Big></L>
+        <Star who="young" x={STEPS[i0][0] - 26 + hop * 200} y={STEPS[i0][1] - hop * 92 - Math.sin(hop * Math.PI) * 44} s={0.82} feel="happy" look={0.9} pose={{ walk: 1.5, lean: 4 }} />
+        <Big t={c[1] - 8} x={800} y={130} size={92}>Small steps, in order</Big></L>
       <L d={1.5}><Snow n={60} /></L>
     </Stage>
   );
