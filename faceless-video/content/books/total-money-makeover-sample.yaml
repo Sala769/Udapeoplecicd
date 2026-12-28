@@ -12,8 +12,10 @@ shelf: 8
 scenes:
 - id: storm
   chapter: "The night they knocked"
+  lead: 1.8
+  open: thunder
   bed: [storm, tension]
-  cues: ["thunder:thunder", "door:knock", "baker:thud", "blacksmith:thud", "innkeeper:thud+thunder", "owed:paper"]
+  cues: ["thunder:creak", "door:knock", "baker:thud", "blacksmith:thud", "innkeeper:thud+thunder", "owed:paper"]
   say: >-
     The night the thunder shook my door, three people stood behind it. The baker. The blacksmith. The innkeeper.
     And I owed money to every one of them.

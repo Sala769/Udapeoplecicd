@@ -95,7 +95,10 @@ async def main():
                 problems.append(f"scene {n}: write 'dollars', not '$' (the voice misreads it)")
             pcm, timed = await speak(text, book, Path(tmp))
             tokens = text.split()
-            spans = align(tokens, timed)
+            # "lead": seconds of picture and sound before the first word; "open": the sound it starts with.
+            lead = float(scene.get("lead", 0))
+            pcm = b"\0" * (int(lead * RATE) * 2) + pcm
+            spans = [(a + lead, b + lead) for a, b in align(tokens, timed)]
             nxt = book["scenes"][n + 1] if n + 1 < len(book["scenes"]) else None
             tail = TAIL if nxt is None else CHAPTER_GAP if "chapter" in nxt else REMIND_GAP if scene.get("type") == "remind" else GAP
             length = int((spans[-1][1] + tail) * RATE) * 2
@@ -109,6 +112,8 @@ async def main():
             reveals = [round(offset + t, 3) for t in reveal_times(scene, tokens, spans)]
             scenes.append({"start": round(offset, 3), "end": round(len(audio) / 2 / RATE, 3),
                            "reveals": reveals, "props": props})
+            if "open" in scene:
+                effects += [(scenes[-1]["start"] + 0.2, kind) for kind in scene["open"].split("+")]
             for cue, t in zip(scene.get("cues", []), reveals):
                 # "word:thunder" or, for two sounds at once, "word:thunder+wave"
                 effects += [(t - 0.1, kind) for kind in (cue.split(":")[1] if ":" in cue else "pop").split("+")]
@@ -127,7 +132,8 @@ async def main():
             str(public / "voice.mp3")], bytes(audio))
     if book.get("format") == "cinema":
         effects += [(s["start"] - 0.05, "whoosh") for s in scenes[1:]]
-        music.write_effects(effects, duration, public / "sfx.mp3", SFX_GAIN, beds)
+        music.write_effects(effects, duration, public / "sfx.mp3", SFX_GAIN, beds,
+                            [(w["start"], w["end"]) for w in words])
     # Your own track wins: save it as public/<slug>/custom-music.mp3.
     track = "custom-music.mp3"
     if not (public / track).exists():

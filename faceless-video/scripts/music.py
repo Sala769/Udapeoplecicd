@@ -135,7 +135,7 @@ def effect(kind):
         crack = noise(5.0, 400, 7000, lambda q: np.exp(-q * 5 / 0.09) + 0.5 * np.exp(-np.abs(q * 5 - 0.16) / 0.05) + 0.3 * np.exp(-np.abs(q * 5 - 0.34) / 0.08))
         rolls = sum(g * np.exp(-((t - at) / w) ** 2) for at, w, g in ((0.12, 0.25, 1), (0.8, 0.45, 0.75), (1.7, 0.6, 0.55), (2.9, 0.9, 0.35)))
         rumble = noise(5.0, 35, 170, lambda q: rolls * np.minimum((1 - q) / 0.2, 1))
-        return 1.5 * np.tanh(0.9 * crack + 2.2 * rumble / np.abs(rumble).max())
+        return 0.95 * np.tanh(0.9 * crack + 2.2 * rumble / np.abs(rumble).max())
     if kind == "wave":
         rise = lambda q: np.clip(q / 0.3, 0, 1) ** 2 * np.exp(-np.maximum(q - 0.3, 0) * 5)  # noqa: E731
         return 0.75 * noise(3.0, 250, 4200, rise) + 0.55 * noise(3.0, 50, 260, rise)
@@ -258,14 +258,19 @@ def bed(kind, seconds, seed):
     return out
 
 
-def write_effects(events, duration, path, gain, beds=()):
-    """events: (seconds, sound). beds: (start, end, background sound), faded where scenes meet."""
-    track = np.zeros(int(duration * SR))
+DUCK = 0.32  # how far long sounds drop while someone speaks
+
+
+def write_effects(events, duration, path, gain, beds=(), speech=()):
+    """events: (seconds, sound). beds: (start, end, background sound), faded where scenes meet.
+    speech: (start, end) of the spoken words. Long sounds and beds sink under them, so thunder
+    can be loud and the words still clear; short hits stay as they are."""
+    track, long = np.zeros(int(duration * SR)), np.zeros(int(duration * SR))
     made = {}
     for when, kind in events:
         made.setdefault(kind, effect(kind))
-        add(track, max(0.0, when), made[kind], gain * (0.45 if kind == "whoosh" else 1.0))
-    both = np.stack([track, track])
+        add(long if len(made[kind]) > 1.6 * SR else track, max(0.0, when), made[kind], gain * (0.45 if kind == "whoosh" else 1.0))
+    both = np.stack([long, long])
     for i, (start, end, kind) in enumerate(beds):
         start, end = max(0.0, start - 0.5), min(duration, end + 0.5)
         x = bed(kind, end - start, i)
@@ -274,6 +279,11 @@ def write_effects(events, duration, path, gain, beds=()):
         k = int(start * SR)
         m = min(x.shape[1], both.shape[1] - k)
         both[:, k : k + m] += x[:, :m]
+    talking = np.zeros(int(duration * 100) + 1)
+    for start, end in speech:
+        talking[int(max(0, start - 0.15) * 100) : int((end + 0.35) * 100)] = 1
+    talking = np.convolve(talking, np.ones(25) / 25, "same")
+    both = both * (1 - (1 - DUCK) * np.interp(np.arange(both.shape[1]) / SR, np.arange(len(talking)) / 100, talking)) + track
     pcm = (np.clip(both.T, -1, 1) * 32767).astype("<i2").tobytes()
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "s16le", "-ac", "2", "-ar", str(SR),
                     "-i", "-", "-b:a", "192k", str(path)], input=pcm, check=True)

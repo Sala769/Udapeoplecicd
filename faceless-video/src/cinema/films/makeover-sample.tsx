@@ -77,7 +77,7 @@ const Burst: React.FC<{ x: number; y: number; q: number; c?: string; n?: number;
 );
 /** A debt as a block of ice with the price frozen inside. `hit` 0 to 1 shatters it. */
 const Ice: React.FC<{ x: number; y: number; s: number; label: string; n: string; c: string; hit?: number; shine?: number }> = ({ x, y, s, label, n, c, hit = 0, shine = 0 }) => hit > 0 ? <Burst x={x} y={y - 90 * s} q={hit} c={light(c, 0.5)} n={30} s={s} /> : (
-  <g transform={at(x, y, s)}><Shadow rx={120} /><Paper d="M-104 0L-116 -160L-70 -206H76L116 -150L106 0Z" fill={mix(c, "#CFE6FA", 0.42)} lift={12} dir={1} /><path d="M76 -206L116 -150L106 0H60L70 -150Z" fill="#1a1030" opacity={0.16} /><path d="M-116 -160L-70 -206H76L70 -152Q-20 -142 -116 -160Z" fill="#fff" opacity={0.75} /><path d="M-84 -124L-50 -28M-64 -130L-42 -70" stroke="#fff" strokeWidth={9} strokeLinecap="round" opacity={0.55} />{shine ? <path d="M-104 0L-116 -160L-70 -206H76L116 -150L106 0Z" fill="none" stroke={GOLD} strokeWidth={9} opacity={shine} /> : null}<T x={6} y={-92} size={78} font="head" fill="#fff">{n}</T><T x={4} y={-34} size={29} fill="#fff">{label}</T></g>
+  <g transform={at(x, y, s)}><Shadow rx={120} /><Paper d="M-104 0L-116 -160L-70 -206H76L116 -150L106 0Z" fill={mix(c, "#CFE6FA", 0.42)} lift={12} dir={1} /><path d="M76 -206L116 -150L106 0H60L70 -150Z" fill="#1a1030" opacity={0.16} /><path d="M-116 -160L-70 -206H76L70 -152Q-20 -142 -116 -160Z" fill="#fff" opacity={0.75} /><path d="M-84 -124L-50 -28M-64 -130L-42 -70" stroke="#fff" strokeWidth={9} strokeLinecap="round" opacity={0.55} />{shine ? <path d="M-104 0L-116 -160L-70 -206H76L116 -150L106 0Z" fill="none" stroke={GOLD} strokeWidth={9} opacity={shine} /> : null}<T x={-20} y={-92} size={n.length > 4 ? 48 : 66} font="head" fill="#fff">{n}</T><T x={-20} y={-36} size={28} fill="#fff">{label}</T></g>
 );
 const Sled: React.FC<{ s?: number }> = ({ s = 1 }) => <g transform={`scale(${s})`}><path d="M-130 0H120Q170 0 160 -46" stroke="#5b3a2a" strokeWidth={13} fill="none" strokeLinecap="round" /><path d="M-90 0V-44M10 0V-44M90 0V-44" stroke="#5b3a2a" strokeWidth={11} /><Paper d={rr(-134, -64, 272, 24, 8)} fill={RED} lift={7} dir={1} /><path d="M-124 -54H126" stroke={light(RED, 0.4)} strokeWidth={5} opacity={0.6} /></g>;
 const Loaf: React.FC<{ s?: number }> = ({ s = 1 }) => <g transform={`scale(${s})`}><Paper d="M-70 24Q-84 -34 -34 -36H38Q84 -34 70 24Q0 38 -70 24Z" fill="#D98E45" lift={7} dir={1} /><path d="M-36 -26l16 26M-6 -28l16 26M24 -28l16 26" stroke="#FFE0A8" strokeWidth={9} strokeLinecap="round" /></g>;
@@ -93,12 +93,12 @@ const DoorWall: React.FC<{ c: string; x?: number; w?: number; top?: number }> = 
 /* ================= 1. the night they knocked ================= */
 const StormOut: React.FC<SceneP> = ({ c, dur }) => {
   const f = useCurrentFrame();
-  const l = Math.max(flash(f, c[0]), flash(f, c[0] + 52) * 0.6);
-  const sh = shake(f, c[0] + 4, 9);
+  const l = Math.max(flash(f, 6), flash(f, c[0]) * 0.6);
+  const sh = shake(f, 9, 14);
   return (
     <Stage z={kf(f, [0, dur], [1.02, 1.62])} x={kf(f, [0, dur], [-40, 88]) + sh} y={kf(f, [0, dur], [-30, 175])}>
       <L d={0}><Sky c={l > 0.3 ? ["#6E82C0", "#AFC0EC", "#D9E3FF"] : ["#0A0F2B", "#1D2C60", "#46599A"]} /></L>
-      <L d={0.15}>{f >= c[0] && f < c[0] + 9 ? <path d="M560 60L500 250L556 246L470 470L640 212L580 218L650 60Z" fill="#FFF6CF" /> : null}{f >= c[0] + 52 && f < c[0] + 60 ? <path d="M1530 40L1480 200L1526 196L1456 400L1590 170L1544 174L1600 40Z" fill="#FFF6CF" /> : null}</L>
+      <L d={0.15}>{f >= 6 && f < 15 ? <path d="M560 60L500 250L556 246L470 470L640 212L580 218L650 60Z" fill="#FFF6CF" /> : null}{f >= c[0] && f < c[0] + 8 ? <path d="M1530 40L1480 200L1526 196L1456 400L1590 170L1544 174L1600 40Z" fill="#FFF6CF" /> : null}</L>
       <L d={0.22}>{([[180, 1050, 470, "a"], [1720, 1100, 560, "b"], [980, 1200, 690, "c"]] as const).map(([x, w, h, sd]) => <Mountain key={sd} x={x} y={860} w={w} h={h} c={mix("#22326A", "#8FA2DC", l * 0.7)} snow={mix("#7F93CC", "#FFFFFF", l * 0.8)} seed={"tmm" + sd} />)}</L>
       <L d={0.3}><CloudBank y={-20} c={mix("#2A3568", "#8C9BD0", l * 0.6)} lit={mix("#4A5A9A", "#F2F6FF", l)} seed="st1" flip v={1.1} r={210} /></L>
       <Haze y={730} c="#7E93D6" o={0.5} />
@@ -129,14 +129,14 @@ const Doorway: React.FC<SceneP> = ({ c, dur }) => {
           const e = S(f, t[i] - 3, 10);
           return (
             <g key={d.who} transform={`translate(${580 + i * 380} ${1035 - e * 14})`}>
-              <g style={{ filter: on ? `brightness(${0.9 + flash(f, t[i] - 3) * 0.35})` : "brightness(0.13)" }}>
+              <g style={{ filter: on ? `brightness(${1.12 + flash(f, t[i] - 3) * 0.35})` : "brightness(0.13)" }}>
                 <Folk who={d.who} s={1.52} feel={on ? "grit" : "calm"} look={on ? 0 : 0.2} pose={{ l: [30, 80], r: on ? [58, 96] : [20, 10] }} />
               </g>
               {on ? <g transform="translate(150 -470)"><Pop t={t[i] - 1} spin={40}><Bill n={d.owed} c={d.c} s={1.25} r={5} /></Pop></g> : null}
             </g>
           );
         })}
-        <Grade c="#22306E" o={0.26} />
+        <Grade c="#4A5AA8" o={0.2} />
         <DoorWall c="#3B2738" w={1330} top={120} />
         <Glow x={-60} y={950} r={760} o={0.5} flicker /><Glow x={1980} y={950} r={760} o={0.5} flicker />
       </L>
@@ -391,7 +391,7 @@ const HandBall: React.FC<SceneP> = ({ c, dur }) => {
   return (
     <Stage z={kf(f, [0, dur], [1, 1.12])}>
       <Alps sky={NIGHT} night ground={1010} sun={[1540, 220]} />
-      <L><Glow x={1000} y={600} r={760} o={0.6} c="#CFE0FF" /><Palm r={70 + S(f, c[0]) * 70} y={kf(f, [0, 22], [320, 0])} /><Big t={c[0]} y={170} size={140}>The debt snowball</Big></L>
+      <L><Glow x={1000} y={600} r={760} o={0.6} c="#CFE0FF" /><Palm r={70 + S(f, c[0]) * 70} y={kf(f, [0, 22], [320, 0])} /><Big t={c[0]} y={225} size={124}>The debt snowball</Big></L>
       <L d={1.6}><Snow n={70} s={1.4} /></L><Embers n={14} c="#CFE0FF" />
     </Stage>
   );
@@ -399,11 +399,11 @@ const HandBall: React.FC<SceneP> = ({ c, dur }) => {
 const ICE = [["Store card", "$500", "#E8A24A", 0.95], ["Credit card", "$2,000", "#5C86B8", 1.4], ["Car loan", "$6,000", "#3F9A76", 1.95]] as const;
 const LineUp: React.FC<SceneP> = ({ c, dur }) => {
   const f = useCurrentFrame();
-  const from = [1470, 720, 1060], to = [720, 1060, 1530];
+  const from = [1470, 720, 1060], to = [720, 1050, 1490];
   const q = R(f, c[1] - 6, 26);
   const hit = R(f, c[4] - 2, 34);
   return (
-    <Stage z={kf(f, [0, c[3], c[4], dur], [1.02, 1.05, 1.13, 1.1])} x={kf(f, [0, c[3], c[4], dur], [30, 0, -120, 0]) + shake(f, c[4], 16)} y={-14}>
+    <Stage z={kf(f, [0, c[3], c[4], dur], [1.02, 1.05, 1.13, 1.1])} x={kf(f, [0, c[3], c[4], dur], [30, 0, -50, 10]) + shake(f, c[4], 16)} y={-14}>
       <Alps sky={DAY} ground={890} sun={[1500, 200]} />
       <L>{ICE.map(([name, n, col, s], i) => <Ice key={name} x={from[i] + (to[i] - from[i]) * q} y={930 - Math.sin(q * Math.PI) * (i === 0 ? 260 : 0)} s={s * S(f, i * 5)} label={name} n={n} c={col} hit={i === 0 ? hit : 0} shine={i === 0 && f > c[3] - 10 ? 0.6 + osc(f, 14, 0.4) : 0} />)}
         {f > c[2] - 4 && f < c[3] - 6 ? <>{[1, 2].map((i) => <g key={i}><g transform={`translate(${to[i]} ${kf(f, [c[2] - 4 + i * 6, c[2] + 14 + i * 6], [200, 930 - 200 * ICE[i][3] - 30])})`}><Coin s={1.1} spin={f / 6} /></g><Tag t={c[2] + i * 5} x={to[i]} y={930 - 250 * ICE[i][3]} size={42} fill="#fff">minimum</Tag></g>)}</> : null}
@@ -471,7 +471,7 @@ const TwoPaths: React.FC<SceneP> = ({ c, dur }) => {
         {camps.slice(1).map(([x, y], i) => { const t = i === 0 ? c[2] : a >= i + 1 ? 0 : 1e9; const e = i === 0 ? S(f, t) : a >= i + 1 ? 1 : 0; return <g key={i}>{e > 0.05 ? <Glow x={x + 52} y={y - 40} r={230 * e} o={0.8} flicker /> : null}<g transform={`translate(${x + 52} ${y - 86}) scale(.72)`}><Lantern lit={e} /></g></g>; })}
         <g transform={`translate(${200 + 400 * b} ${960 - 630 * b})`} opacity={0.95}><path d="M-22 0L-26 -72Q-24 -92 0 -92Q24 -92 26 -72L22 0Z" fill="#1A2350" /><circle cy={-108} r={23} fill="#1A2350" /></g>
         <Star who="young" x={px} y={py + 6} s={0.62} feel={f > c[2] ? "joy" : "grit"} look={h > 0 && camps[i0 + 1][0] < camps[i0][0] ? -0.8 : 0.8} pose={{ walk: 1.7, lean: 4 }} />
-        <Tag t={6} x={330} y={200} size={44} fill="#C6D4F4">Cheapest route</Tag><Tag t={c[2]} x={1640} y={250} size={56} font="head" fill={BRASS} r={4}>First win!</Tag></L>
+        <Tag t={6} x={450} y={200} size={44} fill="#C6D4F4" out={c[3] + 10}>Cheapest route</Tag><Tag t={c[2]} x={1690} y={560} size={56} font="head" fill={BRASS} r={4} out={c[3] + 10}>First win!</Tag></L>
       <Fore /><L d={1.5}><Snow n={70} /></L>
     </Stage>
   );
@@ -497,13 +497,13 @@ const Street: React.FC<SceneP> = ({ c, dur }) => {
       <L d={0.15}>{range(4).map((i) => <Mountain key={i} x={200 + i * 760} y={860} w={1050} h={i % 2 ? 620 : 500} c="#83A0D0" seed={"vi" + i} />)}</L><Haze y={760} c="#FFE9CC" o={0.6} />
       <L d={0.5}>{range(20).map((i) => <Pine key={i} x={-200 + i * 190} y={800 + (i % 3) * 12} s={0.6 + (i % 4) * 0.08} c={mix("#4B7F88", "#4E9A62", thaw)} snow={thaw < 0.5} />)}<rect x={-600} y={790} width={4800} height={700} fill={mix("#D9E6F7", "#B4D995", thaw)} /></L>
       <L><Paper d="M-900 885H5200V1700H-900Z" fill={ground} lift={16} /><path d="M-900 985H5200" stroke={mix("#C9D8EF", "#7FB56C", thaw)} strokeWidth={52} opacity={0.6} />
-        {DEBTS.map((d, i) => <Shop key={d.who} x={stops[i] + 130} y={905} name={["Bakery", "Smithy", "The Inn"][i]} wall={["#E3A05F", "#8C7F92", "#C98A5E"][i]} awn={["#D96C4C", "#3F5F8A", "#2F7A5E"][i]} w={620} h={[520, 480, 580][i]} lit={0.9} />)}
-        {[[-60, 0.95], [1650, 1], [3030, 0.9]].map(([hx, s], i) => <House key={i} x={hx} y={895} s={s} snow={thaw < 0.4} smoke wall={["#C98A5E", "#D9B98A", "#B98A9A"][i]} roof={["#5E4470", "#8A4A3E", "#3F5F8A"][i]} lit={0.5} />)}
-        <Glow x={2330} y={760} r={420} c="#FF8A3C" o={0.7} flicker />
-        <g transform="translate(2650 930)"><Paper d="M-90 -70H70Q100 -66 120 -44Q60 -36 30 -20V20H60V44H-70V20H-40V-20Q-80 -30 -90 -70Z" fill="#4A4658" lift={8} dir={1} /></g>
+        {DEBTS.map((d, i) => <Shop key={d.who} x={stops[i] + 330} y={905} name={["Bakery", "Smithy", "The Inn"][i]} wall={["#E3A05F", "#8C7F92", "#C98A5E"][i]} awn={["#D96C4C", "#3F5F8A", "#2F7A5E"][i]} w={620} h={[520, 480, 580][i]} lit={0.9} />)}
+        {[[-60, 0.95], [1790, 0.95], [3190, 0.9]].map(([hx, s], i) => <House key={i} x={hx} y={895} s={s} snow={thaw < 0.4} smoke wall={["#C98A5E", "#D9B98A", "#B98A9A"][i]} roof={["#5E4470", "#8A4A3E", "#3F5F8A"][i]} lit={0.5} />)}
+        <Glow x={2560} y={800} r={380} c="#FF8A3C" o={0.7} flicker />
+        <g transform="translate(2800 940)"><Paper d="M-90 -70H70Q100 -66 120 -44Q60 -36 30 -20V20H60V44H-70V20H-40V-20Q-80 -30 -90 -70Z" fill="#4A4658" lift={8} dir={1} /></g>
         {DEBTS.map((d, i) => { const done = R(f, paid[i], 26), near = f > paid[i]; return <g key={d.who}><Folk who={d.who} x={stops[i] + 110} y={962} s={1.18} feel={near ? "joy" : "calm"} look={-0.8} pose={near ? { l: [70, 50], r: [128, 20] } : { l: [40, 60], r: [22, 20] }} /><g transform={`translate(${stops[i] - 40} ${330 + osc(f, 60, 6)})`}>{done < 1 ? <Bill n={d.owed} c={d.c} s={1.6} r={-4} paid={done} /> : null}{near ? <Check x={0} y={0} t={paid[i] + 14} s={1.5} /> : null}</g>{near ? <Burst x={stops[i] - 40} y={330} q={R(f, paid[i] + 8, 26)} c="#FFE27A" n={14} s={0.7} /> : null}</g>; })}
-        <Star who="young" x={x} y={968} s={1.24} feel={f > c[1] ? "happy" : "calm"} look={0.8} pose={walking ? { walk: 1.5, l: [20, 10], r: [30, 20] } : { l: [18, 10], r: [74, 20] }} holdR={<g transform="translate(6 60)"><Bag s={bag} /></g>} holdL={<Lantern s={0.85} lit={lit} />} />
         {lit > 0.05 ? <Glow x={x - 50} y={840} r={330 * lit} o={0.75} flicker /> : null}
+        <Star who="young" x={x} y={968} s={1.24} feel={f > c[1] ? "happy" : "calm"} look={0.8} pose={walking ? { walk: 1.5, l: [20, 10], r: [30, 20] } : { l: [18, 10], r: [74, 20] }} holdR={<g transform="translate(6 60)"><Bag s={bag} /></g>} holdL={<Lantern s={0.85} lit={lit} />} />
         {f > c[0] - 6 && f < c[1] ? <Flow from={[800, 760]} to={[960, 700]} arc={70} n={3} v={22} s={0.7} /> : null}
         {thaw > 0.35 ? range(40).map((i) => { const fx = 1700 + i * 78, e = R(thaw, 0.35 + (i / 40) * 0.5, 0.15); return e > 0 ? <g key={i} transform={at(fx, 1010 + (i % 3) * 22, e)}><path d="M0 0V-24" stroke="#4E8B57" strokeWidth={5} /><circle cy={-28} r={9} fill={["#FF8FA3", "#FFE27A", "#fff"][i % 3]} /><circle cy={-28} r={4} fill="#F28C3B" /></g> : null; }) : null}
       </L>
@@ -531,11 +531,11 @@ const Supper: React.FC<SceneP> = ({ dur }) => {
   return (
     <Stage z={kf(f, [0, dur], [1.02, 1.1])}>
       <Room wall="#8A5548" floor="#5E3628" y={860}><Window x={960} y={300} w={460} h={300} sky="#F2A07A"><circle cx={230} cy={210} r={70} fill="#FFE08A" /><Mountain x={240} y={320} w={520} h={180} c="#8A5C9E" /></Window></Room>
-      <L><Folk who="baker" x={330} y={960} s={1.35} feel="joy" look={0.6} pose={{ l: [30, 40], r: [90, 50] }} /><Folk who="smith" x={1240} y={960} s={1.35} feel="happy" look={-0.5} talk pose={{ l: [80, 50], r: [30, 50] }} /><Folk who="inn" x={1620} y={960} s={1.35} feel="joy" look={-0.6} pose={{ l: [90, 50], r: [30, 40] }} />
+      <L><Glow x={970} y={620} r={1000} o={0.75} flicker /><Folk who="baker" x={330} y={960} s={1.35} feel="joy" look={0.6} pose={{ l: [30, 40], r: [90, 50] }} /><Folk who="smith" x={1240} y={960} s={1.35} feel="happy" look={-0.5} talk pose={{ l: [80, 50], r: [30, 50] }} /><Folk who="inn" x={1620} y={960} s={1.35} feel="joy" look={-0.6} pose={{ l: [90, 50], r: [30, 40] }} />
         <Star who="young" x={780} y={960} s={1.35} feel="happy" look={osc(f, 60, 0.8)} pose={{ l: [96, 40], r: [96, 40] }} />
         <Paper d={rr(110, 770, 1700, 60, 14)} fill="#A5653F" lift={16} dir={1} /><path d="M190 830V1200M1730 830V1200" stroke="#7B4A34" strokeWidth={46} /><Paper d="M480 770H1430V850L1360 826L1290 850L1220 826L1150 850L1080 826L1010 850L940 826L870 850L800 826L730 850L660 826L590 850L520 826L480 842Z" fill="#FFF6E3" lift={5} dir={1} />
         <g transform="translate(560 742)"><Loaf s={1.1} /></g><g transform="translate(1160 768)"><Paper d="M-80 -60H80Q76 0 40 0H-40Q-76 0 -80 -60Z" fill="#5C86B8" lift={7} dir={1} /><ellipse cy={-60} rx={80} ry={14} fill="#E8A24A" /><Steam x={0} y={-80} /></g>{[330, 780, 1430, 1660].map((x) => <g key={x} transform={`translate(${x} 768)`}><ellipse cy={-4} rx={62} ry={12} fill="#fff" /><ellipse cy={-6} rx={40} ry={7} fill="#E3D5BC" /></g>)}
-        <g transform="translate(970 610)"><Lantern s={1.45} /></g><Glow x={970} y={700} r={950} o={0.9} flicker /></L>
+        <g transform="translate(970 610)"><Lantern s={1.45} /></g><Glow x={970} y={700} r={330} o={0.45} flicker /></L>
       <Embers n={26} />
     </Stage>
   );
@@ -568,7 +568,7 @@ const List: React.FC<SceneP> = ({ c, dur }) => {
         {f > c[2] - 4 && f < c[3] ? <Flow from={[1700, 900]} to={[1230, 430]} arc={190} n={9} v={26} s={1.05} t={c[2] - 4} /> : null}
         <Pop t={c[1] + 26} x={1610} y={675} out={c[2] - 8}><Paper d={rr(-140, -58, 280, 116, 20)} fill="#2E9A66" lift={8} dir={1} /><T size={42} fill="#fff" max={12}>minimum on autopilot</T></Pop>
         {f < c[1] ? <g transform={`translate(${px + 20} ${py + 20 + osc(f, 6, 7)}) rotate(38)`}><Paper d="M-16 -40H16V-420H-16Z" fill="#F2B632" lift={16} dir={1} /><path d="M-16 -40L0 6L16 -40Z" fill="#F6E0B8" /><path d="M-6 -12L0 6L6 -12Z" fill="#231a2b" /><rect x={-16} y={-454} width={32} height={36} fill="#E8879A" /></g> : null}
-        {done ? <><Burst x={860} y={420} q={R(f, c[3] + 6, 32)} c="#FFE27A" n={30} s={1.5} /><Tag t={c[3] + 10} x={1610} y={330} size={66} font="head" fill={RED} ink="#fff" r={7}>One down!</Tag></> : null}
+        {done ? <><Burst x={860} y={420} q={R(f, c[3] + 6, 32)} c="#FFE27A" n={30} s={1.5} /><Tag t={c[3] + 10} x={1540} y={300} size={62} font="head" fill={RED} ink="#fff" r={7}>One down!</Tag></> : null}
       </L><Embers n={16} />
     </Stage>
   );
@@ -598,9 +598,9 @@ const Goodnight: React.FC<SceneP> = ({ c, dur }) => {
       <L d={0.22}><Mountain x={300} y={860} w={1100} h={480} c="#2F4080" snow="#8FA2D8" seed="gn1" /><Mountain x={1050} y={860} w={1000} h={400} c="#2F4080" snow="#8FA2D8" seed="gn2" /></L><Haze y={780} c="#7E93D6" o={0.6} />
       <L>{on > 0 ? <><Beam x={1430} y={290} a={180 + osc(f, 240, 16)} o={0.6 * on} w={210} /><Beam x={1430} y={290} a={osc(f, 240, 16)} o={0.5 * on} w={210} /></> : null}
         <Hill y={880} amp={16} c="#8FA2DC" seed="gn3" /><g transform="translate(1430 900)"><Paper d="M-120 0L-78 -520H78L120 0Z" fill="#F2E6D2" lift={16} dir={1} /><path d="M-110 -120L-96 -290H96L110 -120Z" fill={RED} /><path d="M78 -520L120 0H50L34 -520Z" fill="#1a1030" opacity={0.16} /><Paper d={rr(-104, -548, 208, 32, 8)} fill={NAVY} lift={6} dir={1} /><rect x={-58} y={-664} width={116} height={118} fill={mix("#5a6a80", "#FFE9A0", on)} /><path d="M-58 -664V-546M0 -664V-546M58 -664V-546" stroke={NAVY} strokeWidth={9} /><Paper d="M-84 -660L0 -740L84 -660Z" fill={RED} lift={6} dir={1} /><path d="M-34 0V-86Q0 -124 34 -86V0Z" fill="#5B3A2A" /></g>
-        <Glow x={1430} y={290} r={620 * on} o={0.95} flicker />
+        <Glow x={1430} y={290} r={520 * on} o={0.9} flicker />
+        <Glow x={985} y={800} r={560 * on} o={0.8} flicker />
         <Star who="ezra" x={840} y={985} s={1.35} feel="calm" look={0.5} pose={{ l: [18, 8], r: [f > c[2] - 10 ? 108 : 40, 14] }} holdR={<Lantern s={1.15} lit={on} />} /><Star who="otto" x={560} y={985} s={0.8} feel="happy" look={0.8} bare={false} />
-        <Glow x={980} y={740} r={520 * on} o={0.85} flicker />
         <g opacity={R(f, c[2] + 34, 14)}><T x={960} y={70} size={34} fill="#C6D4F4">This is education, not personal financial advice.</T></g></L>
       <Fore /><L d={1.5}><Snow n={70} /></L><Embers n={24} />
     </Stage>

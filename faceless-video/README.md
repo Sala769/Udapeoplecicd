@@ -75,6 +75,12 @@ from the narration, in order, each with an optional sound (`"boat:splash"`; soun
 `effect()` in `scripts/music.py`). `python scripts/check_cues.py <slug>` checks that every
 cue is really spoken.
 
+A scene can also have `lead` (seconds of picture and sound before the first word) and `open`
+(the sound it starts with). Long sounds and beds sink while someone speaks.
+
+`total-money-makeover-sample` is a three-minute style sample with Ezra; the villagers he owes
+are in `src/cinema/villagers.tsx`.
+
 **Drawings:** `src/cinema/films/<book>.tsx` has one component per scene `id`, plus `thumb`.
 It receives `c` (the frame of each cue) and `dur`. Register new films in
 `src/cinema/films/index.ts`. Shared parts are `lib.tsx` (camera, layers, labels),
