@@ -18,6 +18,7 @@ How to run the tools is in [README.md](README.md).
 - His colours stay the same in every video, and his life story has to match from video to video.
 - He gets an introduction video that tells his background, built on the story of young Ezra
   losing everything on one boat.
+  It is `content/books/meet-ezra.yaml`, about 2 minutes 40, and waits for Ahmed's review.
 
 ### How every long video runs
 1. **Trouble:** a fictional story of how Ezra got into a problem that fits the book.
@@ -87,6 +88,7 @@ The lantern is dark while he is wrong and lights when the lesson lands.
 
 ### Sound
 - Visible events get their own sound, and each scene gets a background such as sea, wind or rain.
+- Background sounds and thunder sink while Ezra speaks, so every word stays clear.
 - Sounds and music are made by `scripts/music.py`, so there is nothing to license.
 
 ### Script length
