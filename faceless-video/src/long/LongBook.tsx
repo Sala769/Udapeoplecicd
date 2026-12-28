@@ -10,6 +10,7 @@ import {
 import { Art } from "./art";
 import { Background } from "./backgrounds";
 import { H, W, pop, ramp } from "./kit";
+import { Remind } from "./scenes/remind";
 import * as basic from "./scenes/basic";
 import * as sig from "./scenes/signature";
 import { THEMES, Theme } from "./themes";
@@ -39,6 +40,7 @@ const SCENES = {
   bubble: sig.Bubble,
   tablet: sig.Tablet,
   series: basic.Series,
+  remind: Remind,
 } as const;
 
 export type BookData = {

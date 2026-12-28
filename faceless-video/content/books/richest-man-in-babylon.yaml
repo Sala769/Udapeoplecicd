@@ -21,6 +21,15 @@ scenes:
   say: >-
     In the 1920s, a businessman named George Clason wrote short parables about money, set in ancient Babylon. Banks and insurance firms handed them out, and they became The Richest Man in Babylon.
     The stories are invented, but the habits in them have lasted.
+- type: remind
+  title: "Before we begin"
+  items:
+  - {do: like, at: "like"}
+  - {do: share, at: "share"}
+  - {do: subscribe, at: "subscribe"}
+  - {do: comment, at: "comment"}
+  say: >-
+    A quick reminder before we begin: like, share, subscribe, and leave a comment.
 - type: story
   title: "Two friends with empty purses"
   items:

@@ -643,7 +643,7 @@ export const Timeline: React.FC<SceneProps> = ({ p, f, at, T }) => {
 /** One big idea, with an illustration. */
 export const Quote: React.FC<SceneProps> = ({ p, f, T }) => {
   const s = pop(f, 0, 13);
-  const lines = wrap(p.text, 30);
+  const lines = wrap(p.text, T.name === "desert" ? 24 : 30); // Cinzel is wide
   return (
     <g>
       <g

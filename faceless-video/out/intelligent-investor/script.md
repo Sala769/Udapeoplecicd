@@ -4,6 +4,8 @@
 
 In 1949, a professor and fund manager named Benjamin Graham published a book about how to invest without fooling yourself. Warren Buffett, who studied under him, has called it the best book on investing ever written. It is called The Intelligent Investor.
 
+A quick reminder before we begin: like, share, subscribe, and leave a comment.
+
 Graham knew what it was to lose money. His family fell into hardship after his father died. Later, as a successful money manager, he suffered heavy losses in the crash that began in 1929. So his method is not about getting rich quickly. It is about not being destroyed, and earning a satisfactory return with your eyes open.
 
 By intelligent, Graham did not mean a high IQ. He meant patient, disciplined, willing to learn, and able to keep your emotions under control. In his view, an ordinary person with that temperament can do better than a brilliant person without it.

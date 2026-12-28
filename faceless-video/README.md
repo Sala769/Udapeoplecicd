@@ -34,8 +34,13 @@ word you name with `at:`. Write "dollars" rather than "$".
 
 Scene types: `cover chapter story list bars growth donut compare flow timeline
 quote stat grid action` plus the illustrations `iceberg mrmarket bridge leak
-haystack trek walk bubble tablet`. The existing books show each one's fields.
+haystack trek walk bubble tablet` and `remind` (see below). The existing books show each one's fields.
 Themes live in `src/long/themes.ts`, drawings in `src/long/art.tsx`.
+
+**Like, share, subscribe, comment:** a `remind` scene directly after the cover plays before the
+series card. Each theme draws it differently (wax seals, rising bars, flags on a ridge,
+darts, clay tablets). Each item has `do` (`like`, `share`, `subscribe` or `comment`) and
+`at`, the word that sets it off.
 
 **Music and series card:** `scripts/music.py` synthesises a calm track per theme and
 the chime on the series card shown after the first scene. To use your own track, save it

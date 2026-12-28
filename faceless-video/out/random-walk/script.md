@@ -4,6 +4,8 @@
 
 In 1973, a Princeton economist made a cheeky claim. A blindfolded monkey throwing darts at the stock pages could pick shares about as well as the experts. The book was A Random Walk Down Wall Street, by Burton Malkiel.
 
+A quick reminder before we begin: like, share, subscribe, and leave a comment.
+
 A random walk is a path where the next step cannot be predicted from the steps before. Malkiel argues that short term share prices behave much like that. It does not mean prices are meaningless, or that markets never make mistakes. It means that in the short term, it is very hard to know which way the next move will go.
 
 ## 1. Two theories of value

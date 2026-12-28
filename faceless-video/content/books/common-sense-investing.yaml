@@ -20,6 +20,15 @@ scenes:
   thumb: {headline: "The tiny fee that eats your future", art: piggy}
   say: >-
     What if the best way to invest was also the dullest, the cheapest, and the easiest? That is the argument of The Little Book of Common Sense Investing, by John Bogle.
+- type: remind
+  title: "Before we begin"
+  items:
+  - {do: like, at: "like"}
+  - {do: share, at: "share"}
+  - {do: subscribe, at: "subscribe"}
+  - {do: comment, at: "comment"}
+  say: >-
+    A quick reminder before we begin: like, share, subscribe, and leave a comment.
 - type: story
   title: "The man behind the index fund"
   arrows: true
