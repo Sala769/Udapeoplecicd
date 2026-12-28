@@ -1,55 +1,57 @@
 # Die With Zero by Bill Perkins
 
-## Intro: the opposite advice
+## Next summer
 
-Ten books on this shelf have told you, one way or another, to save. This one is going to argue with all of them. Imagine that your life is a train. It leaves at sunrise, and it only goes one way. You can load coins into the luggage car at every single station. But at the last stop, you have to get off, and the luggage stays on the train. This is Die With Zero, by Bill Perkins.
+I once saved a ticket for so long that it broke my heart. My best friend was Benno, who played the fiddle on the quay. And every June, he stood at my window with two tickets. Come with me! The little train goes up the mountain, above the clouds. And at night, the whole sky dances! Next summer, I said. First, I must save a little more. And I dropped my coins into a chest, and wrote one word on it. Someday.
 
-One quick stop for postcards. A like is the stamp. Write a comment, share it with a travel friend, and subscribe. All aboard!
+Seven summers, he asked. Seven summers, I said, next year. And then, the chest was full! I bought the best two seats, with gold on the edges, and I ran to the platform. Benno was there. He was leaning on a stick. He looked up at the mountain, and the three hundred stairs to the top. And he smiled at me. Ezra, my friend, he said. I had the knees for this six summers ago.
 
-## 1. The hours you never spend
+Now, your train leaves in one minute. You only need four stamps! Like. Comment. Share. Subscribe! All aboard.
 
-Perkins is an energy trader, and he thinks about waste. Money, he says, is stored up life energy. You traded hours of your one life to get it. So if you die with a million dollars that you never used, you did not win. You worked thousands of hours for nothing. All of those unspent coins are mornings, dinners and journeys that never happened.
+## The other side of saving
 
-You may know the old fable. The ant works all summer, while the grasshopper sings. Winter comes, the grasshopper starves, and we are told to be the ant. But Perkins asks a question that the story leaves out. When does the ant get to play? If the answer is never, then the ant has a problem too. The aim is not to be the grasshopper. It is to find the balance between them.
+I am Ezra Wick, and I wish that this book had found me sooner. Die With Zero, by Bill Perkins. Every other book on my shelf told me to save. This one wants to argue with all of them. Let us hear it out.
 
-## 2. The memory dividend
+## The hours you never spend
 
-In his twenties, he had a friend and roommate called Jason, who earned almost nothing. Jason decided to go backpacking through Europe for about three months, and he borrowed around ten thousand dollars, from a loan shark, to do it. Please don't copy the loan. But Jason came home changed, and called it a bargain. Perkins finally made his own trip at thirty, and felt that he was already too old, and too busy, for that version of it. The train had passed that station.
+Perkins is an energy trader, and he hates waste. You give hours of your life, he says, and you get money for them. So if you die with a million dollars that you never used, you did not win. You worked thousands of hours for nothing. All of those unspent coins are mornings, and dinners, and journeys that never happened.
 
-This leads to the loveliest idea in the book. When you buy an experience, you do not only get the day itself. You get the photograph. You get the story, told again at dinner. And again, twenty years later, with the details slightly improved. He calls this the memory dividend. And like any dividend, the earlier you invest, the more years it pays you. That is a real reason to do some things sooner.
+You know the old story. The ant works all summer, while the grasshopper sings. Then winter comes, and the grasshopper is sorry. But the story leaves out one question. When does the ant get to play?
 
-## 3. Health, time and money
+## The memory dividend
 
-To enjoy anything, you need three things at once. Health, time, and money. The trouble is that they arrive on different trains. When you are young, you have health and time, and no money. In the middle, you have money and health, and no time. And when you are old, you have money and time, but the hill looks steeper. So money loses some of its power as you age. The same dollar simply buys less adventure at eighty.
+When they were young, his friend Jason went backpacking through Europe. He borrowed about ten thousand dollars for it, from a loan shark! Please do not copy that part. But Jason came home changed, and he called it a bargain. Perkins went at thirty, and it was not the same. That train had already left.
 
-So he suggests a small exercise, called time buckets. Draw your life as a row of buckets, five or ten years each. Your twenties. Your thirties. Your forties and fifties. Your sixties, and beyond. Now take everything that you hope to do, and drop each one in the bucket where it belongs. You will notice something. The hiking, the dancing, the small children on your shoulders. They do not fit in the last bucket. They have a date on them.
+Because you do not only get the day. You keep the picture. You tell the story at dinner, and again, and twenty years later, again, a little better each time. He calls it the memory dividend. The earlier you buy the memory, the longer it pays you.
 
-He tells a small story about this. He used to watch a certain children's film with his daughter, over and over. Then one day he suggested it, and she was not interested. She had outgrown it. Nobody had announced that the last time was the last time. We go through many small endings like that, he says. The parent of a toddler. The person who plays football on Sundays. The doors close quietly, behind you.
+## Three trains
 
-## 4. When to stop climbing
+To enjoy anything, you need three things. Health, time, and money. And they come on three different trains. When you are young, the money is late. In the middle, the time is late. And when you are old, the health is late. Benno's knees did not wait for my coins.
 
-Now, the controversial part. Most people try to make their pile of money grow for ever. Perkins says that it should have a peak, and that the peak is a date, and not a number. For most people, he puts it somewhere between 45 and 60, once you have enough to live on. After that, you begin to spend the pile down on purpose, while you are still well enough to enjoy it.
+So draw your life as a row of buckets. Your twenties. Your thirties. Your forties and fifties. Your sixties, and beyond. Now drop every dream into the bucket where it belongs. The hiking, and the dancing, and the children on your shoulders. They do not all fit into the last one. They have a date on them.
 
-How much is enough? First, make sure that you can survive. His rough rule of thumb is seventy percent of your yearly spending, multiplied by the years you expect to have left. It is less than the full amount, because the rest should earn some interest while it waits. But it is only a starting point. It says nothing about a crash in the wrong year, or the cost of care homes. So treat it as a floor, and build above it.
+## When to stop climbing
 
-## 5. Give while you can watch
+Then comes the bold part. Your pile of money should not grow for ever, he says. It should have a peak. And the peak is a date, not a number. For most people, somewhere between 45 and 60, once they have enough to live on. After that, they spend it down, on purpose.
 
-What about the children? Dying with zero does not mean leaving them nothing. It means giving it to them sooner. The typical inheritance arrives when the child is around sixty, long after the money would have changed their life. He suggests the years between 26 and 35. That is old enough to be sensible with it, and young enough for it to matter. A first home. A baby. A business. And you get to be there, to see it.
+## Give while you can watch
 
-One story shows how timing changes everything. When he started to do well, Perkins gave his grandmother ten thousand dollars. She bought him one sweater, which he thinks cost around fifty dollars. That was all that she ever seemed to spend. She kept the good furniture under plastic covers, saving it for a special day. Money can't help somebody who has forgotten how to use it. That is a habit, and it needs practice.
+And the children? Give it to them sooner. Many people inherit at around sixty, when the hard years are already over. He says that the best age is between 26 and 35. A first home. A baby. A little shop. And you are still there, to see it.
 
-## 6. Putting the book on trial
+Once, he gave his grandmother ten thousand dollars. And she bought one sweater, for him! She kept the good sofa under plastic, for a special day. Spending well is a habit. It needs practice, too.
 
-So, let's put it on trial. The biggest problem is obvious. Nobody knows the date. Plan to run out at eighty five, and you may well live to ninety seven. A bad market just after you stop working can wreck the plan. Care can be terribly expensive. A guaranteed income for life, called an annuity, can help with this, and he recommends looking at one. But they are complicated, and good ones that keep up with inflation are hard to find.
+## Is the book fair?
 
-And remember who is talking. A wealthy trader can take risks that a cleaner can't. This book is written for people whose luggage car is already filling up. If yours is empty, then the first ten books come first. Others have said that it leans too much towards pleasure. A good life is also purpose, and work that you love, and people who need you. Those rarely cost very much, and they pay a memory dividend as well.
+Now, is the book fair? The trouble is easy to see. Nobody knows the date! You plan for eighty five, and then you live to ninety seven. One bad market can hurt the plan. And care for the old can cost a fortune.
 
-So, my verdict. You do not need to hit zero. That is a direction, and not a destination. Keep the safety net from the other books. Keep the index fund, and the emergency money. But let this book ask you one question every year. Is there something that I am putting off, that I won't be able to do later? The ant and the grasshopper can share a table. You just have to invite them both.
+And remember who is talking. A rich trader wrote this, for people whose wagon is already filling up. If yours is empty, fill it first. My other books can help. Zero is a direction. It is not a dare! And the people who need you cost very little.
 
-## Your action plan
+## Three hundred stairs
 
-Here is your plan. One. Draw your buckets, and put ten experiences where they really belong. Two. Look at the bucket that you are in right now, choose one of them, and put a date on it. Three. Check your floor, so that you know what you must never spend. Four. If you plan to give, to family or to a cause, give a little of it this year, while you can watch it grow.
+I could not buy back his knees. But one more June was here. So this time, I stood at his window. I opened the chest. I bought a good strong chair, with two long poles. And I bought tickets for the whole quay! The baker came. Old Tam came. Even the goat came. And we carried Benno up, all three hundred stairs, and he complained about every one! We sat down above the clouds. It got dark. And then, the whole sky danced. And Benno took out his fiddle. That night cost me sixty coins. And it has been paying me for forty years.
 
-## Closing
+## Your turn
 
-The sun has gone down, and our train is running under the stars. Eleven books, one shelf. Ten of them taught you how to fill the luggage car. This one asks you to look out of the window while you still can. So save well. And then, every now and then, get off at a station. This was education, not personal financial advice. Thank you for travelling with us.
+Now it is your turn. Draw your buckets, and drop your dreams in. Pick one from this bucket, and put a date on it. Not someday. A date! Know your floor. That is the money that you never touch. Give something small this year, while you can see the smile.
+
+Benno is gone now. I still have my ticket. It is soft from my pocket, and you can hardly read it. So save well, my friend. But if somebody is standing at your window, go. I will keep the lantern lit.

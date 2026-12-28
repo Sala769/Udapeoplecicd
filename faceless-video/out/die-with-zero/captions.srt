@@ -1,1100 +1,884 @@
 1
-00:00:00,126 --> 00:00:01,926
-Ten books on this shelf have told you,
+00:00:01,100 --> 00:00:03,212
+I once saved a ticket for so long
 
 2
-00:00:01,926 --> 00:00:03,036
-one way or another,
+00:00:03,212 --> 00:00:04,868
+that it broke my heart.
 
 3
-00:00:03,036 --> 00:00:04,261
-to save.
+00:00:04,868 --> 00:00:06,438
+My best friend was Benno,
 
 4
-00:00:04,261 --> 00:00:05,961
-This one is going to argue with all
+00:00:06,438 --> 00:00:08,702
+who played the fiddle on the quay.
 
 5
-00:00:05,961 --> 00:00:06,936
-of them.
+00:00:08,702 --> 00:00:09,696
+And every June,
 
 6
-00:00:06,936 --> 00:00:09,561
-Imagine that your life is a train.
+00:00:09,696 --> 00:00:12,248
+he stood at my window with two tickets.
 
 7
-00:00:09,561 --> 00:00:11,111
-It leaves at sunrise,
+00:00:12,248 --> 00:00:13,048
+Come with me!
 
 8
-00:00:11,111 --> 00:00:13,311
-and it only goes one way.
+00:00:13,048 --> 00:00:15,290
+The little train goes up the mountain,
 
 9
-00:00:13,311 --> 00:00:15,561
-You can load coins into the luggage car
+00:00:15,290 --> 00:00:16,498
+above the clouds.
 
 10
-00:00:15,561 --> 00:00:17,661
-at every single station.
+00:00:16,498 --> 00:00:17,428
+And at night,
 
 11
-00:00:17,661 --> 00:00:18,986
-But at the last stop,
+00:00:17,428 --> 00:00:18,612
+the whole sky dances!
 
 12
-00:00:18,986 --> 00:00:20,136
-you have to get off,
+00:00:18,612 --> 00:00:19,382
+Next summer,
 
 13
-00:00:20,136 --> 00:00:22,536
-and the luggage stays on the train.
+00:00:19,382 --> 00:00:20,142
+I said.
 
 14
-00:00:22,536 --> 00:00:24,286
-This is Die With Zero,
-
-15
-00:00:24,286 --> 00:00:25,783
-by Bill Perkins.
-
-16
-00:00:26,074 --> 00:00:28,249
-One quick stop for postcards.
-
-17
-00:00:28,249 --> 00:00:30,099
-A like is the stamp.
-
-18
-00:00:30,099 --> 00:00:31,224
-Write a comment,
-
-19
-00:00:31,224 --> 00:00:32,624
-share it with a travel friend,
-
-20
-00:00:32,624 --> 00:00:33,899
-and subscribe.
-
-21
-00:00:33,899 --> 00:00:35,065
-All aboard!
-
-22
-00:00:38,895 --> 00:00:40,770
-Perkins is an energy trader,
-
-23
-00:00:40,770 --> 00:00:42,745
-and he thinks about waste.
-
-24
-00:00:42,745 --> 00:00:43,270
-Money,
-
-25
-00:00:43,270 --> 00:00:44,015
-he says,
-
-26
-00:00:44,015 --> 00:00:45,990
-is stored up life energy.
-
-27
-00:00:45,990 --> 00:00:47,915
-You traded hours of your one life to
-
-28
-00:00:47,915 --> 00:00:48,840
-get it.
-
-29
-00:00:48,840 --> 00:00:50,915
-So if you die with a million dollars
-
-30
-00:00:50,915 --> 00:00:52,315
-that you never used,
-
-31
-00:00:52,315 --> 00:00:53,915
-you did not win.
-
-32
-00:00:53,915 --> 00:00:56,790
-You worked thousands of hours for nothing.
-
-33
-00:00:56,790 --> 00:00:59,790
-All of those unspent coins are mornings,
-
-34
-00:00:59,790 --> 00:01:02,439
-dinners and journeys that never happened.
-
-35
-00:01:02,665 --> 00:01:04,490
-You may know the old fable.
-
-36
-00:01:04,490 --> 00:01:06,070
-The ant works all summer,
-
-37
-00:01:06,070 --> 00:01:08,295
-while the grasshopper sings.
-
-38
-00:01:08,295 --> 00:01:09,305
-Winter comes,
-
-39
-00:01:09,305 --> 00:01:10,770
-the grasshopper starves,
-
-40
-00:01:10,770 --> 00:01:12,795
-and we are told to be the ant.
-
-41
-00:01:12,795 --> 00:01:15,295
-But Perkins asks a question that the story
-
-42
-00:01:15,295 --> 00:01:16,620
-leaves out.
-
-43
-00:01:16,620 --> 00:01:18,595
-When does the ant get to play?
-
-44
-00:01:18,595 --> 00:01:20,070
-If the answer is never,
-
-45
-00:01:20,070 --> 00:01:22,095
-then the ant has a problem too.
-
-46
-00:01:22,370 --> 00:01:24,920
-The aim is not to be the grasshopper.
-
-47
-00:01:24,920 --> 00:01:27,161
-It is to find the balance between them.
-
-48
-00:01:27,798 --> 00:01:28,723
-In his twenties,
-
-49
-00:01:28,723 --> 00:01:30,823
-he had a friend and roommate called Jason,
-
-50
-00:01:30,823 --> 00:01:32,773
-who earned almost nothing.
-
-51
-00:01:32,773 --> 00:01:34,798
-Jason decided to go backpacking through
-
-52
-00:01:34,798 --> 00:01:36,638
-Europe for about three months,
-
-53
-00:01:36,638 --> 00:01:38,838
-and he borrowed around ten thousand dollars,
-
-54
-00:01:38,838 --> 00:01:39,948
-from a loan shark,
-
-55
-00:01:39,948 --> 00:01:40,973
-to do it.
-
-56
-00:01:40,973 --> 00:01:42,723
-Please don't copy the loan.
-
-57
-00:01:42,723 --> 00:01:44,548
-But Jason came home changed,
-
-58
-00:01:44,548 --> 00:01:46,298
-and called it a bargain.
-
-59
-00:01:46,298 --> 00:01:49,298
-Perkins finally made his own trip at thirty,
-
-60
-00:01:49,298 --> 00:01:51,248
-and felt that he was already too old,
-
-61
-00:01:51,248 --> 00:01:52,133
-and too busy,
-
-62
-00:01:52,133 --> 00:01:53,733
-for that version of it.
-
-63
-00:01:53,733 --> 00:01:55,890
-The train had passed that station.
-
-64
-00:01:56,116 --> 00:01:58,341
-This leads to the loveliest idea in
-
-65
-00:01:58,341 --> 00:01:59,441
-the book.
-
-66
-00:01:59,441 --> 00:02:01,066
-When you buy an experience,
-
-67
-00:02:01,066 --> 00:02:03,441
-you do not only get the day itself.
-
-68
-00:02:03,441 --> 00:02:05,041
-You get the photograph.
-
-69
-00:02:05,041 --> 00:02:06,141
-You get the story,
-
-70
-00:02:06,141 --> 00:02:07,741
-told again at dinner.
-
-71
-00:02:07,741 --> 00:02:08,541
-And again,
-
-72
-00:02:08,541 --> 00:02:09,611
-twenty years later,
-
-73
-00:02:09,611 --> 00:02:12,311
-with the details slightly improved.
-
-74
-00:02:12,311 --> 00:02:14,636
-He calls this the memory dividend.
-
-75
-00:02:14,636 --> 00:02:15,826
-And like any dividend,
-
-76
-00:02:15,826 --> 00:02:17,351
-the earlier you invest,
-
-77
-00:02:17,351 --> 00:02:19,051
-the more years it pays you.
-
-78
-00:02:19,276 --> 00:02:20,976
-That is a real reason to do some
-
-79
-00:02:20,976 --> 00:02:22,157
-things sooner.
-
-80
-00:02:22,812 --> 00:02:24,032
-To enjoy anything,
-
-81
-00:02:24,032 --> 00:02:26,157
-you need three things at once.
-
-82
-00:02:26,157 --> 00:02:26,647
-Health,
-
-83
-00:02:26,647 --> 00:02:27,072
-time,
-
-84
-00:02:27,072 --> 00:02:27,947
-and money.
-
-85
-00:02:27,947 --> 00:02:29,622
-The trouble is that they arrive on
-
-86
-00:02:29,622 --> 00:02:30,997
-different trains.
-
-87
-00:02:30,997 --> 00:02:31,972
-When you are young,
-
-88
-00:02:31,972 --> 00:02:33,347
-you have health and time,
-
-89
-00:02:33,347 --> 00:02:34,747
-and no money.
-
-90
-00:02:34,747 --> 00:02:35,437
-In the middle,
-
-91
-00:02:35,437 --> 00:02:36,757
-you have money and health,
-
-92
-00:02:36,757 --> 00:02:38,032
-and no time.
-
-93
-00:02:38,032 --> 00:02:39,157
-And when you are old,
-
-94
-00:02:39,157 --> 00:02:40,607
-you have money and time,
-
-95
-00:02:40,607 --> 00:02:42,407
-but the hill looks steeper.
-
-96
-00:02:42,407 --> 00:02:44,457
-So money loses some of its power as
-
-97
-00:02:44,457 --> 00:02:45,607
-you age.
-
-98
-00:02:45,607 --> 00:02:48,132
-The same dollar simply buys less adventure
-
-99
-00:02:48,132 --> 00:02:49,019
-at eighty.
-
-100
-00:02:49,246 --> 00:02:51,401
-So he suggests a small exercise,
-
-101
-00:02:51,401 --> 00:02:53,226
-called time buckets.
-
-102
-00:02:53,226 --> 00:02:55,126
-Draw your life as a row of buckets,
-
-103
-00:02:55,126 --> 00:02:57,076
-five or ten years each.
-
-104
-00:02:57,076 --> 00:02:58,226
-Your twenties.
-
-105
-00:02:58,226 --> 00:02:59,316
-Your thirties.
-
-106
-00:02:59,316 --> 00:03:01,166
-Your forties and fifties.
-
-107
-00:03:01,166 --> 00:03:02,141
-Your sixties,
-
-108
-00:03:02,141 --> 00:03:03,466
-and beyond.
-
-109
-00:03:03,466 --> 00:03:05,541
-Now take everything that you hope to do,
-
-110
-00:03:05,541 --> 00:03:07,041
-and drop each one in the bucket where
-
-111
-00:03:07,041 --> 00:03:08,191
-it belongs.
-
-112
-00:03:08,191 --> 00:03:09,991
-You will notice something.
-
-113
-00:03:09,991 --> 00:03:10,791
-The hiking,
-
-114
-00:03:10,791 --> 00:03:11,491
-the dancing,
-
-115
-00:03:11,491 --> 00:03:13,691
-the small children on your shoulders.
-
-116
-00:03:13,691 --> 00:03:15,791
-They do not fit in the last bucket.
-
-117
-00:03:15,791 --> 00:03:17,181
-They have a date on them.
-
-118
-00:03:17,382 --> 00:03:19,832
-He tells a small story about this.
-
-119
-00:03:19,832 --> 00:03:21,782
-He used to watch a certain children's film
-
-120
-00:03:21,782 --> 00:03:22,682
-with his daughter,
-
-121
-00:03:22,682 --> 00:03:24,232
-over and over.
-
-122
-00:03:24,232 --> 00:03:25,932
-Then one day he suggested it,
-
-123
-00:03:25,932 --> 00:03:27,782
-and she was not interested.
-
-124
-00:03:27,782 --> 00:03:29,382
-She had outgrown it.
-
-125
-00:03:29,382 --> 00:03:31,457
-Nobody had announced that the last time was
-
-126
-00:03:31,457 --> 00:03:32,857
-the last time.
-
-127
-00:03:32,857 --> 00:03:35,322
-We go through many small endings like that,
-
-128
-00:03:35,322 --> 00:03:36,372
-he says.
-
-129
-00:03:36,372 --> 00:03:38,247
-The parent of a toddler.
-
-130
-00:03:38,247 --> 00:03:40,947
-The person who plays football on Sundays.
-
-131
-00:03:40,947 --> 00:03:42,622
-The doors close quietly,
-
-132
-00:03:42,622 --> 00:03:43,547
-behind you.
-
-133
-00:03:44,248 --> 00:03:44,768
-Now,
-
-134
-00:03:44,768 --> 00:03:46,518
-the controversial part.
-
-135
-00:03:46,518 --> 00:03:48,393
-Most people try to make their pile of
-
-136
-00:03:48,393 --> 00:03:50,193
-money grow for ever.
-
-137
-00:03:50,193 --> 00:03:52,393
-Perkins says that it should have a peak,
-
-138
-00:03:52,393 --> 00:03:53,943
-and that the peak is a date,
-
-139
-00:03:53,943 --> 00:03:55,468
-and not a number.
-
-140
-00:03:55,468 --> 00:03:56,468
-For most people,
-
-141
-00:03:56,468 --> 00:03:59,518
-he puts it somewhere between 45 and 60,
-
-142
-00:03:59,518 --> 00:04:01,743
-once you have enough to live on.
-
-143
-00:04:01,743 --> 00:04:02,593
-After that,
-
-144
-00:04:02,593 --> 00:04:04,143
-you begin to spend the pile down
-
-145
-00:04:04,143 --> 00:04:05,193
-on purpose,
-
-146
-00:04:05,193 --> 00:04:06,593
-while you are still well enough to
-
-147
-00:04:06,593 --> 00:04:07,706
-enjoy it.
-
-148
-00:04:07,933 --> 00:04:09,358
-How much is enough?
-
-149
-00:04:09,358 --> 00:04:09,938
+00:00:20,142 --> 00:00:20,592
 First,
 
-150
-00:04:09,938 --> 00:04:12,063
-make sure that you can survive.
-
-151
-00:04:12,063 --> 00:04:14,488
-His rough rule of thumb is seventy percent
-
-152
-00:04:14,488 --> 00:04:16,088
-of your yearly spending,
-
-153
-00:04:16,088 --> 00:04:18,263
-multiplied by the years you expect to
-
-154
-00:04:18,263 --> 00:04:19,538
-have left.
-
-155
-00:04:19,538 --> 00:04:21,288
-It is less than the full amount,
-
-156
-00:04:21,288 --> 00:04:23,263
-because the rest should earn some interest
-
-157
-00:04:23,263 --> 00:04:24,613
-while it waits.
-
-158
-00:04:24,613 --> 00:04:26,763
-But it is only a starting point.
-
-159
-00:04:26,763 --> 00:04:28,538
-It says nothing about a crash in the
-
-160
-00:04:28,538 --> 00:04:29,538
-wrong year,
-
-161
-00:04:29,538 --> 00:04:31,713
-or the cost of care homes.
-
-162
-00:04:31,713 --> 00:04:33,438
-So treat it as a floor,
-
-163
-00:04:33,438 --> 00:04:34,789
-and build above it.
-
-164
-00:04:35,440 --> 00:04:36,865
-What about the children?
-
-165
-00:04:36,865 --> 00:04:38,890
-Dying with zero does not mean leaving
-
-166
-00:04:38,890 --> 00:04:39,965
-them nothing.
-
-167
-00:04:39,965 --> 00:04:42,215
-It means giving it to them sooner.
-
-168
-00:04:42,215 --> 00:04:44,365
-The typical inheritance arrives when the
-
-169
-00:04:44,365 --> 00:04:46,265
-child is around sixty,
-
-170
-00:04:46,265 --> 00:04:48,090
-long after the money would have changed
-
-171
-00:04:48,090 --> 00:04:49,340
-their life.
-
-172
-00:04:49,340 --> 00:04:52,990
-He suggests the years between 26 and 35.
-
-173
-00:04:52,990 --> 00:04:54,715
-That is old enough to be sensible
-
-174
-00:04:54,715 --> 00:04:55,265
-with it,
-
-175
-00:04:55,265 --> 00:04:57,140
-and young enough for it to matter.
-
-176
-00:04:57,140 --> 00:04:58,490
-A first home.
-
-177
-00:04:58,490 --> 00:04:59,365
-A baby.
-
-178
-00:04:59,365 --> 00:05:00,685
-A business.
-
-179
-00:05:00,685 --> 00:05:01,745
-And you get to be there,
-
-180
-00:05:01,745 --> 00:05:02,692
-to see it.
-
-181
-00:05:02,922 --> 00:05:04,647
-One story shows how timing
-
-182
-00:05:04,647 --> 00:05:06,347
-changes everything.
-
-183
-00:05:06,347 --> 00:05:07,797
-When he started to do well,
-
-184
-00:05:07,797 --> 00:05:09,797
-Perkins gave his grandmother ten
-
-185
-00:05:09,797 --> 00:05:11,372
-thousand dollars.
-
-186
-00:05:11,372 --> 00:05:12,672
-She bought him one sweater,
-
-187
-00:05:12,672 --> 00:05:15,497
-which he thinks cost around fifty dollars.
-
-188
-00:05:15,497 --> 00:05:17,122
-That was all that she ever seemed
-
-189
-00:05:17,122 --> 00:05:18,372
-to spend.
-
-190
-00:05:18,372 --> 00:05:19,847
-She kept the good furniture under
-
-191
-00:05:19,847 --> 00:05:21,247
-plastic covers,
-
-192
-00:05:21,247 --> 00:05:23,572
-saving it for a special day.
-
-193
-00:05:23,572 --> 00:05:25,872
-Money can't help somebody who has forgotten
-
-194
-00:05:25,872 --> 00:05:27,122
-how to use it.
-
-195
-00:05:27,122 --> 00:05:28,347
-That is a habit,
-
-196
-00:05:28,347 --> 00:05:29,915
-and it needs practice.
-
-197
-00:05:30,616 --> 00:05:30,891
-So,
-
-198
-00:05:30,891 --> 00:05:32,366
-let's put it on trial.
-
-199
-00:05:32,366 --> 00:05:34,591
-The biggest problem is obvious.
-
-200
-00:05:34,591 --> 00:05:36,291
-Nobody knows the date.
-
-201
-00:05:36,291 --> 00:05:38,046
-Plan to run out at eighty five,
-
-202
-00:05:38,046 --> 00:05:40,271
-and you may well live to ninety seven.
-
-203
-00:05:40,271 --> 00:05:42,996
-A bad market just after you stop working
-
-204
-00:05:42,996 --> 00:05:44,646
-can wreck the plan.
-
-205
-00:05:44,646 --> 00:05:47,046
-Care can be terribly expensive.
-
-206
-00:05:47,046 --> 00:05:49,146
-A guaranteed income for life,
-
-207
-00:05:49,146 --> 00:05:50,371
-called an annuity,
-
-208
-00:05:50,371 --> 00:05:51,456
-can help with this,
-
-209
-00:05:51,456 --> 00:05:53,581
-and he recommends looking at one.
-
-210
-00:05:53,581 --> 00:05:55,306
-But they are complicated,
-
-211
-00:05:55,306 --> 00:05:57,531
-and good ones that keep up with inflation
-
-212
-00:05:57,531 --> 00:05:59,044
-are hard to find.
-
-213
-00:05:59,274 --> 00:06:01,174
-And remember who is talking.
-
-214
-00:06:01,174 --> 00:06:03,524
-A wealthy trader can take risks that a
-
-215
-00:06:03,524 --> 00:06:04,924
-cleaner can't.
-
-216
-00:06:04,924 --> 00:06:06,624
-This book is written for people whose
-
-217
-00:06:06,624 --> 00:06:09,149
-luggage car is already filling up.
-
-218
-00:06:09,149 --> 00:06:10,474
-If yours is empty,
-
-219
-00:06:10,474 --> 00:06:13,024
-then the first ten books come first.
-
-220
-00:06:13,024 --> 00:06:14,974
-Others have said that it leans too much
-
-221
-00:06:14,974 --> 00:06:16,174
-towards pleasure.
-
-222
-00:06:16,174 --> 00:06:18,599
-A good life is also purpose,
-
-223
-00:06:18,599 --> 00:06:20,149
-and work that you love,
-
-224
-00:06:20,149 --> 00:06:21,549
-and people who need you.
-
-225
-00:06:21,949 --> 00:06:24,179
-Those rarely cost very much,
-
-226
-00:06:24,179 --> 00:06:26,582
-and they pay a memory dividend as well.
-
-227
-00:06:26,833 --> 00:06:27,158
-So,
-
-228
-00:06:27,158 --> 00:06:28,233
-my verdict.
-
-229
-00:06:28,233 --> 00:06:30,158
-You do not need to hit zero.
-
-230
-00:06:30,158 --> 00:06:31,428
-That is a direction,
-
-231
-00:06:31,428 --> 00:06:33,278
-and not a destination.
-
-232
-00:06:33,278 --> 00:06:36,003
-Keep the safety net from the other books.
-
-233
-00:06:36,003 --> 00:06:37,423
-Keep the index fund,
-
-234
-00:06:37,423 --> 00:06:39,373
-and the emergency money.
-
-235
-00:06:39,373 --> 00:06:41,623
-But let this book ask you one question
-
-236
-00:06:41,623 --> 00:06:42,748
-every year.
-
-237
-00:06:42,748 --> 00:06:44,923
-Is there something that I am putting off,
-
-238
-00:06:44,923 --> 00:06:46,898
-that I won't be able to do later?
-
-239
-00:06:46,898 --> 00:06:48,898
-The ant and the grasshopper can share
-
-240
-00:06:48,898 --> 00:06:49,923
-a table.
-
-241
-00:06:49,923 --> 00:06:52,103
-You just have to invite them both.
-
-242
-00:06:52,801 --> 00:06:54,126
-Here is your plan.
-
-243
-00:06:54,126 --> 00:06:54,901
-One.
-
-244
-00:06:54,901 --> 00:06:55,966
-Draw your buckets,
-
-245
-00:06:55,966 --> 00:06:57,866
-and put ten experiences where they
-
-246
-00:06:57,866 --> 00:06:59,391
-really belong.
-
-247
-00:06:59,391 --> 00:07:00,016
-Two.
-
-248
-00:07:00,316 --> 00:07:01,716
-Look at the bucket that you are in
-
-249
-00:07:01,716 --> 00:07:02,481
-right now,
-
-250
-00:07:02,481 --> 00:07:03,331
-choose one of them,
-
-251
-00:07:03,331 --> 00:07:05,056
-and put a date on it.
-
-252
-00:07:05,056 --> 00:07:05,731
-Three.
-
-253
-00:07:05,981 --> 00:07:06,856
-Check your floor,
-
-254
-00:07:06,856 --> 00:07:07,981
-so that you know what you must
-
-255
-00:07:07,981 --> 00:07:09,481
-never spend.
-
-256
-00:07:09,481 --> 00:07:10,406
-Four.
-
-257
-00:07:10,406 --> 00:07:11,461
-If you plan to give,
-
-258
-00:07:11,461 --> 00:07:13,281
-to family or to a cause,
-
-259
-00:07:13,281 --> 00:07:14,681
-give a little of it this year,
-
-260
-00:07:14,681 --> 00:07:16,358
-while you can watch it grow.
-
-261
-00:07:17,031 --> 00:07:18,456
-The sun has gone down,
-
-262
-00:07:18,456 --> 00:07:21,206
-and our train is running under the stars.
-
-263
-00:07:21,206 --> 00:07:22,301
-Eleven books,
-
-264
-00:07:22,301 --> 00:07:23,626
-one shelf.
-
-265
-00:07:23,626 --> 00:07:25,151
-Ten of them taught you how to fill
-
-266
-00:07:25,151 --> 00:07:26,651
-the luggage car.
-
-267
-00:07:26,651 --> 00:07:27,951
-This one asks you to look out of
-
-268
-00:07:27,951 --> 00:07:30,001
-the window while you still can.
-
-269
-00:07:30,001 --> 00:07:31,526
-So save well.
-
-270
-00:07:31,526 --> 00:07:32,276
+15
+00:00:20,592 --> 00:00:22,472
+I must save a little more.
+
+16
+00:00:22,472 --> 00:00:24,778
+And I dropped my coins into a chest,
+
+17
+00:00:24,778 --> 00:00:26,626
+and wrote one word on it.
+
+18
+00:00:26,626 --> 00:00:27,340
+Someday.
+
+19
+00:00:27,540 --> 00:00:28,374
+Seven summers,
+
+20
+00:00:28,374 --> 00:00:29,198
+he asked.
+
+21
+00:00:29,198 --> 00:00:30,032
+Seven summers,
+
+22
+00:00:30,032 --> 00:00:30,642
+I said,
+
+23
+00:00:30,642 --> 00:00:31,498
+next year.
+
+24
+00:00:31,498 --> 00:00:32,172
 And then,
 
-271
-00:07:32,276 --> 00:07:33,401
-every now and then,
+25
+00:00:32,172 --> 00:00:33,292
+the chest was full!
 
-272
-00:07:33,401 --> 00:07:35,326
-get off at a station.
+26
+00:00:33,292 --> 00:00:35,086
+I bought the best two seats,
 
-273
-00:07:35,326 --> 00:07:36,926
-This was education,
+27
+00:00:35,086 --> 00:00:36,592
+with gold on the edges,
 
-274
-00:07:36,926 --> 00:07:39,701
-not personal financial advice.
+28
+00:00:36,592 --> 00:00:38,472
+and I ran to the platform.
 
-275
-00:07:39,701 --> 00:07:41,556
-Thank you for travelling with us.
+29
+00:00:38,472 --> 00:00:39,648
+Benno was there.
+
+30
+00:00:39,648 --> 00:00:41,528
+He was leaning on a stick.
+
+31
+00:00:41,528 --> 00:00:43,354
+He looked up at the mountain,
+
+32
+00:00:43,354 --> 00:00:45,938
+and the three hundred stairs to the top.
+
+33
+00:00:45,938 --> 00:00:47,498
+And he smiled at me.
+
+34
+00:00:47,498 --> 00:00:47,916
+Ezra,
+
+35
+00:00:47,916 --> 00:00:48,622
+my friend,
+
+36
+00:00:48,622 --> 00:00:49,414
+he said.
+
+37
+00:00:49,414 --> 00:00:51,238
+I had the knees for this six
+
+38
+00:00:51,238 --> 00:00:52,208
+summers ago.
+
+39
+00:00:52,408 --> 00:00:52,794
+Now,
+
+40
+00:00:52,794 --> 00:00:54,866
+your train leaves in one minute.
+
+41
+00:00:54,866 --> 00:00:56,338
+You only need four stamps!
+
+42
+00:00:56,338 --> 00:00:56,906
+Like.
+
+43
+00:00:56,906 --> 00:00:57,570
+Comment.
+
+44
+00:00:57,570 --> 00:00:58,170
+Share.
+
+45
+00:00:58,170 --> 00:00:58,618
+Subscribe!
+
+46
+00:00:58,618 --> 00:00:59,556
+All aboard.
+
+47
+00:01:08,506 --> 00:01:09,628
+I am Ezra Wick,
+
+48
+00:01:09,628 --> 00:01:11,804
+and I wish that this book had found
+
+49
+00:01:11,804 --> 00:01:12,660
+me sooner.
+
+50
+00:01:12,660 --> 00:01:13,622
+Die With Zero,
+
+51
+00:01:13,622 --> 00:01:14,798
+by Bill Perkins.
+
+52
+00:01:14,798 --> 00:01:17,006
+Every other book on my shelf told me
+
+53
+00:01:17,006 --> 00:01:17,798
+to save.
+
+54
+00:01:17,798 --> 00:01:19,750
+This one wants to argue with all
+
+55
+00:01:19,750 --> 00:01:20,542
+of them.
+
+56
+00:01:20,542 --> 00:01:22,120
+Let us hear it out.
+
+57
+00:01:22,770 --> 00:01:24,436
+Perkins is an energy trader,
+
+58
+00:01:24,436 --> 00:01:25,836
+and he hates waste.
+
+59
+00:01:25,836 --> 00:01:27,630
+You give hours of your life,
+
+60
+00:01:27,630 --> 00:01:28,272
+he says,
+
+61
+00:01:28,272 --> 00:01:30,184
+and you get money for them.
+
+62
+00:01:30,184 --> 00:01:32,392
+So if you die with a million dollars
+
+63
+00:01:32,392 --> 00:01:33,674
+that you never used,
+
+64
+00:01:33,674 --> 00:01:34,978
+you did not win.
+
+65
+00:01:34,978 --> 00:01:37,498
+You worked thousands of hours for nothing.
+
+66
+00:01:37,498 --> 00:01:39,804
+All of those unspent coins are mornings,
+
+67
+00:01:39,804 --> 00:01:40,574
+and dinners,
+
+68
+00:01:40,574 --> 00:01:42,600
+and journeys that never happened.
+
+69
+00:01:42,800 --> 00:01:44,456
+You know the old story.
+
+70
+00:01:44,456 --> 00:01:46,026
+The ant works all summer,
+
+71
+00:01:46,026 --> 00:01:47,714
+while the grasshopper sings.
+
+72
+00:01:47,714 --> 00:01:48,804
+Then winter comes,
+
+73
+00:01:48,804 --> 00:01:50,652
+and the grasshopper is sorry.
+
+74
+00:01:50,652 --> 00:01:53,044
+But the story leaves out one question.
+
+75
+00:01:53,044 --> 00:01:55,230
+When does the ant get to play?
+
+76
+00:01:55,880 --> 00:01:57,194
+When they were young,
+
+77
+00:01:57,194 --> 00:01:58,922
+his friend Jason went backpacking
+
+78
+00:01:58,922 --> 00:01:59,938
+through Europe.
+
+79
+00:01:59,938 --> 00:02:01,954
+He borrowed about ten thousand dollars
+
+80
+00:02:01,954 --> 00:02:02,564
+for it,
+
+81
+00:02:02,564 --> 00:02:03,652
+from a loan shark!
+
+82
+00:02:03,652 --> 00:02:05,628
+Please do not copy that part.
+
+83
+00:02:05,628 --> 00:02:07,294
+But Jason came home changed,
+
+84
+00:02:07,294 --> 00:02:09,206
+and he called it a bargain.
+
+85
+00:02:09,206 --> 00:02:10,584
+Perkins went at thirty,
+
+86
+00:02:10,584 --> 00:02:12,400
+and it was not the same.
+
+87
+00:02:12,400 --> 00:02:14,266
+That train had already left.
+
+88
+00:02:14,466 --> 00:02:16,922
+Because you do not only get the day.
+
+89
+00:02:16,922 --> 00:02:18,386
+You keep the picture.
+
+90
+00:02:18,386 --> 00:02:20,212
+You tell the story at dinner,
+
+91
+00:02:20,212 --> 00:02:20,918
+and again,
+
+92
+00:02:20,918 --> 00:02:22,296
+and twenty years later,
+
+93
+00:02:22,296 --> 00:02:22,746
+again,
+
+94
+00:02:22,746 --> 00:02:24,498
+a little better each time.
+
+95
+00:02:24,498 --> 00:02:26,570
+He calls it the memory dividend.
+
+96
+00:02:26,570 --> 00:02:28,460
+The earlier you buy the memory,
+
+97
+00:02:28,460 --> 00:02:30,166
+the longer it pays you.
+
+98
+00:02:30,816 --> 00:02:31,906
+To enjoy anything,
+
+99
+00:02:31,906 --> 00:02:33,402
+you need three things.
+
+100
+00:02:33,402 --> 00:02:33,884
+Health,
+
+101
+00:02:33,884 --> 00:02:34,302
+time,
+
+102
+00:02:34,302 --> 00:02:35,158
+and money.
+
+103
+00:02:35,158 --> 00:02:37,614
+And they come on three different trains.
+
+104
+00:02:37,614 --> 00:02:38,864
+When you are young,
+
+105
+00:02:38,864 --> 00:02:40,232
+the money is late.
+
+106
+00:02:40,232 --> 00:02:41,194
+In the middle,
+
+107
+00:02:41,194 --> 00:02:42,530
+the time is late.
+
+108
+00:02:42,530 --> 00:02:43,972
+And when you are old,
+
+109
+00:02:43,972 --> 00:02:45,372
+the health is late.
+
+110
+00:02:45,372 --> 00:02:47,974
+Benno's knees did not wait for my coins.
+
+111
+00:02:48,174 --> 00:02:49,934
+So draw your life as a row
+
+112
+00:02:49,934 --> 00:02:50,822
+of buckets.
+
+113
+00:02:50,822 --> 00:02:51,806
+Your twenties.
+
+114
+00:02:51,806 --> 00:02:52,790
+Your thirties.
+
+115
+00:02:52,790 --> 00:02:54,382
+Your forties and fifties.
+
+116
+00:02:54,382 --> 00:02:55,184
+Your sixties,
+
+117
+00:02:55,184 --> 00:02:56,072
+and beyond.
+
+118
+00:02:56,072 --> 00:02:58,472
+Now drop every dream into the bucket where
+
+119
+00:02:58,472 --> 00:02:59,360
+it belongs.
+
+120
+00:02:59,360 --> 00:03:00,098
+The hiking,
+
+121
+00:03:00,098 --> 00:03:01,124
+and the dancing,
+
+122
+00:03:01,124 --> 00:03:03,292
+and the children on your shoulders.
+
+123
+00:03:03,292 --> 00:03:05,116
+They do not all fit into the
+
+124
+00:03:05,116 --> 00:03:05,940
+last one.
+
+125
+00:03:05,940 --> 00:03:07,838
+They have a date on them.
+
+126
+00:03:08,488 --> 00:03:10,208
+Then comes the bold part.
+
+127
+00:03:10,208 --> 00:03:12,224
+Your pile of money should not grow
+
+128
+00:03:12,224 --> 00:03:12,898
+for ever,
+
+129
+00:03:12,898 --> 00:03:13,690
+he says.
+
+130
+00:03:13,690 --> 00:03:15,314
+It should have a peak.
+
+131
+00:03:15,314 --> 00:03:16,948
+And the peak is a date,
+
+132
+00:03:16,948 --> 00:03:18,028
+not a number.
+
+133
+00:03:18,028 --> 00:03:19,054
+For most people,
+
+134
+00:03:19,054 --> 00:03:20,720
+somewhere between 45 and 60,
+
+135
+00:03:20,720 --> 00:03:22,952
+once they have enough to live on.
+
+136
+00:03:22,952 --> 00:03:23,690
+After that,
+
+137
+00:03:23,690 --> 00:03:24,940
+they spend it down,
+
+138
+00:03:24,940 --> 00:03:25,878
+on purpose.
+
+139
+00:03:26,528 --> 00:03:27,456
+And the children?
+
+140
+00:03:27,456 --> 00:03:29,112
+Give it to them sooner.
+
+141
+00:03:29,112 --> 00:03:31,162
+Many people inherit at around sixty,
+
+142
+00:03:31,162 --> 00:03:33,522
+when the hard years are already over.
+
+143
+00:03:33,522 --> 00:03:35,730
+He says that the best age is between
+
+144
+00:03:35,730 --> 00:03:36,714
+26 and 35.
+
+145
+00:03:36,714 --> 00:03:37,794
+A first home.
+
+146
+00:03:37,794 --> 00:03:38,554
+A baby.
+
+147
+00:03:38,554 --> 00:03:39,666
+A little shop.
+
+148
+00:03:39,666 --> 00:03:41,204
+And you are still there,
+
+149
+00:03:41,204 --> 00:03:42,238
+to see it.
+
+150
+00:03:42,438 --> 00:03:42,856
+Once,
+
+151
+00:03:42,856 --> 00:03:44,392
+he gave his grandmother ten
+
+152
+00:03:44,392 --> 00:03:45,472
+thousand dollars.
+
+153
+00:03:45,472 --> 00:03:47,106
+And she bought one sweater,
+
+154
+00:03:47,106 --> 00:03:47,618
+for him!
+
+155
+00:03:47,618 --> 00:03:49,828
+She kept the good sofa under plastic,
+
+156
+00:03:49,828 --> 00:03:51,196
+for a special day.
+
+157
+00:03:51,196 --> 00:03:52,916
+Spending well is a habit.
+
+158
+00:03:52,916 --> 00:03:54,006
+It needs practice,
+
+159
+00:03:54,006 --> 00:03:54,592
+too.
+
+160
+00:03:55,242 --> 00:03:55,628
+Now,
+
+161
+00:03:55,628 --> 00:03:56,684
+is the book fair?
+
+162
+00:03:56,684 --> 00:03:58,596
+The trouble is easy to see.
+
+163
+00:03:58,596 --> 00:03:59,812
+Nobody knows the date!
+
+164
+00:03:59,812 --> 00:04:01,382
+You plan for eighty five,
+
+165
+00:04:01,382 --> 00:04:03,646
+and then you live to ninety seven.
+
+166
+00:04:03,646 --> 00:04:05,878
+One bad market can hurt the plan.
+
+167
+00:04:05,878 --> 00:04:07,734
+And care for the old can cost
+
+168
+00:04:07,734 --> 00:04:08,640
+a fortune.
+
+169
+00:04:08,840 --> 00:04:10,656
+And remember who is talking.
+
+170
+00:04:10,656 --> 00:04:12,226
+A rich trader wrote this,
+
+171
+00:04:12,226 --> 00:04:14,082
+for people whose wagon is already
+
+172
+00:04:14,082 --> 00:04:14,970
+filling up.
+
+173
+00:04:14,970 --> 00:04:16,188
+If yours is empty,
+
+174
+00:04:16,188 --> 00:04:17,300
+fill it first.
+
+175
+00:04:17,300 --> 00:04:18,988
+My other books can help.
+
+176
+00:04:18,988 --> 00:04:20,420
+Zero is a direction.
+
+177
+00:04:20,420 --> 00:04:21,604
+It is not a dare!
+
+178
+00:04:21,604 --> 00:04:23,556
+And the people who need you cost
+
+179
+00:04:23,556 --> 00:04:24,526
+very little.
+
+180
+00:04:25,176 --> 00:04:27,344
+I could not buy back his knees.
+
+181
+00:04:27,344 --> 00:04:29,256
+But one more June was here.
+
+182
+00:04:29,256 --> 00:04:30,186
+So this time,
+
+183
+00:04:30,186 --> 00:04:31,810
+I stood at his window.
+
+184
+00:04:31,810 --> 00:04:33,210
+I opened the chest.
+
+185
+00:04:33,210 --> 00:04:35,036
+I bought a good strong chair,
+
+186
+00:04:35,036 --> 00:04:36,468
+with two long poles.
+
+187
+00:04:36,468 --> 00:04:38,772
+And I bought tickets for the whole quay!
+
+188
+00:04:38,772 --> 00:04:39,916
+The baker came.
+
+189
+00:04:39,916 --> 00:04:40,996
+Old Tam came.
+
+190
+00:04:40,996 --> 00:04:42,396
+Even the goat came.
+
+191
+00:04:42,396 --> 00:04:43,934
+And we carried Benno up,
+
+192
+00:04:43,934 --> 00:04:45,376
+all three hundred stairs,
+
+193
+00:04:45,376 --> 00:04:47,232
+and he complained about every one!
+
+194
+00:04:47,232 --> 00:04:49,208
+We sat down above the clouds.
+
+195
+00:04:49,208 --> 00:04:50,256
+It got dark.
+
+196
+00:04:50,256 --> 00:04:50,930
+And then,
+
+197
+00:04:50,930 --> 00:04:52,394
+the whole sky danced.
+
+198
+00:04:52,394 --> 00:04:54,402
+And Benno took out his fiddle.
+
+199
+00:04:54,402 --> 00:04:56,442
+That night cost me sixty coins.
+
+200
+00:04:56,442 --> 00:04:58,298
+And it has been paying me for
+
+201
+00:04:58,298 --> 00:04:59,268
+forty years.
+
+202
+00:04:59,918 --> 00:05:01,478
+Now it is your turn.
+
+203
+00:05:01,478 --> 00:05:02,568
+Draw your buckets,
+
+204
+00:05:02,568 --> 00:05:04,256
+and drop your dreams in.
+
+205
+00:05:04,256 --> 00:05:05,858
+Pick one from this bucket,
+
+206
+00:05:05,858 --> 00:05:07,578
+and put a date on it.
+
+207
+00:05:07,578 --> 00:05:08,498
+Not someday.
+
+208
+00:05:08,498 --> 00:05:08,978
+A date!
+
+209
+00:05:08,978 --> 00:05:10,154
+Know your floor.
+
+210
+00:05:10,154 --> 00:05:12,706
+That is the money that you never touch.
+
+211
+00:05:12,706 --> 00:05:14,468
+Give something small this year,
+
+212
+00:05:14,468 --> 00:05:16,462
+while you can see the smile.
+
+213
+00:05:16,662 --> 00:05:18,030
+Benno is gone now.
+
+214
+00:05:18,030 --> 00:05:19,686
+I still have my ticket.
+
+215
+00:05:19,686 --> 00:05:21,416
+It is soft from my pocket,
+
+216
+00:05:21,416 --> 00:05:23,328
+and you can hardly read it.
+
+217
+00:05:23,328 --> 00:05:24,258
+So save well,
+
+218
+00:05:24,258 --> 00:05:25,114
+my friend.
+
+219
+00:05:25,114 --> 00:05:27,644
+But if somebody is standing at your window,
+
+220
+00:05:27,644 --> 00:05:28,148
+go.
+
+221
+00:05:28,148 --> 00:05:30,142
+I will keep the lantern lit.
 
