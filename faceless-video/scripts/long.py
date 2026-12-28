@@ -18,7 +18,7 @@ import music
 import tts
 from tts import RATE, ROOT, align, chunk_words, ffmpeg, norm, srt_time
 
-GAP, CHAPTER_GAP, TAIL = 0.45, 0.9, 2.5
+GAP, CHAPTER_GAP, REMIND_GAP, TAIL = 0.45, 0.9, 1.2, 2.5
 SERIES, CARD = "The Ten-Minute Money Shelf", 3.2
 LIST_KEYS = ("items", "actors", "series", "events", "steps", "rows")
 
@@ -78,6 +78,7 @@ async def main():
     out.mkdir(parents=True, exist_ok=True)
 
     audio, words, scenes, chapters, problems = bytearray(), [], [], [], []
+    card_after = 1 if book["scenes"][1]["type"] == "remind" else 0
     with tempfile.TemporaryDirectory() as tmp:
         for n, scene in enumerate(book["scenes"]):
             text = " ".join(scene["say"].split())
@@ -87,7 +88,7 @@ async def main():
             tokens = text.split()
             spans = align(tokens, timed)
             nxt = book["scenes"][n + 1] if n + 1 < len(book["scenes"]) else None
-            tail = TAIL if nxt is None else CHAPTER_GAP if "chapter" in nxt else GAP
+            tail = TAIL if nxt is None else CHAPTER_GAP if "chapter" in nxt else REMIND_GAP if scene["type"] == "remind" else GAP
             length = int((spans[-1][1] + tail) * RATE) * 2
             offset = len(audio) / 2 / RATE
             audio += pcm[:length].ljust(length, b"\0")
@@ -99,7 +100,7 @@ async def main():
             scenes.append({"start": round(offset, 3), "end": round(len(audio) / 2 / RATE, 3),
                            "reveals": [round(offset + t, 3) for t in reveal_times(scene, tokens, spans)],
                            "props": props})
-            if n == 0:  # series card, right after the opening hook
+            if n == card_after:  # series card, after the opening hook and any reminder
                 at = len(audio) / 2 / RATE
                 audio += music.chime(book["theme"], CARD, RATE)
                 scenes.append({"start": round(at, 3), "end": round(len(audio) / 2 / RATE, 3), "reveals": [],

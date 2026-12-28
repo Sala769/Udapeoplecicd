@@ -4,6 +4,8 @@
 
 In 1973, a Princeton economist made a cheeky claim. A blindfolded monkey throwing darts at the stock pages could pick shares about as well as the experts. The book was A Random Walk Down Wall Street, by Burton Malkiel.
 
+A quick reminder before we begin: like, share, subscribe, and leave a comment.
+
 A random walk is a path where the next step cannot be predicted from the steps before. Malkiel argues that short term share prices behave much like that. It does not mean prices are meaningless, or that markets never make mistakes. It means that in the short term, it is very hard to know which way the next move will go.
 
 ## 1. Two theories of value
@@ -37,8 +39,6 @@ Malkiel examines many trading rules: moving averages, breakouts, buying recent w
 The second school, fundamental analysis, studies the business itself. It is more sensible, but forecasting earnings is very hard. Surprising events intervene. Accounts can mislead. Analysts make mistakes. And some research is coloured by the interests of the firm that publishes it.
 
 The result shows up in the numbers. S and P publishes regular scorecards comparing professional fund managers with plain indexes. Over fifteen years, roughly nine in ten large American stock funds have done worse than their index. Some managers do win. The problem is knowing which ones, in advance.
-
-Time for an experiment. We gave our monkey four darts. The first one hit like. Pure luck, but a good pick. The second hit share, so send this to the friend who always has a hot tip. The third hit comment. Tell us, are you team monkey, or team expert? The last dart is for subscribe, and his aim is completely random. So you had better press that one yourself.
 
 ## 4. Risk and diversification
 
@@ -86,4 +86,4 @@ So here is your plan. Build a cash reserve and check your insurance. Use your ta
 
 ## Closing
 
-You do not need to outguess the crowd. Own the market cheaply, stay diversified, and let time work. This was education, not personal financial advice. And if the monkey missed the subscribe button, it is still there. Thank you for watching.
+You do not need to outguess the crowd. Own the market cheaply, stay diversified, and let time work. This was education, not personal financial advice. Thank you for watching.

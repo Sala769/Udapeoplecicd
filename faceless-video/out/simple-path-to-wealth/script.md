@@ -4,6 +4,8 @@
 
 A father wanted to explain money to his daughter, who had no wish to spend her life thinking about it. His letters and blog posts became a book called The Simple Path to Wealth, by JL Collins.
 
+A quick reminder before we begin: like, share, subscribe, and leave a comment.
+
 The route is short enough to fit on a postcard. Spend less than you earn. Invest what is left. Avoid debt. Do that for long enough, and you reach a point where you no longer depend on your next pay cheque.
 
 ## 1. Freedom is the goal
@@ -46,8 +48,6 @@ What if a large sum lands in your lap? Many people drip it in slowly. Collins pr
 
 Our own example. Invest 500 dollars a month for thirty years at an assumed 8 percent, and you have about 745,000 dollars. Invest 1,000 a month, and it is about 1.5 million. Invest 1,500, and you pass 2.2 million. Real markets will be bumpy, and inflation will shrink what each dollar buys, but consistency is powerful.
 
-Let us stop here and catch our breath. Hikers add a stone to the pile to show that the path is good. Here, your stone is a like. If a friend is still looking for the trail, share the map with them. Leave a comment and tell us what freedom would look like for you. And subscribe, so we can climb the next mountain together. Now, boots back on. The weather is turning.
-
 ## 5. Surviving the storms
 
 Part five. On any mountain, there are storms.
@@ -88,4 +88,4 @@ Then climb. Take any employer match on retirement savings, because it is free mo
 
 ## Closing
 
-Simple does not mean easy. The hard part is patience. Stay on the path, and time does the heavy lifting. This was education, not personal financial advice. If you want company on the next climb, subscribe. Thank you for watching.
+Simple does not mean easy. The hard part is patience. Stay on the path, and time does the heavy lifting. This was education, not personal financial advice. Thank you for watching.

@@ -4,6 +4,8 @@
 
 In 1949, a professor and fund manager named Benjamin Graham published a book about how to invest without fooling yourself. Warren Buffett, who studied under him, has called it the best book on investing ever written. It is called The Intelligent Investor.
 
+A quick reminder before we begin: like, share, subscribe, and leave a comment.
+
 Graham knew what it was to lose money. His family fell into hardship after his father died. Later, as a successful money manager, he suffered heavy losses in the crash that began in 1929. So his method is not about getting rich quickly. It is about not being destroyed, and earning a satisfactory return with your eyes open.
 
 By intelligent, Graham did not mean a high IQ. He meant patient, disciplined, willing to learn, and able to keep your emotions under control. In his view, an ordinary person with that temperament can do better than a brilliant person without it.
@@ -25,8 +27,6 @@ Every single day, Mr. Market turns up and names a price at which he will buy you
 Graham gives a real example: the Great Atlantic and Pacific Tea Company, a huge grocery chain. Its shares reached 494 in 1929. By 1938 they had fallen to 36. At that low, the market valued the whole business at less than its cash and other short term assets. In effect, the stores, the brand and the future profits came free. Later the price soared again, far beyond reason in the other direction. The same company, two moods, wildly different prices.
 
 So a lower price does not prove you made a mistake, and a higher one does not prove you are a genius. Watch the business, its earnings and its dividends. Treat panics as sales and manias as warnings. Graham's image, often repeated by Buffett, is that in the short run the market is a voting machine, but in the long run it is a weighing machine.
-
-Quick interruption. Mr. Market has just burst in, shouting that a like on this video is wildly overpriced. It costs nothing. So ignore him, and judge its value for yourself. Then share it with the friend who checks prices ten times a day. Leave a comment with one word for Mr. Market's mood this week. And subscribe, because unlike him, we will not change our minds by tomorrow morning.
 
 ## 3. The defensive investor
 
@@ -80,4 +80,4 @@ And if you buy individual companies, read the annual report and explain in two s
 
 ## Closing
 
-The whole book comes down to this. Price is what Mr. Market shouts at you. Value is what you work out calmly for yourself. Keep a margin between the two. This was education, not personal financial advice. If Mr. Market asks, tell him you have already subscribed. Thank you for watching.
+The whole book comes down to this. Price is what Mr. Market shouts at you. Value is what you work out calmly for yourself. Keep a margin between the two. This was education, not personal financial advice. Thank you for watching.

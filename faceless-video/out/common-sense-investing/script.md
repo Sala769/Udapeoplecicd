@@ -4,6 +4,8 @@
 
 What if the best way to invest was also the dullest, the cheapest, and the easiest? That is the argument of The Little Book of Common Sense Investing, by John Bogle.
 
+A quick reminder before we begin: like, share, subscribe, and leave a comment.
+
 Bogle founded Vanguard, and in 1976 offered ordinary savers a fund that simply bought the stocks in the S and P 500. It did not try to be clever. Rivals mocked it as Bogle's folly, and the first sale of shares raised only a small fraction of what was hoped. Today index funds hold trillions of dollars.
 
 ## 1. The parable of the Gotrocks
@@ -23,8 +25,6 @@ Picture 10,000 dollars invested once and left for fifty years, with an assumed m
 Now a saver's version, using our own numbers. Put in 500 dollars a month for forty years. With costs of a tenth of a percent, on a 7 percent market, you finish with around 1.3 million dollars. Pay just one extra percent a year, and you finish with roughly 960,000. That single percent costs hundreds of thousands of dollars. You never receive a bill for it, which is why it is so easy to ignore.
 
 Think of your savings as water in a bucket with holes. There is the management fee. There are sales charges paid when you buy a fund. There are trading costs inside the fund, which rarely appear in the headline fee. And there are taxes, triggered when a manager trades often. You put up all the money and take all the risk, yet the holes can drain a large share of the reward.
-
-Speaking of fees, here is ours. Pressing like costs zero percent. You can share this with someone who has never checked what their fund charges, also zero. Leave a comment and be honest: did you know your own fund's fee before today? And subscribe. There is no entry fee, no exit fee, and good habits compound too.
 
 ## 3. Why chasing winners fails
 
@@ -78,4 +78,4 @@ Then automate your contributions every month. Use any tax advantaged retirement 
 
 ## Closing
 
-In investing, as Bogle liked to say, you get what you do not pay for. Own the market, keep costs low, and give it decades. This was education, not personal financial advice. If this saved you a fee, subscribe, and pass it on. Thank you for watching.
+In investing, as Bogle liked to say, you get what you do not pay for. Own the market, keep costs low, and give it decades. This was education, not personal financial advice. Thank you for watching.
