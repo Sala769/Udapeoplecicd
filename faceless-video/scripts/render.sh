@@ -8,7 +8,7 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 
 [ -d node_modules ] || npm ci
-[ -f models/supertonic/voice.bin ] || scripts/setup_voice.sh
+[ -f models/ezra/speech_tokenizer/model.safetensors ] || scripts/setup_voice.sh
 
 .venv/bin/python scripts/tts.py "$@"
 slug="" dir=out

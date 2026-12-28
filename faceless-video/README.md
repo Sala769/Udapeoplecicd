@@ -21,9 +21,13 @@ Each book gets `out/<slug>/` with the video, `thumbnail.jpg`, `captions.srt`,
 `upload.txt` (title, description, YouTube chapters, hashtags) and `script.md`.
 Only scenes whose narration changed are re-voiced.
 
-**The narrator** is the same low, gravelly voice in every video, set up in
-`scripts/narrator.py`. Books 1 to 11 were first published with other voices; rendering one
-again gives it the narrator. To use a book file's own `voice` and `speed` (Kokoro) instead,
+**Ezra narrates every video**, in the voice of an old lighthouse keeper (`scripts/narrator.py`).
+Six recordings of him in `content/voice/` carry his feelings: `calm`, `excited`, `tense`, `warm`,
+`wry` and `sad`. `narrator.speak_lines([(line, feeling), ...])` reads each line in that manner;
+a plain `say` is read calmly. A drifting or unclear take is recorded again, and any line left
+without a clean take is printed as a warning, so listen to it. Voicing takes about three times
+as long as the finished speech on 4 cores, and needs 16 GB of memory. Books 1 to 11 were first
+published with other voices. To use a book file's own `voice` and `speed` (Kokoro) instead,
 set `TTS_ENGINE=kokoro`.
 
 **New book:** copy a file in `content/books/` and edit it. Top level: `theme`
@@ -146,7 +150,7 @@ Add each new file to `SHORTS` in `src/script.ts`, then run
 
 Node 22 (or 20.19+), ffmpeg, Python 3.10+ and internet access to:
 
-- `github.com` (voice models, `scripts/setup_voice.sh`)
+- `github.com` and `huggingface.co` (voice models, about 5 GB, `scripts/setup_voice.sh`)
 - `fonts.gstatic.com` (Inter font)
 - `remotion.media` (Remotion's browser, first render only)
 
@@ -217,7 +221,7 @@ a new picture, add a component in `src/visuals/` and register it in
 
 Remotion is free for individuals and companies of up to 3 people; larger ones
 need a paid licence: https://www.remotion.dev/docs/license
-The narrator is Supertonic 3, under the OpenRAIL licence: commercial use is allowed, but
-say that the voice is machine generated (the generated upload text for long videos does).
+Ezra's voice is made with Qwen3-TTS (Apache 2.0). It was designed from a text description and
+is not a copy of a real person. Follow YouTube's rules on saying that a voice is synthetic.
 edge-tts uses Microsoft's online voice service without an official API
 agreement. Check the terms before commercial use.
