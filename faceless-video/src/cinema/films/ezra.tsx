@@ -72,16 +72,16 @@ const Cta: React.FC<SceneP> = ({ c }) => {
   return (
     <Stage z={1.02 + f * 0.0006}>
       <L d={0}><Sky c={STORM} /><CloudBank y={60} c="#1A213F" lit="#46578A" seed="c" flip r={150} v={1.4} /></L>
-      <L d={0.4}><Lighthouse x={1690} y={800} s={0.62} lit={R(f, c[5] - 14, 20)} a={194 - R(f, c[5] - 10, 44) * 26} /></L>
+      <L d={0.4}><Lighthouse x={1770} y={800} s={0.62} lit={R(f, c[5] - 14, 20)} a={194 - R(f, c[5] - 10, 44) * 26} /></L>
       <L d={0.7}><Water y={790} a={30} sharp={0.5} n={4} c={["#28455F", "#0F1835"]} /></L>
       <L d={0}><Rain o={0.4} /></L>
       <L>
         <Glow x={960} y={560} r={900} o={0.62 * lit} flicker />
         <g transform="translate(960 -30)"><path d="M0 -200V320" stroke="#3b2a2a" strokeWidth={12} /></g><g transform="translate(960 290)"><Lantern s={4} lit={lit} broken={lit < 0.2} /></g>
-        {icon(0, 420, 330, "#D2402F", "Like", <path d="M-46 -6H-20V40H-46ZM-12 36V-4L10 -48Q28 -48 24 -26L18 -8H44Q56 -4 50 10L40 36Q36 42 26 42H4Z" fill="#fff" />)}
-        {icon(1, 420, 720, "#16808A", "Comment", <><path d="M-50 -34H50Q58 -34 58 -24V20Q58 30 48 30H-4L-34 54V30H-48Q-58 30 -58 20V-24Q-58 -34 -50 -34Z" fill="#fff" /><g fill="#16808A"><circle cx={-26} cy={-2} r={8} /><circle cy={-2} r={8} /><circle cx={26} cy={-2} r={8} /></g></>)}
-        {icon(2, 1500, 330, "#7C52D9", "Share", <path d="M-50 40Q-48 -14 6 -18V-48L56 -2L6 44V14Q-28 14 -50 40Z" fill="#fff" />)}
-        {icon(3, 1500, 720, "#E9B44C", "Subscribe", <g transform={`rotate(${f > c[4] + 6 ? osc(f, 9, 15) * Math.exp(-(f - c[4] - 6) / 28) : 0} 0 -46)`}><path d="M0 -52Q36 -48 36 -6Q36 18 50 30H-50Q-36 18 -36 -6Q-36 -48 0 -52ZM-14 38H14Q10 54 0 54Q-10 54 -14 38Z" fill="#fff" /></g>)}
+        {icon(0, 540, 330, "#D2402F", "Like", <path d="M-46 -6H-20V40H-46ZM-12 36V-4L10 -48Q28 -48 24 -26L18 -8H44Q56 -4 50 10L40 36Q36 42 26 42H4Z" fill="#fff" />)}
+        {icon(1, 540, 720, "#16808A", "Comment", <><path d="M-50 -34H50Q58 -34 58 -24V20Q58 30 48 30H-4L-34 54V30H-48Q-58 30 -58 20V-24Q-58 -34 -50 -34Z" fill="#fff" /><g fill="#16808A"><circle cx={-26} cy={-2} r={8} /><circle cy={-2} r={8} /><circle cx={26} cy={-2} r={8} /></g></>)}
+        {icon(2, 1380, 330, "#7C52D9", "Share", <path d="M-50 40Q-48 -14 6 -18V-48L56 -2L6 44V14Q-28 14 -50 40Z" fill="#fff" />)}
+        {icon(3, 1380, 720, "#E9B44C", "Subscribe", <g transform={`rotate(${f > c[4] + 6 ? osc(f, 9, 15) * Math.exp(-(f - c[4] - 6) / 28) : 0} 0 -46)`}><path d="M0 -52Q36 -48 36 -6Q36 18 50 30H-50Q-36 18 -36 -6Q-36 -48 0 -52ZM-14 38H14Q10 54 0 54Q-10 54 -14 38Z" fill="#fff" /></g>)}
       </L>
       <L d={0}><Embers n={24} /></L>
     </Stage>
@@ -152,15 +152,15 @@ const Lucky: React.FC<SceneP> = ({ c, dur }) => {
         <L d={0.2}><CloudBank y={560} c="#F4F4EE" lit="#fff" seed="g" r={90} n={14} v={0.5} /></L>
         <L d={0.4}><Haze y={620} c="#fff" o={0.5} /><Water y={610} a={5} n={3} gap={40} c={["#38B6BE", "#1C8FA6"]} crest="#E8FFFA" /></L>
         <L d={0.6}>{range(10).map((i) => { const e = R(f, c[2] + i * 5, 24); return e > 0 ? <Boat key={i} x={2050 - e * (1270 - i * 122)} y={(i % 2 ? 690 : 640) + osc(f, 60, 5, i / 4)} s={0.24} c={["#D2402F", "#27547A", "#E0A83E"][i % 3]} sail="#FFF6E0" /> : null; })}</L>
+        <L d={0.7}><Gull x={300 + f * 2.2} y={300 + osc(f, 90, 26)} /><Gull x={90 + f * 1.8} y={390 + osc(f, 80, 22)} s={0.7} seed={3} /></L>
         <L d={0.9}><Quay y={860} c="#C89B6C" /></L>
         <L>
           <Star who="young" x={560} y={945} s={1.5} feel={f < c[1] ? "calm" : "smug"} look={f < c[0] + 30 ? -0.7 : 0.7} pose={f < c[1] ? { l: [18, 6], r: [18, 6] } : { l: [44, -96], r: [96, 44] }} holdR={f > c[1] ? <g transform={`translate(4 ${-60 - Math.abs(Math.sin(f / 10)) * 80})`}><Coin s={0.8} spin={f / 4} /></g> : null} />
           {range(10).map((i) => <Pop key={i} t={c[2] + 6 + i * 5} x={900 + (i % 5) * 112} y={930}><Stack x={0} y={0} n={i < 5 ? 5 : 0} />{i >= 5 ? <Stack x={0} y={-75} n={4 + (i % 3)} /> : null}</Pop>)}
           {f > c[3] - 8 ? <g transform={`translate(1660 470) scale(${S(f, c[3] - 8)}) rotate(5)`}><Paper d={rr(-180, -130, 360, 260, 14)} fill="#FFF6E0" lift={14} dir={1} /><T y={-84} size={42}>Lucky trips</T>{range(2).map((k) => <g key={k} transform={`translate(${-84 + k * 168} 34)`} stroke="#D2402F" strokeWidth={11} strokeLinecap="round">{range(4).map((i) => <path key={i} d={`M${-42 + i * 27} -46L${-46 + i * 27} 50`} />)}<path d="M-62 34L58 -34" /></g>)}</g> : null}
         </L>
-        <L d={0.7}><Gull x={300 + f * 2.2} y={300 + osc(f, 90, 26)} /><Gull x={90 + f * 1.8} y={390 + osc(f, 80, 22)} s={0.7} seed={3} /></L>
       </Stage>],
-      [c[4] - 12, <Stage key="b" z={kf(f, [c[4], c[6], dur], [1.2, 1.02, 1.1])} x={kf(f, [c[4], load, dur], [-260, 60, 150])}>
+      [c[4] - 12, <Stage key="b" z={kf(f, [c[4], c[6], dur], [1.2, 1.02, 1.1])} x={kf(f, [c[4], load, dur], [-260, 10, 30])}>
         <L d={0}><Sky c={["#2A7FB0", "#F2A56B", "#FFE0A0"]} /></L><L d={0.1}><Sun x={1010} y={560} r={100} c="#FFE08A" rays /></L>
         <L d={0.4}><Haze y={650} c="#FFE0B0" o={0.6} /><Water y={650} a={6} n={3} c={["#3C9AA6", "#1F6F8C"]} crest="#FFF0C8" /><Shine x={1010} y={680} n={10} /></L>
         <L><Loaded x={1330} y={860} s={1.3} a={7} k={3} lit={0} crates={f < load ? 2 : Math.min(6, 3 + Math.floor((f - load) / 9))} sailS={0.72 + 0.62 * S(f, c[6] - 4, 9)} sail="#FFF6E0"><g /></Loaded></L>
@@ -204,9 +204,9 @@ const Storm: React.FC<SceneP> = ({ c }) => {
       <L d={0}><Sky c={["#2C6E8C", "#123A5C", "#071126"]} /></L>
       <L d={0.2}>{range(5).map((i) => <Beam key={i} x={360 + i * 300} y={-120} a={84 + i * 4 + osc(f, 160, 3, i / 5)} w={110} c="#A8E0EC" o={0.22} />)}</L>
       <L d={0.7}><g transform={`translate(1330 ${430 + sink * 1.4}) rotate(${-28 - sink * 0.12})`} opacity={0.75}><Boat x={0} y={0} s={0.8} c="#3B3A55" /></g>{range(5).map((i) => <Crate key={i} x={300 + i * 330} y={380 + ((i * 170) % 420) + sink * rnd("cs" + i, 0.5, 1.6)} s={0.7} r={i * 40 + sink * 0.5} c="#4E5470" />)}</L>
-      <L><g transform={`translate(${900 + osc(f, 90, 24)} ${230 + sink * 2.6}) rotate(${osc(f, 70, 14)})`}><Glow x={0} y={150} r={560} o={0.85 * (1 - R(f, under + 26, 62))} flicker /><Lantern s={2.3} lit={1 - R(f, under + 26, 60)} broken /></g></L>
+      <L><g transform={`translate(${900 + osc(f, 90, 24)} ${230 + sink * 2.6}) rotate(${osc(f, 70, 14)})`}><Glow x={0} y={150} r={560} o={0.85 * (1 - R(f, under + 14, 32))} flicker /><Lantern s={2.3} lit={1 - R(f, under + 14, 32)} broken /></g></L>
       <L d={1.2}>{range(30).map((i) => { const q = (rnd("bq" + i) + (sink * rnd("bv" + i, 0.5, 1.2)) / 170) % 1; return <circle key={i} cx={rnd("bx" + i, 0, VW) + osc(f, 40, 12, i / 6)} cy={VH + 40 - q * 1200} r={rnd("br" + i, 5, 20)} fill="none" stroke="#CFF1F8" strokeWidth={4} opacity={0.55} />; })}</L>
-      <L d={0}><rect width={VW} height={VH} fill="#F3FBFC" opacity={1 - R(f, under, 12)} /><rect width={VW} height={VH} fill="#050816" opacity={R(f, under + 50, 50) * 0.75} /></L>
+      <L d={0}><rect width={VW} height={VH} fill="#F3FBFC" opacity={1 - R(f, under, 12)} /><rect width={VW} height={VH} fill="#050816" opacity={R(f, under + 36, 20) * 0.75} /></L>
     </Stage>
   );
 };
@@ -239,9 +239,9 @@ const Lamproom: React.FC<{ children?: React.ReactNode; warm?: number; fire?: boo
       <L d={0.5}><Shelves x={-60} y={110} w={520} rows={5} seed="l1" /><Shelves x={1480} y={110} w={560} rows={5} seed="l2" />
         <g transform="translate(980 330)"><Paper d="M-170 180V-60Q-170 -220 0 -220Q170 -220 170 -60V180Z" fill="#7A5A4A" lift={10} dir={1} /><path d="M-144 160V-56Q-144 -194 0 -194Q144 -194 144 -56V160Z" fill="#1C2A55" /><circle cx={50} cy={-90} r={34} fill="#F6EBCB" /><path d="M-144 90Q-60 74 0 90T144 90V160H-144Z" fill="#2C5686" /><path d="M0 -194V160M-144 -10H144" stroke="#7A5A4A" strokeWidth={11} /></g></L>
       {fire ? <L d={0.8}><Fireplace x={980} y={858} s={0.92} /></L> : null}
-      {children}
       <L d={0}><Grade c="#2B1B4A" o={0.34} /></L>
       <L d={0.9}><Glow x={980} y={760} r={1250} c="#FF9A4C" o={0.42 * warm} flicker /></L>
+      {children}
       <L d={0}><Embers n={16} x={700} w={560} v={1.4} /></L>
     </>
   );
@@ -260,14 +260,14 @@ const TheBook: React.FC<SceneP> = ({ c }) => {
         <L d={0}><Sky c={NIGHT} /><CloudBank y={90} c="#1B2447" lit="#46578A" seed="k" flip r={140} v={0.8} /></L>
         <L d={0.6}><Water y={820} a={18} sharp={0.3} n={2} c={["#28455F", "#1B3350"]} /></L>
         <L><Lighthouse x={1130} y={970} s={1.36} door={R(f, 44, 14)} /><Paper d="M-500 960Q400 890 1130 930T2600 1000V1700H-500Z" fill="#2B2E48" lift={12} />
-          <Glow x={1130} y={890} r={430} o={0.8 * R(f, 44, 14)} /><Star who="young" x={850} y={985} s={0.98} feel="worry" look={0.8} pose={{ l: [12, 4], r: f < 44 ? [96, 24 + osc(f, 7, 12)] : [30, 40] }} /></L>
+          <Glow x={1130} y={890} r={430} o={0.8 * R(f, 44, 14)} /><Star who="young" x={915} y={985} s={0.98} feel="worry" look={0.8} pose={{ l: [12, 4], r: f < 44 ? [96, 24 + osc(f, 7, 12)] : [30, 40] }} /></L>
         <L d={0}><Rain o={0.4} /></L>
       </Stage>],
       [inA, <Stage key="b" z={1.1 + (f - inA) * 0.0008} y={50}>
         <Lamproom><L>
           <Star who="keeper" x={1290} y={985} s={1.42} flip feel="happy" talk={f < c[2]} look={0.7} pose={{ l: [18, 6], r: [82, 12] }} holdR={f < c[2] - 4 ? <Paper d="M-62 6Q-66 -34 -20 -38Q40 -46 60 -14Q66 8 50 12H-50Z" fill="#D99A4E" lift={5} dir={1} /> : <g transform="scale(-1 1) rotate(8)"><Glow x={0} y={0} r={190} o={0.6} /><Paper d={rr(-50, -66, 100, 128, 8)} fill="#7A2F2A" lift={6} dir={1} /><path d="M-36 -66V62" stroke="#4d1b18" strokeWidth={7} /><path d="M-14 -30H34M-14 -10H24" stroke="#E9B44C" strokeWidth={6} /></g>} />
           <Star who="young" x={640} y={985} s={1.42} feel={f < c[2] ? "sad" : "calm"} look={0.8} pose={{ l: [14, 6], r: [70, 26] }} holdR={f > c[1] + 34 ? <Paper d="M-52 6Q-56 -28 -16 -32Q34 -38 50 -12Q56 8 42 10H-42Z" fill="#D99A4E" lift={5} dir={1} /> : null} />
-          <g transform="translate(430 962)"><Lantern s={1.05} lit={0} broken /></g></L></Lamproom>
+          <g transform="translate(400 880)"><Lantern s={1.05} lit={0} broken /></g></L></Lamproom>
       </Stage>],
       [inB, <Stage key="c" z={kf(f, [inB, c[4], inC], [1.0, 1.24, 1.32])} x={kf(f, [inB, c[4], inC], [40, -110, 60])}>
         <L d={0.3}><rect x={-500} y={-400} width={3000} height={2000} fill="#4B2F33" />{range(14).map((i) => <path key={i} d={`M-500 ${-60 + i * 104}H2500`} stroke="#38222a" strokeWidth={7} opacity={0.7} />)}</L>
@@ -278,8 +278,8 @@ const TheBook: React.FC<SceneP> = ({ c }) => {
       </Stage>],
       [inC, <Stage key="d" z={1.06 + (f - inC) * 0.0016}>
         <L d={0.3}><rect x={-500} y={-400} width={3000} height={2000} fill="#241A3C" /><Shelves x={-40} y={60} w={2000} rows={7} seed="l3" wood="#3A2838" /></L><L d={0}><Grade c="#140E2C" o={0.72 - lit * 0.4} /></L>
-        <L><Glow x={1180} y={650} r={1150} o={0.85 * lit} flicker /><Star who="young" x={760} y={1370} s={2.5} shadow={false} feel={f < c[6] + 4 ? "calm" : "wow"} look={0.8} pose={{ l: [16, 8], r: [66, 20] }} holdR={<Lantern s={1.05} lit={lit} broken />} />
-          {range(12).map((i) => { const q = R(f, c[6] + 6, 34); return <path key={i} d="M0 -170V-250" stroke="#FFE27A" strokeWidth={11} strokeLinecap="round" opacity={q > 0 ? 1 - q : 0} transform={`translate(1192 830) rotate(${i * 30}) scale(${0.7 + q * 1.8})`} />; })}</L>
+        <L><Glow x={1130} y={760} r={1150} o={0.85 * lit} flicker />{range(12).map((i) => { const q = R(f, c[6] + 6, 34); return <path key={i} d="M0 -170V-250" stroke="#FFE27A" strokeWidth={11} strokeLinecap="round" opacity={q > 0 ? 1 - q : 0} transform={`translate(1110 780) rotate(${i * 30}) scale(${0.7 + q * 1.8})`} />; })}
+          <Star who="young" x={760} y={1370} s={2.5} shadow={false} feel={f < c[6] + 4 ? "calm" : "wow"} look={0.8} pose={{ l: [16, 8], r: [108, 40] }} holdR={<Lantern s={1.05} lit={lit} broken />} /></L>
         <L d={0}><Embers n={40} c="#FFD27A" v={2 * lit + 0.1} /></L>
       </Stage>],
     ]} />
@@ -289,14 +289,14 @@ const TheBook: React.FC<SceneP> = ({ c }) => {
 /* ================= 8. every mistake ================= */
 const Mistakes: React.FC<SceneP> = ({ c }) => {
   const f = useCurrentFrame();
-  const paint = R(f, c[4] - 8, 40);
+  const paint = R(f, c[4] - 8, 40), load = S(f, c[1] - 6, 9);
   const fall = Math.max(0, f - c[2] - 20);
   return (
     <Shots list={[
       [0, <Stage key="a" z={1.05 + f * 0.0009}>
         <L d={0}><Sky c={["#3A4A86", "#8C86B8", "#E6C0B0"]} /></L><L d={0.35}><Paper d="M-600 700L-100 380L200 560L640 250L1000 560L1400 330L2500 760V1500H-600Z" fill="#6A6C9E" lift={10} /></L><L d={0.5}><Haze y={760} c="#F2D8D0" o={0.6} /></L>
         <L d={0.8}><Paper d="M-600 1010L2500 640V1700H-600Z" fill="#4F5282" lift={14} /></L>
-        <L><g transform="rotate(-6.8 960 860)"><g transform={`translate(${620 + f * 1.5} 850)`}><g transform={`translate(-96 -150) rotate(${osc(f, 30, 3)}) scale(${0.7 + 1.05 * S(f, c[1] - 6, 9)})`}><Bag s={1.7} c="#7C6A8E" />{f > c[1] - 6 ? <T y={-58} size={44} fill="#fff" font="head">OWED</T> : null}</g><Star who="young" x={60} y={0} s={1.25} feel={f < c[1] ? "smug" : "grit"} look={0.8} pose={{ walk: 0.7, lean: f < c[1] ? 4 : 17 }} /></g></g></L>
+        <L><g transform="rotate(-6.8 960 860)"><g transform={`translate(${620 + f * 1.5} 850)`}><path d={`M40 -170Q-110 ${-150 - load * 60} -300 ${-135 - load * 262}`} stroke="#6b432a" strokeWidth={11} fill="none" strokeLinecap="round" /><g transform={`translate(-300 8) rotate(${osc(f, 30, 2)}) scale(${0.55 + 1.05 * load})`}><Bag s={1.7} c="#7C6A8E" />{load > 0.02 ? <g transform={`translate(0 -96) rotate(-5) scale(${load})`}><Paper d={rr(-86, -36, 172, 72, 10)} fill="#FFF3DC" lift={5} dir={1} /><T size={46} fill="#D2402F" font="head">OWED</T></g> : null}</g><Star who="young" x={60} y={0} s={1.25} feel={f < c[1] ? "smug" : "grit"} look={0.8} pose={{ walk: 0.7, lean: f < c[1] ? 4 : 17 }} /></g></g></L>
       </Stage>],
       [c[2] - 22, <Stage key="b" z={1.04 + (f - c[2]) * 0.0006} x={(f - c[2]) * 0.6}>
         <L d={0}><Sky c={["#F08A5C", "#F8B878", "#FFE6B0"]} /></L><L d={0.1}><Sun x={420} y={330} r={110} c="#FFF0C0" rays /></L>
@@ -365,7 +365,7 @@ const Promise_: React.FC<SceneP> = ({ c, dur }) => {
         <Paper d={rr(-240, -260, 480, 520, 18)} fill="#B8843E" lift={18} dir={1} /><rect x={-214} y={-234} width={428} height={468} fill="#1C2A55" />
         <svg x={-214} y={-234} width={428} height={468} viewBox="-214 -234 428 468">{art}</svg>
         <rect x={-214} y={-234} width={428} height={468} fill="#150F2C" opacity={0.72 * (1 - on[i])} /><path d="M-214 234L-60 -234H40L-114 234Z" fill="#fff" opacity={0.05} />
-        <g opacity={on[i]}><Paper d={rr(-170, 232, 340, 78, 14)} fill="#FFF3DC" lift={8} dir={1} /><T y={272} size={44} font="head">{label}</T></g>
+        <g opacity={on[i]}><Paper d={rr(-170, -292, 340, 78, 14)} fill="#FFF3DC" lift={8} dir={1} /><T y={-252} size={44} font="head">{label}</T></g>
       </g>
     );
   };
@@ -376,7 +376,7 @@ const Promise_: React.FC<SceneP> = ({ c, dur }) => {
         {frame(0, "#8FB8FF", "My trouble", <><rect x={-214} y={-234} width={428} height={468} fill="#22335C" /><g transform="translate(0 -196) scale(.5)"><CloudBank y={0} c="#141A34" lit="#55669A" seed="p" flip r={120} n={14} /></g><Bolt x={90} y={-150} s={0.42} o={0.35 + flash(f, c[0] + 4) * 0.65} /><Boat x={-10} y={98 + osc(f, 40, 8)} s={0.55} r={osc(f, 50, 10)} sail="#EADCC0"><Star who="young" x={-80} y={-20} s={0.62} shadow={false} feel="wow" wind={1} pose={{ l: [120, 20], r: [120, 20] }} /></Boat><g transform="translate(-480 0) scale(.5)"><Water y={250} a={26} sharp={0.5} n={3} /></g></>)}
         {frame(1, "#FFC46B", "The book", <><rect x={-214} y={-234} width={428} height={468} fill="#5A2F4A" />{range(9).map((i) => <path key={i} d="M-8 0L-46 -420H46L8 0Z" fill="#FFD98A" opacity={0.28} transform={`translate(0 60) rotate(${-64 + i * 16})`} />)}<g transform="translate(0 70)"><OpenBook x={0} y={0} s={0.5}><g transform="translate(-176 0)"><MiniStorm /></g><g transform="translate(176 -30)"><Lantern s={1.5} /></g></OpenBook></g></>)}
         {frame(2, "#8FE0A8", "Your turn", <><rect x={-214} y={-234} width={428} height={468} fill="#2F7F86" /><g transform="translate(0 10)"><Sun x={96} y={-130} r={36} rays /></g><path d="M-214 150Q0 96 214 150V234H-214Z" fill="#5FA377" /><g transform="translate(-60 176) scale(.62)"><Chest x={0} y={0} open={1} gold={R(f, c[2], 40)} /></g><g transform={`translate(110 172) scale(${0.3 + 0.7 * S(f, c[2] + 4, 9)})`}><path d="M0 0Q-6 -80 0 -150" stroke="#2F6B45" strokeWidth={11} fill="none" /><path d="M0 -70Q-66 -80 -74 -130Q-14 -130 0 -70ZM0 -104Q56 -112 68 -166Q10 -166 0 -104Z" fill="#8CD08A" /><Coin y={-172} s={0.72} spin={f / 12} /></g></>)}
-        <Star who="ezra" x={960} y={1230} s={1.36} shadow={false} feel="happy" talk look={kf(f, [0, c[0], c[1], c[2]], [0, -0.9, 0, 0.9])} pose={{ l: on[0] > 0.5 && on[1] < 0.5 ? [112, 14] : [30, 20], r: on[2] > 0.5 ? [112, 14] : [30, 20] }} />
+        <Star who="ezra" x={960} y={1235} s={1.36} shadow={false} feel="happy" talk look={kf(f, [0, c[0], c[1], c[2]], [0, -0.9, 0, 0.9])} pose={{ l: on[0] > 0.5 && on[1] < 0.5 ? [112, 14] : [30, 20], r: on[2] > 0.5 ? [112, 14] : [30, 20] }} />
         <g transform="translate(330 1150)"><Star who="otto" s={0.74} shadow={false} feel="calm" look={kf(f, [0, c[0], c[1], c[2]], [0.6, 0, 0.6, 1])} /></g>
       </L>
       <L d={0}><Embers n={18} v={0.6} /></L>
@@ -397,10 +397,10 @@ const End: React.FC<SceneP> = ({ c, dur }) => {
           {f > c[1] - 6 && f < c[2] + 10 ? range(5).map((i) => { const e = R(f, c[1] - 4 + i * 3, 40); return <g key={i} transform={`translate(${740 - e * (120 + i * 95)} ${640 - Math.sin(e * 2.4) * (190 + i * 24)}) rotate(${osc(f, 40, 12, i / 5)}) scale(${0.62 * e})`} opacity={1 - R(f, c[2] - 6, 14)}><Glow x={0} y={0} r={200} o={0.6} /><OpenBook x={0} y={0} s={0.42} /></g>; }) : null}
           <g transform="translate(400 990)"><Star who="otto" s={0.86} feel={lit > 0.5 ? "joy" : "calm"} look={0.8} pose={lit > 0.5 ? { l: [130, 12], r: [130, 12] } : { l: [16, 8], r: [16, 8] }} /></g>
           <g transform={`translate(${1440 + (1 - S(f, c[2] - 8, 13)) * 900} 1000)`}><Shadow rx={230} /><Paper d="M-170 -40V-330Q-170 -400 -100 -400H100Q170 -400 170 -330V-40Z" fill="#8C3140" lift={10} dir={1} /><g fill="#6E2230">{[-80, 0, 80].map((x) => [-330, -250].map((y) => <circle key={`${x}${y}`} cx={x} cy={y} r={9} />))}</g><Paper d={rr(-170, -170, 340, 74, 26)} fill="#B04A54" lift={8} dir={1} /><Paper d={rr(-216, -230, 70, 220, 32)} fill="#A03E4A" lift={8} dir={1} /><Paper d={rr(146, -230, 70, 220, 32)} fill="#A03E4A" lift={8} dir={1} /><path d="M-130 -10V10M130 -10V10" stroke="#3b2430" strokeWidth={20} strokeLinecap="round" /></g>
-        </L><L><Glow x={1050} y={800} r={900} o={0.7 * lit} flicker /></L></Lamproom>
+        </L><L><Glow x={1050} y={800} r={620} o={0.3 * lit} flicker /></L></Lamproom>
       </Stage>],
       [out, <Stage key="b" z={1.14 - (f - out) * 0.0008}>
-        <L d={0}><Sky c={NIGHT} /><Stars n={140} h={760} /></L><L d={0.1}><Moon x={330} y={250} r={90} /></L><L d={0.4}><Haze y={840} c="#8FB0DC" /></L>
+        <L d={0}><Sky c={NIGHT} /><Stars n={140} h={760} /></L><L d={0.1}><Moon x={1130} y={150} r={70} /></L><L d={0.4}><Haze y={840} c="#8FB0DC" /></L>
         <L d={0.5}><Lighthouse x={1560} y={960} s={1.16} a={202 - R(f, out, dur - out) * 40} /></L><L d={0.8}><Water y={930} a={8} n={3} c={["#31608E", "#12214A"]} /></L>
         <L><Glow x={730} y={460} r={820} o={0.4} /><Big x={730} y={400} t={out + 8} size={176} fill="#FFE7B0">The lamp is lit</Big><g opacity={R(f, out + 26, 14)}><T x={730} y={560} size={56} font="hand" fill="#FFF3DC">Ezra Wick, on Exquisitenlightenment</T></g></L>
         <L d={0}><Embers n={30} /></L>
@@ -412,9 +412,9 @@ const End: React.FC<SceneP> = ({ c, dur }) => {
 const Thumb: React.FC<SceneP> = () => (
   <Stage z={1.02}>
     <L d={0}><Sky c={STORM} /><CloudBank y={70} c="#1C2443" lit="#6C80B8" seed="t" flip r={150} /></L>
-    <L><Bolt x={820} y={110} s={1.25} o={1} /><Glow x={820} y={300} r={700} c="#BFD0FF" o={0.6} /><Boat x={520} y={820} s={0.95} r={-26} sail="#EADCC0"><Crate x={-150} y={-50} /><Crate x={130} y={-60} /></Boat><Water y={820} a={34} sharp={0.6} n={3} c={["#2E5878", "#101B3A"]} />
-      <Glow x={1130} y={900} r={760} o={0.9} /><Star who="young" x={1440} y={1500} s={2.75} shadow={false} feel="wow" look={-0.8} wind={1} pose={{ l: [60, 40], r: [112, 44] }} holdL={<Lantern s={1.1} lit={1} broken />} />
-      <Big x={560} y={330} t={-99} size={210} max={9} fill="#FFE27A" world>I lost it all</Big></L>
+    <L><Bolt x={960} y={90} s={1.15} o={1} /><Glow x={960} y={300} r={700} c="#BFD0FF" o={0.6} /><Boat x={470} y={850} s={0.9} r={-26} sail="#EADCC0"><Crate x={-150} y={-50} /><Crate x={130} y={-60} /></Boat><Water y={820} a={34} sharp={0.6} n={3} c={["#2E5878", "#101B3A"]} />
+      <Glow x={1735} y={860} r={760} o={0.9} /><Star who="young" x={1390} y={1500} s={2.75} shadow={false} feel="wow" look={-0.8} wind={1} pose={{ l: [104, 34], r: [112, 44] }} holdR={<Lantern s={0.95} lit={1} broken />} />
+      <Big x={410} y={215} t={-99} size={235} fill="#FFE27A" world>I lost</Big><Big x={410} y={440} t={-99} size={235} fill="#FFE27A" world>it all</Big></L>
     <L d={0}><Rain o={0.4} /></L>
   </Stage>
 );
