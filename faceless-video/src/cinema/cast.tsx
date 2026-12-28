@@ -2,10 +2,12 @@ import { useCurrentFrame } from "remotion";
 import { Paper, Shadow, dark, light, osc, range, rnd } from "./lib";
 
 /**
- * Candidates for the channel's main character, in the same cut-paper style as the films.
- * Feet at (0,0), about 430 units tall. `ezra` is the storyteller, `young` is him in his stories.
+ * The channel's main character, Ezra, and the people around him, in the same cut-paper style as the films.
+ * Feet at (0,0), about 430 units tall. `ezra` is the storyteller, `young` is him in his stories (28 to 40),
+ * `boy` is him at ten. `nell` is his grandmother, `keeper` the lighthouse keeper, `otto` the owl.
+ * The colours in EZ and OT are fixed for every video: tint a scene with Grade, never the character.
  */
-export type Who = "ezra" | "young" | "otto" | "rufus" | "penny";
+export type Who = "ezra" | "young" | "boy" | "nell" | "keeper" | "otto" | "rufus" | "penny";
 export type Feel = "happy" | "calm" | "worry" | "wow" | "sad" | "smug" | "grit" | "joy";
 export type Stance = {
   l?: [number, number]; // left arm: shoulder, elbow (degrees, 0 = hanging, + = outward and up)
@@ -108,7 +110,7 @@ export const Skull: React.FC<{ skin: string }> = ({ skin }) => (
 export const Cheeks: React.FC<{ y?: number; x?: number }> = ({ y = 30, x = 46 }) => <g fill="#E8604C" opacity={0.25}><circle cx={-x} cy={y} r={14} /><circle cx={x} cy={y} r={14} /></g>;
 
 type HeadP = { feel: Feel; look: number; talk?: boolean; seed: number };
-const EZ = { skin: "#C98B62", iris: "#4F8FA8", coat: "#27385F", scarf: "#D2402F", brass: "#E9B44C" };
+export const EZ = { skin: "#C98B62", iris: "#4F8FA8", coat: "#27385F", scarf: "#D2402F", brass: "#E9B44C" };
 const Hat: React.FC = () => (
   <g transform="translate(0 -20) rotate(-5)">
     <Paper d="M-128 -58Q-70 -92 0 -90Q74 -92 130 -54Q74 -34 0 -36Q-74 -34 -128 -58Z" fill={dark(EZ.coat, 0.18)} lift={8} dir={1} />
@@ -117,7 +119,7 @@ const Hat: React.FC = () => (
     <path d="M40 -104L78 -168Q86 -138 54 -80Z" fill="#F4E6C8" /><path d="M46 -90L76 -156" stroke="#c9b48a" strokeWidth={3} />
   </g>
 );
-const EzraHead: React.FC<HeadP & { young?: boolean }> = ({ feel, look, talk, seed, young }) => {
+const EzraHead: React.FC<HeadP & { young?: boolean; smooth?: boolean }> = ({ feel, look, talk, seed, young, smooth }) => {
   const f = useCurrentFrame();
   const lx = look * 10;
   const hair = young ? "#2A2230" : "#EFECE6";
@@ -131,7 +133,7 @@ const EzraHead: React.FC<HeadP & { young?: boolean }> = ({ feel, look, talk, see
         {!young ? <path d="M-62 12l-10 -5M-62 19l-11 2M62 12l10 -5M62 19l11 2" stroke={dark(EZ.skin, 0.35)} strokeWidth={3.5} strokeLinecap="round" /> : null}
         <Eye x={-29} y={young ? -4 : 4} side={-1} feel={feel} look={look} skin={EZ.skin} iris={EZ.iris} brow={young ? hair : "#FFFDF8"} bw={young ? 10 : 15} seed={seed} />
         <Eye x={29} y={young ? -4 : 4} side={1} feel={feel} look={look} skin={EZ.skin} iris={EZ.iris} brow={young ? hair : "#FFFDF8"} bw={young ? 10 : 15} seed={seed} />
-        {young ? <><path d="M-78 -8Q-80 52 -44 74Q-18 92 0 92Q18 92 44 74Q80 52 78 -8Q70 26 48 30Q24 24 0 30Q-24 24 -48 30Q-70 26 -78 -8Z" fill={hair} transform={`translate(${-lx} 0)`} /><path d="M0 37Q22 32 27 47Q22 66 0 66Q-22 66 -27 47Q-22 32 0 37Z" fill={EZ.skin} /></> : null}
+        {young && !smooth ? <><path d="M-78 -8Q-80 52 -44 74Q-18 92 0 92Q18 92 44 74Q80 52 78 -8Q70 26 48 30Q24 24 0 30Q-24 24 -48 30Q-70 26 -78 -8Z" fill={hair} transform={`translate(${-lx} 0)`} /><path d="M0 37Q22 32 27 47Q22 66 0 66Q-22 66 -27 47Q-22 32 0 37Z" fill={EZ.skin} /></> : null}
         {young ? <Mouth y={51} s={0.8} feel={feel} talk={talk} seed={seed} /> : null}
       </g>
       {!young ? (
@@ -150,6 +152,47 @@ const EzraHead: React.FC<HeadP & { young?: boolean }> = ({ feel, look, talk, see
           <path d="M-56 -78Q-34 -98 -8 -92M10 -96Q30 -104 46 -88" stroke="#5d5068" strokeWidth={7} strokeLinecap="round" fill="none" />
         </>
       ) : <Hat />}
+    </g>
+  );
+};
+
+/** Ezra's grandmother: the same eyes, silver hair in a bun. */
+const NellHead: React.FC<HeadP> = ({ feel, look, talk, seed }) => {
+  const lx = look * 10, hair = "#CFCBD6";
+  return (
+    <g>
+      <Paper d="M-34 -96a34 34 0 1 1 68 0a34 34 0 1 1 -68 0z" fill={hair} lift={5} dir={1} />
+      <Skull skin={EZ.skin} />
+      <g transform={`translate(${lx} 0)`}>
+        <Cheeks y={30} x={46} />
+        <path d="M-60 10l-9 -5M-60 17l-10 2M60 10l9 -5M60 17l10 2M-34 40q-6 8 0 16M34 40q6 8 0 16" stroke={dark(EZ.skin, 0.35)} strokeWidth={3.5} strokeLinecap="round" fill="none" />
+        <Eye x={-29} y={-2} side={-1} feel={feel} look={look} skin={EZ.skin} iris={EZ.iris} brow={hair} bw={8} seed={seed} />
+        <Eye x={29} y={-2} side={1} feel={feel} look={look} skin={EZ.skin} iris={EZ.iris} brow={hair} bw={8} seed={seed} />
+        <g fill="#fff" fillOpacity={0.14} stroke={EZ.brass} strokeWidth={4.5}><circle cx={-29} r={27} /><circle cx={29} r={27} /></g>
+        <path d="M-5 14Q14 28 0 32" stroke={dark(EZ.skin, 0.35)} strokeWidth={5} strokeLinecap="round" fill="none" />
+        <Mouth y={51} feel={feel} talk={talk} s={0.85} seed={seed} />
+      </g>
+      <Paper d="M-82 10Q-96 -92 0 -98Q96 -92 82 10Q74 -34 34 -52Q0 -66 -34 -52Q-74 -34 -82 10Z" fill={hair} lift={5} dir={1} />
+      <path d="M-60 -58Q-34 -84 0 -84M20 -82Q48 -76 62 -54" stroke="#fff" strokeWidth={6} strokeLinecap="round" fill="none" opacity={0.7} />
+    </g>
+  );
+};
+const KE = { skin: "#8E5A3C", hair: "#8D8791", coat: "#2F5A4C", cap: "#D9A441" };
+const KeeperHead: React.FC<HeadP> = ({ feel, look, talk, seed }) => {
+  const lx = look * 10;
+  return (
+    <g>
+      <Skull skin={KE.skin} />
+      <g transform={`translate(${lx} 0)`}>
+        <Cheeks y={26} x={48} />
+        <Eye x={-29} y={-2} side={-1} feel={feel} look={look} skin={KE.skin} iris="#4A2C1E" brow={KE.hair} bw={13} seed={seed} />
+        <Eye x={29} y={-2} side={1} feel={feel} look={look} skin={KE.skin} iris="#4A2C1E" brow={KE.hair} bw={13} seed={seed} />
+      </g>
+      <Paper d="M-79 -6Q-96 76 -56 104Q-28 122 0 122Q28 122 56 104Q96 76 79 -6Q68 34 40 30Q0 18 -40 30Q-68 34 -79 -6Z" fill={KE.hair} lift={6} dir={1} />
+      <g transform={`translate(${lx * 0.7} 54)`}><Mouth y={4} feel={feel} talk={talk} s={0.85} seed={seed} /></g>
+      <path d={`M${lx * 1.3 - 8} 6Q${lx * 1.3 + 26} 28 ${lx * 1.3 + 2} 34Q${lx * 1.3 - 20} 34 ${lx * 1.3 - 14} 20Z`} fill={dark(KE.skin, 0.16)} />
+      <Paper d="M-82 -38Q-88 -128 0 -132Q88 -128 82 -38Z" fill={KE.cap} lift={5} dir={1} /><Paper d={"M-90 -62H90Q96 -36 88 -28H-88Q-96 -36 -90 -62Z"} fill={light(KE.cap, 0.25)} lift={4} dir={1} />
+      <g stroke={dark(KE.cap, 0.25)} strokeWidth={4} opacity={0.5}>{range(9).map((i) => <path key={i} d={`M${-72 + i * 18} -58V-34`} />)}</g>
     </g>
   );
 };
@@ -214,7 +257,7 @@ const RufusHead: React.FC<HeadP> = ({ feel, look, talk, seed }) => {
 
 /* ---------- signature props ---------- */
 /** Ezra's lantern, hanging from (0,0). `lit` 0 to 1. */
-export const Lantern: React.FC<{ lit?: number; s?: number }> = ({ lit = 1, s = 1 }) => {
+export const Lantern: React.FC<{ lit?: number; s?: number; broken?: boolean }> = ({ lit = 1, s = 1, broken }) => {
   const f = useCurrentFrame();
   const g = lit * (1 + osc(f, 17, 0.03) + osc(f, 41, 0.04));
   return (
@@ -225,6 +268,7 @@ export const Lantern: React.FC<{ lit?: number; s?: number }> = ({ lit = 1, s = 1
       <rect x={-27} y={40} width={54} height={54} rx={4} fill={lit > 0.3 ? "#FFE9A0" : "#5a6a80"} />
       {lit > 0.05 ? <path d={`M0 ${50 - 8 * g}Q19 70 0 90Q-19 70 0 ${50 - 8 * g}Z`} fill="#F2862E" /> : null}
       <path d="M-27 40V94M0 40V46M27 40V94M-27 67H-20M27 67H20" stroke="#8a5a2a" strokeWidth={6} />
+      {broken ? <path d="M-24 46L-8 60L-14 72L4 86M-8 60L10 52M-14 72L-25 78" stroke="#E8F0F8" strokeWidth={3} fill="none" /> : null}
       <Paper d="M-34 94H34L28 108H-28Z" fill="#B8762F" lift={4} dir={1} />
     </g>
   );
@@ -330,9 +374,24 @@ const Body: React.FC<{ who: Who; sy: number; hy: number }> = ({ who, sy, hy }) =
       </>
     );
   }
+  if (who === "nell")
+    return (
+      <>
+        <Paper d={`M-52 ${sy + 6}Q-38 ${sy - 22} 0 ${sy - 22}Q38 ${sy - 22} 52 ${sy + 6}L88 ${hy + 84}Q0 ${hy + 102} -88 ${hy + 84}Z`} fill="#6E3F6B" lift={6} dir={1} />{shade(`M52 ${sy + 6}L88 ${hy + 84}Q50 ${hy + 94} 18 ${hy + 95}Q42 ${sy + 60} 26 ${sy - 18}Z`, "#6E3F6B")}
+        <path d={`M-34 ${sy + 54}H34L48 ${hy + 74}Q0 ${hy + 84} -48 ${hy + 74}Z`} fill="#F3E3C2" />
+        <Paper d={`M-64 ${sy + 30}Q-56 ${sy - 24} 0 ${sy - 26}Q56 ${sy - 24} 64 ${sy + 30}L4 ${sy + 78}Z`} fill={EZ.brass} lift={5} dir={1} /><path d={`M-52 ${sy + 24}L2 ${sy + 64}L52 ${sy + 24}`} stroke={dark(EZ.brass, 0.3)} strokeWidth={5} strokeDasharray="4 9" fill="none" />
+      </>
+    );
   const torso = `M-54 ${sy + 6}Q-38 ${sy - 22} 0 ${sy - 22}Q38 ${sy - 22} 54 ${sy + 6}L46 ${hy + 16}Q0 ${hy + 28} -46 ${hy + 16}Z`;
   const side = `M54 ${sy + 6}L46 ${hy + 16}Q28 ${hy + 24} 10 ${hy + 24}Q32 ${sy + 60} 24 ${sy - 18}Z`;
-  if (who === "young")
+  if (who === "keeper")
+    return (
+      <>
+        <Paper d={torso} fill={KE.coat} lift={6} dir={1} />{shade(side, KE.coat)}
+        <g stroke={light(KE.coat, 0.3)} strokeWidth={5} fill="none" opacity={0.6}>{[34, 60, 86].map((q) => <path key={q} d={`M-46 ${sy + q}l11 -8 12 8 11 -8 12 8 12 -8 11 8 12 -8 11 8`} />)}</g>
+      </>
+    );
+  if (who === "young" || who === "boy")
     return (
       <>
         <Paper d={torso} fill="#F3E3C2" lift={6} dir={1} /><path d={`M-54 ${sy + 6}Q-44 ${sy - 14} -24 ${sy - 20}L-10 ${sy + 46}V${hy + 24}Q-30 ${hy + 22} -46 ${hy + 16}ZM54 ${sy + 6}Q44 ${sy - 14} 24 ${sy - 20}L10 ${sy + 46}V${hy + 24}Q30 ${hy + 22} 46 ${hy + 16}Z`} fill={EZ.coat} />{shade(side, EZ.coat)}
@@ -372,6 +431,9 @@ const Scarf: React.FC<{ sy: number; wind?: number }> = ({ sy, wind = 0 }) => {
 const PARTS = {
   ezra: { leg: "#4A3B45", shoe: "#5B3A28", arm: EZ.coat, hand: EZ.skin, lw: 34 },
   young: { leg: "#7A5A44", shoe: "#5B3A28", arm: "#F3E3C2", hand: EZ.skin, lw: 34 },
+  boy: { leg: "#7A5A44", shoe: "#5B3A28", arm: "#F3E3C2", hand: EZ.skin, lw: 34 },
+  nell: { leg: "#4A3B45", shoe: "#3B2A33", arm: "#6E3F6B", hand: EZ.skin, lw: 28 },
+  keeper: { leg: "#3D3A4A", shoe: "#2F2630", arm: KE.coat, hand: KE.skin, lw: 36 },
   rufus: { leg: "#3B3148", shoe: FE.ink, arm: FE.coat, hand: FE.ink, lw: 30 },
   penny: { leg: "#4B2E55", shoe: PE.boot, arm: PE.coat, hand: PE.skin, lw: 28 },
 };
@@ -380,7 +442,8 @@ export const Star: React.FC<FigP & { who: Who; wind?: number; shadow?: boolean }
   const { who, x = 0, y = 0, s = 1, flip, feel = "calm", look = 0.4, talk, pose = {}, holdL, holdR, wind, shadow = true } = p;
   const f = useCurrentFrame();
   const seed = Math.floor(rnd(who + x, 0, 60));
-  const place = `translate(${x} ${y}) scale(${flip ? -s : s} ${s})`;
+  const k = who === "boy" ? s * 0.64 : s;
+  const place = `translate(${x} ${y}) scale(${flip ? -k : k} ${k})`;
   if (who === "otto") return <g transform={place}>{shadow ? <Shadow rx={120} o={0.14} /> : null}<g transform={`rotate(${pose.lean ?? 0})`}><Otto {...p} feel={feel} look={look} seed={seed} /></g></g>;
   const q = PARTS[who];
   const ph = (f / 30) * (pose.walk ?? 0) * Math.PI * 2 + seed;
@@ -426,10 +489,10 @@ export const Star: React.FC<FigP & { who: Who; wind?: number; shadow?: boolean }
         <rect x={-18} y={sy - 40} width={36} height={40} fill={who === "rufus" ? FE.cream : dark(q.hand, 0.2)} />
         <Body who={who} sy={sy} hy={hy} />
         {who === "penny" ? <Paper d={`M-56 ${sy - 14}Q-60 ${sy - 44} 0 ${sy - 40}Q60 ${sy - 44} 56 ${sy - 14}Q34 ${sy + 22} 0 ${sy + 20}Q-34 ${sy + 22} -56 ${sy - 14}Z`} fill={dark(PE.coat, 0.1)} lift={4} dir={1} /> : null}
-        {who === "ezra" || who === "young" ? <Scarf sy={sy} wind={wind} /> : null}
+        {who === "ezra" || who === "young" || who === "boy" ? <Scarf sy={sy} wind={wind} /> : null}
         {who === "ezra" ? drawArm(arm(1), holdR, 1) : null}
-        <g transform={`translate(${look * 3} ${sy - 92}) rotate(${osc(f + seed, 120, 1.5)})`}>
-          {who === "rufus" ? <RufusHead {...H} /> : who === "penny" ? <PennyHead {...H} /> : <EzraHead {...H} young={who === "young"} />}
+        <g transform={`translate(${look * 3} ${sy - 92}) rotate(${osc(f + seed, 120, 1.5)})${who === "boy" ? " translate(0 -14) scale(1.22)" : ""}`}>
+          {who === "rufus" ? <RufusHead {...H} /> : who === "penny" ? <PennyHead {...H} /> : who === "nell" ? <NellHead {...H} /> : who === "keeper" ? <KeeperHead {...H} /> : <EzraHead {...H} young={who !== "ezra"} smooth={who === "boy"} />}
         </g>
         {who === "rufus" ? <g transform={`translate(0 ${sy - 2})`}><path d="M0 0L-30 -15V15ZM0 0L30 -15V15Z" fill="#C8324A" stroke={dark("#C8324A", 0.3)} strokeWidth={3} strokeLinejoin="round" /><circle r={8} fill="#a32238" /></g> : null}
         {who !== "ezra" ? drawArm(arm(1), holdR, 1) : null}

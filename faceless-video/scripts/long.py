@@ -12,6 +12,7 @@ import sys
 import tempfile
 from pathlib import Path
 
+import numpy as np
 import yaml
 
 import music
@@ -20,6 +21,7 @@ import tts
 from tts import RATE, ROOT, align, chunk_words, ffmpeg, norm, srt_time
 
 GAP, CHAPTER_GAP, REMIND_GAP, TAIL = 0.45, 0.9, 1.2, 2.5
+PAUSE = 0.5  # silence after a directed line that does not say how long
 SERIES, CARD = "The Ten-Minute Money Shelf", 3.2
 # Drawn (cinema) books: loudness of the sound effects.
 SFX_GAIN = 0.5
@@ -46,6 +48,44 @@ async def speak(text, book, tmp):
     return pcm, words
 
 
+def spoken(scene):
+    """The narration of a scene as plain text."""
+    say = scene["say"]
+    return " ".join((say if isinstance(say, str) else " ".join(part["line"] for part in say)).split())
+
+
+def perform(book):
+    """Record every directed line of the film: `say` as a list of {line, feel, pause}.
+    Returns {scene number: (pcm, words)}. Lines are cached, so changing one re-voices only that one."""
+    cache = ROOT / "models/cache"
+    cache.mkdir(parents=True, exist_ok=True)
+    directed = {n: [(" ".join(p["line"].split()), p.get("feel", "calm"), float(p.get("pause", PAUSE))) for p in scene["say"]]
+                for n, scene in enumerate(book["scenes"]) if isinstance(scene["say"], list)}
+
+    def files(line, feel):
+        key = hashlib.sha1(json.dumps(["line", line, feel, *narrator.SETTINGS]).encode()).hexdigest()
+        return cache / f"{key}.pcm", cache / f"{key}.json"
+    todo = [pair for pair in dict.fromkeys((line, feel) for part in directed.values() for line, feel, _ in part)
+            if not files(*pair)[1].exists()]
+    for pair, (samples, rate, words) in zip(todo, narrator.speak_lines(todo) if todo else []):
+        sound, times = files(*pair)
+        sound.write_bytes(ffmpeg(["-f", "f32le", "-ac", "1", "-ar", str(rate), "-i", "-",
+                                  "-f", "s16le", "-ar", str(RATE), "-"], np.asarray(samples, "<f4").tobytes()))
+        times.write_text(json.dumps([[w, float(a), float(b)] for w, a, b in words]))
+    out = {}
+    for n, lines in directed.items():
+        pcm, words = bytearray(), []
+        for i, (line, feel, pause) in enumerate(lines):
+            sound, times = files(line, feel)
+            at = len(pcm) / 2 / RATE
+            words += [(w, at + a, at + b) for w, a, b in json.loads(times.read_text())]
+            pcm += sound.read_bytes()
+            if i < len(lines) - 1:
+                pcm += b"\0" * (int(pause * RATE) * 2)
+        out[n] = bytes(pcm), words
+    return out
+
+
 def reveal_times(scene, tokens, spans):
     """When each on-screen item appears: at its cue word ("at"), otherwise spread
     over the sentences of the narration."""
@@ -60,7 +100,7 @@ def reveal_times(scene, tokens, spans):
         if cue:
             hit = next((j for j in range(cursor, len(tokens)) if norm(tokens[j]) == norm(str(cue))), None)
             if hit is None:
-                sys.exit(f"cue '{cue}' not found in: {scene['say'][:80]}")
+                sys.exit(f"cue '{cue}' not found in: {spoken(scene)[:80]}")
         if hit is not None:
             out.append(spans[hit][0])
             cursor = hit + 1
@@ -88,12 +128,13 @@ async def main():
     # reminder: a `remind` scene in the card format, a `cta` scene in the drawn films.
     card_after = next((i for i, scene in enumerate(book["scenes"])
                        if scene.get("type") == "remind" or scene.get("id") == "cta"), 0)
+    performed = {} if "--draft" in sys.argv else perform(book)
     with tempfile.TemporaryDirectory() as tmp:
         for n, scene in enumerate(book["scenes"]):
-            text = " ".join(scene["say"].split())
+            text = spoken(scene)
             if "$" in text:
                 problems.append(f"scene {n}: write 'dollars', not '$' (the voice misreads it)")
-            pcm, timed = await speak(text, book, Path(tmp))
+            pcm, timed = performed[n] if n in performed else await speak(text, book, Path(tmp))
             tokens = text.split()
             # "lead": seconds of picture and sound before the first word; "open": the sound it starts with.
             lead = float(scene.get("lead", 0))
@@ -101,6 +142,7 @@ async def main():
             spans = [(a + lead, b + lead) for a, b in align(tokens, timed)]
             nxt = book["scenes"][n + 1] if n + 1 < len(book["scenes"]) else None
             tail = TAIL if nxt is None else CHAPTER_GAP if "chapter" in nxt else REMIND_GAP if scene.get("type") == "remind" else GAP
+            tail = scene.get("hold", tail)
             length = int((spans[-1][1] + tail) * RATE) * 2
             offset = len(audio) / 2 / RATE
             audio += pcm[:length].ljust(length, b"\0")
@@ -108,7 +150,7 @@ async def main():
                 chapters.append({"at": round(offset, 3), "name": scene["chapter"]})
             words += [{"word": t, "start": round(offset + a, 3), "end": round(offset + b, 3), "scene": n}
                       for t, (a, b) in zip(tokens, spans)]
-            props = {k: v for k, v in scene.items() if k not in ("say", "chapter")}
+            props = {k: v for k, v in scene.items() if k not in ("say", "chapter", "bed", "hold")}
             reveals = [round(offset + t, 3) for t in reveal_times(scene, tokens, spans)]
             scenes.append({"start": round(offset, 3), "end": round(len(audio) / 2 / RATE, 3),
                            "reveals": reveals, "props": props})
@@ -150,24 +192,28 @@ async def main():
         f"{' '.join(words[j]['word'] for j in c['words'])}\n\n" for i, c in enumerate(chunks, 1)))
     up = book["upload"]
     stamps = "\n".join(f"{clock(c['at'])} {c['name']}" for c in chapters)
-    (out / "upload.txt").write_text(
-        f"TITLE\n{up['title']}\n\nDESCRIPTION\n{up['description'].strip()}\n\nPart of {SERIES}.\n\nCHAPTERS\n{stamps}\n\n"
+    intro = book.get("kind") == "intro"  # about the channel, not about a book
+    about = "" if intro else (
+        f"Part of {SERIES}.\n\nCHAPTERS\n{stamps}\n\n"
         f"Book: {book['book']} by {book['author']}. All credit to the author. This is an independent "
-        f"summary in our own words, not affiliated with or endorsed by the author or publisher.\n"
+        f"summary in our own words, not affiliated with or endorsed by the author or publisher.\n")
+    (out / "upload.txt").write_text(
+        f"TITLE\n{up['title']}\n\nDESCRIPTION\n{up['description'].strip()}\n\n{about}"
         f"Educational content, not financial advice. The narration uses a synthetic voice.\n\n"
         f"HASHTAGS\n{' '.join(up['hashtags'])}\n")
     md = [f"# {book['book']} by {book['author']}"]
     for scene in book["scenes"]:
         if "chapter" in scene:
             md.append(f"## {scene['chapter']}")
-        md.append(" ".join(scene["say"].split()))
+        md.append(spoken(scene))
     (out / "script.md").write_text("\n\n".join(md) + "\n")
 
-    count = sum(len(s["say"].split()) for s in book["scenes"])
+    count = sum(len(spoken(s).split()) for s in book["scenes"])
     print(f"{slug}: {clock(duration)} ({duration:.0f}s), {count} words, {len(scenes)} scenes, "
           f"longest scene {max(s['end'] - s['start'] for s in scenes):.0f}s")
     for p in problems:
         print("  WARNING:", p)
 
 
-asyncio.run(main())
+if __name__ == "__main__":
+    asyncio.run(main())

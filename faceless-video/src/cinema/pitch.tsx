@@ -1,11 +1,12 @@
 import { AbsoluteFill, Img, Sequence, staticFile, useCurrentFrame } from "remotion";
 import { Bulb, Feel, Lantern, LuckyCoin, Notebook, Stance, Star, Who } from "./cast";
 import { Big, L, Look, LookCtx, Paper, Pop, R, S, Shadow, Stage, T, Tag, VH, VW, at, dark, kf, light, osc, range, rnd, rr } from "./lib";
+import { Boat, Crate } from "./harbor";
 import { LOOKS } from "./looks";
 import { Bucket, Card, City, Clouds, Drift, Flow, Hill, Note, Room, Sea, Shop, Sky, Stars, Sun, Window } from "./props";
 
 /** Pitch material for the channel's main character. Hosts: everyone but `young`, who is Ezra in his stories. */
-type Host = Exclude<Who, "young">;
+type Host = "ezra" | "otto" | "rufus" | "penny";
 type Act = { who: Host };
 const LOOK: Record<Host, Look> = { ezra: LOOKS.island, otto: LOOKS.alpine, rufus: LOOKS.mall, penny: LOOKS.journey };
 
@@ -19,16 +20,6 @@ const Frame: React.FC<{ look: Look; children: React.ReactNode }> = ({ look, chil
 );
 
 /* ================= story scenes: the problem, then the way out ================= */
-const Crate: React.FC<{ x: number; y: number; s?: number; r?: number; c?: string }> = ({ x, y, s = 1, r = 0, c = "#B98046" }) => (
-  <g transform={at(x, y, s, r)}><Paper d={rr(-50, -90, 100, 90, 5)} fill={c} lift={5} dir={1} /><path d="M-50 -66H50M-50 -24H50M-38 -66L38 -24" stroke={dark(c, 0.3)} strokeWidth={6} /></g>
-);
-const Boat: React.FC<{ x: number; y: number; s?: number; r?: number; c?: string; sail?: string; children?: React.ReactNode }> = ({ x, y, s = 1, r = 0, c = "#A5432F", sail, children }) => (
-  <g transform={at(x, y, s, r)}>
-    {sail ? <><rect x={-6} y={-360} width={12} height={320} fill="#6b432a" /><Paper d="M12 -350Q130 -220 120 -90L12 -80Z" fill={sail} lift={6} dir={1} /><Paper d="M-12 -330Q-90 -210 -100 -96L-12 -84Z" fill={dark(sail, 0.12)} lift={6} dir={1} /></> : null}
-    {children}
-    <Paper d="M-250 -60Q0 -24 250 -70Q226 40 150 62H-150Q-226 44 -250 -60Z" fill={c} lift={8} dir={1} /><path d="M-246 -44Q0 -8 246 -54" stroke={light(c, 0.6)} strokeWidth={12} fill="none" /><path d="M-220 6Q0 30 218 0" stroke={dark(c, 0.35)} strokeWidth={5} fill="none" opacity={0.6} />
-  </g>
-);
 const EzraTrouble: React.FC = () => {
   const f = useCurrentFrame();
   const flash = [26, 30, 88].some((k) => f >= k && f < k + 3);

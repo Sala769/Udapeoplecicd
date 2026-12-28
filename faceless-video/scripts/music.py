@@ -175,6 +175,8 @@ def effect(kind):
         for at in (0.12, 0.22, 0.41, 0.63):
             add(out, at, noise(0.12, 700, 4000, lambda q: np.exp(-q * 12)), 0.45)
         return out
+    if kind == "wind":  # one gust
+        return 0.6 * noise(2.6, 220, 1100, lambda q: np.sin(np.pi * q) ** 2)
     if kind == "steps":
         out = np.zeros(int(1.9 * SR))
         for i in range(4):

@@ -4,6 +4,7 @@ import sys
 
 import yaml
 
+from long import spoken
 from tts import ROOT, norm
 
 bad = 0
@@ -11,7 +12,7 @@ for slug in sys.argv[1:]:
     book = yaml.safe_load((ROOT / f"content/books/{slug}.yaml").read_text())
     total = 0
     for scene in book["scenes"]:
-        tokens, at = [norm(t) for t in scene["say"].split()], 0
+        tokens, at = [norm(t) for t in spoken(scene).split()], 0
         total += len(tokens)
         for cue in scene.get("cues", []):
             word = norm(cue.split(":")[0])
