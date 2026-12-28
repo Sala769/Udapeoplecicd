@@ -202,7 +202,12 @@ async def main():
     level = ffmpeg([*raw, "-i", "-", "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", *raw, "-"],
                    bytes(audio[:gap.start] + audio[gap.stop:]))
     level = level[:gap.start] + bytes(audio[gap]) + level[gap.start:]
-    ffmpeg([*raw, "-i", "-", "-b:a", "160k", str(public / "voice.mp3")], level)
+    # The levelling lifts the series card's chime well above the voice, so bring it back down.
+    sound = np.frombuffer(level, "<i2").copy()
+    for card in (s for s in scenes if s["props"].get("type") == "series"):
+        part = slice(int(card["start"] * RATE), int(card["end"] * RATE))
+        sound[part] = sound[part] * 0.45
+    ffmpeg([*raw, "-i", "-", "-b:a", "160k", str(public / "voice.mp3")], sound.tobytes())
     if book.get("format") == "cinema":
         effects += [(s["start"] - 0.05, "whoosh") for s in scenes[1:]]
         music.write_effects(effects, duration, public / "sfx.mp3", SFX_GAIN, beds,
