@@ -1,5 +1,6 @@
 import type { SceneP } from "../Film";
 import ezra from "./ezra";
+import ezraInvite from "./ezra-invite";
 import makeover from "./makeover";
 import makeoverSample from "./makeover-sample";
 import babylon from "./babylon";
@@ -24,6 +25,7 @@ export const FILMS: Record<string, Film> = {
   "simple-path-to-wealth": simplePath,
   "random-walk": randomWalk,
   "richest-man-in-babylon": babylon,
+  "ezra-invite": ezraInvite,
   "rich-dad-poor-dad": richDad,
   "total-money-makeover": makeover,
   "total-money-makeover-sample": makeoverSample,

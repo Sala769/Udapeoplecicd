@@ -47,12 +47,13 @@ const Captions: React.FC<{ data: BookData; look: Look }> = ({ data, look }) => {
   const t = useCurrentFrame() / 30;
   const chunk = data.chunks.find((c) => t >= c.start && t < c.end);
   if (!chunk) return null;
+  const tall = data.tall; // clear of the buttons and titles that Shorts puts over the picture
   const active = [...chunk.words].reverse().find((i) => t >= data.words[i].start);
   return (
-    <div style={{ position: "absolute", left: 0, right: 0, bottom: 34, display: "flex", justifyContent: "center" }}>
+    <div style={{ position: "absolute", left: 0, right: 0, bottom: tall ? 440 : 34, display: "flex", justifyContent: "center" }}>
       <div style={{ display: "flex", padding: "9px 24px", borderRadius: 16, background: dark(look.ink, 0.35), boxShadow: `0 7px 0 rgba(20,10,35,.25)` }}>
         {chunk.words.map((i) => (
-          <span key={i} style={{ fontSize: 42, fontWeight: 800, padding: "0 7px", color: i === active ? "#FFD36B" : "#FFF8EA" }}>
+          <span key={i} style={{ fontSize: tall ? 74 : 42, fontWeight: tall ? 900 : 800, padding: tall ? "0 10px" : "0 7px", color: i === active ? "#FFD36B" : "#FFF8EA" }}>
             {data.words[i].word}
           </span>
         ))}
@@ -93,7 +94,7 @@ export const Film: React.FC<{ data: BookData | null; slug: string }> = ({ data }
             </Sequence>
           );
         })}
-        <Img src={staticFile("paper.png")} style={{ position: "absolute", width: VW, height: VH }} />
+        <Img src={staticFile("paper.png")} style={{ position: "absolute", width: "100%", height: "100%" }} />
         {/* chapter ribbon, shown as a chapter opens */}
         {chapter && since < 130 && frame > 60 ? (
           <div style={{ position: "absolute", left: 0, top: 44, transform: `translateX(${-110 + 110 * (R(since, 8, 14) - R(since, 112, 14))}%)`, background: look.accent, color: "#fff", fontWeight: 900, fontSize: 34, padding: "13px 58px 13px 44px", clipPath: "polygon(0 0,100% 0,calc(100% - 26px) 50%,100% 100%,0 100%)" }}>
@@ -101,7 +102,7 @@ export const Film: React.FC<{ data: BookData | null; slug: string }> = ({ data }
           </div>
         ) : null}
         <Captions data={data} look={look} />
-        <div style={{ position: "absolute", bottom: 0, left: 0, height: 8, width: `${(frame / total) * 100}%`, background: look.accent }} />
+        {data.tall ? null : <div style={{ position: "absolute", bottom: 0, left: 0, height: 8, width: `${(frame / total) * 100}%`, background: look.accent }} />}
         {data.chapters.map((c) => (
           <div key={c.at} style={{ position: "absolute", bottom: 0, left: `${(c.at / data.duration) * 100}%`, height: 8, width: 4, background: look.paper }} />
         ))}

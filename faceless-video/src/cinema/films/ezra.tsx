@@ -9,11 +9,11 @@ import { Bag, Coin, Flow, Room, Sky, Stack, Stars, Sun } from "../props";
 
 /** "Meet Ezra Wick": how he lost everything on one boat, and why he tells stories now. */
 
-const NIGHT: [string, string, string] = ["#0E1436", "#23356B", "#4E6E9C"];
-const STORM: [string, string, string] = ["#0A0E24", "#1B2748", "#34506E"];
+export const NIGHT: [string, string, string] = ["#0E1436", "#23356B", "#4E6E9C"];
+export const STORM: [string, string, string] = ["#0A0E24", "#1B2748", "#34506E"];
 
 /** Ezra's boat, everything he owns on board, riding the water at height `y`. */
-const Loaded: React.FC<{ x: number; y: number; s?: number; a?: number; k?: number; sharp?: number; r?: number; lit?: number; sail?: string; sailS?: number; crates?: number; children?: React.ReactNode }> = ({ x, y, s = 1, a = 8, k = 1, sharp = 0, r = 0, lit = 1, sail = "#EADCC0", sailS = 1, crates = 6, children }) => {
+export const Loaded: React.FC<{ x: number; y: number; s?: number; a?: number; k?: number; sharp?: number; r?: number; lit?: number; sail?: string; sailS?: number; crates?: number; children?: React.ReactNode }> = ({ x, y, s = 1, a = 8, k = 1, sharp = 0, r = 0, lit = 1, sail = "#EADCC0", sailS = 1, crates = 6, children }) => {
   const f = useCurrentFrame();
   const h = seaY(x, f, a, k, sharp), tilt = ((seaY(x + 130, f, a, k, sharp) - seaY(x - 130, f, a, k, sharp)) / 260) * 42;
   const C: [number, number, number][] = [[-168, -44, 0.92], [160, -48, 0.92], [-176, -126, 0.74], [168, -130, 0.74], [-84, -36, 0.62], [92, -36, 0.62]];
@@ -246,7 +246,7 @@ export const Lamproom: React.FC<{ children?: React.ReactNode; warm?: number; fir
     </>
   );
 };
-const MiniStorm: React.FC<{ s?: number }> = ({ s = 1 }) => (
+export const MiniStorm: React.FC<{ s?: number }> = ({ s = 1 }) => (
   <g transform={`scale(${s})`} stroke={EZ.coat} strokeWidth={7} fill="none" strokeLinecap="round" strokeLinejoin="round"><path d="M-120 60Q-90 30 -60 60T0 60T60 60T120 60M-120 96Q-90 66 -60 96T0 96T60 96T120 96" /><path d="M-66 30L-46 58H48L76 18Z" fill="#D2402F" /><path d="M0 24V-84L58 2H0" fill="#FFF6E0" /><path d="M-110 -84Q-110 -120 -74 -114Q-54 -146 -20 -122Q14 -132 14 -100H-92Q-110 -100 -110 -84Z" fill="#8C93AE" /><path d="M-70 -92L-92 -52H-68L-84 -16" stroke="#E9A23B" /></g>
 );
 const Scribble: React.FC<{ x: number; y: number; w: number; n: number; q: number }> = ({ x, y, w, n, q }) => <g stroke="#6B5A78" strokeWidth={7} strokeLinecap="round" opacity={0.75}>{range(n).map((i) => { const e = Math.min(1, Math.max(0, q * n - i)); return e > 0 ? <path key={i} d={`M${x} ${y + i * 32}h${w * rnd("sc" + i, 0.7, 1) * e}`} /> : null; })}</g>;
@@ -286,6 +286,18 @@ const TheBook: React.FC<SceneP> = ({ c }) => {
   );
 };
 
+/** A lump of "gold". As `paint` goes from 0 to 1 the gold runs off and leaves plain rock. */
+export const PaintRock: React.FC<{ paint: number }> = ({ paint }) => {
+  const f = useCurrentFrame();
+  return (
+    <>
+      <path d="M-290 0L-250 -220L-130 -330L40 -390L200 -290L280 -120L300 0Z" fill="#7D8296" /><path d="M40 -390L200 -290L280 -120L300 0H90L60 -200Z" fill="#626779" /><path d="M-250 -220L-60 -190L40 -390M-60 -190L-20 0" stroke="#54586a" strokeWidth={7} fill="none" />
+            <clipPath id="ezra-paint"><path d={`M-400 -500H400V${-500 + 520 * (1 - paint)}${range(9).map((i) => `Q${400 - i * 89 - 22} ${-500 + 520 * (1 - paint) + rnd("dr" + i, 40, 130) * Math.min(1, paint * 5)} ${400 - (i + 1) * 89} ${-500 + 520 * (1 - paint)}`).join("")}Z`} /></clipPath>
+            <g clipPath="url(#ezra-paint)"><path d="M-290 0L-250 -220L-130 -330L40 -390L200 -290L280 -120L300 0Z" fill="#F2B632" /><path d="M40 -390L200 -290L280 -120L300 0H90L60 -200Z" fill="#C98B1E" /><path d="M-250 -220L-130 -330L40 -390L-60 -190Z" fill="#FFDF7E" /><path d="M-60 -190L-20 0" stroke="#C98B1E" strokeWidth={7} /></g>
+            {paint > 0 ? <ellipse cy={8} rx={330 * paint} ry={34 * paint} fill="#F2B632" /> : <g fill="#fff">{[[-170, -230], [70, -320], [180, -170]].map(([x, y], i) => <path key={i} d="M0 -34L8 -8L34 0L8 8L0 34L-8 8L-34 0L-8 -8Z" transform={at(x, y, 0.7 + osc(f, 24, 0.35, i / 3))} />)}</g>}
+    </>
+  );
+};
 /* ================= 8. every mistake ================= */
 const Mistakes: React.FC<SceneP> = ({ c }) => {
   const f = useCurrentFrame();
@@ -308,10 +320,7 @@ const Mistakes: React.FC<SceneP> = ({ c }) => {
       [c[3] - 20, <Stage key="c" z={kf(f, [c[3], c[5]], [1.02, 1.14])}>
         <L d={0}><rect width={VW} height={VH} fill="#24304F" />{range(18).map((i) => <path key={i} d="M-40 0L-190 -1900H190L40 0Z" fill="#33456E" opacity={0.6 * (1 - paint)} transform={`translate(1240 560) rotate(${i * 20 + f * 0.15})`} />)}</L>
         <L><Paper d="M-500 900Q900 850 2500 900V1700H-500Z" fill="#3D3F63" lift={12} /><Glow x={1240} y={600} r={760} o={0.75 * (1 - paint)} />
-          <Shadow x={1240} y={930} rx={300} /><g transform="translate(1240 930)"><path d="M-290 0L-250 -220L-130 -330L40 -390L200 -290L280 -120L300 0Z" fill="#7D8296" /><path d="M40 -390L200 -290L280 -120L300 0H90L60 -200Z" fill="#626779" /><path d="M-250 -220L-60 -190L40 -390M-60 -190L-20 0" stroke="#54586a" strokeWidth={7} fill="none" />
-            <clipPath id="ezra-paint"><path d={`M-400 -500H400V${-500 + 520 * (1 - paint)}${range(9).map((i) => `Q${400 - i * 89 - 22} ${-500 + 520 * (1 - paint) + rnd("dr" + i, 40, 130) * Math.min(1, paint * 5)} ${400 - (i + 1) * 89} ${-500 + 520 * (1 - paint)}`).join("")}Z`} /></clipPath>
-            <g clipPath="url(#ezra-paint)"><path d="M-290 0L-250 -220L-130 -330L40 -390L200 -290L280 -120L300 0Z" fill="#F2B632" /><path d="M40 -390L200 -290L280 -120L300 0H90L60 -200Z" fill="#C98B1E" /><path d="M-250 -220L-130 -330L40 -390L-60 -190Z" fill="#FFDF7E" /><path d="M-60 -190L-20 0" stroke="#C98B1E" strokeWidth={7} /></g>
-            {paint > 0 ? <ellipse cy={8} rx={330 * paint} ry={34 * paint} fill="#F2B632" /> : <g fill="#fff">{[[-170, -230], [70, -320], [180, -170]].map(([x, y], i) => <path key={i} d="M0 -34L8 -8L34 0L8 8L0 34L-8 8L-34 0L-8 -8Z" transform={at(x, y, 0.7 + osc(f, 24, 0.35, i / 3))} />)}</g>}</g>
+          <Shadow x={1240} y={930} rx={300} /><g transform="translate(1240 930)"><PaintRock paint={paint} /></g>
           <Star who="young" x={680} y={960} s={1.6} feel={paint > 0.2 ? "wow" : "joy"} look={0.9} pose={paint > 0.2 ? { l: [54, 104], r: [54, 104] } : { l: [118, 30], r: [100, 30] }} /></L>
       </Stage>],
       [c[5] - 34, <Stage key="d" z={1.02 + (f - c[5]) * 0.001}>
@@ -323,7 +332,7 @@ const Mistakes: React.FC<SceneP> = ({ c }) => {
   );
 };
 /** One of the crowd: all alike, all looking down. */
-const Follower: React.FC<{ i: number }> = ({ i }) => {
+export const Follower: React.FC<{ i: number }> = ({ i }) => {
   const f = useCurrentFrame();
   const w = Math.sin(f / 5 + i) * 22;
   return <g transform={`scale(.86) translate(0 ${-Math.abs(w) * 0.3})`}><path d={`M-16 -110L${-16 + w} 0M16 -110L${16 - w} 0`} stroke="#4A4660" strokeWidth={30} strokeLinecap="round" /><Paper d="M-62 -96Q-58 -262 0 -264Q58 -262 62 -96Z" fill="#6D6A88" lift={7} dir={1} /><Paper d="M-58 -310a58 58 0 1 1 116 0a58 58 0 1 1 -116 0z" fill="#B8A7A8" lift={6} dir={1} /><path d="M-62 -322Q-60 -384 0 -384Q60 -384 62 -322H96V-306H-62Z" fill="#4F4B6A" /><path d="M8 -300h12M36 -300h12" stroke="#2A2230" strokeWidth={7} strokeLinecap="round" /></g>;

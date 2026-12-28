@@ -45,6 +45,7 @@ const SCENES = {
 
 export type BookData = {
   slug: string;
+  tall?: boolean; // a 1080x1920 short
   theme: string;
   book: string;
   author: string;
