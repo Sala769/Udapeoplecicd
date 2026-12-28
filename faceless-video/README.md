@@ -82,6 +82,10 @@ A scene can also have `lead` (seconds of picture and sound before the first word
 is how many seconds the picture stays after the last word, and `"word:thunder+wave"` plays two
 sounds at once.
 
+**Directing the voice:** `say` can be a list of lines, each with a `feel` (calm, excited, tense,
+warm, wry or sad) and a `pause` in seconds after it, as in `meet-ezra.yaml`:
+`- {line: "And then, the sky cracked.", feel: tense, pause: 1.2}`. Only changed lines are re-recorded.
+
 **Ezra's world:** `meet-ezra` is his introduction (`kind: intro` in the book file: no book, its own
 upload text and title card). Lantern Bay, its lighthouse, boats and sea are in
 `src/cinema/harbor.tsx`, and light, rain and clouds in `src/cinema/light.tsx`; reuse them so the

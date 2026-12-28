@@ -15,62 +15,88 @@ scenes:
 - id: hook
   bed: [sea, night]
   cues: ["everything:creak", "calm:gull", "cracked:thunder", "One:wave+creak", "sure:thunder"]
-  say: >-
-    The night I lost everything, the sea was as calm as glass. And then, the sky cracked.
-    One boat. Everything I owned was on it. And I was very, very sure of myself.
+  say:
+  - {line: "The night I lost everything, the sea was as calm as glass.", feel: calm, pause: 0.7}
+  - {line: "And then, the sky cracked.", feel: tense, pause: 1.2}
+  - {line: "One boat. Everything I owned was on it.", feel: sad, pause: 0.6}
+  - {line: "And I was very, very sure of myself.", feel: wry}
 - id: cta
   bed: [storm]
   cues: ["lantern:match", "Like:pop", "comment:pop", "share:pop", "subscribe:sparkle", "shore:thunder"]
-  say: >-
-    Stay close to the lantern. Like, comment, share, and subscribe, and I will tell you how I got back to shore.
+  say:
+  - {line: "Stay close to the lantern.", feel: warm, pause: 0.4}
+  - {line: "Like, comment, share, and subscribe, and I will tell you how I got back to shore.", feel: wry}
 - id: boy
   bed: [sea, night]
   cues: ["Ezra:bell", "grandmother:steps", "lit:match", "same:pop", "storm:wind", "rocks:sparkle"]
-  say: >-
-    My name is Ezra Wick. I grew up in Lantern Bay, where my grandmother lit the harbour lamps. Every evening, she told me the same thing.
-    A light does not stop the storm, Ezra. It shows you the rocks.
+  say:
+  - {line: "My name is Ezra Wick.", feel: warm, pause: 0.7}
+  - {line: "I grew up in Lantern Bay, where my grandmother lit the harbour lamps.", feel: warm, pause: 0.5}
+  - {line: "Every evening, she told me the same thing.", feel: warm, pause: 0.7}
+  - {line: "A light does not stop the storm, Ezra. It shows you the rocks.", feel: calm}
 - id: lucky
   bed: [sea]
   cues: ["listen:gull", "trader:bell", "Ten:coin", "row:coin", "stopped:creak", "cargo:thud", "sail:whoosh"]
-  say: >-
-    I loved her. I did not listen. At twenty eight I was a trader, and a lucky one. Ten good trips in a row.
-    So I stopped keeping anything safe on shore. I bought more cargo, and a bigger sail.
+  say:
+  - {line: "I loved her.", feel: warm, pause: 0.5}
+  - {line: "I did not listen.", feel: wry, pause: 0.8}
+  - {line: "At twenty eight I was a trader, and a lucky one.", feel: wry, pause: 0.4}
+  - {line: "Ten good trips in a row!", feel: excited, pause: 0.7}
+  - {line: "So I stopped keeping anything safe on shore.", feel: wry, pause: 0.4}
+  - {line: "I bought more cargo, and a bigger sail!", feel: excited}
 - id: storm
   bed: [storm, tension]
   cues: ["wind:wind", "rain:thunder", "wave:wave", "church:thunder+wave+break"]
   hold: 3.2
-  say: >-
-    You know what came next. First the wind. Then the rain. And then, a wave as tall as a church.
+  say:
+  - {line: "You know what came next.", feel: wry, pause: 0.9}
+  - {line: "First the wind. Then the rain.", feel: tense, pause: 0.8}
+  - {line: "And then, a wave as tall as a church.", feel: tense}
 - id: beach
   bed: [sea, wind]
   cues: ["morning:gull", "scarf:pop", "lantern:creak", "nothing:wave"]
-  say: >-
-    By morning I had a wet scarf, a broken lantern, and nothing else in the world.
+  say:
+  - {line: "By morning I had a wet scarf, a broken lantern,", feel: sad, pause: 0.6}
+  - {line: "and nothing else in the world.", feel: sad}
 - id: book
   bed: [fire, rain]
   cues: ["lighthouse:knock", "bread:pop", "book:paper", "page:paper", "mistake:thud", "written:sparkle", "lit:match+sparkle"]
-  say: >-
-    I knocked at the lighthouse, to ask for bread. The keeper gave me bread, and a book. And there it was, on page after page. My mistake.
-    Somebody had already made it, and written it down. That was the night the lantern lit again.
+  say:
+  - {line: "I knocked at the lighthouse, to ask for bread.", feel: sad, pause: 0.5}
+  - {line: "The keeper gave me bread, and a book.", feel: warm, pause: 0.8}
+  - {line: "And there it was, on page after page. My mistake.", feel: tense, pause: 0.9}
+  - {line: "Somebody had already made it, and written it down!", feel: excited, pause: 0.7}
+  - {line: "That was the night the lantern lit again.", feel: warm}
 - id: mistakes
   bed: [wind]
   cues: ["foolish:pop", "borrowed:thud", "crowd:steps", "gold:coin", "paint:splash", "book:paper"]
-  say: >-
-    I was still foolish, mind you. I borrowed too much. I followed the crowd. I chased gold, that turned out to be paint.
-    Every mistake cost me dearly. And every one of them had a book waiting.
+  say:
+  - {line: "I was still foolish, mind you.", feel: wry, pause: 0.5}
+  - {line: "I borrowed too much. I followed the crowd.", feel: wry, pause: 0.4}
+  - {line: "I chased gold, that turned out to be paint.", feel: wry, pause: 0.9}
+  - {line: "Every mistake cost me dearly.", feel: sad, pause: 0.6}
+  - {line: "And every one of them had a book waiting.", feel: warm}
 - id: otto
   bed: [fire, sea]
   cues: ["Forty:whoosh", "lighthouse:bell", "owl:hoot", "charge:pop", "Otto:hoot"]
-  say: >-
-    Forty years later, I keep the lighthouse myself, with a great many books, and one owl, who believes he is in charge. His name is Otto.
+  say:
+  - {line: "Forty years later, I keep the lighthouse myself, with a great many books,", feel: calm, pause: 0.5}
+  - {line: "and one owl, who believes he is in charge.", feel: wry, pause: 0.7}
+  - {line: "His name is Otto.", feel: wry}
 - id: promise
   bed: [fire]
   cues: ["trouble:thunder", "open:paper", "use:sparkle"]
-  say: >-
-    So here is how this works. Each time we meet, I tell you about some trouble I got myself into. Then we open the book that got me out. And then, we put it to use, for you.
+  say:
+  - {line: "So here is how this works.", feel: warm, pause: 0.5}
+  - {line: "Each time we meet, I tell you about some trouble I got myself into.", feel: wry, pause: 0.5}
+  - {line: "Then we open the book that got me out.", feel: calm, pause: 0.5}
+  - {line: "And then, we put it to use, for you.", feel: warm}
 - id: end
   bed: [sea, night]
   cues: ["price:coin", "free:sparkle", "chair:creak", "lit:match"]
   hold: 3.5
-  say: >-
-    I paid full price for these lessons. You can have them for free. So pull up a chair. The lamp is lit.
+  say:
+  - {line: "I paid full price for these lessons.", feel: wry, pause: 0.4}
+  - {line: "You can have them for free.", feel: warm, pause: 0.8}
+  - {line: "So pull up a chair.", feel: warm, pause: 0.7}
+  - {line: "The lamp is lit.", feel: calm}
