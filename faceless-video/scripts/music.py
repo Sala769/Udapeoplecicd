@@ -241,6 +241,12 @@ def effect(kind):
     if kind == "crack":  # ice splitting
         out = 0.5 * noise(1.5, 700, 7000, lambda q: np.exp(-q * 30) + 0.6 * np.exp(-np.abs(q - 0.13) * 70) + 0.4 * np.exp(-np.abs(q - 0.3) * 60))
         return out + np.pad(0.5 * swept(0.9, 900, 90, 0.2), (0, int(1.5 * SR) - int(0.9 * SR)))
+    if kind == "trumpet":  # an elephant
+        t = np.arange(int(1.2 * SR)) / SR
+        f = 390 + 260 * np.sin(np.pi * np.minimum(t / 0.95, 1)) ** 0.7 + 14 * np.sin(2 * np.pi * 27 * t)
+        phase = 2 * np.pi * np.cumsum(f) / SR
+        brass = sum(np.sin(k * phase) / k ** 0.7 for k in range(1, 9))
+        return 0.13 * np.tanh(brass) * np.minimum(t / 0.05, 1) * np.clip((1.15 - t) / 0.35, 0, 1) * (0.85 + 0.15 * np.sin(2 * np.pi * 27 * t))
     if kind == "horn":
         t = np.arange(int(1.0 * SR)) / SR
         return 0.16 * sum(np.sin(2 * np.pi * f * t) for f in (311, 370, 466)) * np.minimum(t / 0.08, 1) * np.minimum((1.0 - t) / 0.3, 1)

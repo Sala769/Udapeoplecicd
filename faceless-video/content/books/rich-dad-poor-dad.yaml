@@ -1,123 +1,153 @@
 format: cinema
-theme: island
+theme: harbor
 book: Rich Dad Poor Dad
 author: Robert T. Kiyosaki
-voice: am_puck
-speed: "-22%"
 upload:
-  title: "Is Your House Really an Asset? | Rich Dad Poor Dad"
+  title: "I Was Rich, and My Elephant Ate It | Rich Dad Poor Dad"
   description: >
-    Robert Kiyosaki's two fathers gave him opposite advice about money. We follow both through an illustrated
-    island: assets and liabilities, the rat race, minding your own business and working to learn. Then we test
-    the book, including the question of who the rich dad really was.
-  hashtags: ["#RichDadPoorDad", "#RobertKiyosaki", "#FinancialLiteracy", "#BookSummary", "#Money"]
+    Somebody gives young Ezra Wick an elephant worth a thousand coins, and it makes him poor. Robert Kiyosaki's Rich Dad
+    Poor Dad has one rude question that explains why: does it put money into your pocket, or take it out? We follow the
+    two fathers, the shop, the rat race, the little comic library and the famous argument about your house. Then we test
+    the book honestly, and end with four small things for this week.
+  hashtags: ["#RichDadPoorDad", "#RobertKiyosaki", "#FinancialLiteracy", "#BookSummary", "#Assets"]
 shelf: 7
+opening: {at: reminder, line: "Rich Dad Poor Dad"}
 scenes:
-- id: hook
-  chapter: "Intro: the house question"
-  cues: ["pocket:coin", "takes:splash", "Asset:thud"]
-  say: >-
-    Look at your home, and ask it one rude question. Do you put money in my pocket, or do you take it out?
-    Because one of the best selling money books ever written says that if it takes money out, you should not call it an asset at all. That book is Rich Dad Poor Dad, by Robert Kiyosaki.
+- id: elephant
+  chapter: "The elephant"
+  lead: 1.0
+  open: trumpet
+  bed: [sea, birds]
+  cues: ["thousand:coin", "roof:crunch", "Fortuna:trumpet", "Finch:pop", "nothing:sparkle", "wealthy:coin", "smiling:pop", "everybody:bell", "rich:sparkle", "own:trumpet"]
+  say:
+  - {line: "I once owned a treasure worth a thousand coins. And she ate my roof.", feel: wry, pause: 0.9}
+  - {line: "Her name was Fortuna. A man called Silas Finch gave her to me, for nothing, on the day he left town.", feel: calm, pause: 0.5}
+  - {line: "A thousand coins, my friend! You are a wealthy man now, he said. And I did not ask him why he was smiling.", feel: excited, pause: 0.7}
+  - {line: "I told everybody in the bay. I am rich! I own an elephant!", feel: excited}
+- id: hay
+  bed: [wind]
+  cues: ["forty:crunch", "thirty:coin", "stable:hammer", "ladder:creak", "bath:splash", "bed:thud", "straw:wind", "thousand:coin", "soup:thud", "poorer:rumble"]
+  say:
+  - {line: "Fortuna ate forty coins of hay a week. I earned thirty.", feel: wry, pause: 0.9}
+  - {line: "Then she needed a bigger stable. And a doctor, with a ladder. And a warm bath, every single evening!", feel: excited, pause: 0.6}
+  - {line: "I sold my own bed. I slept in the straw, beside my great fortune, and I counted what I was worth.", feel: sad, pause: 0.6}
+  - {line: "A thousand coins. And not one of them for soup.", feel: sad, pause: 0.8}
+  - {line: "How can you own a treasure, and get poorer every day?", feel: tense}
 - id: cta
-  cues: ["bottle:splash", "like:pop", "comment:paper", "share:whoosh", "subscribe:sparkle"]
-  say: >-
-    Quick, a message in a bottle! It says: like, comment, share, and subscribe. By rich dad's rules, that is pure asset.
+  bed: [birds]
+  hold: 1.6
+  cues: ["peanut:pop", "Like:pop", "Comment:pop", "Share:pop", "Subscribe:trumpet+sparkle"]
+  say:
+  - {line: "Now, for one peanut, Fortuna will show you what to do.", feel: wry, pause: 0.4}
+  - {line: "Like. Comment. Share. Subscribe! And it costs you no hay at all.", feel: excited}
+- id: fireside
+  chapter: "One rude question"
+  bed: [fire, night]
+  cues: ["Ezra:match", "Rich:sparkle", "millions:whoosh", "childhood:paper", "fable:sparkle", "salt:pop"]
+  say:
+  - {line: "I am Ezra Wick, and this book asked my elephant a very rude question.", feel: warm, pause: 0.5}
+  - {line: "Rich Dad Poor Dad, by Robert Kiyosaki. It came out in 1997, and millions of people have read it.", feel: calm, pause: 0.6}
+  - {line: "He tells it like a story from his childhood. I read it like a fable, with a pinch of salt.", feel: wry}
 - id: fathers
-  chapter: "1. Two fathers"
-  cues: [Hawaii, "poor:paper", "rich:coin"]
-  say: >-
-    The story begins in Hawaii, in 1956. A nine year old boy grows up with two father figures. His own father is highly educated, works for the government, and always seems short of money. The book calls him the poor dad.
-    The other is the father of his best friend, Mike. He never got past eighth grade, but he is building businesses all over town. He is the rich dad.
-- id: advice
-  cues: ["study:paper", "study:paper", "afford:thud", "how:sparkle"]
-  say: >-
-    Both men work hard, and both love the boy. Yet their advice pulls in opposite directions. One says, study hard so you can find a good company to work for. The other says, study hard so you can find a good company to buy.
-    One says, I can't afford it. The other asks, how can I afford it? The first sentence shuts the brain down. The second one puts it to work.
-- id: nickels
-  cues: ["toothpaste:pop", "melt:splash", "nickels:coin", "counterfeiting:thud"]
-  say: >-
-    So the two boys decide to make money. Literally. They collect old toothpaste tubes, which were made of lead back then, and they melt them over a fire. They pour the metal into plaster moulds shaped like nickels.
-    They are very proud, until poor dad gently explains a new word. Counterfeiting. Good hustle, wrong business. So they go and ask rich dad for a job.
+  chapter: "Two fathers"
+  bed: [sea, birds]
+  cues: ["Hawaii:wave", "teacher:paper", "poor:thud", "Mike:pop", "shops:bell", "rich:coin", "afford:thud", "how:sparkle", "closes:creak", "thinking:sparkle"]
+  say:
+  - {line: "A boy grows up in Hawaii with two fathers. His own is a teacher with fine titles, and he is always short of money. The book calls him the poor dad.", feel: calm, pause: 0.5}
+  - {line: "The other one is the father of his best friend, Mike. He never finished school, but he owns shops all over town. That is the rich dad.", feel: warm, pause: 0.7}
+  - {line: "One of them says, I can't afford it. The other one asks, how can I afford it?", feel: excited, pause: 0.7}
+  - {line: "The first sentence closes a door. The second one starts you thinking.", feel: calm}
 - id: store
-  chapter: "2. The rich don't work for money"
-  cues: ["ten:coin", "furious:thud", "nothing:pop"]
-  say: >-
-    He hires them to dust shelves in one of his little shops, for ten cents an hour. After a few weeks, Robert is bored, angry, and ready to quit. When he storms in to complain, rich dad is delighted. You sound like most of my employees, he says. They are furious too.
-    Then he makes a stranger offer. Keep working, for nothing. Now you will have to think.
-- id: ratrace
-  cues: ["Fear:thud", "Desire:coin", "raise:pop", "faster:whoosh"]
-  say: >-
-    This is his point. Most people are pushed around by two feelings. Fear of not paying the bills gets them out of bed. Desire for nicer things spends the money the moment it arrives.
-    Then comes a raise, so the spending rises too, and the wheel simply turns faster. He calls it the rat race. A bigger pay cheque does not stop the wheel. Only learning how money works does.
+  chapter: "Work for nothing"
+  bed: [room]
+  cues: ["dust:whoosh", "ten:coin", "furious:thud", "Good:pop", "less:creak", "Nothing:thud", "eyes:sparkle"]
+  say:
+  - {line: "So the boys ask the rich dad to teach them. He lets them dust the shelves of his shop, for ten cents an hour.", feel: calm, pause: 0.6}
+  - {line: "After a few weeks, Robert is furious. Good! says the rich dad. You sound just like the people who work for me.", feel: excited, pause: 0.7}
+  - {line: "And then he offers them less. Nothing at all! Because now, he says, you will have to keep your eyes open.", feel: wry}
+- id: wheel
+  chapter: "The rat race"
+  bed: [tension]
+  cues: ["Fear:thud", "bills:paper", "Desire:sparkle", "warm:coin", "raise:pop", "faster:whoosh", "harder:rumble"]
+  say:
+  - {line: "Two feelings are chasing most of us, he explains. Fear gets you out of bed, because of the bills.", feel: tense, pause: 0.5}
+  - {line: "Desire spends the money, before it is even warm in your hand.", feel: wry, pause: 0.6}
+  - {line: "Then comes a raise. And the wheel only turns faster!", feel: excited, pause: 0.7}
+  - {line: "He calls it the rat race. And running harder does not stop the wheel.", feel: calm}
 - id: comics
-  cues: ["comics:paper", "library:pop", "admission:coin", "there:sparkle"]
-  say: >-
-    With no wages to distract them, the boys start noticing things. The shop throws away its unsold comics. So they save them, set up a small library in Mike's basement, and charge the neighbourhood kids admission to read.
-    They hire Mike's sister to run it. And now money arrives every week, whether the boys are there or not. That is the whole book in one basement.
-- id: pipes
-  chapter: "3. Assets and liabilities"
-  cues: ["asset:coin", "liability:splash", "poor:thud"]
-  say: >-
-    Here is the big idea, and it fits in one picture. An asset puts money in your pocket. A liability takes money out of your pocket. That is all.
-    It is not how an accountant would say it, but it is easy to use. The rich, says Kiyosaki, buy assets. The poor mostly have expenses. And the middle class buy liabilities, believing that they are assets.
+  chapter: "The little library"
+  bed: [room]
+  cues: ["comics:paper", "basement:steps", "library:bell", "cents:coin", "sister:pop", "every:coin", "beach:wave"]
+  say:
+  - {line: "With no wages, the boys begin to look around. The shop throws away its old comics.", feel: calm, pause: 0.6}
+  - {line: "So they carry them into Mike's basement, open a little library, and let the other children in, for ten cents.", feel: warm, pause: 0.5}
+  - {line: "Mike's sister looks after it. And now money comes in every week, even when the boys are at the beach!", feel: excited}
+- id: pocket
+  chapter: "Into your pocket, or out"
+  bed: [room]
+  cues: ["pocket:pop", "asset:coin", "liability:splash", "bookkeeper:paper", "elephant:trumpet", "rich:coin", "else:thud"]
+  say:
+  - {line: "And here is the whole book, in one pocket.", feel: warm, pause: 0.6}
+  - {line: "An asset puts money into your pocket. A liability takes money out of it.", feel: calm, pause: 0.9}
+  - {line: "No bookkeeper would say it like that. But I wish that somebody had said it to me, before I met an elephant.", feel: wry, pause: 0.7}
+  - {line: "The rich buy assets, he says. Everybody else buys liabilities, and believes that they are assets.", feel: tense}
 - id: house
-  cues: ["mortgage:coin", "taxes:coin", "insurance:coin", "roof:splash", "month:thud"]
-  say: >-
-    Which brings us back to that house. Lift the front wall off, and watch the money. The mortgage leaves every month. So do the property taxes. So does the insurance. Then the roof leaks, and the boiler gives up, always in the same week.
-    You may love living here, and that is a wonderful reason to own it. But month after month, the cash is flowing out.
-- id: rental
-  cues: ["rent:coin", "covers:pop", "same:sparkle"]
-  say: >-
-    Now take a house next door, and put a tenant in it. The same bills go out, but rent comes in. If the rent covers every cost, repairs and empty months included, and leaves something over, this house pays you.
-    Same bricks, same street, different direction of flow. That is the test. Not what a thing is called, but which way the money moves.
+  chapter: "Your house on trial"
+  bed: [birds, wind]
+  cues: ["angry:rumble", "house:thud", "loan:coin", "tax:coin", "insurance:coin", "roof:splash", "door:pop", "bricks:hammer", "rent:coin", "called:pop", "runs:whoosh"]
+  say:
+  - {line: "His most famous example makes people angry. It is your own house.", feel: tense, pause: 0.6}
+  - {line: "Every month the loan goes out, and the tax, and the insurance. And then the roof. It is always the roof!", feel: excited, pause: 0.7}
+  - {line: "Now look next door. The very same bricks. But here somebody pays rent, and if it covers every cost, money comes in.", feel: calm, pause: 0.7}
+  - {line: "It does not matter what a thing is called. It matters which way the money runs.", feel: warm}
 - id: burgers
-  chapter: "4. Mind your own business"
-  cues: ["hamburgers:pop", "laughing:pop", "land:thud"]
-  say: >-
-    The next lesson is, mind your own business. Kiyosaki tells a story about Ray Kroc of McDonald's, who once asked a group of students what business he was in. Hamburgers, they said, laughing. Everybody knows that.
-    But Kroc answered that his real business was property. Sell a burger, yes. But own the land underneath the restaurant. Your job is the burger. Your assets are the land.
-- id: garden
-  cues: ["businesses:pop", "shares:pop", "property:pop", "royalties:pop", "watered:splash", "fruit:coin"]
-  say: >-
-    So keep your day job, but plant something of your own beside it. Businesses that do not need you there. Shares and funds. Property that earns rent. Notes, and royalties from things you create.
-    Each one starts as a seedling, watered with whatever you did not spend. Buy the luxuries last, he says, and let the fruit pay for them, not the pay cheque.
-- id: taxes
-  cues: ["employee:thud", "earns:coin", "taxed:thud", "company:pop", "careful:thud"]
-  say: >-
-    He also spends a chapter on taxes and companies. An employee earns, is taxed, and lives on what is left. A company earns, pays its genuine business costs, and is taxed on what remains. The order is different, and over a lifetime the order matters.
-    But please be careful here. Rules differ in every country, and a holiday does not become a business cost because you took a laptop. This is where you need a real accountant.
-- id: learn
-  chapter: "5. Work to learn"
-  cues: ["writer:paper", "sales:thud", "selling:coin", "job:sparkle"]
-  say: >-
-    My favourite lesson is, work to learn, not just to earn. Kiyosaki meets a talented writer whose novels go nowhere. He suggests a course in sales. She is insulted. So he points at his own book. It says best selling author, not best writing author.
-    A rare skill plus an ordinary one, like selling, speaking, or reading a balance sheet, can be worth more than either alone. So choose a job for what it teaches you.
-- id: real
-  chapter: "6. Putting the book on trial"
-  cues: ["exist:thud", "years:paper", "critics:thud", "parable:sparkle"]
-  say: >-
-    Time to put the book on trial. First question. Did rich dad even exist? For years Kiyosaki avoided saying who he was, and many readers decided he was invented. Later, a Hawaiian hotel developer named Richard Kimi was identified as the mentor.
-    Sharp critics also say the advice is often vague, and sometimes simply wrong. So read it as a parable that changes how you look at money, not as a manual.
-- id: scales
-  cues: ["rent:pop", "loan:pop", "sell:pop", "borrowed:thud"]
-  say: >-
-    Second question. Is a home really a bad deal? Not necessarily. You have to live somewhere, so owning saves you rent. Each payment on the loan builds ownership. And you may one day sell for more than you paid.
-    Meanwhile, a rental can sit empty, flood, or fall in value. Buying property with borrowed money makes good years better, and bad years dangerous. The book is far too quiet about that.
-- id: verdict
-  cues: ["Keep:sparkle", "flows:pop", "Keep:pop", "Leave:thud", "Leave:thud"]
-  say: >-
-    So here is my verdict. Keep the question about which way the money flows. It is brilliant, and a child can use it. Keep the habit of buying assets before luxuries.
-    Leave behind the idea that jobs and school are for fools, because a steady wage is what feeds your first investments. And leave behind any plan that only works if you borrow heavily and nothing goes wrong.
-- id: plan
-  chapter: "Your action plan"
-  cues: ["One:pop", "Two:pop", "Three:pop", "Four:pop"]
-  say: >-
-    Here is your plan for this week. One. Draw two columns, and sort everything you own by which way the money flows. Two. Pick one leak, and close it.
-    Three. Send a small, automatic amount into one asset you actually understand, on the day you are paid. Four. Choose one skill that would make your current work worth more, and book the first lesson.
+  chapter: "The land under the burger"
+  bed: [birds]
+  cues: ["business:pop", "Hamburgers:pop", "land:thud", "plant:pop", "Shares:sparkle", "small:bell", "rent:coin", "luxuries:creak", "fruit:sparkle"]
+  say:
+  - {line: "He also tells a story about Ray Kroc of McDonald's. What is my business? he asks some students. They laugh. Hamburgers!", feel: excited, pause: 0.6}
+  - {line: "No, says Kroc. It is the land under them.", feel: wry, pause: 0.8}
+  - {line: "So keep your job, says the book. But plant something of your own beside it. Shares. A small business. A room to rent.", feel: calm, pause: 0.6}
+  - {line: "And buy the luxuries last, out of the fruit.", feel: warm}
+- id: trial
+  chapter: "The book on trial"
+  bed: [room, tension]
+  cues: ["fair:bell", "years:paper", "sleep:creak", "saves:coin", "loan:pop", "borrowed:coin", "live:knock", "Keep:sparkle", "careful:pop"]
+  say:
+  - {line: "Now let us be fair, because this book needs it. For years, nobody could say for sure who the rich dad was.", feel: calm, pause: 0.6}
+  - {line: "And you have to sleep somewhere. Your own house saves you the rent, and one day the loan is gone.", feel: calm, pause: 0.6}
+  - {line: "He also loves borrowed money, far too much. I have met borrowed money. It knows where you live.", feel: wry, pause: 0.8}
+  - {line: "Keep the question. And be careful with the rest.", feel: warm}
+- id: out
+  chapter: "Fortuna goes to work"
+  bed: [sea, birds]
+  cues: ["question:scratch", "out:coin", "ate:crunch", "boat:creak", "Twelve:thud", "yawned:trumpet", "pushed:splash", "much:coin", "boats:wave", "rides:bell", "gardeners:pop", "Sixty:coin", "Forty:coin", "way:sparkle", "bed:thud", "field:wind", "lantern:match"]
+  say:
+  - {line: "That night I wrote the question down, and I held it up to Fortuna. Do you put money into my pocket, or do you take it out?", feel: tense, pause: 0.8}
+  - {line: "She ate the question.", feel: wry, pause: 0.9}
+  - {line: "But in the morning, a big boat was stuck in the sand. Twelve of us pulled, and it did not move at all.", feel: calm, pause: 0.6}
+  - {line: "Fortuna yawned. And then she pushed it into the sea with her head!", feel: excited, pause: 0.7}
+  - {line: "How much for that? they asked me.", feel: wry, pause: 0.8}
+  - {line: "So every morning she moved the boats. Every afternoon she gave the children rides. And what she left behind her, the gardeners bought by the bucket!", feel: excited, pause: 0.7}
+  - {line: "Sixty coins in. Forty coins out.", feel: calm, pause: 0.7}
+  - {line: "It was the same elephant. But now the money ran the other way.", feel: warm, pause: 0.7}
+  - {line: "I bought back my bed. And then I bought the field where her hay grows.", feel: calm, pause: 0.6}
+  - {line: "And that evening, in the stable, my lantern caught light.", feel: warm}
+- id: turn
+  chapter: "Your turn"
+  bed: [room]
+  cues: ["turn:pop", "One:pop", "Two:pop", "Three:pop", "Four:pop", "love:sparkle", "wealth:coin"]
+  say:
+  - {line: "Now it is your turn. Four small things.", feel: warm, pause: 0.6}
+  - {line: "One. Draw a line down a page. On the left, what puts money into your pocket. On the right, what takes it out.", feel: calm, pause: 0.6}
+  - {line: "Two. Find your elephant. The one thing that eats the most. Can it work, or must it go?", feel: wry, pause: 0.6}
+  - {line: "Three. On payday, send a small amount into one asset that you really understand.", feel: calm, pause: 0.6}
+  - {line: "Four. Learn one skill that makes your work worth more. Those boys took a job to learn, and not only to earn.", feel: calm, pause: 0.7}
+  - {line: "And some things may simply cost you money, because you love them. That is all right. Just do not call them wealth.", feel: warm}
 - id: close
-  chapter: "Closing"
-  cues: ["fathers:pop", "question:sparkle"]
-  say: >-
-    In the end, the boy listened to both fathers, and that may be the real lesson. One taught him to value learning. The other taught him to ask where the money goes. You can keep both.
-    So tonight, look at your home again, and ask it that rude little question. This was education, not personal financial advice. Thank you for watching.
+  bed: [fire, sea]
+  cues: ["old:trumpet", "roof:crunch", "repairs:coin", "worth:pop", "runs:whoosh", "lantern:match"]
+  say:
+  - {line: "Fortuna is an old lady now. And she still eats my roof. But these days, she pays for the repairs.", feel: wry, pause: 0.8}
+  - {line: "Do not only ask what a thing is worth. Ask which way the money runs.", feel: calm, pause: 0.7}
+  - {line: "I will keep the lantern lit.", feel: warm}
