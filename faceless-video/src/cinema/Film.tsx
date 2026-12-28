@@ -4,6 +4,7 @@ import type { BookData } from "../long/LongBook";
 import { FILMS } from "./films";
 import { LOOKS } from "./looks";
 import { Look, LookCtx, R, VH, VW, dark, osc, range, rnd } from "./lib";
+import { Opening } from "./opening";
 import { SeriesCard } from "./series";
 
 export type SceneP = { c: number[]; dur: number };
@@ -80,13 +81,14 @@ export const Film: React.FC<{ data: BookData | null; slug: string }> = ({ data }
         {data.scenes.map((s, i) => {
           const from = Math.round(s.start * 30);
           const dur = Math.round(s.end * 30) - from;
-          const View = s.props.type === "series" ? null : scenes[s.props.id];
+          const card = s.props.type === "series" || s.props.type === "opening";
+          const View = card ? null : scenes[s.props.id];
           if (View === undefined) throw new Error(`No drawing for scene "${s.props.id}" of ${data.slug}`);
           const c = s.reveals.map((t) => Math.max(0, Math.round((t - s.start) * 30) - 4));
           return (
             <Sequence key={i} from={from} durationInFrames={dur + (i < data.scenes.length - 1 ? WIPE : 0)} premountFor={0}>
               <Shot look={look} i={i} dur={dur}>
-                {View ? <View c={c} dur={dur} /> : Title ? <Title c={[]} dur={dur} /> : <SeriesCard shelf={data.shelf} />}
+                {View ? <View c={c} dur={dur} /> : s.props.type === "opening" ? <Opening line={s.props.line} /> : Title ? <Title c={[]} dur={dur} /> : <SeriesCard shelf={data.shelf} />}
               </Shot>
             </Sequence>
           );
@@ -110,6 +112,8 @@ export const Film: React.FC<{ data: BookData | null; slug: string }> = ({ data }
           loop
           volume={(f) => {
             const t = f / 30;
+            // The opening has its own music.
+            if (data.scenes.some((s) => s.props.type === "opening" && t >= s.start && t < s.end)) return 0;
             const inside = Math.max(0, ...pauses.map(([a, b]) => Math.min(t - a, b - t)));
             return 0.12 + 0.24 * Math.min(inside / 0.5, 1);
           }}

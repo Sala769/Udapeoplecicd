@@ -11,6 +11,7 @@ upload:
     Each video starts with one of Ezra's troubles, opens the money book that got him out, and shows you how to use it.
   hashtags: ["#MoneyBooks", "#Storytelling", "#PersonalFinance", "#BookSummary", "#Animation"]
 shelf: 0
+opening: {at: start}
 scenes:
 - id: hook
   bed: [sea, night]

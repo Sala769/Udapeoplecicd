@@ -27,7 +27,9 @@ How to run the tools is in [README.md](README.md).
 1. **Trouble:** a fictional story of how Ezra got into a problem that fits the book.
 2. **Reminder:** one short, creatively animated like, share, subscribe and comment reminder,
    right after the opening and before the intro music. No long scene for it, and none mid-video.
-3. **Intro music** and the series card.
+3. **Intro:** the channel's opening with its own theme music: Ezra lights the lantern, the
+   lighthouse wakes and the channel's name lights up. Every video has it. Ezra's introduction
+   video starts with it instead, because Ahmed wants that one to begin with an intro.
 4. **The book:** the summary.
 5. **The way out:** how Ezra solves his problem with the book.
 6. **Your turn:** how the viewer can use the advice.
