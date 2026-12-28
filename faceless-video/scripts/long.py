@@ -141,10 +141,10 @@ async def main():
     def play_opening():
         nonlocal audio
         at = len(audio) / 2 / RATE
-        audio += music.signature(music.OPENING, RATE)
+        audio += b"\0" * (int(music.OPENING * RATE) * 2)  # the theme plays with the sounds, not with the voice
         scenes.append({"start": round(at, 3), "end": round(len(audio) / 2 / RATE, 3), "reveals": [],
                        "props": {"type": "opening", **{k: v for k, v in opening.items() if k == "line"}}})
-        effects.extend([(at + 0.2, "match"), (at + 1.0, "sparkle"), (at + 1.75, "whoosh"), (at + 2.3, "wave"),
+        effects.extend([(at, "signature"), (at + 0.2, "match"), (at + 1.0, "sparkle"), (at + 1.75, "whoosh"), (at + 2.3, "wave"),
                         (at + 2.9, "paper"), (at + 5.3, "hoot")])
         beds.extend([(at + 1.8, at + music.OPENING, "sea")])
 
@@ -193,9 +193,14 @@ async def main():
     print()
 
     duration = len(audio) / 2 / RATE
-    ffmpeg(["-f", "s16le", "-ac", "1", "-ar", str(RATE), "-i", "-", "-af",
-            "loudnorm=I=-14:TP=-1.5:LRA=11", "-ar", str(RATE), "-b:a", "160k",
-            str(public / "voice.mp3")], bytes(audio))
+    # Level the voice without the opening's long silence, which would make the levelling drift.
+    raw = ["-f", "s16le", "-ac", "1", "-ar", str(RATE)]
+    gap = next((slice(*(int(s[k] * RATE) * 2 for k in ("start", "end")))
+                for s in scenes if s["props"].get("type") == "opening"), slice(0, 0))
+    level = ffmpeg([*raw, "-i", "-", "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", *raw, "-"],
+                   bytes(audio[:gap.start] + audio[gap.stop:]))
+    level = level[:gap.start] + bytes(audio[gap]) + level[gap.start:]
+    ffmpeg([*raw, "-i", "-", "-b:a", "160k", str(public / "voice.mp3")], level)
     if book.get("format") == "cinema":
         effects += [(s["start"] - 0.05, "whoosh") for s in scenes[1:]]
         music.write_effects(effects, duration, public / "sfx.mp3", SFX_GAIN, beds,

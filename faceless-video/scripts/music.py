@@ -98,8 +98,8 @@ def chime(theme, seconds, rate):
 OPENING = 7.6  # seconds of the channel's opening, drawn in src/cinema/opening.tsx
 
 
-def signature(seconds, rate):
-    """The channel's theme, the same in every video, as mono 16-bit PCM. A hush while the match is
+def signature(seconds):
+    """The channel's theme, the same in every video. A hush while the match is
     struck, a rising figure as the lantern lights (1.0 s), a lift out over the bay (2.1 s) and the
     full chord as the name lights up (4.0 s)."""
     out, notes = np.zeros(int(seconds * SR)), np.zeros(int(seconds * SR))
@@ -119,8 +119,7 @@ def signature(seconds, rate):
     for at, gain in ((2.02, 0.3), (3.98, 0.42)):  # a soft low drum
         add(out, at, np.sin(2 * np.pi * (48 * t + 5 * (1 - np.exp(-t / 0.05)))) * np.exp(-t / 0.3), gain)
     out *= np.minimum((len(out) - np.arange(len(out))) / (0.5 * SR), 1)
-    x = np.interp(np.arange(int(seconds * rate)) / rate, np.arange(len(out)) / SR, out)
-    return (np.tanh(0.55 * x) * 32767).astype("<i2").tobytes()
+    return np.tanh(out)
 
 
 def effect(kind):
@@ -140,6 +139,8 @@ def effect(kind):
         x = np.fft.irfft(spec, n)
         return x / np.abs(x).max() * shape(np.linspace(0, 1, n))
 
+    if kind == "signature":
+        return signature(OPENING)
     if kind == "whoosh":
         return 0.5 * noise(0.6, 300, 1800, lambda q: np.sin(np.pi * q) ** 2)
     if kind == "coin":

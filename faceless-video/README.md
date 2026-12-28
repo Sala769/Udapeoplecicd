@@ -90,7 +90,7 @@ sounds at once.
 the 7.6 second opening (`src/cinema/opening.tsx`: Ezra lights the lantern, the lighthouse wakes, the
 channel's name lights up) after the reminder, in place of the series card. `at: start` plays it before
 the hook. `line` is the text under the name and defaults to "with Ezra Wick". Its music is
-`signature()` in `scripts/music.py`, timed to the picture and the same in every video.
+`signature()` in `scripts/music.py` (played with the sound effects), timed to the picture and the same in every video.
 
 **Directing the voice:** `say` can be a list of lines, each with a `feel` (calm, excited, tense,
 warm, wry or sad) and a `pause` in seconds after it, as in `meet-ezra.yaml`:
