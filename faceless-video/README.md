@@ -79,6 +79,27 @@ from the narration, in order, each with an optional sound (`"boat:splash"`; soun
 `effect()` in `scripts/music.py`). `python scripts/check_cues.py <slug>` checks that every
 cue is really spoken.
 
+A scene can also have `lead` (seconds of picture and sound before the first word) and `open`
+(the sound it starts with). Long sounds and beds sink while someone speaks.
+
+`bed: [sea, wind]` plays background sounds through a scene (`BEDS` in `scripts/music.py`), `hold`
+is how many seconds the picture stays after the last word, and `"word:thunder+wave"` plays two
+sounds at once.
+
+**Directing the voice:** `say` can be a list of lines, each with a `feel` (calm, excited, tense,
+warm, wry or sad) and a `pause` in seconds after it, as in `meet-ezra.yaml`:
+`- {line: "And then, the sky cracked.", feel: tense, pause: 1.2}`. The recordings are kept in `content/recordings/<slug>`, so a rebuild sounds the
+same; only changed lines are read again. To get another reading of a line, delete its two files.
+
+**Ezra's world:** `meet-ezra` is his introduction (`kind: intro` in the book file: no book, its own
+upload text and title card). Lantern Bay, its lighthouse, boats and sea are in
+`src/cinema/harbor.tsx`, and light, rain and clouds in `src/cinema/light.tsx`; reuse them so the
+place stays the same. `wipe: "dive"` in `looks.ts` makes scenes join by flying through.
+For exact moments, add frames within a scene: `node scripts/film_stills.mjs meet-ezra storm@200,300`.
+
+`total-money-makeover-sample` is a three-minute style sample with Ezra; the villagers he owes
+are in `src/cinema/villagers.tsx`.
+
 **Drawings:** `src/cinema/films/<book>.tsx` has one component per scene `id`, plus `thumb`.
 It receives `c` (the frame of each cue) and `dur`. Register new films in
 `src/cinema/films/index.ts`. Shared parts are `lib.tsx` (camera, layers, labels),

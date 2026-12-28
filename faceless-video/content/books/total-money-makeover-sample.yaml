@@ -1,0 +1,81 @@
+format: cinema
+theme: harbor
+book: The Total Money Makeover
+author: Dave Ramsey
+upload:
+  title: "Three Debts, One Snowball | The Total Money Makeover"
+  description: >
+    A three-minute style sample. Ezra Wick remembers the winter he owed the whole village, and the plan in
+    Dave Ramsey's The Total Money Makeover that got him out: a starter fund, then the debt snowball.
+  hashtags: ["#TotalMoneyMakeover", "#DebtSnowball", "#DebtFree", "#BookSummary", "#PersonalFinance"]
+shelf: 8
+scenes:
+- id: storm
+  chapter: "The night they knocked"
+  lead: 1.8
+  open: thunder
+  bed: [storm, tension]
+  cues: ["thunder:creak", "door:knock", "baker:thud", "blacksmith:thud", "innkeeper:thud+thunder", "owed:paper"]
+  say: >-
+    The night the thunder shook my door, three people stood behind it. The baker. The blacksmith. The innkeeper.
+    And I owed money to every one of them.
+- id: credit
+  bed: [wind]
+  cues: ["bread:pop", "sled:splash", "room:bell", "light:paper", "piles:paper+thud", "mountain:rumble"]
+  say: >-
+    I was young, and very sure of myself. A little bread, on credit. A new sled, on credit. A warm room, on credit.
+    Each debt felt as light as snow. But snow piles up. And one day, the whole mountain moves.
+- id: cta
+  bed: [wind]
+  cues: ["Like:pop+crunch", "comment:pop+crunch", "share:pop+crunch", "subscribe:bell+crunch"]
+  say: >-
+    Quick, while I dig myself out. Like, comment, share, and subscribe.
+- id: fireside
+  chapter: "The book I needed"
+  bed: [fire, night]
+  cues: ["Ezra:match", "book:sparkle", "fortune:paper", "bank:thud+creak", "bankrupt:break"]
+  say: >-
+    I am Ezra Wick. And the book I needed that night is The Total Money Makeover, by Dave Ramsey.
+    He learned it the hard way too. In his twenties, he built a fortune in property on borrowed money.
+    Then the bank called in the loans, and he went bankrupt.
+- id: starter
+  bed: [wind]
+  cues: ["behavior:thud", "steps:snowsteps", "thousand:coin", "surprise:smash"]
+  say: >-
+    His rule is simple. Money is mostly behavior, not maths. So he gives you small steps, in order.
+    First, save a starter fund of one thousand dollars, so that a surprise does not become a new debt.
+- id: snowball
+  chapter: "The debt snowball"
+  bed: [wind]
+  cues: ["snowball:sparkle", "smallest:thud", "minimum:coin", "Throw:whoosh+coin", "gone:smash", "grows:rumble"]
+  say: >-
+    Then comes the famous part, the debt snowball. List your debts from smallest to largest.
+    Pay the minimum on all of them, except the smallest. Throw everything you can at that one.
+    When it is gone, roll its payment into the next. The ball grows, and it keeps growing.
+- id: maths
+  bed: [fire, night]
+  cues: ["frown:hoot", "highest:scratch", "win:match+sparkle", "going:sparkle"]
+  say: >-
+    Now, a mathematician will frown. Paying the highest interest rate first costs less, and that is true.
+    But the small win comes sooner, and people who see wins tend to keep going.
+- id: village
+  chapter: "How I got out"
+  bed: [birds, wind]
+  cues: ["baker:coin", "gone:paper+match", "blacksmith:hammer", "innkeeper:coin+sparkle", "knocked:knock", "supper:bell"]
+  say: >-
+    So I went back to the village. The baker first, because I owed him the least. A few weeks, and that debt was gone.
+    Then his coins went to the blacksmith. Then both went to the innkeeper.
+    By spring, the same three people knocked on my door. This time, I had invited them to supper.
+- id: turn
+  chapter: "Your turn"
+  bed: [fire, room]
+  cues: ["write:scratch", "minimum:pop", "aim:coin", "cross:scratch+sparkle"]
+  say: >-
+    Now it is your turn. Tonight, write down every debt, with the smallest at the top.
+    Set the minimum on the others to pay by itself. Then aim every spare dollar at the first line, until you can cross it out.
+- id: close
+  bed: [wind, night]
+  cues: ["small:pop", "roll:crunch", "lantern:match+sparkle"]
+  say: >-
+    A snowball starts small enough to fit in one hand. Make yours today, and let it roll.
+    I will keep the lantern lit.
