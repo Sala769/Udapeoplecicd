@@ -87,7 +87,7 @@ The stories take place in Lantern Bay, a harbour town with no dates and no phone
 | About 10 | A boy with a scarf too big for him. His grandmother Nell lights the harbour lamps. |
 | 28 | A trader after ten lucky trips. He puts everything on one boat and loses it in a storm. He keeps only the scarf and Nell's broken lantern. |
 | 28, days later | The lighthouse keeper gives him bread and a book. The lantern lights again. |
-| About 30 to 40 | Young Ezra, with a dark beard, makes one new mistake per book. Borrowing to start again, at about 30, is *The Total Money Makeover*. |
+| About 30 to 40 | Young Ezra, with a dark beard, makes one new mistake per book. Borrowing to start again, at about 30, is *The Total Money Makeover*: he owes the baker 6 coins, the blacksmith 24 and the innkeeper 90, fills a jar with ten coins, pays old Tam to mend his roof and sells his sled to the Duke before he pays them back. |
 | A few years after the debts | He spends everything on a golden carriage to look rich, and the bay freezes. Marta, who sweeps the quay, buys it and teaches him to live by "enough". Four winters later the bay freezes again and he is ready: *The Psychology of Money*. |
 | 30 to 40, order open | He owns a share of the harbour ferry with a partner who shouts a new price every morning, and trades on his moods: *The Intelligent Investor*. |
 | 30 to 40, order open | For eight years he pays Silas Finch, in the green coat, to pick the best fishing boat. The baker owns a piece of every boat: *Common Sense Investing*. |

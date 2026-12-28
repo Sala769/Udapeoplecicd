@@ -1,117 +1,182 @@
 format: cinema
-theme: alpine
+theme: harbor
 book: The Total Money Makeover
 author: Dave Ramsey
-voice: af_bella
-speed: "-14%"
 upload:
-  title: "Why Paying the Smallest Debt First Works | The Total Money Makeover"
+  title: "I Owed the Whole Village | The Total Money Makeover"
   description: >
-    Dave Ramsey's seven baby steps told as a mountain climb: the starter emergency fund, the debt snowball,
-    the full safety net and what comes after. We race the snowball against the mathematically cheaper method,
-    look at what research found, and point out where the advice deserves a second opinion.
+    One stormy night, three people knock on Ezra Wick's door, and he owes money to every one of them. Dave Ramsey's The
+    Total Money Makeover shows him the way out: a small starter fund, a plan for every coin, and the debt snowball. We
+    climb the seven baby steps, look at what research says about paying the smallest debt first, and point out the parts
+    of the map that deserve a second opinion.
   hashtags: ["#TotalMoneyMakeover", "#DebtSnowball", "#DebtFree", "#BookSummary", "#PersonalFinance"]
 shelf: 8
+opening: {at: reminder, line: "The Total Money Makeover"}
 scenes:
-- id: hook
-  chapter: "Intro: the wrong way that works"
-  cues: ["snowball:thud", "wrong:pop", "works:sparkle"]
-  say: >-
-    What if the best way to get out of debt is, on paper, the wrong way? One of the most famous plans in personal finance begins with a tiny snowball, and an answer that makes mathematicians wince.
-    On a calculator, it is wrong. In real life, it often works. This is The Total Money Makeover, by Dave Ramsey.
+- id: storm
+  chapter: "The night they knocked"
+  lead: 1.8
+  open: thunder
+  bed: [storm, tension]
+  cues: ["thunder:creak", "door:knock", "baker:thud", "blacksmith:thud", "innkeeper:thud+thunder", "owed:paper"]
+  say:
+  - {line: "The night the thunder shook my door, three people stood behind it.", feel: tense, pause: 0.8}
+  - {line: "The baker. The blacksmith. The innkeeper.", feel: tense, pause: 0.9}
+  - {line: "And I owed money to every one of them.", feel: wry}
+- id: credit
+  bed: [wind]
+  cues: ["bread:pop", "sled:splash", "room:bell", "light:paper", "piles:paper+thud", "mountain:rumble"]
+  say:
+  - {line: "I was young, and very sure of myself.", feel: wry, pause: 0.6}
+  - {line: "A little bread, on credit.", feel: warm, pause: 0.35}
+  - {line: "A new sled, on credit!", feel: excited, pause: 0.35}
+  - {line: "A warm room, on credit.", feel: warm, pause: 0.7}
+  - {line: "Every debt felt as light as snow.", feel: calm, pause: 0.7}
+  - {line: "But snow piles up.", feel: tense, pause: 0.8}
+  - {line: "And one day, the whole mountain moves.", feel: tense}
 - id: cta
-  cues: ["snowman:thud", "Like:pop", "Comment:pop", "Share:pop", "subscribe:sparkle"]
-  say: >-
-    Quick, let's build a snowman. Like, that's the base. Comment, the middle. Share, the head. And subscribe, for the hat.
-- id: crash
-  chapter: "1. How he hit the bottom"
-  cues: ["property:pop", "bank:thud", "bankrupt:thud"]
-  say: >-
-    Ramsey knows debt from the inside. In his twenties he built up a property business worth millions, almost all of it on borrowed money. Then his bank was sold, and the new owners wanted their loans paid back quickly.
-    He could not do it. The whole thing slid down the mountain, and he went bankrupt. The plan in this book is what he built on the way back up.
+  bed: [wind]
+  hold: 1.6
+  cues: ["Like:pop+crunch", "comment:pop+crunch", "share:pop+crunch", "subscribe:bell+crunch"]
+  say:
+  - {line: "Quick, while I dig myself out.", feel: excited, pause: 0.4}
+  - {line: "Like, comment, share, and subscribe.", feel: wry}
+- id: fireside
+  chapter: "The book I needed"
+  bed: [fire, night]
+  cues: ["Ezra:match", "book:sparkle", "fortune:paper", "bank:thud+creak", "bankrupt:break"]
+  say:
+  - {line: "I am Ezra Wick.", feel: warm, pause: 0.6}
+  - {line: "And the book I needed that night is The Total Money Makeover, by Dave Ramsey.", feel: warm, pause: 0.6}
+  - {line: "He learned it the hard way too.", feel: wry, pause: 0.6}
+  - {line: "In his twenties, he built a fortune in property on borrowed money.", feel: calm, pause: 0.6}
+  - {line: "Then the bank called in the loans, and he went bankrupt.", feel: sad, pause: 0.6}
+  - {line: "This plan is what he built on the way back up.", feel: calm}
 - id: behaviour
-  cues: ["knowledge:pop", "behavior:pop", "mirror:sparkle"]
-  say: >-
-    His central claim is that money is twenty percent knowledge, and eighty percent behavior. Most of us know that we should spend less than we earn. Knowing was never the problem.
-    So this is less a maths book than a training plan. He wants you to look in the mirror, and accept that the person who got you here is also the only person who can get you out.
-- id: normal
-  cues: ["car:pop", "sofa:pop", "phone:pop", "normal:thud"]
-  say: >-
-    He also attacks an idea that most of us never question, which is that debt is normal. The car is on a loan. So is the sofa. The phone is paid off in tiny slices, and the card covers whatever is left.
-    Each payment looks light on its own. Together they are a backpack full of rocks. And he says, if this is normal, then try being weird.
+  chapter: "Who told you debt is normal?"
+  bed: [wind]
+  cues: ["eighty:thud", "car:pop", "sofa:pop", "phone:pop", "rocks:thud"]
+  say:
+  - {line: "His first rule is a little rude. Money is twenty percent knowledge, and eighty percent behavior.", feel: wry, pause: 0.6}
+  - {line: "I knew that I should spend less than I earned. Everybody knows. Knowing was never my trouble.", feel: calm, pause: 0.7}
+  - {line: "Then he asks, who told you that debt is normal? The car is on a loan. So is the sofa. The phone is paid off in tiny slices.", feel: excited, pause: 0.6}
+  - {line: "Each one feels light. Together, they are a bag full of rocks. If that is normal, he says, then be weird!", feel: wry}
 - id: map
-  chapter: "2. The seven baby steps"
-  cues: ["One:pop", "Two:pop", "Three:pop", "Four:pop", "Five:pop", "Six:pop", "Seven:sparkle"]
-  say: >-
-    So here is the map. Seven baby steps, climbed in order. One. Save a small starter emergency fund. Two. Pay off everything except the house. Three. Grow that fund to cover three to six months of expenses.
-    Four. Invest fifteen percent of your income for retirement. Five. Save for the children's education. Six. Pay off the home early. Seven. Build wealth, and give.
+  chapter: "The seven steps"
+  bed: [wind]
+  cues: ["One:snowsteps", "Two:snowsteps", "Three:snowsteps", "Four:snowsteps", "Five:snowsteps", "Six:snowsteps", "Seven:sparkle"]
+  say:
+  - {line: "So here is his map. Small steps, climbed in order.", feel: calm, pause: 0.6}
+  - {line: "One. A little starter fund. Two. Every debt, except the house. Three. Living costs for three to six months, put away.", feel: calm, pause: 0.5}
+  - {line: "Four. Fifteen percent of your income, invested for later. Five. The children's education. Six. The house itself.", feel: calm, pause: 0.5}
+  - {line: "And seven! Build wealth, and give plenty of it away.", feel: excited}
 - id: starter
-  cues: ["thousand:coin", "tyre:thud", "card:pop", "hut:sparkle"]
-  say: >-
-    Step one is a little hut at the bottom of the mountain. Ramsey's figure is one thousand dollars, saved as fast as you can. It is not meant to cover every disaster. It is there for the flat tyre, or the broken tooth.
-    Without it, every small surprise goes straight back on the credit card, and you are sliding again. With it, you can stay in the hut, wait out the storm, and keep climbing.
+  bed: [wind]
+  cues: ["thousand:coin", "surprise:smash"]
+  say:
+  - {line: "The first step is a starter fund of one thousand dollars, as fast as you can.", feel: calm, pause: 0.5}
+  - {line: "It will not cover every disaster. It is there so that a small surprise does not become a new debt.", feel: warm}
 - id: budget
+  bed: [room]
   cues: ["dollar:coin", "food:pop", "rent:pop", "transport:pop", "debt:pop"]
-  say: >-
-    Before you move on, you need a plan for the month. Give every dollar a job before the month begins. This much is for food. This much for rent. This much for transport. And everything you can spare goes at the debt.
-    You are not punishing yourself. You are deciding in advance, while you are calm, instead of at nine in the evening with a shopping cart open.
+  say:
+  - {line: "Then give every dollar a job, before the month begins.", feel: calm, pause: 0.4}
+  - {line: "This much for food. This much for rent. This much for transport. And all you can spare goes at the debt.", feel: calm, pause: 0.6}
+  - {line: "You are not punishing yourself. You are deciding while you are calm, and not at nine in the evening, with a full basket.", feel: wry}
 - id: snowball
-  chapter: "3. The debt snowball"
-  cues: ["smallest:pop", "minimum:pop", "gone:sparkle", "rolls:whoosh", "bigger:thud"]
-  say: >-
-    Now the famous part. List your debts from the smallest balance to the largest, and ignore the interest rates. Pay the minimum on all of them, except the smallest. Throw everything you have at that one, until it is gone.
-    Then take the money you were paying on it, and add it to the next. When that one falls, the whole payment rolls on again. Every debt you flatten makes the snowball bigger.
+  chapter: "The debt snowball"
+  bed: [wind]
+  cues: ["snowball:sparkle", "smallest:thud", "minimum:coin", "Throw:whoosh+coin", "gone:smash", "grows:rumble"]
+  say:
+  - {line: "Now comes the famous part, the debt snowball.", feel: excited, pause: 0.6}
+  - {line: "List your debts from smallest to largest.", feel: calm, pause: 0.5}
+  - {line: "Pay the minimum on all of them, except the smallest.", feel: calm, pause: 0.5}
+  - {line: "Throw everything you can at that one!", feel: excited, pause: 0.7}
+  - {line: "When it is gone, roll its payment into the next.", feel: calm, pause: 0.5}
+  - {line: "The ball grows, and it keeps growing.", feel: excited}
 - id: example
-  cues: ["five:pop", "two:pop", "six:pop", "hundred:coin", "fifty:coin", "four:coin"]
-  say: >-
-    Picture three debts. A store card at five hundred dollars. A credit card at two thousand. A car loan at six thousand. And say you can find one hundred dollars a month to attack the first one.
-    When it dies, you add that hundred to the card's fifty dollar minimum, so the card now gets one hundred and fifty. When the card dies, the car loan gets that too, on top of its own two hundred and fifty. That is four hundred dollars a month, and you never got a raise.
-- id: race
-  cues: ["avalanche:whoosh", "cheaper:coin", "snowball:thud", "first:sparkle"]
-  say: >-
-    But hold on, says the calculator. Shouldn't you attack the highest interest rate first? That is called the debt avalanche, and the calculator is right. It is the cheaper route, because you pay less interest in total.
-    So let them race. The avalanche takes the steeper, smarter line. But its first debt may be huge, and it can climb for a year before anything disappears. The snowball gets its first win early.
+  bed: [wind]
+  cues: ["five:pop", "two:pop", "six:pop", "hundred:coin", "fifty:coin", "four:coin+sparkle"]
+  say:
+  - {line: "Picture three debts. A store card at five hundred dollars. A credit card at two thousand. A car loan at six thousand.", feel: calm, pause: 0.5}
+  - {line: "You find one spare hundred a month, and the store card falls first.", feel: calm, pause: 0.5}
+  - {line: "Add that to the fifty you already pay on the credit card, and now it gets one hundred and fifty.", feel: calm, pause: 0.5}
+  - {line: "Then it all rolls into the car loan. That is four hundred dollars a month, and nobody gave you a raise!", feel: excited}
+- id: maths
+  chapter: "Is the snowball wrong?"
+  bed: [fire, night]
+  cues: ["frown:hoot", "highest:scratch", "win:match+sparkle", "going:sparkle"]
+  say:
+  - {line: "Now, a mathematician will frown.", feel: wry, pause: 0.6}
+  - {line: "Paying the highest interest rate first costs less, and that is true.", feel: calm, pause: 0.7}
+  - {line: "But the small win comes sooner, and people who see wins tend to keep going.", feel: warm}
 - id: evidence
-  cues: ["researchers:paper", "accounts:pop", "finish:sparkle", "careful:thud"]
-  say: >-
-    And people like to win. Two researchers at the Kellogg School of Management studied almost six thousand people in a debt settlement program. Those who closed more of their accounts were more likely to finish, even when the amount of money paid off was the same.
-    But be careful. That study followed people in serious trouble, and the authors say small debts first makes most sense when the interest rates are not far apart.
-- id: net
-  chapter: "4. After the debts"
-  cues: ["three:pop", "six:pop", "job:thud", "caught:sparkle"]
-  say: >-
-    With the debts gone, all that monthly money is free. Step three turns the little hut into a proper lodge. Three to six months of living costs, kept somewhere safe and boring.
-    That is the difference between losing your job, and losing everything. If you slip, you are caught. If your income is irregular, or a family depends on you, aim for six.
-- id: invest
-  cues: ["fifteen:coin", "children's:pop", "mortgage:thud", "give:sparkle"]
-  say: >-
-    From here the slope gets gentler. Put fifteen percent of your income into retirement investing. Then save for the children's education. Then throw what is left at the mortgage, until you own the ground under your feet.
-    And at the summit, step seven, build wealth, and give a good part of it away. His slogan is, live like no one else, so that later you can live and give like no one else.
-- id: match
-  chapter: "5. Where the map is wrong"
-  cues: ["matches:coin", "free:coin", "years:pop"]
-  say: >-
-    Now, the parts of the map I would redraw. First. Ramsey tells you to pause retirement saving until the debts are gone. But if your employer matches your contributions, that is free money, and it vanishes if you do not take it.
-    Many planners would say, take the full match, even in step two. And if your debts will take years, you would be missing years of growth.
-- id: twelve
-  cues: ["twelve:pop", "ten:pop", "wild:thud", "credit:pop"]
-  say: >-
-    Second. He often plans with a twelve percent yearly return. American shares have averaged closer to ten percent over many decades, before inflation, and the ride is wild. Plan with a smaller number, and be pleasantly surprised.
-    Third. He wants every credit card cut up. If cards are your weakness, do it. If you pay the balance in full every month, it is not a moral failing.
+  bed: [room]
+  cues: ["researchers:paper", "accounts:pop", "finish:sparkle", "close:thud"]
+  say:
+  - {line: "That is not only a nice idea. Two researchers followed almost six thousand people in a debt settlement program.", feel: calm, pause: 0.5}
+  - {line: "Those who closed more accounts were more likely to finish.", feel: excited, pause: 0.6}
+  - {line: "But be careful. They say it makes most sense when your interest rates are close together.", feel: calm}
+- id: after
+  chapter: "After the debts"
+  bed: [wind, birds]
+  cues: ["three:pop", "six:pop", "job:whoosh", "catches:sparkle", "fifteen:coin", "children:pop", "house:thud", "give:sparkle"]
+  say:
+  - {line: "With the debts gone, that money is yours again. So weave a net. Living costs for three months, and better six.", feel: calm, pause: 0.5}
+  - {line: "Then one day you lose your job, and the net catches you.", feel: tense, pause: 0.7}
+  - {line: "From there, the slope gets gentle. Fifteen percent goes to work for your old age. Some for the children. Some to pay off the house.", feel: warm, pause: 0.5}
+  - {line: "And at the top, you give. He says, live like no one else now, so that later you can live and give like no one else.", feel: warm}
+- id: doubts
+  chapter: "Where I would redraw the map"
+  bed: [room]
+  cues: ["matches:coin", "free:sparkle", "years:paper", "twelve:whoosh", "ten:whoosh", "wild:thunder", "scissors:break"]
+  say:
+  - {line: "Now, two parts of this map I would redraw. He tells you to stop saving for old age until the debts are gone.", feel: calm, pause: 0.4}
+  - {line: "But if your employer matches what you save, that is free money. And your debts may take years.", feel: excited, pause: 0.6}
+  - {line: "And he likes to plan with twelve percent a year. American shares have earned closer to ten, before inflation, and the ride is wild.", feel: calm, pause: 0.6}
+  - {line: "As for his scissors, use them if cards are your weakness. If you pay in full every month, you may keep yours.", feel: wry}
 - id: which
-  cues: ["Payday:thud", "close:pop", "motivated:sparkle", "finish:sparkle"]
-  say: >-
-    So which should you choose? Look at your list. Payday loans, or anything with a brutal interest rate, go first, whatever their size. If the rates are fairly close together, take the snowball, and enjoy the early wins.
-    And if spreadsheets keep you motivated, take the avalanche and save the interest. The best method is the one you will still be following in month fourteen. The best plan is the one you finish.
-- id: plan
-  chapter: "Your action plan"
-  cues: ["One:pop", "Two:pop", "Three:pop", "Four:pop"]
-  say: >-
-    Here is your plan, starting at the bottom. One. Write down every debt, its balance, and its interest rate, on a single page. Two. Set aside a small emergency fund, so that surprises stop becoming debts.
-    Three. Choose your order, smallest or most expensive, and automate the minimum on all the others. Four. Send every spare amount to target number one, and cross it out in thick red pen when it falls.
+  bed: [wind]
+  cues: ["Payday:thud", "close:pop", "motivated:pop", "finish:sparkle"]
+  say:
+  - {line: "So which debt goes first? Payday loans, or anything with a brutal rate, whatever the size.", feel: tense, pause: 0.5}
+  - {line: "If the rates are close, take the snowball. If numbers keep you motivated, pay the highest rate.", feel: calm, pause: 0.5}
+  - {line: "The best plan is the one you finish.", feel: warm}
+- id: jar
+  chapter: "How I got out"
+  bed: [rain, room]
+  cues: ["jar:pop", "Ten:coin", "soup:splash", "storm:thunder", "roof:break+splash", "borrowed:paper", "opened:coin", "sled:pop", "sold:bell+coin"]
+  say:
+  - {line: "So I went home, and I began with an empty jar.", feel: calm, pause: 0.5}
+  - {line: "Ten coins. It took me three weeks, and a great deal of turnip soup.", feel: wry, pause: 0.7}
+  - {line: "Then the storm came back, and it took a piece of my roof.", feel: tense, pause: 0.6}
+  - {line: "The old Ezra would have borrowed. This time I opened the jar, and I paid old Tam to mend it.", feel: excited, pause: 0.7}
+  - {line: "Then I looked at my beautiful new sled. And I sold it.", feel: sad}
+- id: village
+  bed: [birds, wind]
+  cues: ["baker:coin", "gone:paper+match", "blacksmith:hammer", "innkeeper:coin+sparkle", "knocked:knock", "supper:bell"]
+  say:
+  - {line: "With those coins in my hand, I went back to the village.", feel: calm, pause: 0.5}
+  - {line: "The baker first, because I owed him the least.", feel: calm, pause: 0.6}
+  - {line: "A few weeks, and that debt was gone!", feel: excited, pause: 0.7}
+  - {line: "Then his coins went to the blacksmith.", feel: calm, pause: 0.45}
+  - {line: "Then both went to the innkeeper.", feel: calm, pause: 0.9}
+  - {line: "By spring, the same three people knocked on my door.", feel: tense, pause: 1.0}
+  - {line: "This time, I had invited them to supper.", feel: warm}
+- id: turn
+  chapter: "Your turn"
+  bed: [fire, room]
+  cues: ["write:scratch", "minimum:pop", "aim:coin", "cross:scratch+sparkle"]
+  say:
+  - {line: "Now it is your turn.", feel: warm, pause: 0.6}
+  - {line: "Tonight, write down every debt, with the smallest at the top.", feel: calm, pause: 0.5}
+  - {line: "Set the minimum on the others to pay by itself.", feel: calm, pause: 0.5}
+  - {line: "Then aim every spare dollar at the first line, until you can cross it out!", feel: excited, pause: 0.6}
+  - {line: "And if the pile is too heavy to push alone, a nonprofit credit counselor can help.", feel: warm}
 - id: close
-  chapter: "Closing"
-  cues: ["small:pop", "roll:sparkle"]
-  say: >-
-    A snowball starts out as something you can hold in one hand. It looks far too small to matter, and that is why most people never push it. So make the first one small. Make it today. Then let it roll.
-    This was education, not personal financial advice. If your debts feel out of control, a nonprofit credit counselor can help. Thank you for watching.
+  bed: [wind, night]
+  cues: ["small:pop", "roll:crunch", "lantern:match+sparkle"]
+  say:
+  - {line: "A snowball starts small enough to fit in one hand.", feel: calm, pause: 0.7}
+  - {line: "Make yours today, and let it roll.", feel: warm, pause: 0.9}
+  - {line: "I will keep the lantern lit.", feel: warm}

@@ -24,7 +24,7 @@ const DEBTS: { who: Villager; name: string; owed: number; c: string }[] = [
 ];
 
 /* ================= places and things ================= */
-const Alps: React.FC<{ sky: C3; night?: boolean; ground?: number; sun?: [number, number]; trees?: boolean; bare?: boolean }> = ({ sky, night, ground = 830, sun = [1480, 210], trees = true, bare }) => {
+export const Alps: React.FC<{ sky: C3; night?: boolean; ground?: number; sun?: [number, number]; trees?: boolean; bare?: boolean }> = ({ sky, night, ground = 830, sun = [1480, 210], trees = true, bare }) => {
   const m = mix(night ? "#2B3C78" : "#6C86B8", sky[1], 0.3);
   const snow = mix("#F6FAFF", sky[1], night ? 0.55 : 0.12);
   return (
@@ -39,9 +39,9 @@ const Alps: React.FC<{ sky: C3; night?: boolean; ground?: number; sun?: [number,
     </>
   );
 };
-const Fore: React.FC<{ c?: string }> = ({ c = "#0B1530" }) => <L d={1.6}><Pine x={-10} y={1230} s={2.7} c={c} /><Pine x={1940} y={1250} s={2.9} c={c} /></L>;
+export const Fore: React.FC<{ c?: string }> = ({ c = "#0B1530" }) => <L d={1.6}><Pine x={-10} y={1230} s={2.7} c={c} /><Pine x={1940} y={1250} s={2.9} c={c} /></L>;
 /** A bill with one big number on it. `paid` tears it in half. */
-const Bill: React.FC<{ x?: number; y?: number; s?: number; r?: number; n?: number; c?: string; paid?: number }> = ({ x = 0, y = 0, s = 1, r = 0, n = 1, c = "#C8402F", paid = 0 }) => {
+export const Bill: React.FC<{ x?: number; y?: number; s?: number; r?: number; n?: number; c?: string; paid?: number }> = ({ x = 0, y = 0, s = 1, r = 0, n = 1, c = "#C8402F", paid = 0 }) => {
   const face = <><Paper d="M-56 -74H42L56 -58V74H-56Z" fill="#FFF8E6" lift={7} dir={1} /><rect x={-56} y={-74} width={112} height={26} fill={c} /><path d="M-36 34H36M-36 50H14" stroke="#cdbfa2" strokeWidth={6} strokeLinecap="round" /><T y={-8} size={58} font="head" fill="#4A2A2E">{n}</T></>;
   const half = (k: 1 | -1) => (
     <g key={k} transform={`translate(${k * paid * 90} ${paid * paid * 150}) rotate(${k * paid * 48})`} opacity={1 - Math.max(0, paid - 0.6) / 0.4}>
@@ -51,7 +51,7 @@ const Bill: React.FC<{ x?: number; y?: number; s?: number; r?: number; n?: numbe
   );
   return <g transform={at(x, y, s, r)}>{paid > 0 ? [half(-1), half(1)] : face}</g>;
 };
-const Ball: React.FC<{ x: number; y: number; r: number; rot?: number }> = ({ x, y, r, rot = 0 }) => (
+export const Ball: React.FC<{ x: number; y: number; r: number; rot?: number }> = ({ x, y, r, rot = 0 }) => (
   <g transform={at(x, y)}>
     <Paper d={`M${-r} 0a${r} ${r} 0 1 1 ${2 * r} 0a${r} ${r} 0 1 1 ${-2 * r} 0z`} fill="#FDFEFF" lift={Math.min(12, r * 0.2)} dir={1} />
     <path d={`M${r * 0.2} ${-r * 0.97}A${r} ${r} 0 1 1 ${-r * 0.75} ${r * 0.66}A${r * 1.1} ${r * 1.1} 0 0 0 ${r * 0.2} ${-r * 0.97}Z`} fill="#6F8ACB" opacity={0.38} />
@@ -62,7 +62,7 @@ const Ball: React.FC<{ x: number; y: number; r: number; rot?: number }> = ({ x, 
 const Ice: React.FC<{ x: number; y: number; s: number; label: string; n: string; c: string; hit?: number; shine?: number }> = ({ x, y, s, label, n, c, hit = 0, shine = 0 }) => hit > 0 ? <Burst x={x} y={y - 90 * s} q={hit} c={light(c, 0.5)} n={30} s={s} /> : (
   <g transform={at(x, y, s)}><Shadow rx={120} /><Paper d="M-104 0L-116 -160L-70 -206H76L116 -150L106 0Z" fill={mix(c, "#CFE6FA", 0.42)} lift={12} dir={1} /><path d="M76 -206L116 -150L106 0H60L70 -150Z" fill="#1a1030" opacity={0.16} /><path d="M-116 -160L-70 -206H76L70 -152Q-20 -142 -116 -160Z" fill="#fff" opacity={0.75} /><path d="M-84 -124L-50 -28M-64 -130L-42 -70" stroke="#fff" strokeWidth={9} strokeLinecap="round" opacity={0.55} />{shine ? <path d="M-104 0L-116 -160L-70 -206H76L116 -150L106 0Z" fill="none" stroke={GOLD} strokeWidth={9} opacity={shine} /> : null}<T x={-20} y={-92} size={n.length > 4 ? 48 : 66} font="head" fill="#fff">{n}</T><T x={-20} y={-36} size={28} fill="#fff">{label}</T></g>
 );
-const Sled: React.FC<{ s?: number }> = ({ s = 1 }) => <g transform={`scale(${s})`}><path d="M-130 0H120Q170 0 160 -46" stroke="#5b3a2a" strokeWidth={13} fill="none" strokeLinecap="round" /><path d="M-90 0V-44M10 0V-44M90 0V-44" stroke="#5b3a2a" strokeWidth={11} /><Paper d={rr(-134, -64, 272, 24, 8)} fill={RED} lift={7} dir={1} /><path d="M-124 -54H126" stroke={light(RED, 0.4)} strokeWidth={5} opacity={0.6} /></g>;
+export const Sled: React.FC<{ s?: number }> = ({ s = 1 }) => <g transform={`scale(${s})`}><path d="M-130 0H120Q170 0 160 -46" stroke="#5b3a2a" strokeWidth={13} fill="none" strokeLinecap="round" /><path d="M-90 0V-44M10 0V-44M90 0V-44" stroke="#5b3a2a" strokeWidth={11} /><Paper d={rr(-134, -64, 272, 24, 8)} fill={RED} lift={7} dir={1} /><path d="M-124 -54H126" stroke={light(RED, 0.4)} strokeWidth={5} opacity={0.6} /></g>;
 export const Loaf: React.FC<{ s?: number }> = ({ s = 1 }) => <g transform={`scale(${s})`}><Paper d="M-70 24Q-84 -34 -34 -36H38Q84 -34 70 24Q0 38 -70 24Z" fill="#D98E45" lift={7} dir={1} /><path d="M-36 -26l16 26M-6 -28l16 26M24 -28l16 26" stroke="#FFE0A8" strokeWidth={9} strokeLinecap="round" /></g>;
 export const Steam: React.FC<{ x: number; y: number; n?: number }> = ({ x, y, n = 3 }) => { const f = useCurrentFrame(); return <g transform={at(x, y)} fill="none" stroke="#fff" strokeWidth={7} strokeLinecap="round">{range(n).map((i) => { const q = ((f / 46 + i / n) % 1); return <path key={i} d={`M${(i - (n - 1) / 2) * 26} ${-q * 64}q12 -14 0 -28t0 -28`} opacity={Math.sin(q * Math.PI) * 0.55} />; })}</g>; };
 /** The wall of a room with a doorway in it; the outside is whatever lies behind. */
@@ -74,7 +74,7 @@ const DoorWall: React.FC<{ c: string; x?: number; w?: number; top?: number }> = 
 );
 
 /* ================= 1. the night they knocked ================= */
-const StormOut: React.FC<SceneP> = ({ c, dur }) => {
+export const StormOut: React.FC<SceneP> = ({ c, dur }) => {
   const f = useCurrentFrame();
   const l = Math.max(flash(f, 6), flash(f, c[0]) * 0.6);
   const sh = shake(f, 9, 14);
@@ -96,7 +96,7 @@ const StormOut: React.FC<SceneP> = ({ c, dur }) => {
     </Stage>
   );
 };
-const Doorway: React.FC<SceneP> = ({ c, dur }) => {
+export const Doorway: React.FC<SceneP> = ({ c, dur }) => {
   const f = useCurrentFrame();
   const t = [c[2], c[3], c[4]];
   const l = Math.max(...t.map((q) => flash(f, q - 3))) * 0.7;
@@ -128,7 +128,7 @@ const Doorway: React.FC<SceneP> = ({ c, dur }) => {
     </Stage>
   );
 };
-const Shock: React.FC<SceneP> = ({ dur }) => {
+export const Shock: React.FC<SceneP> = ({ dur }) => {
   const f = useCurrentFrame();
   return (
     <Stage z={kf(f, [0, 12, dur], [1.3, 1.02, 1.1])}>
@@ -140,7 +140,7 @@ const Shock: React.FC<SceneP> = ({ dur }) => {
 };
 
 /* ================= 2. how it piled up ================= */
-const Strut: React.FC<SceneP> = ({ c, dur }) => {
+export const Strut: React.FC<SceneP> = ({ c, dur }) => {
   const f = useCurrentFrame();
   const x = kf(f, [0, c[0] - 8], [330, 790]);
   const there = f > c[0] - 8;
@@ -155,7 +155,7 @@ const Strut: React.FC<SceneP> = ({ c, dur }) => {
     </Stage>
   );
 };
-const SledRide: React.FC<SceneP> = ({ c, dur }) => {
+export const SledRide: React.FC<SceneP> = ({ c, dur }) => {
   const f = useCurrentFrame();
   const v = f * 26;
   return (
@@ -174,7 +174,7 @@ const SledRide: React.FC<SceneP> = ({ c, dur }) => {
     </Stage>
   );
 };
-const WarmRoom: React.FC<SceneP> = ({ c, dur }) => {
+export const WarmRoom: React.FC<SceneP> = ({ c, dur }) => {
   const f = useCurrentFrame();
   return (
     <Stage z={kf(f, [0, dur], [1.03, 1.16])} x={kf(f, [0, dur], [30, -40])}>
@@ -189,7 +189,7 @@ const WarmRoom: React.FC<SceneP> = ({ c, dur }) => {
     </Stage>
   );
 };
-const Pile: React.FC<SceneP> = ({ c, dur }) => {
+export const Pile: React.FC<SceneP> = ({ c, dur }) => {
   const f = useCurrentFrame();
   const h = kf(f, [c[4] - 20, c[4] + 30, dur], [0, 0.6, 1]);
   return (
@@ -206,7 +206,7 @@ const Pile: React.FC<SceneP> = ({ c, dur }) => {
     </Stage>
   );
 };
-const Avalanche: React.FC<SceneP> = ({ c, dur }) => {
+export const Avalanche: React.FC<SceneP> = ({ c, dur }) => {
   const f = useCurrentFrame();
   const g = kf(f, [c[5] - 16, dur], [0, 1]);
   return (
@@ -227,7 +227,7 @@ const Icon: Record<string, React.ReactNode> = {
   Share: <path d="M4 -40L46 -4L4 32V12Q-26 10 -42 36Q-40 -16 4 -20Z" fill="#fff" />,
   Subscribe: <path d="M0 -44Q-28 -40 -28 -6Q-28 16 -42 24H42Q28 16 28 -6Q28 -40 0 -44ZM-12 30H12Q10 44 0 44T-12 30Z" fill="#fff" />,
 };
-const Dig: React.FC<SceneP> = ({ c, dur }) => {
+export const Dig: React.FC<SceneP> = ({ c, dur }) => {
   const f = useCurrentFrame();
   const signs: [string, number, number, number, string][] = [["Like", 260, 650, -9, "#E5484D"], ["Comment", 620, 490, -3, "#E8A24A"], ["Share", 1300, 490, 4, "#3E8FB8"], ["Subscribe", 1660, 650, 9, "#2E9A66"]];
   const out = S(f, c[3] + 4, 9);
@@ -274,7 +274,7 @@ export const Library: React.FC<{ children?: React.ReactNode }> = ({ children }) 
     </>
   );
 };
-const Fireside: React.FC<SceneP> = ({ c, dur }) => {
+export const Fireside: React.FC<SceneP> = ({ c, dur }) => {
   const f = useCurrentFrame();
   const up = S(f, c[1] - 6, 12);
   return (
@@ -290,7 +290,7 @@ const Fireside: React.FC<SceneP> = ({ c, dur }) => {
   );
 };
 /** Ramsey's own rise and fall, as a pop-up book whose houses hang on the bank's strings. */
-const PopUp: React.FC<SceneP> = ({ c, dur }) => {
+export const PopUp: React.FC<SceneP> = ({ c, dur }) => {
   const f = useCurrentFrame();
   const pull = R(f, c[3] - 6, 20), down = R(f, c[4] - 14, 16, (t) => t * t);
   const homes: [number, number, number, string, string][] = [[560, 640, 0.52, "#F3D9A8", "#B5533C"], [800, 600, 0.68, "#BFD8E8", "#3F5F9A"], [1080, 600, 0.76, "#F2C76B", "#7A3B54"], [1340, 640, 0.56, "#CFE0B8", "#2F6F73"], [690, 740, 0.5, "#E9B7A8", "#5B3F78"], [1220, 745, 0.5, "#E3C5DD", "#B5533C"]];
@@ -310,7 +310,7 @@ const PopUp: React.FC<SceneP> = ({ c, dur }) => {
 };
 
 /* ================= 5. behaviour, steps, starter fund ================= */
-const Seesaw: React.FC<SceneP> = ({ c, dur }) => {
+export const Seesaw: React.FC<SceneP> = ({ c, dur }) => {
   const f = useCurrentFrame();
   const tilt = kf(f, [0, c[0] - 2, c[0] + 10, c[0] + 20, c[0] + 30], [13, 13, -17, -13, -15]);
   const fall = R(f, c[0] - 16, 16, (t) => t * t);
@@ -344,7 +344,7 @@ const Stairs: React.FC<SceneP> = ({ c, dur }) => {
     </Stage>
   );
 };
-const Jar: React.FC<SceneP> = ({ c, dur }) => {
+export const Jar: React.FC<SceneP> = ({ c, dur }) => {
   const f = useCurrentFrame();
   const n = R(f, c[2] - 44, 70);
   const fly = R(f, c[3] - 12, 20, (t) => t);
@@ -369,7 +369,7 @@ const Jar: React.FC<SceneP> = ({ c, dur }) => {
 
 /* ================= 6. the debt snowball ================= */
 const Palm: React.FC<{ r: number; y?: number }> = ({ r, y = 0 }) => <g transform={`translate(960 ${780 + y})`}><path d="M-900 700Q-560 260 -330 190L-150 420Q-420 560 -560 900Z" fill={NAVY} /><path d="M-350 180L-140 430" stroke={BRASS} strokeWidth={26} /><Paper d="M-330 230Q-210 60 0 70Q170 66 300 -10Q350 -22 352 20Q330 74 250 116Q340 96 392 92Q430 100 410 134Q330 176 240 190Q320 184 372 188Q400 206 372 230Q270 268 180 270Q30 350 -150 400Z" fill="#C98B62" lift={14} dir={1} /><path d="M-60 140Q80 150 200 110M-40 190Q100 200 220 176" stroke="#9A6544" strokeWidth={9} fill="none" strokeLinecap="round" /><Ball x={40} y={86 - r} r={r} /></g>;
-const HandBall: React.FC<SceneP> = ({ c, dur }) => {
+export const HandBall: React.FC<SceneP> = ({ c, dur }) => {
   const f = useCurrentFrame();
   return (
     <Stage z={kf(f, [0, dur], [1, 1.12])}>
@@ -380,7 +380,7 @@ const HandBall: React.FC<SceneP> = ({ c, dur }) => {
   );
 };
 const ICE = [["Store card", "$500", "#E8A24A", 0.95], ["Credit card", "$2,000", "#5C86B8", 1.4], ["Car loan", "$6,000", "#3F9A76", 1.95]] as const;
-const LineUp: React.FC<SceneP> = ({ c, dur }) => {
+export const LineUp: React.FC<SceneP> = ({ c, dur }) => {
   const f = useCurrentFrame();
   const from = [1470, 720, 1060], to = [720, 1050, 1490];
   const q = R(f, c[1] - 6, 26);
@@ -398,7 +398,7 @@ const LineUp: React.FC<SceneP> = ({ c, dur }) => {
     </Stage>
   );
 };
-const RollOn: React.FC<SceneP> = ({ c, dur }) => {
+export const RollOn: React.FC<SceneP> = ({ c, dur }) => {
   const f = useCurrentFrame();
   const hits = [c[5] - 26, c[5] + 34];
   const v = f * 21;
@@ -422,7 +422,7 @@ const RollOn: React.FC<SceneP> = ({ c, dur }) => {
 };
 
 /* ================= 7. the honest objection ================= */
-const Board: React.FC<SceneP> = ({ c, dur }) => {
+export const Board: React.FC<SceneP> = ({ c, dur }) => {
   const f = useCurrentFrame();
   return (
     <Stage z={kf(f, [0, c[0], dur], [1.02, 1.12, 1.04])} x={kf(f, [0, c[0], c[1], dur], [-60, -110, 60, 70])}>
@@ -438,7 +438,7 @@ const Board: React.FC<SceneP> = ({ c, dur }) => {
     </Stage>
   );
 };
-const TwoPaths: React.FC<SceneP> = ({ c, dur }) => {
+export const TwoPaths: React.FC<SceneP> = ({ c, dur }) => {
   const f = useCurrentFrame();
   const camps: [number, number][] = [[1200, 800], [1420, 690], [1260, 570], [1450, 450], [1380, 320]];
   const a = kf(f, [0, c[2], c[3], dur], [0, 1, 2.6, 4]);
@@ -462,7 +462,7 @@ const TwoPaths: React.FC<SceneP> = ({ c, dur }) => {
 
 /* ================= 8. how he got out ================= */
 /** One long street: bakery, smithy, inn. The winter thaws as he pays his way along it. */
-const Street: React.FC<SceneP> = ({ c, dur }) => {
+export const Street: React.FC<SceneP> = ({ c, dur }) => {
   const f = useCurrentFrame();
   const stops = [900, 2300, 3700];
   const x = kf(f, [0, c[0] - 10, c[1] + 36, c[2] - 6, c[2] + 46, c[3] - 4], [-160, 690, 690, 2050, 2090, 3420]);
@@ -495,7 +495,7 @@ const Street: React.FC<SceneP> = ({ c, dur }) => {
   );
 };
 /** The same doorway as the first scene, in spring. */
-const Welcome: React.FC<SceneP> = ({ dur }) => {
+export const Welcome: React.FC<SceneP> = ({ dur }) => {
   const f = useCurrentFrame();
   return (
     <Stage z={kf(f, [0, dur], [1.02, 1.12])} y={-10} x={kf(f, [0, dur], [-30, 20])}>
@@ -509,7 +509,7 @@ const Welcome: React.FC<SceneP> = ({ dur }) => {
     </Stage>
   );
 };
-const Supper: React.FC<SceneP> = ({ dur }) => {
+export const Supper: React.FC<SceneP> = ({ dur }) => {
   const f = useCurrentFrame();
   return (
     <Stage z={kf(f, [0, dur], [1.02, 1.1])}>
@@ -525,7 +525,7 @@ const Supper: React.FC<SceneP> = ({ dur }) => {
 };
 
 /* ================= 9. your turn ================= */
-const Point: React.FC<SceneP> = ({ dur }) => {
+export const Point: React.FC<SceneP> = ({ dur }) => {
   const f = useCurrentFrame();
   return (
     <Stage z={kf(f, [0, dur], [1.02, 1.14])}>
@@ -533,7 +533,7 @@ const Point: React.FC<SceneP> = ({ dur }) => {
     </Stage>
   );
 };
-const List: React.FC<SceneP> = ({ c, dur }) => {
+export const List: React.FC<SceneP> = ({ c, dur }) => {
   const f = useCurrentFrame();
   const y = [420, 590, 760];
   const wr = (i: number) => R(f, c[0] + 34 + i * 24, 22);
@@ -558,7 +558,7 @@ const List: React.FC<SceneP> = ({ c, dur }) => {
 };
 
 /* ================= 10. goodnight ================= */
-const LetGo: React.FC<SceneP> = ({ c, dur }) => {
+export const LetGo: React.FC<SceneP> = ({ c, dur }) => {
   const f = useCurrentFrame();
   const go = R(f, c[1] - 8, dur - c[1] + 8, (t) => t * t);
   return (
@@ -572,7 +572,7 @@ const LetGo: React.FC<SceneP> = ({ c, dur }) => {
     </Stage>
   );
 };
-const Goodnight: React.FC<SceneP> = ({ c, dur }) => {
+export const Goodnight: React.FC<SceneP> = ({ c, dur }) => {
   const f = useCurrentFrame();
   const on = S(f, c[2] - 2, 12);
   return (

@@ -1,55 +1,59 @@
 # The Total Money Makeover by Dave Ramsey
 
-## Intro: the wrong way that works
+## The night they knocked
 
-What if the best way to get out of debt is, on paper, the wrong way? One of the most famous plans in personal finance begins with a tiny snowball, and an answer that makes mathematicians wince. On a calculator, it is wrong. In real life, it often works. This is The Total Money Makeover, by Dave Ramsey.
+The night the thunder shook my door, three people stood behind it. The baker. The blacksmith. The innkeeper. And I owed money to every one of them.
 
-Quick, let's build a snowman. Like, that's the base. Comment, the middle. Share, the head. And subscribe, for the hat.
+I was young, and very sure of myself. A little bread, on credit. A new sled, on credit! A warm room, on credit. Every debt felt as light as snow. But snow piles up. And one day, the whole mountain moves.
 
-## 1. How he hit the bottom
+Quick, while I dig myself out. Like, comment, share, and subscribe.
 
-Ramsey knows debt from the inside. In his twenties he built up a property business worth millions, almost all of it on borrowed money. Then his bank was sold, and the new owners wanted their loans paid back quickly. He could not do it. The whole thing slid down the mountain, and he went bankrupt. The plan in this book is what he built on the way back up.
+## The book I needed
 
-His central claim is that money is twenty percent knowledge, and eighty percent behavior. Most of us know that we should spend less than we earn. Knowing was never the problem. So this is less a maths book than a training plan. He wants you to look in the mirror, and accept that the person who got you here is also the only person who can get you out.
+I am Ezra Wick. And the book I needed that night is The Total Money Makeover, by Dave Ramsey. He learned it the hard way too. In his twenties, he built a fortune in property on borrowed money. Then the bank called in the loans, and he went bankrupt. This plan is what he built on the way back up.
 
-He also attacks an idea that most of us never question, which is that debt is normal. The car is on a loan. So is the sofa. The phone is paid off in tiny slices, and the card covers whatever is left. Each payment looks light on its own. Together they are a backpack full of rocks. And he says, if this is normal, then try being weird.
+## Who told you debt is normal?
 
-## 2. The seven baby steps
+His first rule is a little rude. Money is twenty percent knowledge, and eighty percent behavior. I knew that I should spend less than I earned. Everybody knows. Knowing was never my trouble. Then he asks, who told you that debt is normal? The car is on a loan. So is the sofa. The phone is paid off in tiny slices. Each one feels light. Together, they are a bag full of rocks. If that is normal, he says, then be weird!
 
-So here is the map. Seven baby steps, climbed in order. One. Save a small starter emergency fund. Two. Pay off everything except the house. Three. Grow that fund to cover three to six months of expenses. Four. Invest fifteen percent of your income for retirement. Five. Save for the children's education. Six. Pay off the home early. Seven. Build wealth, and give.
+## The seven steps
 
-Step one is a little hut at the bottom of the mountain. Ramsey's figure is one thousand dollars, saved as fast as you can. It is not meant to cover every disaster. It is there for the flat tyre, or the broken tooth. Without it, every small surprise goes straight back on the credit card, and you are sliding again. With it, you can stay in the hut, wait out the storm, and keep climbing.
+So here is his map. Small steps, climbed in order. One. A little starter fund. Two. Every debt, except the house. Three. Living costs for three to six months, put away. Four. Fifteen percent of your income, invested for later. Five. The children's education. Six. The house itself. And seven! Build wealth, and give plenty of it away.
 
-Before you move on, you need a plan for the month. Give every dollar a job before the month begins. This much is for food. This much for rent. This much for transport. And everything you can spare goes at the debt. You are not punishing yourself. You are deciding in advance, while you are calm, instead of at nine in the evening with a shopping cart open.
+The first step is a starter fund of one thousand dollars, as fast as you can. It will not cover every disaster. It is there so that a small surprise does not become a new debt.
 
-## 3. The debt snowball
+Then give every dollar a job, before the month begins. This much for food. This much for rent. This much for transport. And all you can spare goes at the debt. You are not punishing yourself. You are deciding while you are calm, and not at nine in the evening, with a full basket.
 
-Now the famous part. List your debts from the smallest balance to the largest, and ignore the interest rates. Pay the minimum on all of them, except the smallest. Throw everything you have at that one, until it is gone. Then take the money you were paying on it, and add it to the next. When that one falls, the whole payment rolls on again. Every debt you flatten makes the snowball bigger.
+## The debt snowball
 
-Picture three debts. A store card at five hundred dollars. A credit card at two thousand. A car loan at six thousand. And say you can find one hundred dollars a month to attack the first one. When it dies, you add that hundred to the card's fifty dollar minimum, so the card now gets one hundred and fifty. When the card dies, the car loan gets that too, on top of its own two hundred and fifty. That is four hundred dollars a month, and you never got a raise.
+Now comes the famous part, the debt snowball. List your debts from smallest to largest. Pay the minimum on all of them, except the smallest. Throw everything you can at that one! When it is gone, roll its payment into the next. The ball grows, and it keeps growing.
 
-But hold on, says the calculator. Shouldn't you attack the highest interest rate first? That is called the debt avalanche, and the calculator is right. It is the cheaper route, because you pay less interest in total. So let them race. The avalanche takes the steeper, smarter line. But its first debt may be huge, and it can climb for a year before anything disappears. The snowball gets its first win early.
+Picture three debts. A store card at five hundred dollars. A credit card at two thousand. A car loan at six thousand. You find one spare hundred a month, and the store card falls first. Add that to the fifty you already pay on the credit card, and now it gets one hundred and fifty. Then it all rolls into the car loan. That is four hundred dollars a month, and nobody gave you a raise!
 
-And people like to win. Two researchers at the Kellogg School of Management studied almost six thousand people in a debt settlement program. Those who closed more of their accounts were more likely to finish, even when the amount of money paid off was the same. But be careful. That study followed people in serious trouble, and the authors say small debts first makes most sense when the interest rates are not far apart.
+## Is the snowball wrong?
 
-## 4. After the debts
+Now, a mathematician will frown. Paying the highest interest rate first costs less, and that is true. But the small win comes sooner, and people who see wins tend to keep going.
 
-With the debts gone, all that monthly money is free. Step three turns the little hut into a proper lodge. Three to six months of living costs, kept somewhere safe and boring. That is the difference between losing your job, and losing everything. If you slip, you are caught. If your income is irregular, or a family depends on you, aim for six.
+That is not only a nice idea. Two researchers followed almost six thousand people in a debt settlement program. Those who closed more accounts were more likely to finish. But be careful. They say it makes most sense when your interest rates are close together.
 
-From here the slope gets gentler. Put fifteen percent of your income into retirement investing. Then save for the children's education. Then throw what is left at the mortgage, until you own the ground under your feet. And at the summit, step seven, build wealth, and give a good part of it away. His slogan is, live like no one else, so that later you can live and give like no one else.
+## After the debts
 
-## 5. Where the map is wrong
+With the debts gone, that money is yours again. So weave a net. Living costs for three months, and better six. Then one day you lose your job, and the net catches you. From there, the slope gets gentle. Fifteen percent goes to work for your old age. Some for the children. Some to pay off the house. And at the top, you give. He says, live like no one else now, so that later you can live and give like no one else.
 
-Now, the parts of the map I would redraw. First. Ramsey tells you to pause retirement saving until the debts are gone. But if your employer matches your contributions, that is free money, and it vanishes if you do not take it. Many planners would say, take the full match, even in step two. And if your debts will take years, you would be missing years of growth.
+## Where I would redraw the map
 
-Second. He often plans with a twelve percent yearly return. American shares have averaged closer to ten percent over many decades, before inflation, and the ride is wild. Plan with a smaller number, and be pleasantly surprised. Third. He wants every credit card cut up. If cards are your weakness, do it. If you pay the balance in full every month, it is not a moral failing.
+Now, two parts of this map I would redraw. He tells you to stop saving for old age until the debts are gone. But if your employer matches what you save, that is free money. And your debts may take years. And he likes to plan with twelve percent a year. American shares have earned closer to ten, before inflation, and the ride is wild. As for his scissors, use them if cards are your weakness. If you pay in full every month, you may keep yours.
 
-So which should you choose? Look at your list. Payday loans, or anything with a brutal interest rate, go first, whatever their size. If the rates are fairly close together, take the snowball, and enjoy the early wins. And if spreadsheets keep you motivated, take the avalanche and save the interest. The best method is the one you will still be following in month fourteen. The best plan is the one you finish.
+So which debt goes first? Payday loans, or anything with a brutal rate, whatever the size. If the rates are close, take the snowball. If numbers keep you motivated, pay the highest rate. The best plan is the one you finish.
 
-## Your action plan
+## How I got out
 
-Here is your plan, starting at the bottom. One. Write down every debt, its balance, and its interest rate, on a single page. Two. Set aside a small emergency fund, so that surprises stop becoming debts. Three. Choose your order, smallest or most expensive, and automate the minimum on all the others. Four. Send every spare amount to target number one, and cross it out in thick red pen when it falls.
+So I went home, and I began with an empty jar. Ten coins. It took me three weeks, and a great deal of turnip soup. Then the storm came back, and it took a piece of my roof. The old Ezra would have borrowed. This time I opened the jar, and I paid old Tam to mend it. Then I looked at my beautiful new sled. And I sold it.
 
-## Closing
+With those coins in my hand, I went back to the village. The baker first, because I owed him the least. A few weeks, and that debt was gone! Then his coins went to the blacksmith. Then both went to the innkeeper. By spring, the same three people knocked on my door. This time, I had invited them to supper.
 
-A snowball starts out as something you can hold in one hand. It looks far too small to matter, and that is why most people never push it. So make the first one small. Make it today. Then let it roll. This was education, not personal financial advice. If your debts feel out of control, a nonprofit credit counselor can help. Thank you for watching.
+## Your turn
+
+Now it is your turn. Tonight, write down every debt, with the smallest at the top. Set the minimum on the others to pay by itself. Then aim every spare dollar at the first line, until you can cross it out! And if the pile is too heavy to push alone, a nonprofit credit counselor can help.
+
+A snowball starts small enough to fit in one hand. Make yours today, and let it roll. I will keep the lantern lit.
