@@ -92,7 +92,7 @@ async def main():
             tokens = text.split()
             spans = align(tokens, timed)
             nxt = book["scenes"][n + 1] if n + 1 < len(book["scenes"]) else None
-            tail = TAIL if nxt is None else CHAPTER_GAP if "chapter" in nxt else GAP
+            tail = scene["hold"] if "hold" in scene else TAIL if nxt is None else CHAPTER_GAP if "chapter" in nxt else GAP
             length = int((spans[-1][1] + tail) * RATE) * 2
             offset = len(audio) / 2 / RATE
             audio += pcm[:length].ljust(length, b"\0")
@@ -100,7 +100,7 @@ async def main():
                 chapters.append({"at": round(offset, 3), "name": scene["chapter"]})
             words += [{"word": t, "start": round(offset + a, 3), "end": round(offset + b, 3), "scene": n}
                       for t, (a, b) in zip(tokens, spans)]
-            props = {k: v for k, v in scene.items() if k not in ("say", "chapter")}
+            props = {k: v for k, v in scene.items() if k not in ("say", "chapter", "bed", "hold")}
             reveals = [round(offset + t, 3) for t in reveal_times(scene, tokens, spans)]
             scenes.append({"start": round(offset, 3), "end": round(len(audio) / 2 / RATE, 3),
                            "reveals": reveals, "props": props})
@@ -140,10 +140,13 @@ async def main():
         f"{' '.join(words[j]['word'] for j in c['words'])}\n\n" for i, c in enumerate(chunks, 1)))
     up = book["upload"]
     stamps = "\n".join(f"{clock(c['at'])} {c['name']}" for c in chapters)
-    (out / "upload.txt").write_text(
-        f"TITLE\n{up['title']}\n\nDESCRIPTION\n{up['description'].strip()}\n\nPart of {SERIES}.\n\nCHAPTERS\n{stamps}\n\n"
+    intro = book.get("kind") == "intro"  # about the channel, not about a book
+    about = "" if intro else (
+        f"Part of {SERIES}.\n\nCHAPTERS\n{stamps}\n\n"
         f"Book: {book['book']} by {book['author']}. All credit to the author. This is an independent "
-        f"summary in our own words, not affiliated with or endorsed by the author or publisher.\n"
+        f"summary in our own words, not affiliated with or endorsed by the author or publisher.\n")
+    (out / "upload.txt").write_text(
+        f"TITLE\n{up['title']}\n\nDESCRIPTION\n{up['description'].strip()}\n\n{about}"
         f"Educational content, not financial advice. The narration uses a synthetic voice.\n\n"
         f"HASHTAGS\n{' '.join(up['hashtags'])}\n")
     md = [f"# {book['book']} by {book['author']}"]

@@ -1,0 +1,76 @@
+format: cinema
+kind: intro
+theme: harbor
+book: Meet Ezra Wick
+author: Exquisitenlightenment
+upload:
+  title: "I Lost Everything in One Night | Meet Ezra Wick"
+  description: >
+    Ezra Wick put everything he owned on one boat, and the sea took it all. This is how a broken lantern,
+    a lighthouse and one good book changed his life, and why he now tells you about every mistake he made.
+    Each video starts with one of Ezra's troubles, opens the money book that got him out, and shows you how to use it.
+  hashtags: ["#MoneyBooks", "#Storytelling", "#PersonalFinance", "#BookSummary", "#Animation"]
+shelf: 0
+scenes:
+- id: hook
+  bed: [sea, night]
+  cues: ["everything:creak", "calm:gull", "cracked:thunder", "One:wave+creak", "sure:thunder"]
+  say: >-
+    The night I lost everything, the sea was as calm as glass. And then, the sky cracked.
+    One boat. Everything I owned was on it. And I was very, very sure of myself.
+- id: cta
+  bed: [storm]
+  cues: ["lantern:match", "Like:pop", "comment:pop", "share:pop", "subscribe:sparkle", "shore:thunder"]
+  say: >-
+    Stay close to the lantern. Like, comment, share, and subscribe, and I will tell you how I got back to shore.
+- id: boy
+  bed: [sea, night]
+  cues: ["Ezra:bell", "grandmother:steps", "lit:match", "same:pop", "storm:wind", "rocks:sparkle"]
+  say: >-
+    My name is Ezra Wick. I grew up in Lantern Bay, where my grandmother lit the harbour lamps. Every evening, she told me the same thing.
+    A light does not stop the storm, Ezra. It shows you the rocks.
+- id: lucky
+  bed: [sea]
+  cues: ["listen:gull", "trader:bell", "Ten:coin", "row:coin", "stopped:creak", "cargo:thud", "sail:whoosh"]
+  say: >-
+    I loved her. I did not listen. At twenty eight I was a trader, and a lucky one. Ten good trips in a row.
+    So I stopped keeping anything safe on shore. I bought more cargo, and a bigger sail.
+- id: storm
+  bed: [storm, tension]
+  cues: ["wind:wind", "rain:thunder", "wave:wave", "church:thunder+wave+break"]
+  hold: 3.2
+  say: >-
+    You know what came next. First the wind. Then the rain. And then, a wave as tall as a church.
+- id: beach
+  bed: [sea, wind]
+  cues: ["morning:gull", "scarf:pop", "lantern:creak", "nothing:wave"]
+  say: >-
+    By morning I had a wet scarf, a broken lantern, and nothing else in the world.
+- id: book
+  bed: [fire, rain]
+  cues: ["lighthouse:knock", "bread:pop", "book:paper", "page:paper", "mistake:thud", "written:sparkle", "lit:match+sparkle"]
+  say: >-
+    I knocked at the lighthouse, to ask for bread. The keeper gave me bread, and a book. And there it was, on page after page. My mistake.
+    Somebody had already made it, and written it down. That was the night the lantern lit again.
+- id: mistakes
+  bed: [wind]
+  cues: ["foolish:pop", "borrowed:thud", "crowd:steps", "gold:coin", "paint:splash", "book:paper"]
+  say: >-
+    I was still foolish, mind you. I borrowed too much. I followed the crowd. I chased gold, that turned out to be paint.
+    Every mistake cost me dearly. And every one of them had a book waiting.
+- id: otto
+  bed: [fire, sea]
+  cues: ["Forty:whoosh", "lighthouse:bell", "owl:hoot", "charge:pop", "Otto:hoot"]
+  say: >-
+    Forty years later, I keep the lighthouse myself, with a great many books, and one owl, who believes he is in charge. His name is Otto.
+- id: promise
+  bed: [fire]
+  cues: ["trouble:thunder", "open:paper", "use:sparkle"]
+  say: >-
+    So here is how this works. Each time we meet, I tell you about some trouble I got myself into. Then we open the book that got me out. And then, we put it to use, for you.
+- id: end
+  bed: [sea, night]
+  cues: ["price:coin", "free:sparkle", "chair:creak", "lit:match"]
+  hold: 3.5
+  say: >-
+    I paid full price for these lessons. You can have them for free. So pull up a chair. The lamp is lit.
