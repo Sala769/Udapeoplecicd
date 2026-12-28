@@ -202,6 +202,16 @@ def effect(kind):
         for i in range(7):
             add(out, 0.05 + i * 0.06, bell(rng.uniform(2200, 5200), 0.25, 0.05), 0.09)
         return out
+    if kind == "hooves":  # a horse at a walk
+        out = np.zeros(int(1.5 * SR))
+        for i, at in enumerate((0, 0.17, 0.62, 0.79)):
+            add(out, at, swept(0.12, 620 - 90 * (i % 2), 300, 0.022) + 0.3 * noise(0.12, 900, 3000, lambda q: np.exp(-q * 26)), 0.55)
+        return out
+    if kind == "broom":  # one long stroke of a broom
+        return 0.4 * noise(0.75, 1300, 6500, lambda q: np.sin(np.pi * q) ** 1.5 * (0.75 + 0.25 * np.sin(q * 70)))
+    if kind == "crack":  # ice splitting
+        out = 0.5 * noise(1.5, 700, 7000, lambda q: np.exp(-q * 30) + 0.6 * np.exp(-np.abs(q - 0.13) * 70) + 0.4 * np.exp(-np.abs(q - 0.3) * 60))
+        return out + np.pad(0.5 * swept(0.9, 900, 90, 0.2), (0, int(1.5 * SR) - int(0.9 * SR)))
     if kind == "horn":
         t = np.arange(int(1.0 * SR)) / SR
         return 0.16 * sum(np.sin(2 * np.pi * f * t) for f in (311, 370, 466)) * np.minimum(t / 0.08, 1) * np.minimum((1.0 - t) / 0.3, 1)

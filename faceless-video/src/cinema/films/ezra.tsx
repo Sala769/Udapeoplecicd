@@ -32,7 +32,7 @@ const Loaded: React.FC<{ x: number; y: number; s?: number; a?: number; k?: numbe
 const Near: React.FC<{ c?: string; flip?: boolean }> = ({ c = "#0B0F26", flip }) => (
   <g transform={flip ? "translate(1920 0) scale(-1 1)" : undefined}><path d="M-300 1300V760Q-180 700 -90 812Q-10 790 40 900Q160 910 210 1010Q330 1020 400 1300Z" fill={c} /><path d="M-90 812Q-10 790 40 900Q160 910 210 1010" stroke={light(c, 0.14)} strokeWidth={6} fill="none" /></g>
 );
-const Moon: React.FC<{ x: number; y: number; r?: number; o?: number }> = ({ x, y, r = 130, o = 1 }) => <g opacity={o}><Glow x={x} y={y} r={r * 4.4} c="#BFD4FF" o={0.5} /><Sun x={x} y={y} r={r} c="#F6EBCB" moon /></g>;
+export const Moon: React.FC<{ x: number; y: number; r?: number; o?: number }> = ({ x, y, r = 130, o = 1 }) => <g opacity={o}><Glow x={x} y={y} r={r * 4.4} c="#BFD4FF" o={0.5} /><Sun x={x} y={y} r={r} c="#F6EBCB" moon /></g>;
 
 /* ================= 1. the night on the water ================= */
 const Hook: React.FC<SceneP> = ({ c }) => {
@@ -232,7 +232,7 @@ const Beach: React.FC<SceneP> = ({ c }) => {
 };
 
 /* ================= 7. the keeper's book ================= */
-const Lamproom: React.FC<{ children?: React.ReactNode; warm?: number; fire?: boolean }> = ({ children, warm = 1, fire = true }) => {
+export const Lamproom: React.FC<{ children?: React.ReactNode; warm?: number; fire?: boolean }> = ({ children, warm = 1, fire = true }) => {
   return (
     <>
       <Room wall="#4A3B5E" floor="#4F3538" y={850} stripe={false} />

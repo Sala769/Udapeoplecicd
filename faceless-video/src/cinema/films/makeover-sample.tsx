@@ -1,7 +1,8 @@
-import { AbsoluteFill, Sequence, useCurrentFrame } from "remotion";
+import { useCurrentFrame } from "remotion";
 import type { Film } from ".";
 import type { SceneP } from "../Film";
 import { Lantern, Star } from "../cast";
+import { Burst, Cuts } from "../cuts";
 import { Big, Check, Draw, L, Paper, Pop, R, S, Shadow, Stage, T, Tag, VH, VW, at, kf, light, mix, osc, range, rnd, rr } from "../lib";
 import { Beam, CloudBank, Embers, Glow, Grade, Haze, flash, shake } from "../light";
 import { Bag, Book, Clouds, Coin, Drift, Flow, Hill, House, Mountain, Pine, Room, Shop, Sky, Snow, Stars, Sun, Window } from "../props";
@@ -21,20 +22,6 @@ const DEBTS: { who: Villager; name: string; owed: number; c: string }[] = [
   { who: "smith", name: "Blacksmith", owed: 24, c: "#5C86B8" },
   { who: "inn", name: "Innkeeper", owed: 90, c: "#3F9A76" },
 ];
-
-/** Hard cuts inside a scene. Each shot gets the cues counted from its own first frame. */
-const Cuts: React.FC<SceneP & { shots: [number, React.FC<SceneP>][] }> = ({ c, dur, shots }) => (
-  <>
-    {shots.map(([from, View], i) => {
-      const end = shots[i + 1]?.[0] ?? dur + 20;
-      return end > from ? <Sequence key={i} from={from} durationInFrames={end - from}><AbsoluteFill><Punch on={i > 0}><View c={c.map((t) => t - from)} dur={end - from} /></Punch></AbsoluteFill></Sequence> : null;
-    })}
-  </>
-);
-const Punch: React.FC<{ on: boolean; children: React.ReactNode }> = ({ on, children }) => {
-  const f = useCurrentFrame();
-  return <AbsoluteFill style={{ transform: on ? `scale(${1.07 - 0.07 * R(f, 0, 9)})` : undefined }}>{children}</AbsoluteFill>;
-};
 
 /* ================= places and things ================= */
 const Alps: React.FC<{ sky: C3; night?: boolean; ground?: number; sun?: [number, number]; trees?: boolean; bare?: boolean }> = ({ sky, night, ground = 830, sun = [1480, 210], trees = true, bare }) => {
@@ -71,17 +58,13 @@ const Ball: React.FC<{ x: number; y: number; r: number; rot?: number }> = ({ x, 
     <g transform={`rotate(${rot})`} fill="none" stroke="#A9BDE2" strokeWidth={Math.max(3, r * 0.05)} strokeLinecap="round"><path d={`M${-r * 0.5} ${-r * 0.3}q${r * 0.3} ${-r * 0.35} ${r * 0.7} ${-r * 0.1}M${-r * 0.2} ${r * 0.4}q${r * 0.35} ${r * 0.2} ${r * 0.65} ${-r * 0.1}M${-r * 0.7} ${r * 0.15}q${r * 0.12} ${r * 0.2} ${r * 0.24} ${r * 0.18}`} /></g>
   </g>
 );
-/** Snow or ice bursting outward from (x,y); q runs 0 to 1. */
-const Burst: React.FC<{ x: number; y: number; q: number; c?: string; n?: number; s?: number }> = ({ x, y, q, c = "#FFFFFF", n = 22, s = 1 }) => q <= 0 || q >= 1 ? null : (
-  <g transform={at(x, y, s)} opacity={1 - q * q}>{range(n).map((i) => { const a = rnd("ba" + i, -Math.PI, 0.2), v = rnd("bv" + i, 120, 430) * (1 - (1 - q) ** 2); return <path key={i} d="M-20 12L-8 -20L18 -10L14 16Z" fill={mix(c, "#9DB4E0", rnd("bc" + i, 0, 0.6))} transform={at(Math.cos(a) * v, Math.sin(a) * v + q * q * 330, rnd("bs" + i, 0.5, 1.5) * (1 - q * 0.5), q * 400 * (i % 2 ? 1 : -1))} />; })}</g>
-);
 /** A debt as a block of ice with the price frozen inside. `hit` 0 to 1 shatters it. */
 const Ice: React.FC<{ x: number; y: number; s: number; label: string; n: string; c: string; hit?: number; shine?: number }> = ({ x, y, s, label, n, c, hit = 0, shine = 0 }) => hit > 0 ? <Burst x={x} y={y - 90 * s} q={hit} c={light(c, 0.5)} n={30} s={s} /> : (
   <g transform={at(x, y, s)}><Shadow rx={120} /><Paper d="M-104 0L-116 -160L-70 -206H76L116 -150L106 0Z" fill={mix(c, "#CFE6FA", 0.42)} lift={12} dir={1} /><path d="M76 -206L116 -150L106 0H60L70 -150Z" fill="#1a1030" opacity={0.16} /><path d="M-116 -160L-70 -206H76L70 -152Q-20 -142 -116 -160Z" fill="#fff" opacity={0.75} /><path d="M-84 -124L-50 -28M-64 -130L-42 -70" stroke="#fff" strokeWidth={9} strokeLinecap="round" opacity={0.55} />{shine ? <path d="M-104 0L-116 -160L-70 -206H76L116 -150L106 0Z" fill="none" stroke={GOLD} strokeWidth={9} opacity={shine} /> : null}<T x={-20} y={-92} size={n.length > 4 ? 48 : 66} font="head" fill="#fff">{n}</T><T x={-20} y={-36} size={28} fill="#fff">{label}</T></g>
 );
 const Sled: React.FC<{ s?: number }> = ({ s = 1 }) => <g transform={`scale(${s})`}><path d="M-130 0H120Q170 0 160 -46" stroke="#5b3a2a" strokeWidth={13} fill="none" strokeLinecap="round" /><path d="M-90 0V-44M10 0V-44M90 0V-44" stroke="#5b3a2a" strokeWidth={11} /><Paper d={rr(-134, -64, 272, 24, 8)} fill={RED} lift={7} dir={1} /><path d="M-124 -54H126" stroke={light(RED, 0.4)} strokeWidth={5} opacity={0.6} /></g>;
-const Loaf: React.FC<{ s?: number }> = ({ s = 1 }) => <g transform={`scale(${s})`}><Paper d="M-70 24Q-84 -34 -34 -36H38Q84 -34 70 24Q0 38 -70 24Z" fill="#D98E45" lift={7} dir={1} /><path d="M-36 -26l16 26M-6 -28l16 26M24 -28l16 26" stroke="#FFE0A8" strokeWidth={9} strokeLinecap="round" /></g>;
-const Steam: React.FC<{ x: number; y: number; n?: number }> = ({ x, y, n = 3 }) => { const f = useCurrentFrame(); return <g transform={at(x, y)} fill="none" stroke="#fff" strokeWidth={7} strokeLinecap="round">{range(n).map((i) => { const q = ((f / 46 + i / n) % 1); return <path key={i} d={`M${(i - (n - 1) / 2) * 26} ${-q * 64}q12 -14 0 -28t0 -28`} opacity={Math.sin(q * Math.PI) * 0.55} />; })}</g>; };
+export const Loaf: React.FC<{ s?: number }> = ({ s = 1 }) => <g transform={`scale(${s})`}><Paper d="M-70 24Q-84 -34 -34 -36H38Q84 -34 70 24Q0 38 -70 24Z" fill="#D98E45" lift={7} dir={1} /><path d="M-36 -26l16 26M-6 -28l16 26M24 -28l16 26" stroke="#FFE0A8" strokeWidth={9} strokeLinecap="round" /></g>;
+export const Steam: React.FC<{ x: number; y: number; n?: number }> = ({ x, y, n = 3 }) => { const f = useCurrentFrame(); return <g transform={at(x, y)} fill="none" stroke="#fff" strokeWidth={7} strokeLinecap="round">{range(n).map((i) => { const q = ((f / 46 + i / n) % 1); return <path key={i} d={`M${(i - (n - 1) / 2) * 26} ${-q * 64}q12 -14 0 -28t0 -28`} opacity={Math.sin(q * Math.PI) * 0.55} />; })}</g>; };
 /** The wall of a room with a doorway in it; the outside is whatever lies behind. */
 const DoorWall: React.FC<{ c: string; x?: number; w?: number; top?: number }> = ({ c, x = 960, w = 1240, top = 130 }) => (
   <>
@@ -281,7 +264,7 @@ const Title: React.FC<SceneP> = ({ dur }) => {
 };
 
 /* ================= 4. Ezra by the fire, and the pop-up book ================= */
-const Library: React.FC<{ children?: React.ReactNode }> = ({ children }) => {
+export const Library: React.FC<{ children?: React.ReactNode }> = ({ children }) => {
   const f = useCurrentFrame();
   return (
     <>
