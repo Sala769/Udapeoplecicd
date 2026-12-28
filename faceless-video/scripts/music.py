@@ -120,7 +120,7 @@ def signature(seconds, rate):
         add(out, at, np.sin(2 * np.pi * (48 * t + 5 * (1 - np.exp(-t / 0.05)))) * np.exp(-t / 0.3), gain)
     out *= np.minimum((len(out) - np.arange(len(out))) / (0.5 * SR), 1)
     x = np.interp(np.arange(int(seconds * rate)) / rate, np.arange(len(out)) / SR, out)
-    return (np.tanh(x) * 32767).astype("<i2").tobytes()
+    return (np.tanh(0.55 * x) * 32767).astype("<i2").tobytes()
 
 
 def effect(kind):
