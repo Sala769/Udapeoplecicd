@@ -1,118 +1,159 @@
 format: cinema
-theme: mall
+theme: harbor
 book: One Up On Wall Street
 author: Peter Lynch
-voice: am_michael
-speed: "-6%"
 upload:
-  title: "Can You Beat Wall Street at the Mall? | One Up On Wall Street"
+  title: "I Bought a Crate of Invisible Fish | One Up On Wall Street"
   description: >
-    Peter Lynch ran one of the best performing funds in history, and said ordinary people have an edge. We walk
-    down a shopping street where every shop is one of his six kinds of stock, learn the two minute story and the
-    warning signs, and then put him in the ring with the index fund.
+    Young Ezra Wick follows a whispered tip and buys a share of The Invisible Fish Company, while the best business in
+    the bay has a long line of happy people in front of it every day. Peter Lynch's One Up On Wall Street teaches him to
+    trust his own eyes, and then to do the homework: the six kinds of company, the two minute story, the warning signs,
+    and a fair fight between Lynch and the index fund.
   hashtags: ["#PeterLynch", "#OneUpOnWallStreet", "#StockMarket", "#BookSummary", "#Investing"]
 shelf: 9
+opening: {at: reminder, line: "One Up On Wall Street"}
 scenes:
-- id: hook
-  chapter: "Intro: the shopping trip"
-  cues: ["queue:pop", "months:pop", "Wall:thud"]
-  say: >-
-    You are out shopping. One little shop has a queue out of the door. Everyone who comes out is smiling, and they are all carrying the same bag. You may have just noticed something months before the professionals do.
-    That is the promise of One Up On Wall Street, by Peter Lynch. The amateur, armed with nothing but open eyes, can beat Wall Street. Is it true? Let's go to the mall.
+- id: crate
+  chapter: "The invisible fish"
+  lead: 1.0
+  open: creak
+  bed: [sea, wind]
+  cues: ["invisible:sparkle", "empty:thud", "whispered:whoosh", "cousin:pop", "captain:pop", "hurry:steps", "forty:coin", "Company:paper"]
+  say:
+  - {line: "I once bought a crate of invisible fish.", feel: wry, pause: 0.7}
+  - {line: "It was empty, of course. That is how I knew that they were real!", feel: excited, pause: 0.7}
+  - {line: "Silas Finch whispered it to me, behind the harbour wall. He had it from his cousin. And the cousin had it from a captain.", feel: tense, pause: 0.5}
+  - {line: "Nobody else knows, he said. But hurry!", feel: tense, pause: 0.6}
+  - {line: "So I paid forty coins, for a piece of The Invisible Fish Company.", feel: wry}
+- id: line
+  bed: [birds, sea]
+  cues: ["stall:pop", "dumplings:bell", "smiling:sparkle", "pushed:steps", "big:sparkle", "opened:creak", "gone:whoosh", "miss:thud"]
+  say:
+  - {line: "I carried my crate home, past the same little stall that I passed every day.", feel: calm, pause: 0.4}
+  - {line: "Pearl's dumplings. There was always a long line of people, and they were always smiling.", feel: warm, pause: 0.5}
+  - {line: "I pushed right through them. I was busy. I was looking for the next big thing!", feel: excited, pause: 0.7}
+  - {line: "Three weeks later, I opened the crate again. Still nothing. And Finch was gone, with his cousin.", feel: sad, pause: 0.7}
+  - {line: "How do you miss a whole line of people, and see a fish that is not there?", feel: wry}
 - id: cta
-  cues: ["cash:coin", "like:pop", "comment:paper", "share:whoosh", "subscribe:sparkle"]
-  say: >-
-    First stop, the cash register, where everything is free. One like, one comment, one share, and subscribe. What a bargain.
+  bed: [sea]
+  hold: 1.6
+  cues: ["closely:pop", "Like:splash+sparkle", "Comment:splash+sparkle", "Share:splash+sparkle", "Subscribe:splash+bell"]
+  say:
+  - {line: "But look closely. There are four fish in here, just for you.", feel: wry, pause: 0.4}
+  - {line: "Like. Comment. Share. Subscribe! Catch them all, they are free.", feel: excited}
+- id: fireside
+  chapter: "Open your eyes"
+  bed: [fire, night]
+  cues: ["Ezra:match", "One:sparkle", "ordinary:pop", "experts:whoosh"]
+  say:
+  - {line: "I am Ezra Wick, and this book gave me back my own two eyes.", feel: warm, pause: 0.5}
+  - {line: "One Up On Wall Street, by Peter Lynch.", feel: warm, pause: 0.5}
+  - {line: "He says that ordinary people can spot a great company long before the experts do. Can we? Let us see.", feel: excited}
 - id: who
-  chapter: "1. The man with the record"
-  cues: ["1977:pop", "million:coin", "billion:coin", "29:sparkle"]
-  say: >-
-    It helps to know who is talking. Lynch took over the Fidelity Magellan Fund in 1977, when it held around eighteen million dollars. When he stepped down in 1990, it held about fourteen billion.
-    Along the way it returned an average of roughly 29 percent a year, one of the best long runs any fund manager has ever had. And then he wrote a book telling people that they did not need him.
+  chapter: "The man with the record"
+  bed: [birds]
+  cues: ["1977:paper", "million:coin", "billion:coin+sparkle", "29:sparkle"]
+  say:
+  - {line: "It helps to know who is talking. In 1977, Lynch took over a small fund called Magellan. It held around eighteen million dollars.", feel: calm, pause: 0.5}
+  - {line: "When he stepped down in 1990, it held about fourteen billion!", feel: excited, pause: 0.5}
+  - {line: "It had earned roughly 29 percent a year. And then he wrote a book, to tell people that they did not need him.", feel: wry}
 - id: edge
-  cues: ["professional:pop", "boss:thud", "committee:thud", "nurse:pop", "free:sparkle"]
-  say: >-
-    Here is his argument. The professional has a boss, clients, and a career to protect. If a famous company fails, nobody gets blamed. If a small, strange one fails, somebody does. So the committee waits until everyone agrees, and by then the price has moved.
-    You have no committee. A nurse sees which device the doctors love. A mechanic knows which part never breaks. You are free to notice, and free to wait.
+  bed: [room]
+  cues: ["boss:thud", "committee:thud", "nurse:pop", "free:sparkle"]
+  say:
+  - {line: "Why would you have an edge? Well, the professional has a boss. If a famous company fails, nobody is blamed. If a strange little one fails, somebody is.", feel: calm, pause: 0.5}
+  - {line: "So the committee waits, and the price runs away without them.", feel: wry, pause: 0.6}
+  - {line: "You have no committee. A nurse sees which tool the doctors love. A mechanic knows which part never breaks. You are free to notice, and free to wait.", feel: warm}
 - id: tights
-  cues: ["Carolyn:pop", "supermarket:pop", "eggs:sparkle", "research:paper"]
-  say: >-
-    His favourite example came from his own home. His wife, Carolyn, came back from the supermarket with a new brand of tights, sold in plastic eggs right beside the checkout. She thought they were wonderful.
-    The brand was called L'eggs, and the company behind it was Hanes. But notice what happened next. He did not buy it because of the eggs. The eggs told him where to start his research.
+  bed: [room]
+  cues: ["Carolyn:pop", "supermarket:bell", "egg:sparkle", "digging:paper"]
+  say:
+  - {line: "His favourite example walked in through his own front door. His wife, Carolyn, came home from the supermarket with new tights, in a plastic egg. She loved them.", feel: warm, pause: 0.6}
+  - {line: "But he did not buy the share because of the egg. The egg only told him where to start digging.", feel: calm}
 - id: tenbagger
-  chapter: "2. The tenbagger"
-  cues: ["ten:coin", "six:pop", "two:pop", "one:sparkle"]
-  say: >-
-    Lynch gave us a word for the prize. A tenbagger is a share that grows to ten times what you paid for it. The lovely thing is how few you need.
-    Imagine you put a thousand dollars into each of ten companies. Six of them go nowhere. Two of them fall by half. One doubles. And one becomes a tenbagger. You end up with around nineteen thousand dollars, almost double your money, while being wrong or bored most of the time.
+  chapter: "The tenbagger"
+  bed: [night]
+  cues: ["tenbagger:coin", "Six:pop", "Two:thud", "tenbagger:sparkle+coin"]
+  say:
+  - {line: "He gave us a lovely word. A tenbagger is a share that grows to ten times what you paid.", feel: excited, pause: 0.5}
+  - {line: "And you do not need many. Put a thousand dollars into each of ten companies. Six go nowhere. Two fall by half. One doubles, and one is a tenbagger.", feel: calm, pause: 0.5}
+  - {line: "You end up with nineteen thousand, after being wrong or bored most of the time.", feel: wry}
 - id: street
-  chapter: "3. Six kinds of shop"
-  cues: ["Slow:pop", "Stalwarts:pop", "Fast:pop", "Cyclicals:pop", "Turnarounds:pop", "Asset:pop"]
-  say: >-
-    But not every company can do that. So Lynch sorts them into six types, and says you must know which one you are holding. Welcome to our street. Slow growers. Stalwarts. Fast growers. Cyclicals. Turnarounds. And asset plays.
-    Let's go inside.
-- id: slow
-  cues: ["old:pop", "dividend:coin", "steady:pop", "umbrella:pop"]
-  say: >-
-    The slow grower is the old shop on the corner. It was exciting once. Now it creeps along with the economy, and people hold it for the dividend. The stalwart is the big, steady store that everybody knows.
-    It will not make you ten times your money, but it is a good umbrella when the weather turns, because people buy soap and cereal in a recession too.
+  chapter: "Six kinds of company"
+  bed: [birds]
+  cues: ["Slow:pop", "Stalwarts:pop", "Fast:pop", "Cyclicals:pop", "Turnarounds:pop", "asset:pop"]
+  say:
+  - {line: "But know what you are holding. He sorts companies into six kinds.", feel: calm, pause: 0.5}
+  - {line: "Slow growers, old and sleepy, that pay you while you wait. Stalwarts, big and steady, like an umbrella in the rain.", feel: calm, pause: 0.4}
+  - {line: "Fast growers, small and hungry. Cyclicals, full in one season, and empty in the next.", feel: excited, pause: 0.4}
+  - {line: "Turnarounds, with boards on the windows, and one last chance. And asset plays, with a treasure in the cellar.", feel: tense}
 - id: fast
-  cues: ["small:pop", "copies:pop", "copies:pop", "copies:pop", "where:thud"]
-  say: >-
-    The fast grower is his favourite. A small, hungry company, growing twenty percent a year or more. It proves its idea in one town, and then it copies it. And copies it. And copies it again.
-    This is where the tenbaggers live, and also where the disasters live. So the question to keep asking is, where can it still grow? When there is a shop on every corner, the story is over.
-- id: cyclical
-  cues: ["seasons:pop", "Carmakers:pop", "wrong:thud"]
-  say: >-
-    The cyclical shop has seasons. Carmakers, airlines, steel. In good times it is packed, and in bad times it is empty. The company can be excellent, and you can still lose half your money by arriving at the wrong moment.
-    Beginners often mistake these for stalwarts, because the names are so familiar. Here, timing matters more than quality.
-- id: turnaround
-  cues: ["boarded:thud", "debt:thud", "basement:pop", "Land:coin"]
-  say: >-
-    The turnaround is the shop with boarded up windows. Everyone has written it off. If it survives, the rebound can be huge. But check the debt first, because plenty of these never open again.
-    And last, the asset play. A dusty, forgotten shop, with something valuable in the basement. Land, cash, or a brand that the market has not noticed. You need patience, and a good torch.
+  bed: [birds, wind]
+  cues: ["town:pop", "copies:pop", "again:pop", "everywhere:pop", "Where:thud"]
+  say:
+  - {line: "The great winners are often the fast growers. A small idea works in one town. So it copies itself. And again. And soon it is everywhere!", feel: excited, pause: 0.6}
+  - {line: "But the disasters live here too. So keep asking one question. Where can it still grow? When there is a shop on every corner, the story is over.", feel: calm}
 - id: story
-  chapter: "4. The two minute story"
-  cues: ["Before:pop", "understand:pop", "crayon:sparkle"]
-  say: >-
-    Before you buy, Lynch wants you to give a little speech. In two minutes, explain why this company should do well, what has to go right, and what could go wrong. Say it so simply that a child could understand it.
-    He even suggests that you should never invest in an idea you can't illustrate with a crayon. If your whole story is, it's going up, then you do not have a story. You have a mood.
+  chapter: "The two minute story"
+  bed: [room]
+  cues: ["speech:pop", "well:scratch", "crayon:scratch+sparkle"]
+  say:
+  - {line: "Before you buy, give a little speech. You have two minutes. Why should this company do well? And what could go wrong?", feel: calm, pause: 0.5}
+  - {line: "Say it so that a child would understand. Never invest in an idea, he said later, that you cannot draw with a crayon.", feel: warm, pause: 0.6}
+  - {line: "And if your whole story is, it is going up, then that is not a story. That is a mood.", feel: wry}
 - id: homework
-  cues: ["price:pop", "debt:pop", "growth:pop", "percentage:pop", "expensive:thud"]
-  say: >-
-    Then comes the homework, and this is the part people skip. How does the price compare with the profits? How much debt is there? Is the growth real, or just a good year?
-    And does that wonderful product even matter to the company? If you love a new gadget, but it is a tiny percentage of a giant's sales, it will not move the share. A great shop can also be a terrible investment, if it is already too expensive.
+  bed: [night, room]
+  cues: ["cost:paper", "owe:paper", "real:paper", "matter:paper", "terrible:thud"]
+  say:
+  - {line: "Then comes the part that people skip. What does it cost, next to what it earns? How much does it owe? Is the growth real, or was it one good year?", feel: calm, pause: 0.5}
+  - {line: "And does that lovely product even matter, or is it one drop in a giant's bucket?", feel: wry, pause: 0.5}
+  - {line: "A great shop can be a terrible buy, if the price is already too high.", feel: tense}
 - id: boring
-  chapter: "5. What to love, what to avoid"
-  cues: ["boring:pop", "funerals:thud", "hottest:pop", "next:pop", "whisper:thud"]
-  say: >-
-    So what does a great one look like? Often, boring. A dull name, a dull product, or something slightly unpleasant, like waste, or funerals. Nobody brags about it at parties, so nobody has bid the price up.
-    And what should you avoid? The hottest share in the hottest industry. Anything sold as the next something. And above all, the whisper stock, the exciting secret that somebody's cousin heard about.
-- id: weather
-  cues: ["storm:thud", "predict:pop", "stomach:thud", "panic:pop"]
-  say: >-
-    He also has no patience for forecasting. There will always be a storm. Nobody can reliably predict when it will arrive, so he suggests spending your time on companies instead.
-    The key organ for investing, he liked to say, is not the brain. It is the stomach. You do not need to know the date of the next crash. You need to own things you will not panic about, with money you will not need soon.
+  bed: [night]
+  cues: ["Boring:pop", "Funerals:bell", "hottest:whoosh", "next:pop", "whisper:whoosh+thud"]
+  say:
+  - {line: "What should you love? Boring things. A dull name, a dull trade. Waste. Funerals. Nobody brags about those at a party.", feel: wry, pause: 0.5}
+  - {line: "And what should you run from? The hottest share in the hottest trade. The next something. And above all, the whisper.", feel: tense, pause: 0.6}
+  - {line: "The secret, from somebody's cousin.", feel: wry}
 - id: ring
-  chapter: "6. Lynch against the index"
-  cues: ["corner:pop", "corner:pop", "professionals:thud", "survivor:thud", "familiar:pop"]
-  say: >-
-    Now, the main event. In the red corner, Peter Lynch. In the blue corner, the simple index fund. We have three videos on our shelf about the index, and the evidence behind it is heavy. Most professionals fail to beat it over long periods.
-    Lynch is a survivor, a brilliant one, who did this as a full time job. And feeling familiar with a shop is not the same as understanding the business. Plenty of beloved shops have gone bankrupt.
+  chapter: "Lynch against the index"
+  bed: [tension]
+  cues: ["corner:bell", "index:thud", "professionals:thud", "survivor:pop", "Loving:thud"]
+  say:
+  - {line: "So, is he right? In the red corner, Peter Lynch. In the blue corner, the simple index fund.", feel: excited, pause: 0.5}
+  - {line: "And over many years, most professionals lose to that fund. Lynch was a brilliant survivor, and he did this all day long.", feel: calm, pause: 0.5}
+  - {line: "Loving a shop is not the same as knowing its business.", feel: calm}
 - id: both
-  cues: ["core:thud", "corner:pop", "notice:sparkle"]
-  say: >-
-    So here is a fair way to use this book. Build the big building first. That is your core, a broad, low cost fund. Then, if you enjoy it, keep a small corner for your own picks. Small enough that being wrong is a lesson, and not a catastrophe.
-    Write down each story, and compare yourself honestly with the index. Even if you never buy a single share, you will notice more about how the world works.
-- id: plan
-  chapter: "Your action plan"
-  cues: ["One:pop", "Two:pop", "Three:pop", "Four:pop"]
-  say: >-
-    Here is your plan. One. For one month, write down every product or shop that people around you suddenly love. Two. Pick one, and find out who owns it, and whether it matters to their sales.
-    Three. Name its type, one of the six, and write the two minute story. Four. Do not buy yet. Watch it for six months, and see how good your story was. It costs you nothing.
+  bed: [birds]
+  cues: ["big:thud", "corner:pop", "lesson:sparkle"]
+  say:
+  - {line: "So use them both. Build the big house first, with a broad, cheap fund.", feel: warm, pause: 0.4}
+  - {line: "Then keep one small corner for your own picks. Small enough that a mistake is a lesson, and not a disaster.", feel: calm}
+- id: out
+  chapter: "What I did about the fish"
+  bed: [sea, birds]
+  cues: ["crate:break", "stood:steps", "Sixty:pop", "same:pop", "earns:coin", "nobody:sparkle", "crayon:scratch", "forty:coin", "second:bell", "hat:thud", "ten:bell+sparkle", "hundred:coin+match"]
+  say:
+  - {line: "I broke up my crate for firewood. And for the first time, I stood in Pearl's line, and I counted.", feel: calm, pause: 0.5}
+  - {line: "Sixty people before noon. And the same sixty came back the next day!", feel: excited, pause: 0.5}
+  - {line: "I asked her what a dumpling costs, and what she earns on it. She owed nobody a coin. And she had one stall, on a coast full of harbours.", feel: calm, pause: 0.5}
+  - {line: "I drew it with a crayon. A pot. A line of people. And room for more pots.", feel: warm, pause: 0.6}
+  - {line: "So I gave her forty coins, for a small piece. She opened a second stall. Then a third.", feel: excited, pause: 0.5}
+  - {line: "I was wrong, too. I also bought a piece of a hat shop, and it closed in a month.", feel: wry, pause: 0.6}
+  - {line: "But some years later, Pearl had ten stalls. And my forty coins had become four hundred.", feel: warm}
+- id: turn
+  chapter: "Your turn"
+  bed: [fire, room]
+  cues: ["turn:pop", "write:scratch", "Pick:scratch", "story:scratch", "Watch:scratch+sparkle"]
+  say:
+  - {line: "Now it is your turn. For one month, write down everything that people around you suddenly love.", feel: warm, pause: 0.5}
+  - {line: "Pick one. Find out who makes it, and if it even matters to them.", feel: calm, pause: 0.5}
+  - {line: "Tell its story in two minutes, with the part that could go wrong.", feel: calm, pause: 0.5}
+  - {line: "And then, do not buy it. Watch it for six months, and see how good your story was. That costs you nothing!", feel: excited}
 - id: close
-  chapter: "Closing"
-  cues: ["eyes:pop", "homework:sparkle"]
-  say: >-
-    Lynch's real gift was not a list of shares. It was permission to trust your own eyes, together with a warning that your eyes are only the beginning. So notice first. Then do the homework.
-    This was education, not personal financial advice, and nothing here is a recommendation to buy a share. Thank you for watching. Enjoy the shopping.
+  bed: [sea, night]
+  cues: ["board:pop", "eyes:sparkle", "homework:paper", "lantern:match+sparkle"]
+  say:
+  - {line: "I kept one board of that old crate. It hangs above my door, and it reminds me to look at what is really there.", feel: calm, pause: 0.7}
+  - {line: "So open your eyes first. Then do your homework.", feel: warm, pause: 0.8}
+  - {line: "I will keep the lantern lit.", feel: warm}

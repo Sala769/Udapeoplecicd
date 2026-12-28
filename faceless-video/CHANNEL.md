@@ -95,6 +95,7 @@ The stories take place in Lantern Bay, a harbour town with no dates and no phone
 | 30 to 40, order open | He bets a summer's wages on where Bernard the goat will sleep: *A Random Walk Down Wall Street*. |
 | 30 to 40, order open | He paints boats for ten coins a week and pays everybody but himself. Tobias the thief finds nothing to steal and leaves him a coin. He starts a pot named "Ezra": *The Richest Man in Babylon*. |
 | 30 to 40, order open | Silas Finch gives him Fortuna, an elephant worth a thousand coins, and leaves town. She eats more than he earns, until he puts her to work: *Rich Dad Poor Dad*. |
+| 30 to 40, order open | Silas Finch whispers a tip, and he pays forty coins for a piece of The Invisible Fish Company. The best business in the bay is Pearl's dumpling stall, with a line of people he never noticed: *One Up On Wall Street*. |
 | About 70 | Old Ezra keeps the lighthouse and its books, with Otto. He tells every story in the first person. |
 
 The lantern is dark while he is wrong and lights when the lesson lands.

@@ -1,57 +1,55 @@
 # One Up On Wall Street by Peter Lynch
 
-## Intro: the shopping trip
+## The invisible fish
 
-You are out shopping. One little shop has a queue out of the door. Everyone who comes out is smiling, and they are all carrying the same bag. You may have just noticed something months before the professionals do. That is the promise of One Up On Wall Street, by Peter Lynch. The amateur, armed with nothing but open eyes, can beat Wall Street. Is it true? Let's go to the mall.
+I once bought a crate of invisible fish. It was empty, of course. That is how I knew that they were real! Silas Finch whispered it to me, behind the harbour wall. He had it from his cousin. And the cousin had it from a captain. Nobody else knows, he said. But hurry! So I paid forty coins, for a piece of The Invisible Fish Company.
 
-First stop, the cash register, where everything is free. One like, one comment, one share, and subscribe. What a bargain.
+I carried my crate home, past the same little stall that I passed every day. Pearl's dumplings. There was always a long line of people, and they were always smiling. I pushed right through them. I was busy. I was looking for the next big thing! Three weeks later, I opened the crate again. Still nothing. And Finch was gone, with his cousin. How do you miss a whole line of people, and see a fish that is not there?
 
-## 1. The man with the record
+But look closely. There are four fish in here, just for you. Like. Comment. Share. Subscribe! Catch them all, they are free.
 
-It helps to know who is talking. Lynch took over the Fidelity Magellan Fund in 1977, when it held around eighteen million dollars. When he stepped down in 1990, it held about fourteen billion. Along the way it returned an average of roughly 29 percent a year, one of the best long runs any fund manager has ever had. And then he wrote a book telling people that they did not need him.
+## Open your eyes
 
-Here is his argument. The professional has a boss, clients, and a career to protect. If a famous company fails, nobody gets blamed. If a small, strange one fails, somebody does. So the committee waits until everyone agrees, and by then the price has moved. You have no committee. A nurse sees which device the doctors love. A mechanic knows which part never breaks. You are free to notice, and free to wait.
+I am Ezra Wick, and this book gave me back my own two eyes. One Up On Wall Street, by Peter Lynch. He says that ordinary people can spot a great company long before the experts do. Can we? Let us see.
 
-His favourite example came from his own home. His wife, Carolyn, came back from the supermarket with a new brand of tights, sold in plastic eggs right beside the checkout. She thought they were wonderful. The brand was called L'eggs, and the company behind it was Hanes. But notice what happened next. He did not buy it because of the eggs. The eggs told him where to start his research.
+## The man with the record
 
-## 2. The tenbagger
+It helps to know who is talking. In 1977, Lynch took over a small fund called Magellan. It held around eighteen million dollars. When he stepped down in 1990, it held about fourteen billion! It had earned roughly 29 percent a year. And then he wrote a book, to tell people that they did not need him.
 
-Lynch gave us a word for the prize. A tenbagger is a share that grows to ten times what you paid for it. The lovely thing is how few you need. Imagine you put a thousand dollars into each of ten companies. Six of them go nowhere. Two of them fall by half. One doubles. And one becomes a tenbagger. You end up with around nineteen thousand dollars, almost double your money, while being wrong or bored most of the time.
+Why would you have an edge? Well, the professional has a boss. If a famous company fails, nobody is blamed. If a strange little one fails, somebody is. So the committee waits, and the price runs away without them. You have no committee. A nurse sees which tool the doctors love. A mechanic knows which part never breaks. You are free to notice, and free to wait.
 
-## 3. Six kinds of shop
+His favourite example walked in through his own front door. His wife, Carolyn, came home from the supermarket with new tights, in a plastic egg. She loved them. But he did not buy the share because of the egg. The egg only told him where to start digging.
 
-But not every company can do that. So Lynch sorts them into six types, and says you must know which one you are holding. Welcome to our street. Slow growers. Stalwarts. Fast growers. Cyclicals. Turnarounds. And asset plays. Let's go inside.
+## The tenbagger
 
-The slow grower is the old shop on the corner. It was exciting once. Now it creeps along with the economy, and people hold it for the dividend. The stalwart is the big, steady store that everybody knows. It will not make you ten times your money, but it is a good umbrella when the weather turns, because people buy soap and cereal in a recession too.
+He gave us a lovely word. A tenbagger is a share that grows to ten times what you paid. And you do not need many. Put a thousand dollars into each of ten companies. Six go nowhere. Two fall by half. One doubles, and one is a tenbagger. You end up with nineteen thousand, after being wrong or bored most of the time.
 
-The fast grower is his favourite. A small, hungry company, growing twenty percent a year or more. It proves its idea in one town, and then it copies it. And copies it. And copies it again. This is where the tenbaggers live, and also where the disasters live. So the question to keep asking is, where can it still grow? When there is a shop on every corner, the story is over.
+## Six kinds of company
 
-The cyclical shop has seasons. Carmakers, airlines, steel. In good times it is packed, and in bad times it is empty. The company can be excellent, and you can still lose half your money by arriving at the wrong moment. Beginners often mistake these for stalwarts, because the names are so familiar. Here, timing matters more than quality.
+But know what you are holding. He sorts companies into six kinds. Slow growers, old and sleepy, that pay you while you wait. Stalwarts, big and steady, like an umbrella in the rain. Fast growers, small and hungry. Cyclicals, full in one season, and empty in the next. Turnarounds, with boards on the windows, and one last chance. And asset plays, with a treasure in the cellar.
 
-The turnaround is the shop with boarded up windows. Everyone has written it off. If it survives, the rebound can be huge. But check the debt first, because plenty of these never open again. And last, the asset play. A dusty, forgotten shop, with something valuable in the basement. Land, cash, or a brand that the market has not noticed. You need patience, and a good torch.
+The great winners are often the fast growers. A small idea works in one town. So it copies itself. And again. And soon it is everywhere! But the disasters live here too. So keep asking one question. Where can it still grow? When there is a shop on every corner, the story is over.
 
-## 4. The two minute story
+## The two minute story
 
-Before you buy, Lynch wants you to give a little speech. In two minutes, explain why this company should do well, what has to go right, and what could go wrong. Say it so simply that a child could understand it. He even suggests that you should never invest in an idea you can't illustrate with a crayon. If your whole story is, it's going up, then you do not have a story. You have a mood.
+Before you buy, give a little speech. You have two minutes. Why should this company do well? And what could go wrong? Say it so that a child would understand. Never invest in an idea, he said later, that you cannot draw with a crayon. And if your whole story is, it is going up, then that is not a story. That is a mood.
 
-Then comes the homework, and this is the part people skip. How does the price compare with the profits? How much debt is there? Is the growth real, or just a good year? And does that wonderful product even matter to the company? If you love a new gadget, but it is a tiny percentage of a giant's sales, it will not move the share. A great shop can also be a terrible investment, if it is already too expensive.
+Then comes the part that people skip. What does it cost, next to what it earns? How much does it owe? Is the growth real, or was it one good year? And does that lovely product even matter, or is it one drop in a giant's bucket? A great shop can be a terrible buy, if the price is already too high.
 
-## 5. What to love, what to avoid
+What should you love? Boring things. A dull name, a dull trade. Waste. Funerals. Nobody brags about those at a party. And what should you run from? The hottest share in the hottest trade. The next something. And above all, the whisper. The secret, from somebody's cousin.
 
-So what does a great one look like? Often, boring. A dull name, a dull product, or something slightly unpleasant, like waste, or funerals. Nobody brags about it at parties, so nobody has bid the price up. And what should you avoid? The hottest share in the hottest industry. Anything sold as the next something. And above all, the whisper stock, the exciting secret that somebody's cousin heard about.
+## Lynch against the index
 
-He also has no patience for forecasting. There will always be a storm. Nobody can reliably predict when it will arrive, so he suggests spending your time on companies instead. The key organ for investing, he liked to say, is not the brain. It is the stomach. You do not need to know the date of the next crash. You need to own things you will not panic about, with money you will not need soon.
+So, is he right? In the red corner, Peter Lynch. In the blue corner, the simple index fund. And over many years, most professionals lose to that fund. Lynch was a brilliant survivor, and he did this all day long. Loving a shop is not the same as knowing its business.
 
-## 6. Lynch against the index
+So use them both. Build the big house first, with a broad, cheap fund. Then keep one small corner for your own picks. Small enough that a mistake is a lesson, and not a disaster.
 
-Now, the main event. In the red corner, Peter Lynch. In the blue corner, the simple index fund. We have three videos on our shelf about the index, and the evidence behind it is heavy. Most professionals fail to beat it over long periods. Lynch is a survivor, a brilliant one, who did this as a full time job. And feeling familiar with a shop is not the same as understanding the business. Plenty of beloved shops have gone bankrupt.
+## What I did about the fish
 
-So here is a fair way to use this book. Build the big building first. That is your core, a broad, low cost fund. Then, if you enjoy it, keep a small corner for your own picks. Small enough that being wrong is a lesson, and not a catastrophe. Write down each story, and compare yourself honestly with the index. Even if you never buy a single share, you will notice more about how the world works.
+I broke up my crate for firewood. And for the first time, I stood in Pearl's line, and I counted. Sixty people before noon. And the same sixty came back the next day! I asked her what a dumpling costs, and what she earns on it. She owed nobody a coin. And she had one stall, on a coast full of harbours. I drew it with a crayon. A pot. A line of people. And room for more pots. So I gave her forty coins, for a small piece. She opened a second stall. Then a third. I was wrong, too. I also bought a piece of a hat shop, and it closed in a month. But some years later, Pearl had ten stalls. And my forty coins had become four hundred.
 
-## Your action plan
+## Your turn
 
-Here is your plan. One. For one month, write down every product or shop that people around you suddenly love. Two. Pick one, and find out who owns it, and whether it matters to their sales. Three. Name its type, one of the six, and write the two minute story. Four. Do not buy yet. Watch it for six months, and see how good your story was. It costs you nothing.
+Now it is your turn. For one month, write down everything that people around you suddenly love. Pick one. Find out who makes it, and if it even matters to them. Tell its story in two minutes, with the part that could go wrong. And then, do not buy it. Watch it for six months, and see how good your story was. That costs you nothing!
 
-## Closing
-
-Lynch's real gift was not a list of shares. It was permission to trust your own eyes, together with a warning that your eyes are only the beginning. So notice first. Then do the homework. This was education, not personal financial advice, and nothing here is a recommendation to buy a share. Thank you for watching. Enjoy the shopping.
+I kept one board of that old crate. It hangs above my door, and it reminds me to look at what is really there. So open your eyes first. Then do your homework. I will keep the lantern lit.
