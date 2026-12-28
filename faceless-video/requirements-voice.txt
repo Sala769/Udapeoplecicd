@@ -1,5 +1,7 @@
 # Offline voices (scripts/setup_voice.sh)
+qwen-tts==0.1.1
+torch==2.16.0
+torchaudio==2.11.1
 kokoro-onnx==0.7.0
-sherpa-onnx==2.0.4
 numpy
 soundfile
