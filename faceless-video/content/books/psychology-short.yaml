@@ -1,0 +1,78 @@
+format: cinema
+shape: tall
+theme: harbor
+book: The Psychology of Money
+author: Morgan Housel
+upload:
+  title: "How to Lose All Your Money in 3 Easy Steps #Shorts"
+  description: >
+    Young Ezra Wick bought a golden carriage to look rich. Then winter came, and only one person in town could
+    afford to buy it from him. A small story about the big idea in Morgan Housel's The Psychology of Money.
+    The full story is on the channel.
+  hashtags: ["#Shorts", "#PsychologyOfMoney", "#MorganHousel", "#PersonalFinance", "#MoneyMindset"]
+shelf: 1
+scenes:
+- id: hook
+  open: coin+sparkle
+  cues: ["lose:coin", "money:thud+coin", "three:pop", "steps:pop"]
+  hold: 0.25
+  say:
+  - {line: "How to lose all your money, in three easy steps!", feel: excited}
+- id: one
+  bed: [sea]
+  cues: ["one:bell", "carriage:hooves+sparkle", "paint:sparkle", "Velvet:pop", "bell:bell"]
+  hold: 0.3
+  say:
+  - {line: "Step one. Buy a golden carriage!", feel: excited, pause: 0.3}
+  - {line: "Gold paint. Velvet seats. A bell on every wheel.", feel: excited}
+- id: two
+  bed: [sea]
+  cues: ["two:bell", "slowly:hooves", "everybody:steps", "rich:coin+sparkle"]
+  hold: 0.3
+  say:
+  - {line: "Step two. Drive it very slowly, so that everybody sees how rich you are.", feel: wry}
+- id: three
+  bed: [sea]
+  cues: ["three:bell", "nothing:creak", "wrong:wind"]
+  hold: 0.5
+  say:
+  - {line: "Step three. Save nothing.", feel: wry, pause: 0.45}
+  - {line: "What could possibly go wrong?", feel: excited}
+- id: winter
+  bed: [wind, tension]
+  cues: ["Winter:wind", "froze:crack", "burn:match", "warm:wind"]
+  say:
+  - {line: "Then came winter. The harbour froze.", feel: tense, pause: 0.45}
+  - {line: "And I had to burn the velvet seats, just to keep warm.", feel: wry}
+- id: marta
+  bed: [wind]
+  cues: ["one:bell", "woman:snowsteps", "harbour:broom+coin"]
+  hold: 0.7
+  say:
+  - {line: "Only one person in town could afford to buy my carriage.", feel: calm, pause: 0.45}
+  - {line: "The woman who swept the harbour!", feel: excited}
+- id: lesson
+  bed: [night]
+  cues: ["Rich:sparkle", "Wealth:rumble", "never:coin+sparkle"]
+  hold: 0.6
+  say:
+  - {line: "Rich is what people see.", feel: calm, pause: 0.4}
+  - {line: "Wealth is the money you never spend.", feel: warm}
+- id: book
+  bed: [fire]
+  cues: ["Psychology:paper+sparkle"]
+  hold: 0.35
+  say:
+  - {line: "That is The Psychology of Money, by Morgan Housel.", feel: warm}
+- id: save
+  bed: [fire]
+  cues: ["one:coin", "five:coin", "before:coin", "rest:match+sparkle"]
+  hold: 0.4
+  say:
+  - {line: "So now I save one coin in every five, before I spend the rest.", feel: warm}
+- id: again
+  bed: [fire]
+  cues: ["ignore:hoot", "back:whoosh", "one:bell+coin"]
+  hold: 0.35
+  say:
+  - {line: "Or you can ignore me, and go back to step one.", feel: wry}

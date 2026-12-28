@@ -12,6 +12,7 @@ import oneUp from "./one-up";
 import simplePath from "./simple";
 import randomWalk from "./randomwalk";
 import psychology from "./psychology";
+import psychologyShort from "./psychology-short";
 import richDad from "./rich-dad";
 
 export type Film = Record<string, React.FC<SceneP>>;
@@ -26,6 +27,7 @@ export const FILMS: Record<string, Film> = {
   "random-walk": randomWalk,
   "richest-man-in-babylon": babylon,
   "ezra-invite": ezraInvite,
+  "psychology-short": psychologyShort,
   "rich-dad-poor-dad": richDad,
   "total-money-makeover": makeover,
   "total-money-makeover-sample": makeoverSample,

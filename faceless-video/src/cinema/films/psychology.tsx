@@ -26,7 +26,7 @@ const boyB: Outfit = { skin: "#E3AE88", hair: "#4A3428", style: "part", top: "#C
 const Chain: React.FC<{ n: number }> = ({ n }) => <g fill="none" stroke="#5A4E70" strokeWidth={13}>{range(n).map((i) => <ellipse key={i} cx={i * 44} rx={30} ry={i % 2 ? 9 : 19} />)}</g>;
 const SMALL: C3 = ["#141B45", "#38507E", "#E0A47A"];
 export const Wood: React.FC<{ c?: string }> = ({ c = "#4B2F33" }) => <L d={0.3}><rect x={-500} y={-400} width={3000} height={2000} fill={c} />{range(14).map((i) => <path key={i} d={`M-500 ${-60 + i * 104}H2500`} stroke={dark(c, 0.25)} strokeWidth={7} opacity={0.7} />)}</L>;
-const Cover: React.FC<{ x?: number; y?: number; s?: number; r?: number }> = ({ x = 0, y = 0, s = 1, r = 0 }) => <Book x={x} y={y} s={s} r={r} c="#1F3F6E" title="The Psychology of Money" by="Morgan Housel" art={<g transform="translate(0 22)"><path d="M-54 56Q-60 30 -44 14Q-74 -26 -34 -62Q14 -92 52 -54Q72 -30 60 2L74 28L56 32V52Q50 62 30 58V72H-54Z" fill="#F6E7C5" /><Coin x={6} y={-18} s={0.9} /></g>} />;
+export const Cover: React.FC<{ x?: number; y?: number; s?: number; r?: number }> = ({ x = 0, y = 0, s = 1, r = 0 }) => <Book x={x} y={y} s={s} r={r} c="#1F3F6E" title="The Psychology of Money" by="Morgan Housel" art={<g transform="translate(0 22)"><path d="M-54 56Q-60 30 -44 14Q-74 -26 -34 -62Q14 -92 52 -54Q72 -30 60 2L74 28L56 32V52Q50 62 30 58V72H-54Z" fill="#F6E7C5" /><Coin x={6} y={-18} s={0.9} /></g>} />;
 
 /* ================= 4. the book I needed ================= */
 const Fireside: React.FC<SceneP> = ({ c, dur }) => {

@@ -233,7 +233,7 @@ async def main():
     stamps = "\n".join(f"{clock(c['at'])} {c['name']}" for c in chapters)
     intro = book.get("kind") == "intro"  # about the channel, not about a book
     about = "" if intro else (
-        f"Part of {SERIES}.\n\nCHAPTERS\n{stamps}\n\n"
+        f"Part of {SERIES}.\n\n{f'CHAPTERS{chr(10)}{stamps}{chr(10)}{chr(10)}' if chapters else ''}"
         f"Book: {book['book']} by {book['author']}. All credit to the author. This is an independent "
         f"summary in our own words, not affiliated with or endorsed by the author or publisher.\n")
     (out / "upload.txt").write_text(

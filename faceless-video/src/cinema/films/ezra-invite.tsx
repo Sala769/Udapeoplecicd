@@ -14,12 +14,12 @@ import { Follower, Loaded, MiniStorm, Moon, NIGHT, PaintRock, STORM } from "./ez
  */
 
 /** Something meant for the wide films, moved up to fill the top of a tall one. */
-const Up: React.FC<{ y?: number; children: React.ReactNode }> = ({ y = -420, children }) => <g transform={`translate(0 ${y})`}>{children}</g>;
+export const Up: React.FC<{ y?: number; children: React.ReactNode }> = ({ y = -420, children }) => <g transform={`translate(0 ${y})`}>{children}</g>;
 const TallRain: React.FC<{ v?: number; o?: number; slant?: number }> = (p) => <><Up><Rain {...p} /></Up><Up y={660}><Rain {...p} /></Up></>;
-const White: React.FC<{ o: number; c?: string }> = ({ o, c = "#EAF0FF" }) => (o > 0 ? <L d={0}><rect y={-480} width={VW} height={2040} fill={c} opacity={o} /></L> : null);
+export const White: React.FC<{ o: number; c?: string }> = ({ o, c = "#EAF0FF" }) => (o > 0 ? <L d={0}><rect y={-480} width={VW} height={2040} fill={c} opacity={o} /></L> : null);
 
 /** The lighthouse library, floor at y 880. */
-const Library: React.FC<{ children?: React.ReactNode; warm?: number }> = ({ children, warm = 1 }) => (
+export const Library: React.FC<{ children?: React.ReactNode; warm?: number }> = ({ children, warm = 1 }) => (
   <>
     <L d={0.5}><rect x={-500} y={-900} width={3000} height={2600} fill="#4A3B5E" /><Shelves x={300} y={-540} w={370} rows={9} seed="v1" /><Shelves x={1250} y={-540} w={370} rows={9} seed="v2" />
       <g transform="translate(960 40) scale(1.1)"><Paper d="M-170 220V-60Q-170 -220 0 -220Q170 -220 170 -60V220Z" fill="#7A5A4A" lift={10} dir={1} /><path d="M-144 196V-56Q-144 -194 0 -194Q144 -194 144 -56V196Z" fill="#1C2A55" /><circle cx={50} cy={-90} r={34} fill="#F6EBCB" /><path d="M-144 110Q-60 94 0 110T144 110V196H-144Z" fill="#2C5686" /><path d="M0 -194V196M-144 0H144" stroke="#7A5A4A" strokeWidth={11} /></g></L>
@@ -178,7 +178,7 @@ const How: React.FC<SceneP> = ({ c }) => {
 
 /* ================= 7. lose a boat, or subscribe ================= */
 const BELL = "M0 -52Q36 -48 36 -6Q36 18 50 30H-50Q-36 18 -36 -6Q-36 -48 0 -52ZM-14 38H14Q10 54 0 54Q-10 54 -14 38Z";
-const Subscribe: React.FC<{ t: number; press: number; s?: number }> = ({ t, press, s = 1 }) => {
+export const Subscribe: React.FC<{ t: number; press: number; s?: number }> = ({ t, press, s = 1 }) => {
   const f = useCurrentFrame();
   const down = f >= press && f < press + 5 ? 0.9 : 1, done = R(f, press, 6);
   const ring = f > press ? osc(f, 9, 16) * Math.exp(-(f - press) / 26) : 0;
