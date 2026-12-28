@@ -11,7 +11,7 @@ const WIPE = 16;
 
 /** Shape of the paper mask that brings in the next scene (t: 0 to 1). */
 const wipe = (kind: Look["wipe"], t: number, i: number) => {
-  if (t >= 1) return undefined;
+  if (t >= 1 || kind === "dive") return undefined;
   if (kind === "iris") return `circle(${t * 1150}px at ${rnd("ix" + i, 500, 1400)}px ${rnd("iy" + i, 300, 700)}px)`;
   const pts: string[] = [];
   const edge = (u: number) =>
@@ -31,8 +31,14 @@ const wipe = (kind: Look["wipe"], t: number, i: number) => {
   return `polygon(${pts.join(",")})`;
 };
 
-const Shot: React.FC<{ children: React.ReactNode; look: Look; i: number }> = ({ children, look, i }) => {
+const Shot: React.FC<{ children: React.ReactNode; look: Look; i: number; dur: number }> = ({ children, look, i, dur }) => {
   const f = useCurrentFrame();
+  if (look.wipe === "dive") {
+    // The camera flies through the old scene into the new one.
+    const into = i ? R(f, 0, WIPE) : 1;
+    const out = R(f, dur - 6, WIPE + 6);
+    return <AbsoluteFill style={{ opacity: Math.min(1, into * 1.6), transform: `scale(${1.16 - 0.16 * into + 0.3 * out * out})`, background: look.ink }}>{children}</AbsoluteFill>;
+  }
   return <AbsoluteFill style={{ clipPath: i ? wipe(look.wipe, R(f, 0, WIPE), i) : undefined, background: look.ink }}>{children}</AbsoluteFill>;
 };
 
@@ -64,6 +70,7 @@ export const Film: React.FC<{ data: BookData | null; slug: string }> = ({ data }
   if (!data) return null;
   const look = LOOKS[data.theme];
   const scenes = FILMS[data.slug];
+  const Title = scenes.title; // a film can bring its own title card
   const chapter = [...data.chapters].reverse().find((c) => frame >= c.at * 30);
   const since = chapter ? frame - chapter.at * 30 : 0;
   const total = Math.ceil(data.duration * 30);
@@ -78,8 +85,8 @@ export const Film: React.FC<{ data: BookData | null; slug: string }> = ({ data }
           const c = s.reveals.map((t) => Math.max(0, Math.round((t - s.start) * 30) - 4));
           return (
             <Sequence key={i} from={from} durationInFrames={dur + (i < data.scenes.length - 1 ? WIPE : 0)} premountFor={0}>
-              <Shot look={look} i={i}>
-                {View ? <View c={c} dur={dur} /> : <SeriesCard shelf={data.shelf} />}
+              <Shot look={look} i={i} dur={dur}>
+                {View ? <View c={c} dur={dur} /> : Title ? <Title c={[]} dur={dur} /> : <SeriesCard shelf={data.shelf} />}
               </Shot>
             </Sequence>
           );

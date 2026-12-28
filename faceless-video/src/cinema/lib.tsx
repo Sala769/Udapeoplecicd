@@ -37,7 +37,7 @@ export type Look = {
   accent: string;
   accent2: string;
   bad: string;
-  wipe: "wave" | "snow" | "dots" | "leaf" | "iris";
+  wipe: "wave" | "snow" | "dots" | "leaf" | "iris" | "dive";
 };
 export const LookCtx = createContext<Look>(null as unknown as Look);
 export const useLook = () => useContext(LookCtx);
