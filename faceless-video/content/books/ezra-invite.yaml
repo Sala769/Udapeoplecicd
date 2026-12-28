@@ -1,0 +1,65 @@
+format: cinema
+shape: tall
+kind: intro
+theme: harbor
+book: Come in, the lamp is lit
+author: Exquisitenlightenment
+upload:
+  title: "Don't Put Everything on One Boat #Shorts"
+  description: >
+    Ezra Wick has made just about every money mistake there is, so you can skip them. In each video he tells you
+    about some trouble he got into, opens the book that got him out, and shows you how to use it.
+    Subscribe, and keep your boat.
+  hashtags: ["#Shorts", "#MoneyBooks", "#PersonalFinance", "#Storytelling", "#Animation"]
+shelf: 0
+scenes:
+- id: boat
+  bed: [storm]
+  open: thunder
+  cues: ["everything:creak", "boat:thunder+wave+break"]
+  hold: 1.15
+  say:
+  - {line: "I put everything I owned on one boat.", feel: tense}
+- id: dont
+  bed: [fire, rain]
+  cues: ["Do:pop"]
+  hold: 0.6
+  say:
+  - {line: "Do not do that.", feel: wry}
+- id: mistakes
+  bed: [wind]
+  cues: ["borrowed:thud", "followed:steps", "crowd:splash", "gold:coin", "paint:splash"]
+  hold: 0.5
+  say:
+  - {line: "I also borrowed too much.", feel: wry, pause: 0.25}
+  - {line: "I followed the crowd.", feel: wry, pause: 0.35}
+  - {line: "And I bought gold, that turned out to be paint.", feel: wry}
+- id: book
+  bed: [fire]
+  cues: ["Every:paper", "book:match+sparkle"]
+  say:
+  - {line: "Every time, the way out was in a book!", feel: excited}
+- id: owl
+  bed: [fire, sea]
+  cues: ["lighthouse:bell", "owl:hoot", "charge:pop"]
+  say:
+  - {line: "So now I keep a lighthouse full of them.", feel: warm, pause: 0.3}
+  - {line: "And one owl, who thinks he is in charge.", feel: wry}
+- id: how
+  bed: [fire]
+  cues: ["trouble:thunder", "open:paper", "keep:sparkle"]
+  say:
+  - {line: "I tell you the trouble. We open the book. And you keep the lesson!", feel: excited}
+- id: choice
+  bed: [sea, wind]
+  cues: ["way:creak", "lose:wave+break", "subscribe:bell+sparkle", "yours:horn"]
+  hold: 0.7
+  say:
+  - {line: "You can learn the hard way, like me, and lose a boat.", feel: wry, pause: 0.5}
+  - {line: "Or you can subscribe, and keep yours.", feel: warm}
+- id: door
+  bed: [sea, night]
+  cues: ["Come:creak", "lamp:match"]
+  hold: 2.2
+  say:
+  - {line: "Come on in. The lamp is lit.", feel: warm}

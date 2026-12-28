@@ -132,8 +132,10 @@ async def main():
     audio, words, scenes, chapters, problems, effects, beds = bytearray(), [], [], [], [], [], []
     # The series card and chime follow the opening hook, or its short "like and subscribe"
     # reminder: a `remind` scene in the card format, a `cta` scene in the drawn films.
-    card_after = next((i for i, scene in enumerate(book["scenes"])
-                       if scene.get("type") == "remind" or scene.get("id") == "cta"), 0)
+    # Tall films (`shape: tall`) are shorts: they have no card.
+    tall = book.get("shape") == "tall"
+    card_after = None if tall else next((i for i, scene in enumerate(book["scenes"])
+                                         if scene.get("type") == "remind" or scene.get("id") == "cta"), 0)
     performed = {} if "--draft" in sys.argv else perform(book, slug)
     with tempfile.TemporaryDirectory() as tmp:
         for n, scene in enumerate(book["scenes"]):
@@ -187,9 +189,9 @@ async def main():
     if not (public / track).exists():
         track = "music.mp3"
         music.write_music(book["theme"], duration, public / track)
-    chunks = chunk_words(words, max_words=8, max_chars=44)
+    chunks = chunk_words(words, max_words=4, max_chars=18) if tall else chunk_words(words, max_words=8, max_chars=44)
     (public / "data.json").write_text(json.dumps({
-        "slug": slug, "format": book.get("format", "cards"), "thumb": book.get("thumb"), "shelf": book["shelf"], "theme": book["theme"], "book": book["book"], "author": book["author"],
+        "slug": slug, "format": book.get("format", "cards"), "tall": tall, "thumb": book.get("thumb"), "shelf": book["shelf"], "theme": book["theme"], "book": book["book"], "author": book["author"],
         "duration": round(duration, 3), "music": track,
         "chapters": chapters, "scenes": scenes, "words": words, "chunks": chunks}))
 

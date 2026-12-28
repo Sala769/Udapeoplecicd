@@ -16,6 +16,8 @@ for slug in "$@"; do
   ffmpeg -v error -y -i "out/$slug/raw.mp4" -c:v copy -af loudnorm=I=-15:TP=-1.5:LRA=11 \
     -ar 48000 -c:a aac -b:a 192k -movflags +faststart "out/$slug/$slug.mp4"
   rm "out/$slug/raw.mp4"
-  npx remotion still src/film.tsx Poster "out/$slug/thumbnail.jpg" --props="$props" --scale=0.6667 --image-format=jpeg --jpeg-quality=92 "${browser[@]}" --log=error
+  # A short (`shape: tall`) has no thumbnail of its own.
+  grep -q "^shape: tall" "content/books/$slug.yaml" ||
+    npx remotion still src/film.tsx Poster "out/$slug/thumbnail.jpg" --props="$props" --scale=0.6667 --image-format=jpeg --jpeg-quality=92 "${browser[@]}" --log=error
   echo "DONE $slug $(du -h "out/$slug/$slug.mp4" | cut -f1)"
 done

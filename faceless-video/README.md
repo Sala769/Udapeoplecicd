@@ -97,6 +97,11 @@ upload text and title card). Lantern Bay, its lighthouse, boats and sea are in
 place stays the same. `wipe: "dive"` in `looks.ts` makes scenes join by flying through.
 For exact moments, add frames within a scene: `node scripts/film_stills.mjs meet-ezra storm@200,300`.
 
+**Tall films:** `shape: tall` in the book file makes a 1080x1920 short in the same drawn style, with no
+series card or thumbnail. The camera then sees x 420 to 1500 and y -420 to 1500, and captions sit at
+about y 950, clear of the buttons Shorts puts over the picture. `ezra-invite` is the example: Ezra
+invites people to the channel. Render it with `scripts/make_films.sh ezra-invite`.
+
 `total-money-makeover-sample` is a three-minute style sample with Ezra; the villagers he owes
 are in `src/cinema/villagers.tsx`.
 

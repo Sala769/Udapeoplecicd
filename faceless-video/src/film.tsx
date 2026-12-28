@@ -15,6 +15,7 @@ const loadBook: CalculateMetadataFunction<LongProps> = async ({ props }) => {
   const data: BookData = await res.json();
   return {
     durationInFrames: Math.ceil(data.duration * FPS),
+    ...(data.tall ? { width: 1080, height: 1920 } : {}),
     props: { ...props, data },
   };
 };

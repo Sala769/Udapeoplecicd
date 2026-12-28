@@ -1,5 +1,5 @@
 import { createContext, useContext } from "react";
-import { Easing, interpolate, interpolateColors, random, spring, useCurrentFrame } from "remotion";
+import { Easing, interpolate, interpolateColors, random, spring, useCurrentFrame, useVideoConfig } from "remotion";
 
 /** Building blocks of the illustrated "paper diorama" format: motion, camera, paper and lettering. */
 export const VW = 1920;
@@ -49,13 +49,17 @@ export const Stage: React.FC<{
   y?: number;
   z?: number;
   children: React.ReactNode;
-}> = ({ x = 0, y = 0, z = 1, children }) => (
-  <Cam.Provider value={{ x, y, z, inv: "" }}>
-    <svg width={VW} height={VH} viewBox={`0 0 ${VW} ${VH}`} style={{ position: "absolute" }}>
-      {children}
-    </svg>
-  </Cam.Provider>
-);
+}> = ({ x = 0, y = 0, z = 1, children }) => {
+  // Always centred on (960, 540). A tall film sees x 420 to 1500 and y -420 to 1500.
+  const { width, height } = useVideoConfig();
+  return (
+    <Cam.Provider value={{ x, y, z, inv: "" }}>
+      <svg width={width} height={height} viewBox={`${(VW - width) / 2} ${(VH - height) / 2} ${width} ${height}`} style={{ position: "absolute" }}>
+        {children}
+      </svg>
+    </Cam.Provider>
+  );
+};
 /** d: 0 = infinitely far (never moves), 1 = the subject, above 1 = in front of it. */
 export const L: React.FC<{ d?: number; o?: number; children: React.ReactNode }> = ({
   d = 1,

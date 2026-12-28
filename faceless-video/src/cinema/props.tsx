@@ -1,8 +1,9 @@
-import { useCurrentFrame } from "remotion";
+import { useCurrentFrame, useVideoConfig } from "remotion";
 import { L, Paper, S, Shadow, T, VH, VW, at, dark, light, mix, osc, range, rnd, rr, useLook } from "./lib";
 
 /* ================= backdrops ================= */
 export const Sky: React.FC<{ c: [string, string, string]; }> = ({ c }) => {
+  const h = Math.max(VH, useVideoConfig().height) + 120;
   const id = "sky" + c.join("").replace(/[^a-z0-9]/gi, "");
   return (
     <>
@@ -13,7 +14,7 @@ export const Sky: React.FC<{ c: [string, string, string]; }> = ({ c }) => {
           <stop offset="1" stopColor={c[2]} />
         </linearGradient>
       </defs>
-      <rect x={-60} y={-60} width={VW + 120} height={VH + 120} fill={`url(#${id})`} />
+      <rect x={-60} y={(VH - h) / 2} width={VW + 120} height={h} fill={`url(#${id})`} />
     </>
   );
 };

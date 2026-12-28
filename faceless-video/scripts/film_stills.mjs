@@ -1,6 +1,7 @@
 /* global process, console */
 // Stills of a drawn film for a visual check: two per scene, tiled into contact sheets.
 //   node scripts/film_stills.mjs <slug> [scene ids...]
+// (a tall film gets sheets of four by two)
 // Add frames within a scene to look at exact moments: storm@200,300
 import { bundle } from "@remotion/bundler";
 import { openBrowser, renderStill, selectComposition } from "@remotion/renderer";
@@ -29,7 +30,7 @@ await Promise.all([0, 1, 2, 3].map(async (w) => {
   for (let j = w; j < jobs.length; j += 4)
     await renderStill({ serveUrl, composition, inputProps, puppeteerInstance: browser, scale: 0.4, imageFormat: "jpeg", jpegQuality: 85, ...jobs[j] });
 }));
-execFileSync("ffmpeg", ["-v", "error", "-y", "-pattern_type", "glob", "-i", `${dir}/*.jpg`, "-vf", "tile=2x4:padding=6", `${dir}/../sheet%d.jpg`]);
+execFileSync("ffmpeg", ["-v", "error", "-y", "-pattern_type", "glob", "-i", `${dir}/*.jpg`, "-vf", data.tall ? "tile=4x2:padding=6" : "tile=2x4:padding=6", `${dir}/../sheet%d.jpg`]);
 console.log(`${slug}: ${jobs.length} stills`);
 await browser.close({ silent: true });
 process.exit(0);
