@@ -1,0 +1,102 @@
+import { useCurrentFrame } from "remotion";
+import { Cheeks, Eye, Feel, Mouth, P2, Skull, Stance, Tube, seg } from "./cast";
+import { Paper, Shadow, dark, light, osc, range, rnd } from "./lib";
+
+/** The people young Ezra owes in the village above Lantern Bay, on the same skeleton as him. */
+export type Villager = "baker" | "smith" | "inn";
+type Kit = { skin: string; iris: string; brow: string; top: string; front: string; leg: string; shoe: string; sleeve: string; sh: number; hip: number; hem: number };
+const KIT: Record<Villager, Kit> = {
+  baker: { skin: "#EDB08C", iris: "#6B4A2E", brow: "#7A4526", top: "#F6EFE2", front: "#FFFFFF", leg: "#6E7FA6", shoe: "#4A3B45", sleeve: "#F6EFE2", sh: 66, hip: 84, hem: 34 },
+  smith: { skin: "#8A5436", iris: "#3B2418", brow: "#22161A", top: "#4E6B8C", front: "#7A4A2C", leg: "#3B3148", shoe: "#2B2230", sleeve: "#8A5436", sh: 74, hip: 56, hem: 44 },
+  inn: { skin: "#F0C3A0", iris: "#4B7A4E", brow: "#A9A4A0", top: "#F4EBDC", front: "#2F7A5E", leg: "#54425E", shoe: "#3A2A30", sleeve: "#F4EBDC", sh: 54, hip: 52, hem: 14 },
+};
+
+const Head: React.FC<{ who: Villager; feel: Feel; look: number; talk?: boolean; seed: number }> = ({ who, feel, look, talk, seed }) => {
+  const k = KIT[who];
+  const lx = look * 10;
+  const eyes = <>{([-1, 1] as const).map((s) => <Eye key={s} x={s * 29} y={-4} side={s} feel={feel} look={look} skin={k.skin} iris={k.iris} brow={k.brow} bw={who === "inn" ? 9 : 11} seed={seed} />)}</>;
+  const nose = (r: number) => <><circle cx={lx * 0.5} cy={22} r={r} fill={dark(k.skin, 0.16)} /><circle cx={lx * 0.5 - r * 0.3} cy={22 - r * 0.35} r={r * 0.3} fill="#fff" opacity={0.35} /></>;
+  if (who === "baker")
+    return (
+      <g>
+        <path d="M-80 -30Q-94 20 -70 40V-40ZM80 -30Q94 20 70 40V-40Z" fill={k.brow} />
+        <Skull skin={k.skin} />
+        <g transform={`translate(${lx} 0)`}><Cheeks y={30} x={50} /><Cheeks y={30} x={50} />{eyes}<g transform="translate(0 56)"><Mouth y={2} feel={feel} talk={talk} s={0.8} seed={seed} /></g>
+          <Paper d="M0 32Q-24 22 -46 38Q-60 50 -74 38Q-64 66 -34 60Q-10 56 0 44Q10 56 34 60Q64 66 74 38Q60 50 46 38Q24 22 0 32Z" fill={k.brow} lift={4} dir={1} />{nose(14)}</g>
+        <g transform="translate(0 -14) rotate(-4)"><Paper d="M-66 -52Q-116 -84 -92 -128Q-72 -160 -36 -146Q-6 -182 36 -150Q78 -164 94 -128Q112 -84 68 -52Z" fill="#FFFDF6" lift={6} dir={1} /><path d="M-34 -66Q-42 -104 -34 -130M4 -64V-136M40 -66Q48 -104 42 -128" stroke="#cfc6d6" strokeWidth={5} strokeLinecap="round" fill="none" /><Paper d="M-72 -74Q0 -56 72 -74V-38Q0 -20 -72 -38Z" fill="#F3EADB" lift={4} dir={1} /></g>
+      </g>
+    );
+  if (who === "smith")
+    return (
+      <g>
+        {[[-54, -92, 34], [0, -118, 42], [54, -92, 34]].map(([x, y, r], i) => <circle key={i} cx={x} cy={y} r={r} fill={i === 1 ? "#33232b" : "#22161A"} />)}
+        <Skull skin={k.skin} />
+        <g transform={`translate(${lx} 0)`}><Cheeks />{eyes}<path d="M-8 24Q0 32 10 23" stroke={dark(k.skin, 0.45)} strokeWidth={6} strokeLinecap="round" fill="none" /><Mouth y={50} feel={feel} talk={talk} seed={seed} /><path d="M38 24l22 -8M42 34l16 -6" stroke="#2b1a1c" strokeWidth={7} strokeLinecap="round" opacity={0.4} /></g>
+        <Paper d="M-82 -28Q-84 -92 0 -92Q84 -92 82 -28Q40 -62 0 -62Q-40 -62 -82 -28Z" fill="#E09A2F" lift={5} dir={1} /><g fill="#FFF3D0" opacity={0.85}>{[-50, -22, 8, 38].map((x, i) => <circle key={x} cx={x} cy={-74 + Math.abs(i - 1.5) * 7} r={4.5} />)}</g>
+        <path d="M78 -36l30 -14l-6 22zM78 -34l26 18l-22 6z" fill="#C07F1E" />
+        <circle cx={-78} cy={26} r={6} fill="#E9B44C" /><circle cx={78} cy={26} r={6} fill="#E9B44C" />
+      </g>
+    );
+  return (
+    <g>
+      <path d="M-78 -44Q-112 -30 -96 22Q-88 42 -66 40ZM78 -44Q112 -30 96 22Q88 42 66 40Z" fill="#CFCBC6" />
+      <Skull skin={k.skin} />
+      <path d="M-46 -74Q-10 -92 34 -78" stroke="#fff" strokeWidth={8} strokeLinecap="round" fill="none" opacity={0.35} />
+      <g transform={`translate(${lx} 0)`}><Cheeks />{eyes}
+        <g fill="#EAF6FF" fillOpacity={0.18} stroke="#C98B30" strokeWidth={5.5}><circle cx={-30} cy={-2} r={27} /><circle cx={30} cy={-2} r={27} /></g><path d="M-3 -4Q0 -8 3 -4M-57 -6L-76 -12M57 -6L76 -12" stroke="#C98B30" strokeWidth={5.5} fill="none" />
+        {nose(12)}<Mouth y={52} feel={feel} talk={talk} s={0.9} seed={seed} /></g>
+    </g>
+  );
+};
+
+export const Folk: React.FC<{ who: Villager; x?: number; y?: number; s?: number; flip?: boolean; feel?: Feel; look?: number; talk?: boolean; pose?: Stance; holdL?: React.ReactNode; holdR?: React.ReactNode; shadow?: boolean }> = ({ who, x = 0, y = 0, s = 1, flip, feel = "calm", look = 0, talk, pose = {}, holdL, holdR, shadow = true }) => {
+  const f = useCurrentFrame();
+  const k = KIT[who];
+  const seed = Math.floor(rnd(who, 0, 60));
+  const w = pose.walk ? Math.sin((f / 30) * pose.walk * Math.PI * 2) : 0;
+  const hy = -112, sy = -236 + osc(f + seed, 90, 1.8);
+  const arm = (d: 1 | -1): P2[] => {
+    const [a, b] = (d < 0 ? pose.l : pose.r) ?? [18, 6];
+    const sw = pose.walk ? -d * w * 24 : osc(f + seed, 70, 2);
+    const p0: P2 = [d * (k.sh - 10), sy + 16];
+    const e = seg(p0[0], p0[1], d * a + sw, 60);
+    return [p0, e, seg(e[0], e[1], d * (a + b) + sw, 54)];
+  };
+  const drawArm = (d: 1 | -1, held: React.ReactNode) => {
+    const A = arm(d);
+    return (
+      <g>
+        {held ? <g transform={`translate(${A[2][0]} ${A[2][1]})`}>{held}</g> : null}
+        <Tube p={A} w={who === "smith" ? 40 : 32} c={k.sleeve} />
+        {who === "smith" ? <circle cx={A[0][0]} cy={A[0][1]} r={25} fill={k.top} /> : null}
+        <circle cx={A[2][0]} cy={A[2][1]} r={who === "smith" ? 20 : 17} fill={k.skin} /><path d="M-13 -5Q-22 -14 -14 -20Q-5 -20 -5 -10Z" fill={k.skin} transform={`translate(${A[2][0]} ${A[2][1]}) scale(${d} 1)`} />
+      </g>
+    );
+  };
+  const torso = `M${-k.sh} ${sy + 8}Q${-k.sh + 16} ${sy - 22} 0 ${sy - 22}Q${k.sh - 16} ${sy - 22} ${k.sh} ${sy + 8}L${k.hip} ${hy + k.hem}Q0 ${hy + k.hem + 16} ${-k.hip} ${hy + k.hem}Z`;
+  return (
+    <g transform={`translate(${x} ${y}) scale(${flip ? -s : s} ${s})`}>
+      {shadow ? <Shadow rx={84} o={0.14} /> : null}
+      <g transform={`rotate(${pose.lean ?? 0}) translate(0 ${-Math.abs(w) * 7})`}>
+        {([-1, 1] as const).map((d) => {
+          const a = d * w * 28;
+          const kn = seg(d * 24, hy + 6, a, 52), an = seg(kn[0], kn[1], a, 46);
+          return <g key={d}><Tube p={[[d * 24, hy + 6], kn, an]} w={36} c={k.leg} /><path d="M-22 12Q-24 -12 0 -13Q30 -11 38 8Q39 17 30 17H-15Q-22 17 -22 12Z" fill={k.shoe} transform={`translate(${an[0]} ${an[1] - 4})`} /></g>;
+        })}
+        {drawArm(-1, holdL)}
+        <rect x={-18} y={sy - 40} width={36} height={40} fill={dark(k.skin, 0.2)} />
+        <Paper d={torso} fill={k.top} lift={6} dir={1} />
+        {who === "baker" ? (
+          <><path d={`M-40 ${sy + 30}Q0 ${sy + 44} 40 ${sy + 30}L64 ${hy + 30}Q0 ${hy + 44} -64 ${hy + 30}Z`} fill={k.front} /><path d={`M-76 ${hy - 12}Q0 ${hy + 6} 76 ${hy - 12}`} stroke="#C96F4A" strokeWidth={9} fill="none" /><path d={`M-36 ${sy - 14}Q0 ${sy + 16} 36 ${sy - 14}L20 ${sy + 20}L0 ${sy + 8}L-20 ${sy + 20}Z`} fill="#C96F4A" />{range(5).map((i) => <circle key={i} cx={-28 + i * 14} cy={hy + 6 + (i % 2) * 9} r={4} fill="#EDE3D3" />)}</>
+        ) : who === "smith" ? (
+          <><path d={`M-36 ${sy + 18}H36L50 ${hy + 42}Q0 ${hy + 56} -50 ${hy + 42}Z`} fill={k.front} /><path d={`M-36 ${sy + 18}L-46 ${sy - 14}M36 ${sy + 18}L46 ${sy - 14}`} stroke={dark(k.front, 0.2)} strokeWidth={10} /><path d={`M-24 ${hy - 16}h48v30h-48z`} fill={dark(k.front, 0.22)} /><circle cx={-36} cy={sy + 24} r={5} fill="#E9B44C" /><circle cx={36} cy={sy + 24} r={5} fill="#E9B44C" /></>
+        ) : (
+          <><path d={`M${-k.sh} ${sy + 8}Q-44 ${sy - 14} -24 ${sy - 20}L0 ${sy + 44}L24 ${sy - 20}Q44 ${sy - 14} ${k.sh} ${sy + 8}L${k.hip} ${hy + 14}Q0 ${hy + 30} ${-k.hip} ${hy + 14}Z`} fill={k.front} />{range(3).map((i) => <circle key={i} cy={sy + 62 + i * 20} r={5} fill="#E9B44C" />)}<path d={`M0 ${sy - 4}l-22 -13v26zM0 ${sy - 4}l22 -13v26z`} fill="#8E5BA6" /><g transform={`translate(38 ${hy + 14}) rotate(${osc(f, 40, 6)})`} stroke="#E9B44C" strokeWidth={5} fill="none"><circle r={9} /><path d="M-3 9L-8 34h7M4 9L10 30h-7" /></g></>
+        )}
+        <path d={`M${k.sh} ${sy + 8}L${k.hip} ${hy + k.hem}Q${k.hip * 0.6} ${hy + k.hem + 9} 16 ${hy + k.hem + 14}Q${k.hip * 0.7} ${sy + 60} 28 ${sy - 18}Z`} fill={dark(light(k.front, 0.1), 0.5)} opacity={0.18} />
+        <g transform={`translate(${look * 3} ${sy - 92}) rotate(${osc(f + seed, 110, 1.6)})`}><Head who={who} feel={feel} look={look} talk={talk} seed={seed} /></g>
+        {drawArm(1, holdR)}
+      </g>
+    </g>
+  );
+};

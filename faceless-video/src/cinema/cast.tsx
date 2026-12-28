@@ -15,13 +15,13 @@ export type Stance = {
   walk?: number; // strides per second
   lean?: number;
 };
-type P2 = readonly [number, number];
+export type P2 = readonly [number, number];
 
-const seg = (x: number, y: number, a: number, len: number): P2 => {
+export const seg = (x: number, y: number, a: number, len: number): P2 => {
   const r = (a * Math.PI) / 180;
   return [x + Math.sin(r) * len, y + Math.cos(r) * len];
 };
-const Tube: React.FC<{ p: P2[]; w: number; c: string }> = ({ p, w, c }) => {
+export const Tube: React.FC<{ p: P2[]; w: number; c: string }> = ({ p, w, c }) => {
   const d = `M${p[0].join(" ")}Q${p[1].join(" ")} ${p[2].join(" ")}`;
   return (
     <g fill="none" strokeLinecap="round">
@@ -45,7 +45,7 @@ const FEEL: Record<Feel, [number, number, number, number, number]> = {
   grit: [0.3, 0.14, 12, -8, 1],
   joy: [1, 0, -8, -6, 1],
 };
-const Eye: React.FC<{ x: number; y: number; side: 1 | -1; feel: Feel; look: number; skin: string; iris: string; r?: number; brow: string; bw?: number; seed: number }> = ({ x, y, side, feel, look, skin, iris, r = 17, brow, bw = 8, seed }) => {
+export const Eye: React.FC<{ x: number; y: number; side: 1 | -1; feel: Feel; look: number; skin: string; iris: string; r?: number; brow: string; bw?: number; seed: number }> = ({ x, y, side, feel, look, skin, iris, r = 17, brow, bw = 8, seed }) => {
   const f = useCurrentFrame();
   const [up, low, bi, bo, k] = FEEL[feel];
   const rx = r * k, ry = r * 1.2 * k;
@@ -80,7 +80,7 @@ const Eye: React.FC<{ x: number; y: number; side: 1 | -1; feel: Feel; look: numb
     </g>
   );
 };
-const Mouth: React.FC<{ y: number; feel: Feel; talk?: boolean; s?: number; seed: number }> = ({ y, feel, talk, s = 1, seed }) => {
+export const Mouth: React.FC<{ y: number; feel: Feel; talk?: boolean; s?: number; seed: number }> = ({ y, feel, talk, s = 1, seed }) => {
   const f = useCurrentFrame();
   const open = talk ? Math.max(0.15, Math.abs(Math.sin(f * 0.5 + seed)) * (0.6 + 0.4 * Math.sin(f * 0.23))) : 0;
   const line = (d: string) => <path d={d} stroke="#5c1a26" strokeWidth={5.5} strokeLinecap="round" fill="none" />;
@@ -100,14 +100,14 @@ const Mouth: React.FC<{ y: number; feel: Feel; talk?: boolean; s?: number; seed:
     </g>
   );
 };
-const Skull: React.FC<{ skin: string }> = ({ skin }) => (
+export const Skull: React.FC<{ skin: string }> = ({ skin }) => (
   <>
     <circle cx={-76} cy={6} r={16} fill={dark(skin, 0.1)} /><circle cx={76} cy={6} r={16} fill={dark(skin, 0.2)} />
     <Paper d="M-76 -12Q-78 -88 0 -88Q78 -88 76 -12Q74 44 42 66Q20 80 0 80Q-20 80 -42 66Q-74 44 -76 -12Z" fill={skin} lift={5} dir={1} />
     <path d="M76 -12Q74 44 42 66Q20 80 0 80Q46 56 52 6Q56 -46 38 -78Q78 -64 76 -12Z" fill={dark(skin, 0.3)} opacity={0.24} />
   </>
 );
-const Cheeks: React.FC<{ y?: number; x?: number }> = ({ y = 30, x = 46 }) => <g fill="#E8604C" opacity={0.25}><circle cx={-x} cy={y} r={14} /><circle cx={x} cy={y} r={14} /></g>;
+export const Cheeks: React.FC<{ y?: number; x?: number }> = ({ y = 30, x = 46 }) => <g fill="#E8604C" opacity={0.25}><circle cx={-x} cy={y} r={14} /><circle cx={x} cy={y} r={14} /></g>;
 
 type HeadP = { feel: Feel; look: number; talk?: boolean; seed: number };
 export const EZ = { skin: "#C98B62", iris: "#4F8FA8", coat: "#27385F", scarf: "#D2402F", brass: "#E9B44C" };
