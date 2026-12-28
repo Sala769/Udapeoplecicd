@@ -4,8 +4,9 @@ import { Paper, Shadow, dark, light, osc, range, rnd } from "./lib";
 
 /** The people around young Ezra, on the same skeleton as him: the three he owes in the village above
  * Lantern Bay, Marta, who sweeps the quay ("sweep"), Mr. Market, who shouts prices ("market") and whose hat
- * stands tall on a good day and crumples on a bad one, and Silas Finch, who picks boats for a fee ("finch"). */
-export type Villager = "baker" | "smith" | "inn" | "sweep" | "market" | "finch";
+ * stands tall on a good day and crumples on a bad one, Silas Finch, who picks boats for a fee ("finch"), the Duke, who rings the golden bell ("duke"),
+ * and old Tam, who mends nets and eats beans ("tam"). */
+export type Villager = "baker" | "smith" | "inn" | "sweep" | "market" | "finch" | "duke" | "tam";
 type Kit = { skin: string; iris: string; brow: string; top: string; front: string; leg: string; shoe: string; sleeve: string; sh: number; hip: number; hem: number };
 const KIT: Record<Villager, Kit> = {
   baker: { skin: "#EDB08C", iris: "#6B4A2E", brow: "#7A4526", top: "#F6EFE2", front: "#FFFFFF", leg: "#6E7FA6", shoe: "#4A3B45", sleeve: "#F6EFE2", sh: 66, hip: 84, hem: 34 },
@@ -14,6 +15,8 @@ const KIT: Record<Villager, Kit> = {
   sweep: { skin: "#B97F5C", iris: "#4A6B3E", brow: "#8F8892", top: "#5F7F6A", front: "#EAD9B4", leg: "#54425E", shoe: "#3B2A33", sleeve: "#5F7F6A", sh: 56, hip: 82, hem: 62 },
   market: { skin: "#F2B596", iris: "#7A4FA3", brow: "#B5522E", top: "#7A3F8F", front: "#F2C14A", leg: "#3E3560", shoe: "#231B33", sleeve: "#7A3F8F", sh: 74, hip: 82, hem: 22 },
   finch: { skin: "#EDBE9A", iris: "#3E7A5A", brow: "#2B2433", top: "#2E8A5C", front: "#F6EFE2", leg: "#F1E8D6", shoe: "#3A2A30", sleeve: "#2E8A5C", sh: 60, hip: 72, hem: 26 },
+  duke: { skin: "#F2C4AC", iris: "#5B5F8E", brow: "#8E8794", top: "#8C2743", front: "#F2C14A", leg: "#F1E8D6", shoe: "#2B2033", sleeve: "#8C2743", sh: 66, hip: 96, hem: 76 },
+  tam: { skin: "#A86E4C", iris: "#4A7A78", brow: "#F1EDE6", top: "#D9A02E", front: "#EDE6D6", leg: "#4E5A78", shoe: "#5A3A2A", sleeve: "#D9A02E", sh: 58, hip: 66, hem: 40 },
 };
 
 const Head: React.FC<{ who: Villager; feel: Feel; look: number; talk?: boolean; seed: number }> = ({ who, feel, look, talk, seed }) => {
@@ -77,6 +80,26 @@ const Head: React.FC<{ who: Villager; feel: Feel; look: number; talk?: boolean; 
         <g transform="translate(0 -50) rotate(-6)"><Paper d="M-86 -10Q-112 -74 0 -80Q112 -74 86 -10Q0 -30 -86 -10Z" fill="#FFFDF6" lift={6} dir={1} /><path d="M-86 -12Q0 -34 86 -12V10Q0 -10 -86 10Z" fill="#27385F" /><Paper d="M-70 8Q0 -14 78 8Q70 34 0 26Q-56 24 -70 8Z" fill="#1C2340" lift={4} dir={1} /><circle cy={-26} r={15} fill="#E9B44C" /><path d="M0 -36V-17M-7 -23Q0 -12 7 -23" stroke="#8A5A1E" strokeWidth={4} fill="none" strokeLinecap="round" /></g>
       </g>
     );
+  if (who === "duke")
+    return (
+      <g>
+        {([-1, 1] as const).map((d) => <g key={d} fill="#E9E4EA">{[[-6, 30], [18, 33], [46, 31], [72, 25]].map(([y, r]) => <circle key={y} cx={d * 82} cy={y} r={r} />)}<g fill="none" stroke="#C6BECC" strokeWidth={5}>{[-2, 24, 50].map((y) => <path key={y} d={`M${d * 70} ${y}q${d * 14} -16 ${d * 28} 0`} />)}</g></g>)}
+        <Skull skin={k.skin} />
+        <path d="M-80 -14Q-88 -92 0 -94Q88 -92 80 -14Q58 -58 0 -60Q-58 -58 -80 -14Z" fill="#E9E4EA" />
+        <g transform={`translate(${lx} 0)`}><Cheeks y={32} x={48} /><Cheeks y={32} x={48} />{eyes}<path d="M-2 6Q-8 30 -14 32Q2 42 14 32Q6 24 6 6Z" fill={dark(k.skin, 0.18)} /><Mouth y={56} feel={feel} talk={talk} s={0.72} seed={seed} /><path d="M0 40Q-20 34 -38 46M0 40Q20 34 38 46" stroke={k.brow} strokeWidth={9} strokeLinecap="round" fill="none" /><path d="M-13 74Q0 84 13 74L2 116Z" fill={k.brow} /></g>
+        <g transform="translate(0 -76) rotate(5)"><Paper d="M-50 6L-60 -52L-30 -22L0 -66L30 -22L60 -52L50 6Q0 18 -50 6Z" fill="#E9B44C" lift={5} dir={1} />{[[-60, -54], [0, -68], [60, -54]].map(([x, y]) => <circle key={x} cx={x} cy={y} r={8} fill="#D2402F" />)}<circle cy={-14} r={9} fill="#4F8FA8" /></g>
+      </g>
+    );
+  if (who === "tam")
+    return (
+      <g>
+        <Skull skin={k.skin} />
+        <g transform={`translate(${lx} 0)`}><Cheeks y={30} x={48} />{eyes}<path d="M-60 12l-11 -5M-61 19l-11 2M60 12l11 -5M61 19l11 2" stroke={dark(k.skin, 0.35)} strokeWidth={3.5} strokeLinecap="round" /></g>
+        <path d="M-79 0Q-82 62 -44 88Q0 108 44 88Q82 62 79 0Q68 34 40 40Q0 26 -40 40Q-68 34 -79 0Z" fill="#F1EDE6" /><path d="M-56 52l4 14M-32 66l4 14M-6 78v13M22 72l-3 13M48 56l-6 12" stroke="#C9C2B8" strokeWidth={5} strokeLinecap="round" />
+        <g transform={`translate(${lx} 0)`}><path d="M0 38Q26 34 30 50Q22 70 0 70Q-22 70 -30 50Q-26 34 0 38Z" fill={k.skin} /><Mouth y={54} feel={feel} talk={talk} s={0.8} seed={seed} />{nose(14)}</g>
+        <g transform="translate(0 -44) rotate(-5)"><Paper d="M-80 0Q-92 -84 -14 -92Q88 -92 80 0Z" fill="#1F7F86" lift={6} dir={1} /><g stroke="#17626A" strokeWidth={6} fill="none">{[-48, -16, 16, 48].map((x) => <path key={x} d={`M${x} -10Q${x * 0.9} -50 ${x * 0.5} -80`} />)}</g><Paper d={`M-86 -16Q0 -34 86 -16V12Q0 -6 -86 12Z`} fill="#2B9AA0" lift={4} dir={1} /><circle cx={-6} cy={-98} r={18} fill="#F2C14A" /></g>
+      </g>
+    );
   return (
     <g>
       <path d="M-78 -44Q-112 -30 -96 22Q-88 42 -66 40ZM78 -44Q112 -30 96 22Q88 42 66 40Z" fill="#CFCBC6" />
@@ -134,6 +157,10 @@ export const Folk: React.FC<{ who: Villager; x?: number; y?: number; s?: number;
           <><path d={`M-34 ${sy + 34}H34L58 ${hy + 48}Q0 ${hy + 62} -58 ${hy + 48}Z`} fill={k.front} /><path d={`M-62 ${sy + 70}Q0 ${sy + 86} 62 ${sy + 70}`} stroke="#8C5A3A" strokeWidth={9} fill="none" /><path d={`M8 ${hy - 6}h34v30h-34z`} fill="#C9853A" /><path d={`M-26 ${sy - 16}L0 ${sy + 10}L26 ${sy - 16}`} stroke="#EAD9B4" strokeWidth={9} fill="none" strokeLinejoin="round" /></>
         ) : who === "market" ? (
           <><path d={`M-40 ${sy - 14}L0 ${sy + 8}L40 ${sy - 14}L56 ${hy + 24}Q0 ${hy + 40} -56 ${hy + 24}Z`} fill={k.front} /><g stroke="#C9622E" strokeWidth={9}>{[-30, -10, 10, 30].map((x) => <path key={x} d={`M${x} ${sy + 12}L${x * 1.3} ${hy + 30}`} />)}</g><path d={`M-56 ${sy - 6}L-24 ${sy + 60}L-40 ${sy + 14}ZM56 ${sy - 6}L24 ${sy + 60}L40 ${sy + 14}Z`} fill={light(k.top, 0.18)} /><path d={`M0 ${sy + 4}l-40 -20v42zM0 ${sy + 4}l40 -20v42z`} fill="#D2402F" /><circle cy={sy + 4} r={9} fill={dark("#D2402F", 0.2)} /><path d={`M6 ${hy - 14}Q30 ${hy + 8} 52 ${hy - 10}`} stroke="#E9B44C" strokeWidth={5} fill="none" /></>
+        ) : who === "duke" ? (
+          <><path d={`M-20 ${sy + 16}H20L34 ${hy + 86}Q0 ${hy + 94} -34 ${hy + 86}Z`} fill={k.front} />{range(4).map((i) => <path key={i} d={`M0 ${sy + 60 + i * 36}l12 14l-12 14l-12 -14z`} fill="#C9862E" />)}<path d={`M-34 ${sy + 20}L-54 ${hy + 84}M34 ${sy + 20}L54 ${hy + 84}`} stroke="#FFF8EE" strokeWidth={22} strokeLinecap="round" /><path d={`M-78 ${sy + 16}Q-62 ${sy - 26} 0 ${sy - 24}Q62 ${sy - 26} 78 ${sy + 16}Q46 ${sy + 48} 0 ${sy + 42}Q-46 ${sy + 48} -78 ${sy + 16}Z`} fill="#FFF8EE" /><g fill="#33263B">{[[-52, 14], [-24, 24], [8, 22], [40, 18], [-38, -4], [32, -4]].map(([x, y]) => <path key={x} d={`M${x} ${sy + y}q5 8 0 18q-5 -10 0 -18z`} />)}</g><circle cy={sy + 44} r={13} fill="#E9B44C" /><circle cy={sy + 44} r={6} fill="#D2402F" /></>
+        ) : who === "tam" ? (
+          <><path d={`M-30 ${sy - 18}L-24 ${hy + 44}Q0 ${hy + 52} 24 ${hy + 44}L30 ${sy - 18}Z`} fill={k.front} />{range(5).map((i) => <path key={i} d={`M-28 ${sy + 16 + i * 30}H28`} stroke="#3E6E96" strokeWidth={11} />)}<path d={`M28 ${hy - 6}h30v30h-32z`} fill="#C8653D" /><path d={`M-56 ${sy + 62}h26v26h-28z`} fill="#5F8F6A" /><path d={`M-60 ${sy + 66}l34 4M-58 ${sy + 82}l32 2`} stroke="#FFF3DC" strokeWidth={3} strokeDasharray="6 5" /></>
         ) : who === "finch" ? (
           <><path d={`M-26 ${sy - 18}L0 ${sy + 8}L26 ${sy - 18}L34 ${hy + 34}Q0 ${hy + 42} -34 ${hy + 34}Z`} fill={k.front} /><path d={`M-54 ${sy - 6}L-20 ${sy + 66}L-42 ${sy + 18}ZM54 ${sy - 6}L20 ${sy + 66}L42 ${sy + 18}Z`} fill={light(k.top, 0.25)} />{range(3).map((i) => <g key={i} fill="#E9B44C"><circle cx={-46} cy={sy + 60 + i * 26} r={6} /><circle cx={46} cy={sy + 60 + i * 26} r={6} /></g>)}<path d={`M0 ${sy - 6}l-26 -12l6 34l20 -12l20 12l6 -34z`} fill="#F2C14A" /></>
         ) : (

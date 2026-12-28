@@ -1,354 +1,156 @@
-theme: trail
+format: cinema
+theme: harbor
 book: The Simple Path to Wealth
 author: JL Collins
-voice: am_fenrir
-speed: "-2%"
 upload:
-  title: "How to Buy Your Freedom | The Simple Path to Wealth"
+  title: "The Night I Told a Duke No | The Simple Path to Wealth"
   description: >
-    JL Collins's simple route to financial independence: avoid debt, spend less than you earn, buy a broad
-    index fund, ride out crashes, and know when your money can support you. With a practical action plan.
-  hashtags: ["#SimplePathToWealth", "#FinancialIndependence", "#IndexFunds", "#BookSummary", "#FIRE"]
+    Young Ezra Wick had a fine house, a velvet chair and eleven hats. What he did not have was one day of his own,
+    because every time the Duke's golden bell rang, he had to run. JL Collins wrote The Simple Path to Wealth for his
+    daughter, who had better things to do than think about money. Here is the path: get rid of debt, keep a bigger share
+    of what you earn, own one broad and cheap fund, and leave it alone in the storm. Told in our own words, with four
+    things you can do this week.
+  hashtags: ["#SimplePathToWealth", "#JLCollins", "#FinancialIndependence", "#BookSummary", "#IndexFunds"]
 shelf: 4
+opening: {at: reminder, line: "The Simple Path to Wealth"}
 scenes:
-- type: cover
-  chapter: "Intro: letters to a daughter"
-  title: ""
-  art: mountain
-  sub: "The Simple Path to Wealth"
-  by: "JL Collins · the big ideas in 10 minutes"
-  thumb: {headline: "How to buy your freedom", art: mountain}
-  say: >-
-    A father wanted to explain money to his daughter, who had no wish to spend her life thinking about it. His letters and blog posts became a book called The Simple Path to Wealth, by JL Collins.
-- type: remind
-  title: "Before we begin"
-  items:
-  - {do: like, at: "like"}
-  - {do: share, at: "share"}
-  - {do: subscribe, at: "subscribe"}
-  - {do: comment, at: "comment"}
-  say: >-
-    A quick reminder before we begin: like, share, subscribe, and leave a comment.
-- type: trek
-  title: "The whole path in one view"
-  items:
-  - {label: "Spend less than you earn"}
-  - {label: "Invest the difference"}
-  - {label: "Avoid debt"}
-  - {label: "Reach freedom"}
-  say: >-
-    The route is short enough to fit on a postcard. Spend less than you earn. Invest what is left.
-    Avoid debt. Do that for long enough, and you reach a point where you no longer depend on your next pay cheque.
-- type: chapter
-  chapter: "1. Freedom is the goal"
-  title: "What money is for"
-  num: "1"
-  art: key
-  say: >-
-    Part one. For Collins, the most valuable thing money can buy is freedom.
-- type: story
-  title: "The monk and the minister"
-  items:
-  - {art: person, label: "A monk lives simply on rice and beans", mood: calm, color: alt}
-  - {art: briefcase, label: "His old friend serves the king and lives richly"}
-  - {art: bank, label: "Minister: please the king and you would not need rice and beans"}
-  - {art: key, label: "Monk: live on rice and beans and you need not please the king"}
-  say: >-
-    He retells a parable. Two boyhood friends meet again. One has become a humble monk, the other a rich minister of the king.
-    The minister says: if you learned to please the king, you would not have to live on rice and beans.
-    The monk replies: if you learned to live on rice and beans, you would not have to please the king.
-- type: quote
-  title: ""
-  art: umbrella
-  text: "F-You money: enough saved to walk away."
-  say: >-
-    Collins uses a blunt name for this: F-You money. It means having enough saved that you can leave a bad job, turn down a bad boss, or take a long break.
-    You do not need to be a millionaire to feel it. Even a year or two of expenses changes how you stand in a room.
-- type: chapter
-  chapter: "2. Debt is the enemy"
-  title: "Get out of debt"
-  num: "2"
-  art: warning
-  say: >-
-    Part two. Before you invest your way up the mountain, take the rocks out of your backpack.
-- type: story
-  title: "Freedom in his own life"
-  arrows: true
-  items:
-  - {art: piggy, label: "As a young man, he saves about half his pay"}
-  - {art: key, label: "Savings let him walk away from work to travel"}
-  - {art: briefcase, label: "Later he changes jobs on his own terms"}
-  say: >-
-    Collins speaks from experience. Early in his working life he saved around half of what he earned, before he even had a name for the idea.
-    That cushion let him step away from a job to travel, and later to leave roles that no longer suited him. He did not wait to be rich to use his freedom. He also admits he spent years picking stocks and paying for active funds, before settling on something simpler.
-- type: compare
-  title: "Debt versus investing"
-  left: {art: fire, name: "Debt"}
-  right: {art: tree, name: "Investing"}
-  rows:
-  - ["Interest grows against you", "Returns grow for you"]
-  - ["Claims your future income", "Buys your future freedom"]
-  - ["Limits your choices", "Widens your choices"]
-  say: >-
-    Debt works like compounding in reverse. Interest builds against you, claims income you have not earned yet, and narrows your choices.
-    Collins urges readers to treat expensive debt as an emergency. He also warns against stretching for a big house, which brings interest, taxes, repairs and furniture to fill it.
-- type: stat
-  title: "The real price of a new car"
-  art: car
-  value: 201000
-  prefix: ""
-  label: "Dollars: what 20,000 might become in 30 years at an assumed 8%"
-  say: >-
-    Collins also asks you to see opportunity cost. Money spent is not just gone, along with it goes everything it could have earned.
-    Take 20,000 dollars spent on a new car. Invested instead at an assumed 8 percent, it might become about 201,000 dollars in thirty years. That does not mean never buy a car. It means know the true price.
-- type: bars
-  title: "Guaranteed cost versus hoped-for return"
-  suffix: "%"
-  items:
-  - {label: "Typical credit card interest", value: 22}
-  - {label: "A hoped-for long run stock return", value: 8}
-  say: >-
-    A simple comparison shows why. A credit card might charge more than 20 percent a year. A stock market return, which is never guaranteed, might average far less.
-    Paying off that card is one of the best returns you will ever get.
-- type: chapter
-  chapter: "3. The savings rate"
-  title: "Your savings rate"
-  num: "3"
-  art: piggy
-  say: >-
-    Part three. How fast you climb depends mostly on the share of your income that you keep.
-- type: bars
-  title: "Years of work until freedom"
-  suffix: " yrs"
-  items:
-  - {label: "Save 10%", value: 52}
-  - {label: "Save 20%", value: 37}
-  - {label: "Save 30%", value: 28}
-  - {label: "Save 50%", value: 17}
-  - {label: "Save 65%", value: 11}
-  say: >-
-    Here is our own calculation, starting from nothing, assuming 5 percent a year after inflation, and a goal of 25 times your yearly spending. Save 10 percent and it takes about 52 years. Save 20 and it takes 37.
-    Save 30 percent, about 28. Save half of your income, around 17 years. Save 65 percent, only about 11.
-- type: flow
-  title: "Why saving works twice"
-  steps:
-  - {art: coin, label: "Spend less"}
-  - {art: piggy, label: "You invest more each month"}
-  - {art: scale, label: "You need a smaller pot"}
-  - {art: clock, label: "Freedom arrives sooner"}
-  say: >-
-    Saving works twice. Every amount you do not spend is added to your investments. It also lowers the lifestyle those investments must one day support.
-    Collins suggests aiming for half of your income if you can. If you cannot, start where you are, and push the number up.
-- type: chapter
-  chapter: "4. One fund"
-  title: "Keep investing simple"
-  num: "4"
-  art: chart
-  say: >-
-    Part four. Collins's investment advice is famously short.
-- type: compare
-  title: "Why not pick winners?"
-  left: {art: magnifier, name: "Stock picking"}
-  right: {art: people, name: "Owning all"}
-  rows:
-  - ["Needs to beat professionals", "Gets the market's return"]
-  - ["One mistake can hurt badly", "One failure barely registers"]
-  - ["Takes many hours", "Takes minutes a year"]
-  say: >-
-    Why not choose the best companies yourself? Because you would be competing with professionals who study them all day, and most of them still fail to beat the market over long periods.
-    Owning everything, you never have to find the winners. One company's failure barely registers. And the hours you save can go to your work and your life.
-- type: list
-  title: "Buy the whole market"
-  items:
-  - {art: people, label: "Thousands of companies", detail: "One total stock market index fund"}
-  - {art: coin, label: "Tiny fees", detail: "Collins favours Vanguard's VTSAX"}
-  - {art: check, label: "Self cleaning", detail: "Failing firms fade, new winners enter"}
-  - {art: clock, label: "Hold it", detail: "Keep buying, and do not trade"}
-  say: >-
-    While you are building wealth, he suggests putting it in one broad fund that holds the entire American stock market. His own choice is Vanguard's total stock market index fund, known as VTSAX. Similar funds exist elsewhere.
-    The index cleans itself. Companies that fail can only lose what you put in, and they fade away, while new winners rise and grow without limit. Your job is to keep buying.
-- type: compare
-  title: "A windfall: all at once, or slowly?"
-  left: {art: bag, name: "All at once"}
-  right: {art: calendar, name: "Bit by bit"}
-  rows:
-  - ["Money starts working now", "Feels gentler"]
-  - ["Usually ahead if markets rise", "Ahead if they fall soon"]
-  say: >-
-    What if a large sum lands in your lap? Many people drip it in slowly. Collins prefers to invest it at once, because markets rise more often than they fall, so waiting usually costs you.
-    Drip feeding can feel safer, and it helps if prices drop soon after. Know that you are paying for comfort. Monthly investing from your pay is different: that money goes in as soon as you have it.
-- type: growth
-  title: "Steady investing over 30 years"
-  years: 30
-  note: "Example: assumed 8% a year, before inflation"
-  series:
-  - {label: "500 dollars a month", rate: 8, monthly: 500}
-  - {label: "1,000 dollars a month", rate: 8, monthly: 1000}
-  - {label: "1,500 dollars a month", rate: 8, monthly: 1500}
-  say: >-
-    Our own example. Invest 500 dollars a month for thirty years at an assumed 8 percent, and you have about 745,000 dollars.
-    Invest 1,000 a month, and it is about 1.5 million.
-    Invest 1,500, and you pass 2.2 million. Real markets will be bumpy, and inflation will shrink what each dollar buys, but consistency is powerful.
-- type: chapter
-  chapter: "5. Surviving the storms"
-  title: "Crashes will come"
-  num: "5"
-  art: warning
-  say: >-
-    Part five. On any mountain, there are storms.
-- type: list
-  title: "Where to hold your funds"
-  items:
-  - {art: briefcase, label: "Employer plan", detail: "Take the full match first"}
-  - {art: bank, label: "Tax advantaged accounts", detail: "Keep more of your growth"}
-  - {art: chart, label: "Ordinary accounts", detail: "For money beyond the limits"}
-  say: >-
-    The fund is one decision. The account that holds it is another. If your employer matches your retirement contributions, take the full match first, because it is an instant gain.
-    Then use tax advantaged accounts, such as a 401 K or an IRA in the United States, or your own country's equivalent. Money beyond those limits can go into an ordinary account. Rules and taxes differ, so check yours.
-- type: timeline
-  title: "Storms the market has weathered"
-  events:
-  - {art: fire, label: "1929", detail: "Crash and depression"}
-  - {art: warning, label: "1987", detail: "A one day collapse"}
-  - {art: phone, label: "2000", detail: "The dot com bust"}
-  - {art: bank, label: "2008", detail: "Financial crisis"}
-  say: >-
-    There was 1929 and the Depression. There was 1987, when the market fell about a fifth in a single day. There was the dot com bust of 2000, and the financial crisis of 2008.
-    Over long periods, the American market has recovered and reached new highs. But sometimes that took many years.
-- type: quote
-  title: ""
-  art: shield
-  text: "Toughen up. Do not sell in a panic."
-  say: >-
-    So his advice is to toughen up. A crash is normal, not the end of the world. Do not try to jump out and back in, because nobody can reliably time it.
-    If you are still earning and buying, lower prices mean each payment buys more. The plan only fails if you abandon it at the bottom.
-- type: chapter
-  chapter: "6. Two stages of life"
-  title: "Climbing and descending"
-  num: "6"
-  art: ladder
-  say: >-
-    Part six. Collins divides your financial life into two stages.
-- type: list
-  title: "What he says to skip"
-  items:
-  - {art: briefcase, label: "Costly advisers", detail: "A 1% fee compounds against you"}
-  - {art: phone, label: "Market news", detail: "Noise that tempts you to act"}
-  - {art: dice, label: "Timing the market", detail: "You must be right twice"}
-  - {art: fire, label: "Hot tips", detail: "Excitement is not analysis"}
-  say: >-
-    Just as useful is his list of what to skip. Expensive advisers, whose yearly percentage quietly compounds against you. The daily market news, which mostly tempts you to act.
-    Timing the market, which requires you to be right twice, once getting out and once getting back in. And hot tips from excited friends. A simple plan you understand needs no permanent supervisor.
-- type: compare
-  title: "Build, then preserve"
-  left: {art: ladder, name: "Accumulation"}
-  right: {art: umbrella, name: "Preservation"}
-  rows:
-  - ["You earn and save", "You live from your investments"]
-  - ["Mostly or all stocks", "Add bonds to soften falls"]
-  - ["Drops are buying chances", "Drops are a real risk"]
-  say: >-
-    In the accumulation stage, you are earning and saving, and he is comfortable holding all stocks, because your new money softens the falls.
-    In the preservation stage, you live partly or wholly on your investments. Then he adds bonds. They earn less, but they steady the ride and give you something to sell, or rebalance with, when stocks are down.
-- type: donut
-  title: "An example preservation mix"
-  center: "When living on it"
-  items:
-  - {label: "Total stock market fund", value: 75}
-  - {label: "Total bond market fund", value: 25}
-  say: >-
-    One mix he describes is about three quarters in a total stock fund and one quarter in a total bond fund, rebalanced once a year. Your own mix should reflect how much of a fall you can stand.
-- type: stat
-  title: "The 4% guide"
-  art: calendar
-  value: 25
-  suffix: "x"
-  label: "Your yearly spending: a rough target for independence"
-  say: >-
-    How much is enough? A widely used guide, drawn from research on past American returns, is to withdraw about 4 percent of your portfolio in the first year, then adjust for inflation.
-    Turn that around, and you need about twenty five times your yearly spending. It is a guide, not a guarantee. Stay flexible, and spend less after bad years.
-- type: flow
-  title: "A flexible way to draw income"
-  steps:
-  - {art: calendar, label: "Set about 4% as a guide"}
-  - {art: chart, label: "Check the portfolio each year"}
-  - {art: umbrella, label: "After bad years, spend less"}
-  - {art: heart, label: "After good years, enjoy or give"}
-  say: >-
-    Living on your money is not a set and forget exercise. Start around 4 percent, then look again each year. If markets have fallen hard, trim your spending for a while.
-    If they have done well, you can enjoy a little more, or give some away, which Collins encourages once you are secure. Flexibility is what turns a rough rule into a workable life.
-- type: growth
-  title: "Starting late? Start anyway"
-  years: 20
-  note: "Example: assumed 8% a year, starting from zero"
-  series:
-  - {label: "500 dollars a month", rate: 8, monthly: 500}
-  - {label: "1,500 dollars a month", rate: 8, monthly: 1500, at: "triple"}
-  say: >-
-    What if you are starting at forty or fifty? You have less time, so your savings rate has to do more of the work. It is still worth it.
-    In our example, 500 dollars a month for twenty years, at an assumed 8 percent, grows to nearly 300,000 dollars. If you can triple the amount, you approach 900,000.
-    You cannot go back and start earlier. You can cut costs, clear debt, earn more and begin this month.
-- type: list
-  title: "Three worries, answered"
-  items:
-  - {art: warning, label: "What if it crashes tomorrow?", detail: "Then your next purchases are cheaper"}
-  - {art: phone, label: "What if I miss a hot stock?", detail: "If it grows, the index already owns it"}
-  - {art: brain, label: "Is it really this simple?", detail: "The method is. The patience is not."}
-  say: >-
-    Three worries often stop people. What if it crashes tomorrow? If you are still saving, your next purchases are simply cheaper. Money you need soon belongs somewhere safer.
-    What if I miss the next great company? If it becomes large and listed, your total market fund will own it. And can it really be this simple? The method is. The difficult part is leaving it alone when everyone around you is excited or terrified.
-- type: list
-  title: "The whole path in one minute"
-  items:
-  - {art: key, label: "The goal is freedom"}
-  - {art: warning, label: "Clear and avoid debt"}
-  - {art: piggy, label: "Keep a large share of what you earn"}
-  - {art: chart, label: "Buy the whole market, cheaply"}
-  - {art: shield, label: "Do not panic in crashes"}
-  - {art: calendar, label: "About 25 times spending buys independence"}
-  say: >-
-    So, to recap. The point of money is freedom. Debt steals it, so clear debt first. Your savings rate sets your speed.
-    While you are building, a broad, low cost index fund can do most of the work. Crashes are part of the journey, not the end of it. Later, add bonds to steady the ride.
-    And when your investments reach roughly twenty five times what you spend in a year, work starts to become a choice.
-- type: compare
-  title: "A fair critique"
-  left: {art: check, name: "Great for"}
-  right: {art: magnifier, name: "Check for yourself"}
-  rows:
-  - ["Beginners who want clarity", "Rules on your country's accounts"]
-  - ["People who dislike finance", "Whether all US stocks suits you"]
-  say: >-
-    A few cautions. The book is built around American accounts and funds. Holding only one country's shares is a real choice with real risk, and many investors also add international stocks.
-    And a very high savings rate is much easier on a high income than on a low one.
-- type: action
-  chapter: "Your action plan"
-  title: "Base camp"
-  kicker: "Action plan"
-  items:
-  - "Write down what you spend in a month"
-  - "List every debt and its interest rate"
-  - "Attack the most expensive debt first"
-  - "Keep some cash for emergencies"
-  say: >-
-    Here is your plan, starting at base camp. Track what you spend for one month. List every debt and its interest rate. Put every spare amount against the most expensive one.
-    And keep some cash aside so that a surprise does not send you back to the credit card.
-- type: action
-  title: "The climb"
-  kicker: "Action plan"
-  items:
-  - "Claim any employer retirement match"
-  - "Buy a broad, low cost index fund every month"
-  - "Raise your savings rate with each pay rise"
-  - "Work out 25 times your yearly spending"
-  - "In a crash, do not sell: keep buying"
-  say: >-
-    Then climb. Take any employer match on retirement savings, because it is free money. Buy a broad, low cost index fund every single month. Raise your savings rate with every pay rise.
-    Work out twenty five times your yearly spending, so you can see the summit. And when the storm comes, do not sell. Keep buying.
-- type: quote
-  chapter: "Closing"
-  title: ""
-  art: mountain
-  text: "Simple is not easy, but it works if you stay on the path."
-  say: >-
-    Simple does not mean easy. The hard part is patience. Stay on the path, and time does the heavy lifting.
-    This was education, not personal financial advice. Thank you for watching.
+- id: bell
+  chapter: "The golden bell"
+  lead: 1.2
+  open: bell
+  bed: [room]
+  cues: ["bell:bell", "run:steps", "supper:bell", "bath:bell+splash", "night:bell+hoot", "Duke:horn", "paid:coin", "house:pop", "chair:thud", "hats:pop", "day:wind"]
+  say:
+  - {line: "When that little golden bell rang, I had to run.", feel: tense, pause: 0.7}
+  - {line: "At supper! In my bath! In the middle of the night!", feel: excited, pause: 0.8}
+  - {line: "It belonged to the Duke. I kept his books, and he paid me more than I had ever earned in my life.", feel: calm, pause: 0.6}
+  - {line: "I had a fine house on the hill, a velvet chair, and eleven hats.", feel: wry, pause: 0.8}
+  - {line: "What I did not have was one single day of my own.", feel: sad}
+- id: lampnight
+  bed: [sea, night]
+  cues: ["lamps:sparkle", "match:match", "rang:bell", "slippers:thud", "no:pop", "hats:coin", "ran:steps", "Tam:match", "beans:splash", "Nobody:hoot", "poorest:wind", "envy:creak"]
+  say:
+  - {line: "Once a year, the whole bay lights its lamps for my grandmother Nell. I had never missed it.", feel: warm, pause: 0.6}
+  - {line: "That evening I had the match in my hand. And the bell rang.", feel: tense, pause: 1.0}
+  - {line: "The Duke could not find his slippers.", feel: wry, pause: 0.9}
+  - {line: "I wanted to say no. But the house had to be paid, and the chair, and the hats. So I ran.", feel: sad, pause: 0.7}
+  - {line: "On the way I passed old Tam, who mends the nets. He was stirring a pot of beans and looking at the moon.", feel: calm, pause: 0.5}
+  - {line: "No hurry, he said. Nobody owns my evening.", feel: warm, pause: 0.7}
+  - {line: "He was the poorest man in the bay. So why did I envy him?", feel: tense}
+- id: cta
+  bed: [birds]
+  hold: 1.6
+  cues: ["kinder:pop", "Like:pop", "Comment:pop", "Share:pop", "Subscribe:bell+sparkle"]
+  say:
+  - {line: "Now, here is a much kinder bell.", feel: wry, pause: 0.4}
+  - {line: "Like. Comment. Share. Subscribe, and ring it. And you never have to run!", feel: excited}
+- id: fireside
+  chapter: "Letters to a daughter"
+  bed: [fire, night]
+  cues: ["Ezra:match", "Path:sparkle", "letters:paper", "daughter:pop", "important:pop", "life:whoosh", "simple:sparkle", "better:pop"]
+  say:
+  - {line: "I am Ezra Wick, and old Tam's secret is in this book.", feel: warm, pause: 0.5}
+  - {line: "The Simple Path to Wealth, by JL Collins.", feel: calm, pause: 0.6}
+  - {line: "It began as letters to his daughter. He wanted to teach her everything he knew about money.", feel: calm, pause: 0.6}
+  - {line: "Her answer was wonderful. I know that it is important, she told him. I just do not want to spend my life thinking about it.", feel: wry, pause: 0.7}
+  - {line: "So he made it simple. For people who have better things to do.", feel: warm}
+- id: monk
+  chapter: "The monk and the minister"
+  bed: [birds, wind]
+  cues: ["friends:pop", "minister:horn", "monk:bell", "meet:steps", "robes:whoosh", "king:horn", "beans:pop", "smiles:wind", "beans:pop", "king:thud", "steps:steps"]
+  say:
+  - {line: "He tells an old story about two friends. One becomes a minister to the king. The other becomes a monk.", feel: calm, pause: 0.6}
+  - {line: "Many years later, they meet again. The minister, in his fine robes, feels sorry for his thin old friend.", feel: calm, pause: 0.5}
+  - {line: "If you could learn to please the king, he says, you would not have to live on rice and beans.", feel: wry, pause: 0.8}
+  - {line: "The monk smiles. If you could learn to live on rice and beans, you would not have to please the king.", feel: warm, pause: 1.0}
+  - {line: "Most of us stand somewhere between the two. This book is about a few steps toward the monk.", feel: calm}
+- id: freedom
+  chapter: "The money that says no"
+  bed: [room, night]
+  cues: ["sofa:thud", "carriage:hooves", "no:pop", "ruder:horn", "boss:bell", "wait:creak", "freedom:sparkle+whoosh"]
+  say:
+  - {line: "So what is money for? A bigger sofa? A faster carriage?", feel: wry, pause: 0.6}
+  - {line: "Collins says, save enough that you can say no. He has a name for that money. It is a good deal ruder than mine.", feel: wry, pause: 0.7}
+  - {line: "With that money behind you, a bad boss is only a noise. You can leave. You can wait. You can choose.", feel: excited, pause: 0.6}
+  - {line: "Money can buy many things, he says. The most valuable one is your freedom.", feel: warm}
+- id: leeches
+  chapter: "First, the leeches"
+  bed: [rain, tension]
+  cues: ["thief:creak", "leeches:splash", "wake:pop", "interest:coin", "month:crunch", "pull:pop", "biggest:thud", "gone:splash+sparkle"]
+  say:
+  - {line: "The first thief of freedom is debt. Collins compares it to being covered in leeches.", feel: tense, pause: 0.6}
+  - {line: "Now, if you wake up covered in leeches, you do not get used to them!", feel: excited, pause: 0.6}
+  - {line: "Yet we do. The interest drinks a little every month, and we call it normal.", feel: sad, pause: 0.7}
+  - {line: "So pull them off. Start with the one that has the biggest bite, until the last one is gone.", feel: calm}
+- id: speed
+  chapter: "The number that sets you free"
+  bed: [wind, birds]
+  cues: ["one:pop", "earn:coin", "keep:sparkle", "ten:creak", "fifty:thud", "thirty:steps", "28:pop", "half:whoosh", "17:sparkle", "twice:coin+coin", "less:pop"]
+  say:
+  - {line: "Then, how fast can you walk this path? It depends on one number.", feel: calm, pause: 0.6}
+  - {line: "It is not what you earn. It is the share that you keep.", feel: tense, pause: 0.8}
+  - {line: "Keep ten percent, and in our example you work for more than fifty years.", feel: sad, pause: 0.5}
+  - {line: "Keep thirty, and it is about 28.", feel: calm, pause: 0.5}
+  - {line: "Keep half, and you could be free in about 17 years!", feel: excited, pause: 0.7}
+  - {line: "Because every coin you keep works twice. It grows, and it teaches you to need less.", feel: warm}
+- id: garden
+  chapter: "The fund that cleans itself"
+  bed: [birds, wind]
+  cues: ["one:pop", "piece:sparkle", "nothing:coin", "fail:creak", "nothing:crunch", "grow:sparkle", "self:whoosh", "weeds:paper"]
+  say:
+  - {line: "And where do those coins go? Into one thing. That is the simple part.", feel: calm, pause: 0.6}
+  - {line: "A fund that owns a piece of nearly every company in America, and costs almost nothing.", feel: calm, pause: 0.6}
+  - {line: "Some of those companies will fail. The worst they can do is to shrink to nothing. But the good ones can grow, and grow, and grow!", feel: excited, pause: 0.6}
+  - {line: "Collins calls it self cleansing. The weeds fall out on their own, and the garden stays.", feel: warm}
+- id: mast
+  chapter: "Tied to the mast"
+  bed: [storm, sea]
+  cues: ["storm:thunder", "1987:paper", "day:thunder+wave", "nerve:creak", "sold:coin", "without:whoosh", "honest:pop", "crash:thunder", "ropes:creak", "rowing:wave"]
+  say:
+  - {line: "And then comes the storm. It always comes.", feel: tense, pause: 0.7}
+  - {line: "In October 1987, American stocks lost more than a fifth of their value in a single day.", feel: tense, pause: 0.6}
+  - {line: "Collins knew exactly what to do. Nothing! And in the months that followed he lost his nerve, and sold.", feel: sad, pause: 0.7}
+  - {line: "The market recovered without him.", feel: wry, pause: 0.8}
+  - {line: "I like him for being honest about that. So decide now, while the sun shines. When prices crash, you will not sell. Tie the ropes yourself.", feel: warm, pause: 0.5}
+  - {line: "If you are still rowing, a storm only means that the next piece is cheaper.", feel: calm}
+- id: seasons
+  chapter: "How much is enough?"
+  bed: [sea, birds]
+  cues: ["building:hammer", "bonds:wave", "slowly:wave", "enough:sparkle", "25:pop", "four:coin", "past:paper", "promise:bell"]
+  say:
+  - {line: "While you are building, he is happy to hold only stocks. Later, when you live from the money, he adds bonds. They grow more slowly, but they calm the sea.", feel: calm, pause: 0.6}
+  - {line: "And how much is enough? A common guide says 25 times what you spend in a year.", feel: warm, pause: 0.6}
+  - {line: "Then you take about four percent in the first year, and adjust with care. In the past that has usually lasted for thirty years. It is a guide, not a promise.", feel: calm}
+- id: out
+  chapter: "The jar called No"
+  bed: [sea, night]
+  cues: ["hats:pop", "house:coin", "ten:pop", "bakery:steps", "jar:thud", "No:scratch", "Half:coin", "boat:wave", "winter:thunder+wave", "sell:break", "chair:thud", "beans:splash", "back:horn", "years:whoosh", "match:match", "bell:bell", "No:pop", "lit:match+sparkle"]
+  say:
+  - {line: "So I went home, and I had a long talk with my hats.", feel: wry, pause: 0.7}
+  - {line: "I sold the house, the velvet chair, and ten of the eleven. I moved into one small room above the bakery.", feel: calm, pause: 0.6}
+  - {line: "I put a jar in the window, and I wrote one word on it. No.", feel: tense, pause: 0.8}
+  - {line: "Half of everything I earned went into that jar. And from the jar, into a small piece of every boat in the bay.", feel: warm, pause: 0.6}
+  - {line: "Then came a terrible winter, and half of it seemed to be gone. I wanted to sell everything!", feel: excited, pause: 0.6}
+  - {line: "So old Tam tied me to a chair, and he fed me beans until spring. And the boats came back.", feel: wry, pause: 0.9}
+  - {line: "The years went by. It was lamp night again. I had the match in my hand. And the bell rang.", feel: tense, pause: 1.1}
+  - {line: "No, thank you, I said.", feel: warm, pause: 0.9}
+  - {line: "And I lit my grandmother's lamp.", feel: warm}
+- id: turn
+  chapter: "Your turn"
+  bed: [fire, room]
+  cues: ["turn:pop", "One:pop", "Two:pop", "Three:pop", "Four:pop", "fair:bell", "wage:coin"]
+  say:
+  - {line: "Now it is your turn. Four small things.", feel: warm, pause: 0.6}
+  - {line: "One. Count how many months you could live without your pay. That is your freedom today.", feel: calm, pause: 0.6}
+  - {line: "Two. List your debts, and attack the one with the highest interest.", feel: calm, pause: 0.6}
+  - {line: "Three. Keep one percent more, starting this month. And if your employer adds money to your pension, take all of it.", feel: calm, pause: 0.6}
+  - {line: "Four. Pick one broad, cheap fund, and one day of the month to buy it. Then go and live.", feel: warm, pause: 0.7}
+  - {line: "And I will be fair with you. His path is built on American funds, and many people add the rest of the world. And saving half is far easier on a big wage than on a small one.", feel: calm}
+- id: close
+  bed: [sea, night]
+  hold: 3.4
+  cues: ["bell:bell", "slippers:pop", "palace:pop", "jar:sparkle", "lantern:match"]
+  say:
+  - {line: "The Duke still has that bell, by the way. I hear that he found his slippers.", feel: wry, pause: 0.8}
+  - {line: "You do not need a palace. You need a jar, with one word on it.", feel: warm, pause: 0.7}
+  - {line: "I will keep the lantern lit.", feel: warm}
