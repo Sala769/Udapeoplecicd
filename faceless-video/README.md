@@ -9,7 +9,7 @@ Animated book summaries with word-by-word captions, in three formats:
 ## Long videos
 
 ```bash
-scripts/setup_kokoro.sh                  # once: offline voice
+scripts/setup_voice.sh                   # once: offline voice
 scripts/make_books.sh                    # all books
 scripts/make_books.sh random-walk        # one book
 node scripts/stills.mjs random-walk      # one still per scene -> out/random-walk/sheet.png
@@ -19,9 +19,14 @@ Each book gets `out/<slug>/` with the video, `thumbnail.jpg`, `captions.srt`,
 `upload.txt` (title, description, YouTube chapters, hashtags) and `script.md`.
 Only scenes whose narration changed are re-voiced.
 
+**The narrator** is the same low, gravelly voice in every video, set up in
+`scripts/narrator.py`. Books 1 to 11 were first published with other voices; rendering one
+again gives it the narrator. To use a book file's own `voice` and `speed` (Kokoro) instead,
+set `TTS_ENGINE=kokoro`.
+
 **New book:** copy a file in `content/books/` and edit it. Top level: `theme`
 (`night`, `ledger`, `grid`, `trail`, `blueprint`, `desert`), `book`, `author`,
-`voice` (a Kokoro voice), `speed`, `upload`, `scenes`. Each scene has `say`
+`upload`, `scenes`. Each scene has `say`
 (narration), `type`, `title`, and the fields that type draws; add `chapter` to
 start a YouTube chapter (the first scene needs one, and YouTube wants at least
 10 s per chapter). On-screen items appear in step with the sentences, or at a
@@ -48,7 +53,7 @@ Books 7 to 11 are paper-cut films: jointed characters, a moving camera over laye
 scenery, and drawings and sound effects that land on the spoken word.
 
 ```bash
-scripts/setup_kokoro.sh                          # once: offline voice
+scripts/setup_voice.sh                           # once: offline voice
 scripts/make_films.sh rich-dad-poor-dad          # voice, render, thumbnail -> out/<slug>/
 node scripts/film_stills.mjs rich-dad-poor-dad   # two stills per scene -> out/<slug>/sheet*.jpg
 node scripts/film_stills.mjs rich-dad-poor-dad pipes cta   # only those scenes
@@ -98,7 +103,7 @@ The first run installs the npm and Python packages.
 
 Node 22 (or 20.19+), ffmpeg, Python 3.10+ and internet access to:
 
-- `speech.platform.bing.com` (edge-tts voice)
+- `github.com` (voice models, `scripts/setup_voice.sh`)
 - `fonts.gstatic.com` (Inter font)
 - `remotion.media` (Remotion's browser, first render only)
 
@@ -108,7 +113,7 @@ Node 22 (or 20.19+), ffmpeg, Python 3.10+ and internet access to:
 |---|---|
 | `slug` | output file name |
 | `book`, `author` | used in the credits |
-| `voice`, `rate` | any edge-tts voice; speed such as `+7%` |
+| `voice`, `rate` | edge-tts only: any of its voices; speed such as `+7%` |
 | `accent` | the one accent colour |
 | `upload` | title (under 60 characters), description, hashtags |
 | `scenes[]` | one per part of the video, see below |
@@ -141,12 +146,9 @@ a new picture, add a component in `src/visuals/` and register it in
 
 - **Music:** put a track you have the rights to at `public/music.mp3`. It plays
   about 20 dB down.
-- **Offline voice:** if edge-tts cannot connect, run `scripts/setup_kokoro.sh`
-  once, then `TTS_ENGINE=kokoro scripts/render.sh`. It uses the open-source
-  Kokoro voice (`kokoroVoice` in script.json); the model reports its own word
-  timings.
-  The first video in this repo was made this way.
-- **ElevenLabs:** set `ELEVENLABS_API_KEY` (and optionally `ELEVENLABS_VOICE_ID`).
+- **Other voices:** the narrator is used unless you set `TTS_ENGINE` to `kokoro`
+  (`kokoroVoice` in script.json), `edge-tts` or `elevenlabs`.
+- **ElevenLabs:** set `TTS_ENGINE=elevenlabs` and `ELEVENLABS_API_KEY` (and optionally `ELEVENLABS_VOICE_ID`).
   This path has not been run yet.
 - **Preview without a voice:** `scripts/render.sh --draft` writes a silent
   `out/<slug>-draft.mp4` with estimated timings. It overwrites the captions and
@@ -158,5 +160,7 @@ a new picture, add a component in `src/visuals/` and register it in
 
 Remotion is free for individuals and companies of up to 3 people; larger ones
 need a paid licence: https://www.remotion.dev/docs/license
+The narrator is Supertonic 3, under the OpenRAIL licence: commercial use is allowed, but
+say that the voice is machine generated (the generated upload text for long videos does).
 edge-tts uses Microsoft's online voice service without an official API
 agreement. Check the terms before commercial use.

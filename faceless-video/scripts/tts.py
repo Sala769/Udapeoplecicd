@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """content/script.json -> public/voice.mp3, public/words.json and the text deliverables.
 
-Engines: ElevenLabs if ELEVENLABS_API_KEY is set, else edge-tts (free).
-TTS_ENGINE=kokoro uses a local voice instead (scripts/setup_kokoro.sh first).
+The default engine is the channel's narrator, a local voice (scripts/setup_voice.sh first).
+Set TTS_ENGINE to kokoro, edge-tts or elevenlabs for another one.
 --draft makes silent audio with estimated timings, to preview visuals offline.
 """
 import asyncio
@@ -82,22 +82,17 @@ def phones(text):
     return [c for c in text if c.isalpha() and c not in STRESS]
 
 
-async def kokoro(text, script, tmp):
-    """Offline voice. The model reports when each phoneme is spoken; match those
-    against each script word's own phonemes to get word timings."""
+def kokoro_speech(text, voice, speed):
+    """(samples, rate, words). The model reports when each phoneme is spoken; match
+    those against each script word's own phonemes to get word timings."""
     global _kokoro
     if _kokoro is None:
         model = ROOT / "models/kokoro"
         if not (model / "kokoro-v1.0.onnx").exists():
-            sys.exit("Offline voice is not installed: run scripts/setup_kokoro.sh")
+            sys.exit("Offline voice is not installed: run scripts/setup_voice.sh")
         from kokoro_onnx import Kokoro
         _kokoro = Kokoro(str(model / "kokoro-v1.0.onnx"), str(model / "voices-v1.0.bin"))
-    import soundfile
-    speed = 1 + float(script.get("kokoroRate", script.get("rate", "+0%")).rstrip("%")) / 100
-    samples, rate, timings = _kokoro.create_timed(
-        text, voice=script.get("kokoroVoice", "am_michael"), speed=speed, lang="en-us")
-    wav = tmp / "scene.wav"
-    soundfile.write(wav, samples, rate)
+    samples, rate, timings = _kokoro.create_timed(text, voice=voice, speed=speed, lang="en-us")
 
     spoken = [(t.phoneme, t) for t in timings if phones(t.phoneme)]
     wanted, owner = [], []
@@ -112,7 +107,21 @@ async def kokoro(text, script, tmp):
             hits.setdefault(owner[a + k], []).append(spoken[b + k][1])
     words = [(token, hits[i][0].start, hits[i][-1].end)
              for i, token in enumerate(text.split()) if i in hits]
+    return samples, rate, words
+
+
+async def kokoro(text, script, tmp):
+    import soundfile
+    speed = 1 + float(script.get("kokoroRate", script.get("rate", "+0%")).rstrip("%")) / 100
+    samples, rate, words = kokoro_speech(text, script.get("kokoroVoice", "am_michael"), speed)
+    wav = tmp / "scene.wav"
+    soundfile.write(wav, samples, rate)
     return decode(wav), words
+
+
+async def narrator(text, script, tmp):
+    import narrator as voice
+    return voice.speak(text, tmp)
 
 
 async def eleven(text, script, tmp):
@@ -210,9 +219,8 @@ def srt_time(t):
 
 async def main():
     script = json.loads((ROOT / "content/script.json").read_text())
-    engines = {"edge-tts": edge, "elevenlabs": eleven, "kokoro": kokoro, "draft": draft}
-    default = "elevenlabs" if os.environ.get("ELEVENLABS_API_KEY") else "edge-tts"
-    name = "draft" if "--draft" in sys.argv else os.environ.get("TTS_ENGINE") or default
+    engines = {"narrator": narrator, "edge-tts": edge, "elevenlabs": eleven, "kokoro": kokoro, "draft": draft}
+    name = "draft" if "--draft" in sys.argv else os.environ.get("TTS_ENGINE") or "narrator"
     if name not in engines:
         sys.exit(f"TTS_ENGINE must be one of: {', '.join(engines)}")
     engine = engines[name]
@@ -278,7 +286,7 @@ async def main():
     if len(up["title"]) >= 60:
         print("WARNING: title is 60 characters or more")
     if not 60 <= duration <= 75:
-        print(f"WARNING: {duration:.1f}s is outside 60-75s; change 'rate' or the narration")
+        print(f"WARNING: {duration:.1f}s is outside 60-75s; the narrator speaks about 125 words a minute, so aim for 125 to 150")
 
 
 if __name__ == "__main__":
