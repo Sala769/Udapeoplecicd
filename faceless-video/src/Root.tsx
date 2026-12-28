@@ -4,14 +4,16 @@ import { BookData, LongBook, Thumbnail } from "./long/LongBook";
 import { FPS, Props } from "./types";
 
 // The video length comes from the narration that tts.py produced.
-const calculateMetadata: CalculateMetadataFunction<Props> = async () => {
+const calculateMetadata: CalculateMetadataFunction<Props> = async ({
+  props,
+}) => {
   const res = await fetch(staticFile("words.json"));
   if (!res.ok)
     throw new Error("public/words.json is missing: run scripts/tts.py first");
   const timing = await res.json();
   return {
     durationInFrames: Math.ceil(timing.duration * FPS),
-    props: { timing },
+    props: { ...props, timing },
   };
 };
 

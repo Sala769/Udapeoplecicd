@@ -14,6 +14,12 @@ MOODS = {
     "grid": (53, [(0, 4, 7, 14), (-5, -1, 2, 9), (-3, 0, 4, 11), (-7, -3, 0, 7)], 6.0, 1.5),
     "trail": (55, [(0, 4, 7, 9), (-7, -3, 0, 4), (-3, 0, 4, 7), (-5, -1, 2, 7)], 8.0, 2.0),
     "blueprint": (52, [(0, 3, 7, 14), (-4, 0, 3, 10), (-9, -5, -2, 2), (-2, 2, 5, 12)], 7.0, 1.75),
+    "island": (50, [(0, 4, 7, 11), (5, 9, 12, 16), (2, 5, 9, 12), (7, 11, 14, 17)], 6.0, 0.75),
+    "alpine": (52, [(0, 4, 7, 14), (-3, 0, 4, 7), (5, 9, 12, 14), (7, 11, 14, 19)], 6.4, 0.8),
+    "mall": (49, [(0, 4, 7, 11), (-3, 0, 4, 9), (2, 5, 9, 12), (7, 11, 14, 17)], 4.8, 0.6),
+    "street": (53, [(0, 4, 7, 9), (-3, 0, 4, 7), (5, 9, 12, 16), (-5, -1, 2, 7)], 7.2, 0.9),
+    "journey": (48, [(0, 7, 11, 16), (-3, 4, 7, 12), (5, 9, 12, 19), (-5, 2, 7, 11)], 8.0, 1.0),
+    "harbor": (45, [(0, 7, 12, 15), (-4, 3, 8, 12), (3, 7, 10, 15), (-2, 5, 10, 14)], 7.0, 0.875),
     "desert": (45, [(0, 3, 7, 12), (1, 5, 8, 12), (-2, 1, 5, 10), (0, 3, 7, 14)], 9.0, 2.25),
 }
 
@@ -87,3 +93,157 @@ def chime(theme, seconds, rate):
         add(out, 0.15 + i * 0.22, bell(hz(root + 12 + s), 2.0, 0.7), 0.13)
     x = np.interp(np.arange(int(seconds * rate)) / rate, np.arange(len(out)) / SR, out)
     return (np.clip(x, -1, 1) * 32767).astype("<i2").tobytes()
+
+
+def effect(kind):
+    """One short sound, synthesised."""
+    rng = np.random.default_rng(7)
+
+    def swept(seconds, f0, f1, decay):
+        t = np.arange(int(seconds * SR)) / SR
+        f = f0 * (f1 / f0) ** (t / seconds)
+        return np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t / decay) * np.minimum(t / 0.004, 1)
+
+    def noise(seconds, lo, hi, shape):
+        n = int(seconds * SR)
+        spec = np.fft.rfft(rng.standard_normal(n))
+        freq = np.fft.rfftfreq(n, 1 / SR)
+        spec *= np.exp(-((np.log(np.maximum(freq, 1) / np.sqrt(lo * hi)) / np.log(hi / lo)) ** 2) * 2)
+        x = np.fft.irfft(spec, n)
+        return x / np.abs(x).max() * shape(np.linspace(0, 1, n))
+
+    if kind == "whoosh":
+        return 0.5 * noise(0.6, 300, 1800, lambda q: np.sin(np.pi * q) ** 2)
+    if kind == "coin":
+        return 0.35 * sum(np.pad(bell(f, 0.7, 0.18), (int(d * SR), int((0.1 - d) * SR))) for f, d in ((1975, 0), (2637, 0.07)))
+    if kind == "thud":
+        return swept(0.35, 150, 55, 0.1) + 0.2 * noise(0.35, 100, 700, lambda q: np.exp(-q * 14))
+    if kind == "sparkle":
+        out = np.zeros(int(1.1 * SR))
+        for i, f in enumerate((1319, 1568, 1976, 2637)):
+            add(out, i * 0.07, bell(f, 0.8, 0.22), 0.22)
+        return out
+    if kind == "splash":
+        return 0.5 * noise(0.7, 700, 5000, lambda q: np.minimum(q / 0.05, 1) * np.exp(-q * 6))
+    if kind == "paper":
+        return 0.4 * noise(0.22, 1800, 8000, lambda q: np.sin(np.pi * q) * (0.6 + 0.4 * np.sin(q * 60)))
+    if kind == "crunch":
+        return 0.45 * noise(0.3, 900, 4000, lambda q: np.exp(-q * 7) * (np.sin(q * 90) > -0.2))
+    if kind == "thunder":
+        n = int(5.0 * SR)
+        t = np.arange(n) / SR
+        crack = noise(5.0, 400, 7000, lambda q: np.exp(-q * 5 / 0.09) + 0.5 * np.exp(-np.abs(q * 5 - 0.16) / 0.05) + 0.3 * np.exp(-np.abs(q * 5 - 0.34) / 0.08))
+        rolls = sum(g * np.exp(-((t - at) / w) ** 2) for at, w, g in ((0.12, 0.25, 1), (0.8, 0.45, 0.75), (1.7, 0.6, 0.55), (2.9, 0.9, 0.35)))
+        rumble = noise(5.0, 35, 170, lambda q: rolls * np.minimum((1 - q) / 0.2, 1))
+        return 1.5 * np.tanh(0.9 * crack + 2.2 * rumble / np.abs(rumble).max())
+    if kind == "wave":
+        rise = lambda q: np.clip(q / 0.3, 0, 1) ** 2 * np.exp(-np.maximum(q - 0.3, 0) * 5)  # noqa: E731
+        return 0.75 * noise(3.0, 250, 4200, rise) + 0.55 * noise(3.0, 50, 260, rise)
+    if kind == "creak":
+        n = int(0.9 * SR)
+        t = np.arange(n) / SR
+        slip = (np.cumsum(34 + 42 * np.sin(np.pi * t / 0.9) + 5 * np.sin(31 * t)) / SR) % 1
+        ring = sum(np.sin(2 * np.pi * f * slip / 60) * np.exp(-slip * d) for f, d in ((420, 7), (780, 9), (1330, 12)))
+        return 0.22 * ring * np.sin(np.pi * t / 0.9)
+    if kind == "gull":
+        out = np.zeros(int(1.7 * SR))
+        for i, (at, long) in enumerate(((0, 0.42), (0.5, 0.3), (0.86, 0.26), (1.18, 0.24))):
+            t = np.arange(int(long * SR)) / SR / long
+            phase = 2 * np.pi * np.cumsum(1150 + 750 * np.sin(np.pi * np.minimum(t * 1.25, 1)) - 60 * i) * long / len(t)
+            add(out, at, (np.sin(phase) + 0.5 * np.sin(2 * phase) + 0.25 * np.sin(3 * phase)) * np.sin(np.pi * t) ** 0.7, 0.11)
+        return out
+    if kind == "hoot":
+        out = np.zeros(int(1.5 * SR))
+        for at, long in ((0, 0.28), (0.42, 0.16), (0.64, 0.5)):
+            t = np.arange(int(long * SR)) / SR
+            f = 392 * (1 + 0.05 * np.sin(np.pi * t / long))
+            tone_ = np.sin(2 * np.pi * np.cumsum(f) / SR) + 0.18 * np.sin(4 * np.pi * np.cumsum(f) / SR)
+            add(out, at, tone_ * np.sin(np.pi * t / long) ** 0.6, 0.34)
+        return out
+    if kind == "match":
+        return 0.45 * noise(1.3, 1500, 9000, lambda q: np.minimum(q / 0.02, 1) * (np.exp(-q * 16) + 0.28 * np.exp(-((q - 0.22) / 0.12) ** 2) + 0.05 * (1 - q)))
+    if kind == "knock":
+        out = np.zeros(int(0.9 * SR))
+        for i in range(3):
+            add(out, i * 0.23, swept(0.16, 330, 170, 0.03) + 0.35 * noise(0.16, 500, 2400, lambda q: np.exp(-q * 22)), 0.8)
+        return out
+    if kind == "bell":
+        t = np.arange(int(2.6 * SR)) / SR
+        return 0.2 * sum(g * np.sin(2 * np.pi * 740 * k * t) * np.exp(-t / d) for k, g, d in ((1, 1, 0.9), (2.01, 0.6, 0.6), (2.74, 0.5, 0.4), (5.4, 0.25, 0.15))) * np.minimum(t / 0.002, 1)
+    if kind == "break":
+        out = 0.6 * noise(1.4, 300, 5000, lambda q: np.exp(-q * 7) * (rng.random(len(q)) < 0.6)) + np.pad(1.1 * swept(0.5, 130, 40, 0.16), (0, int(1.4 * SR) - int(0.5 * SR)))
+        for at in (0.12, 0.22, 0.41, 0.63):
+            add(out, at, noise(0.12, 700, 4000, lambda q: np.exp(-q * 12)), 0.45)
+        return out
+    if kind == "steps":
+        out = np.zeros(int(1.9 * SR))
+        for i in range(4):
+            add(out, i * 0.45, swept(0.16, 120, 60, 0.04) + 0.3 * noise(0.16, 600, 3000, lambda q: np.exp(-q * 14)), 0.5)
+        return out
+    if kind == "horn":
+        t = np.arange(int(1.0 * SR)) / SR
+        return 0.16 * sum(np.sin(2 * np.pi * f * t) for f in (311, 370, 466)) * np.minimum(t / 0.08, 1) * np.minimum((1.0 - t) / 0.3, 1)
+    return 0.6 * swept(0.14, 420, 900, 0.045)  # pop
+
+
+# Background sound of a place: (low Hz, high Hz, level, seconds of its slow swell, how deep the swell is)
+BEDS = {
+    "sea": [(120, 900, 0.045, 6.5, 0.6), (900, 5000, 0.016, 5.1, 0.8)],
+    "wind": [(180, 520, 0.05, 4.3, 0.7), (500, 1300, 0.02, 2.9, 0.9)],
+    "rain": [(1500, 9500, 0.05, 11, 0.15)],
+    "storm": [(1500, 9500, 0.06, 9, 0.2), (170, 560, 0.095, 3.1, 0.7), (40, 130, 0.09, 5.3, 0.6), (500, 1500, 0.035, 2.3, 0.9)],
+    "room": [(90, 400, 0.008, 7, 0.3)],
+    "fire": [(200, 900, 0.012, 1.7, 0.5)],
+    "night": [(3800, 4700, 0.007, 0.9, 0.9), (150, 700, 0.012, 8, 0.6)],
+    "tension": [],
+}
+
+
+def bed(kind, seconds, seed):
+    """`seconds` of stereo background sound."""
+    if kind not in BEDS:
+        raise SystemExit(f"unknown background sound '{kind}', choose from {', '.join(BEDS)}")
+    rng = np.random.default_rng(seed)
+    n = int(seconds * SR)
+    t = np.arange(n) / SR
+    out = np.zeros((2, n))
+    freq = np.fft.rfftfreq(n, 1 / SR)
+    for lo, hi, level, period, depth in BEDS[kind]:
+        band = np.exp(-((np.log(np.maximum(freq, 1) / np.sqrt(lo * hi)) / np.log(hi / lo)) ** 2) * 2)
+        for side in (0, 1):
+            x = np.fft.irfft(np.fft.rfft(rng.standard_normal(n)) * band, n)
+            swell = 0.5 + 0.35 * np.sin(2 * np.pi * t / period + side * 0.7) + 0.15 * np.sin(2 * np.pi * t / (period * 0.37) + seed)
+            out[side] += x / np.sqrt(np.mean(x**2)) * level * (1 - depth + depth * swell)
+    if kind == "fire":
+        for _ in range(int(seconds * 7)):
+            k = int(rng.random() * (n - 900))
+            pop = rng.standard_normal(700) * np.exp(-np.arange(700) / rng.uniform(25, 130)) * rng.uniform(0.02, 0.16)
+            out[:, k : k + 700] += pop * rng.uniform(0.4, 1, (2, 1))
+    if kind == "tension":
+        out += 0.075 * (np.sin(2 * np.pi * 55 * t) + 0.6 * np.sin(2 * np.pi * 58.3 * t) + 0.3 * np.sin(2 * np.pi * 110.4 * t)) * np.minimum(t / 2, 1)
+        for beat in np.arange(0.2, seconds - 0.5, 0.86):
+            hit = np.arange(int(0.42 * SR)) / SR
+            add(out[0], beat, np.sin(2 * np.pi * (48 * hit + 4 * (1 - np.exp(-hit / 0.03)))) * np.exp(-hit / 0.12), 0.32)
+            add(out[1], beat, np.sin(2 * np.pi * (48 * hit + 4 * (1 - np.exp(-hit / 0.03)))) * np.exp(-hit / 0.12), 0.32)
+    return out
+
+
+def write_effects(events, duration, path, gain, beds=()):
+    """events: (seconds, sound). beds: (start, end, background sound), faded where scenes meet."""
+    track = np.zeros(int(duration * SR))
+    made = {}
+    for when, kind in events:
+        made.setdefault(kind, effect(kind))
+        add(track, max(0.0, when), made[kind], gain * (0.45 if kind == "whoosh" else 1.0))
+    both = np.stack([track, track])
+    for i, (start, end, kind) in enumerate(beds):
+        start, end = max(0.0, start - 0.5), min(duration, end + 0.5)
+        x = bed(kind, end - start, i)
+        t = np.arange(x.shape[1]) / SR
+        x *= np.sin(np.clip(np.minimum(t, t[-1] - t) / 1.0, 0, 1) * np.pi / 2)
+        k = int(start * SR)
+        m = min(x.shape[1], both.shape[1] - k)
+        both[:, k : k + m] += x[:, :m]
+    pcm = (np.clip(both.T, -1, 1) * 32767).astype("<i2").tobytes()
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "s16le", "-ac", "2", "-ar", str(SR),
+                    "-i", "-", "-b:a", "192k", str(path)], input=pcm, check=True)

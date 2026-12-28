@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """content/script.json -> public/voice.mp3, public/words.json and the text deliverables.
+With a slug, reads content/shorts/<slug>.json and puts the text in out/shorts/<slug>/.
 
-Engines: ElevenLabs if ELEVENLABS_API_KEY is set, else edge-tts (free).
-TTS_ENGINE=kokoro uses a local voice instead (scripts/setup_kokoro.sh first).
+The default engine is the channel's narrator, a local voice (scripts/setup_voice.sh first).
+Set TTS_ENGINE to kokoro, edge-tts or elevenlabs for another one.
 --draft makes silent audio with estimated timings, to preview visuals offline.
 """
 import asyncio
@@ -82,22 +83,17 @@ def phones(text):
     return [c for c in text if c.isalpha() and c not in STRESS]
 
 
-async def kokoro(text, script, tmp):
-    """Offline voice. The model reports when each phoneme is spoken; match those
-    against each script word's own phonemes to get word timings."""
+def kokoro_speech(text, voice, speed):
+    """(samples, rate, words). The model reports when each phoneme is spoken; match
+    those against each script word's own phonemes to get word timings."""
     global _kokoro
     if _kokoro is None:
         model = ROOT / "models/kokoro"
         if not (model / "kokoro-v1.0.onnx").exists():
-            sys.exit("Offline voice is not installed: run scripts/setup_kokoro.sh")
+            sys.exit("Offline voice is not installed: run scripts/setup_voice.sh")
         from kokoro_onnx import Kokoro
         _kokoro = Kokoro(str(model / "kokoro-v1.0.onnx"), str(model / "voices-v1.0.bin"))
-    import soundfile
-    speed = 1 + float(script.get("kokoroRate", script.get("rate", "+0%")).rstrip("%")) / 100
-    samples, rate, timings = _kokoro.create_timed(
-        text, voice=script.get("kokoroVoice", "am_michael"), speed=speed, lang="en-us")
-    wav = tmp / "scene.wav"
-    soundfile.write(wav, samples, rate)
+    samples, rate, timings = _kokoro.create_timed(text, voice=voice, speed=speed, lang="en-us")
 
     spoken = [(t.phoneme, t) for t in timings if phones(t.phoneme)]
     wanted, owner = [], []
@@ -112,7 +108,21 @@ async def kokoro(text, script, tmp):
             hits.setdefault(owner[a + k], []).append(spoken[b + k][1])
     words = [(token, hits[i][0].start, hits[i][-1].end)
              for i, token in enumerate(text.split()) if i in hits]
+    return samples, rate, words
+
+
+async def kokoro(text, script, tmp):
+    import soundfile
+    speed = 1 + float(script.get("kokoroRate", script.get("rate", "+0%")).rstrip("%")) / 100
+    samples, rate, words = kokoro_speech(text, script.get("kokoroVoice", "am_michael"), speed)
+    wav = tmp / "scene.wav"
+    soundfile.write(wav, samples, rate)
     return decode(wav), words
+
+
+async def narrator(text, script, tmp):
+    import narrator as voice
+    return voice.speak(text, tmp)
 
 
 async def eleven(text, script, tmp):
@@ -177,7 +187,7 @@ def chunk_words(words, max_words=4, max_chars=MAX_CHARS):
     for i, w in enumerate(words):
         current.append(i)
         last = i + 1 == len(words) or words[i + 1]["scene"] != w["scene"]
-        if last or w["word"][-1] in ".:?!,":
+        if last or (w["word"][-1] in ".:?!," and w["word"] != "Mr."):
             sentences.append(current)
             current = []
     chunks = []
@@ -209,10 +219,12 @@ def srt_time(t):
 # ---------------------------------------------------------------- main
 
 async def main():
-    script = json.loads((ROOT / "content/script.json").read_text())
-    engines = {"edge-tts": edge, "elevenlabs": eleven, "kokoro": kokoro, "draft": draft}
-    default = "elevenlabs" if os.environ.get("ELEVENLABS_API_KEY") else "edge-tts"
-    name = "draft" if "--draft" in sys.argv else os.environ.get("TTS_ENGINE") or default
+    slug = next((a for a in sys.argv[1:] if not a.startswith("-")), None)
+    source = ROOT / (f"content/shorts/{slug}.json" if slug else "content/script.json")
+    out = ROOT / (f"out/shorts/{slug}" if slug else "out")
+    script = json.loads(source.read_text())
+    engines = {"narrator": narrator, "edge-tts": edge, "elevenlabs": eleven, "kokoro": kokoro, "draft": draft}
+    name = "draft" if "--draft" in sys.argv else os.environ.get("TTS_ENGINE") or "narrator"
     if name not in engines:
         sys.exit(f"TTS_ENGINE must be one of: {', '.join(engines)}")
     engine = engines[name]
@@ -246,6 +258,7 @@ async def main():
                            "end": round(len(audio) / 2 / RATE, 3), "beats": beats})
 
     duration = len(audio) / 2 / RATE
+    (ROOT / "public").mkdir(exist_ok=True)
     ffmpeg(["-f", "s16le", "-ac", "1", "-ar", str(RATE), "-i", "-",
             "-b:a", "192k", str(ROOT / "public/voice.mp3")], bytes(audio))
     chunks = chunk_words(words)
@@ -254,8 +267,7 @@ async def main():
         "music": (ROOT / "public/music.mp3").exists(),
         "scenes": scenes, "words": words, "chunks": chunks}, indent=1))
 
-    out = ROOT / "out"
-    out.mkdir(exist_ok=True)
+    out.mkdir(parents=True, exist_ok=True)
     (out / "captions.srt").write_text("".join(
         f"{i}\n{srt_time(c['start'])} --> {srt_time(c['end'])}\n"
         f"{' '.join(words[j]['word'] for j in c['words'])}\n\n" for i, c in enumerate(chunks, 1)))
@@ -263,7 +275,7 @@ async def main():
     (out / "upload.txt").write_text(
         f"TITLE\n{up['title']}\n\nDESCRIPTION\n{up['description']}\n\n"
         f"Book: {script['book']} by {script['author']}\n\nHASHTAGS\n{' '.join(up['hashtags'])}\n")
-    (ROOT / "content/script.md").write_text(
+    ((out if slug else ROOT / "content") / "script.md").write_text(
         f"# {script['book']} by {script['author']}: narration\n\n" + "\n\n".join(
             f"## {s.get('kicker', s['id'].upper())}: {s['headline']}\n\n{s['narration']}"
             for s in script["scenes"]) + "\n")
@@ -278,7 +290,7 @@ async def main():
     if len(up["title"]) >= 60:
         print("WARNING: title is 60 characters or more")
     if not 60 <= duration <= 75:
-        print(f"WARNING: {duration:.1f}s is outside 60-75s; change 'rate' or the narration")
+        print(f"WARNING: {duration:.1f}s is outside 60-75s; the narrator speaks about 125 words a minute, so aim for 125 to 150")
 
 
 if __name__ == "__main__":

@@ -15,19 +15,24 @@ from pathlib import Path
 import yaml
 
 import music
+import narrator
 import tts
 from tts import RATE, ROOT, align, chunk_words, ffmpeg, norm, srt_time
 
-GAP, CHAPTER_GAP, TAIL = 0.45, 0.9, 2.5
+GAP, CHAPTER_GAP, REMIND_GAP, TAIL = 0.45, 0.9, 1.2, 2.5
 SERIES, CARD = "The Ten-Minute Money Shelf", 3.2
-LIST_KEYS = ("items", "actors", "series", "events", "steps", "rows")
+# Drawn (cinema) books: loudness of the sound effects.
+SFX_GAIN = 0.5
+LIST_KEYS = ("cues", "items", "actors", "series", "events", "steps", "rows")
 
 
 async def speak(text, book, tmp):
     """One scene of narration, cached so that edits only re-voice what changed."""
-    engine = "draft" if "--draft" in sys.argv else os.environ.get("TTS_ENGINE", "kokoro")
-    fn = {"edge-tts": tts.edge, "elevenlabs": tts.eleven, "kokoro": tts.kokoro, "draft": tts.draft}[engine]
-    key = hashlib.sha1(json.dumps([engine, text, book.get("voice"), book.get("speed")]).encode()).hexdigest()
+    engine = "draft" if "--draft" in sys.argv else os.environ.get("TTS_ENGINE") or "narrator"
+    fn = {"narrator": tts.narrator, "edge-tts": tts.edge, "elevenlabs": tts.eleven, "kokoro": tts.kokoro, "draft": tts.draft}[engine]
+    # The narrator is the same for every book, so a book's own voice and speed only apply to other engines.
+    look = narrator.SETTINGS if engine == "narrator" else [book.get("voice"), book.get("speed")]
+    key = hashlib.sha1(json.dumps([engine, text, *look]).encode()).hexdigest()
     cache = ROOT / "models/cache"
     cache.mkdir(parents=True, exist_ok=True)
     pcm_file, words_file = cache / f"{key}.pcm", cache / f"{key}.json"
@@ -44,12 +49,13 @@ async def speak(text, book, tmp):
 def reveal_times(scene, tokens, spans):
     """When each on-screen item appears: at its cue word ("at"), otherwise spread
     over the sentences of the narration."""
-    items = next((scene[k] for k in LIST_KEYS if isinstance(scene.get(k), list)), [])
+    key = next((k for k in LIST_KEYS if isinstance(scene.get(k), list)), None)
+    items = scene[key] if key else []
     starts = [spans[0][0]] + [spans[i + 1][0] for i, t in enumerate(tokens[:-1]) if t[-1] in ".?!:;"]
     end = spans[-1][1]
     out, cursor = [], 0
     for i, item in enumerate(items):
-        cue = item.get("at") if isinstance(item, dict) else None
+        cue = item.get("at") if isinstance(item, dict) else item.split(":")[0] if key == "cues" else None
         hit = None
         if cue:
             hit = next((j for j in range(cursor, len(tokens)) if norm(tokens[j]) == norm(str(cue))), None)
@@ -77,7 +83,11 @@ async def main():
     public.mkdir(parents=True, exist_ok=True)
     out.mkdir(parents=True, exist_ok=True)
 
-    audio, words, scenes, chapters, problems = bytearray(), [], [], [], []
+    audio, words, scenes, chapters, problems, effects, beds = bytearray(), [], [], [], [], [], []
+    # The series card and chime follow the opening hook, or its short "like and subscribe"
+    # reminder: a `remind` scene in the card format, a `cta` scene in the drawn films.
+    second = book["scenes"][1] if len(book["scenes"]) > 1 else {}
+    card_after = 1 if second.get("type") == "remind" or second.get("id") == "cta" else 0
     with tempfile.TemporaryDirectory() as tmp:
         for n, scene in enumerate(book["scenes"]):
             text = " ".join(scene["say"].split())
@@ -87,7 +97,7 @@ async def main():
             tokens = text.split()
             spans = align(tokens, timed)
             nxt = book["scenes"][n + 1] if n + 1 < len(book["scenes"]) else None
-            tail = TAIL if nxt is None else CHAPTER_GAP if "chapter" in nxt else GAP
+            tail = TAIL if nxt is None else CHAPTER_GAP if "chapter" in nxt else REMIND_GAP if scene.get("type") == "remind" else GAP
             length = int((spans[-1][1] + tail) * RATE) * 2
             offset = len(audio) / 2 / RATE
             audio += pcm[:length].ljust(length, b"\0")
@@ -96,10 +106,14 @@ async def main():
             words += [{"word": t, "start": round(offset + a, 3), "end": round(offset + b, 3), "scene": n}
                       for t, (a, b) in zip(tokens, spans)]
             props = {k: v for k, v in scene.items() if k not in ("say", "chapter")}
+            reveals = [round(offset + t, 3) for t in reveal_times(scene, tokens, spans)]
             scenes.append({"start": round(offset, 3), "end": round(len(audio) / 2 / RATE, 3),
-                           "reveals": [round(t, 3) for t in reveal_times(scene, tokens, spans)],
-                           "props": props})
-            if n == 0:  # series card, right after the opening hook
+                           "reveals": reveals, "props": props})
+            for cue, t in zip(scene.get("cues", []), reveals):
+                # "word:thunder" or, for two sounds at once, "word:thunder+wave"
+                effects += [(t - 0.1, kind) for kind in (cue.split(":")[1] if ":" in cue else "pop").split("+")]
+            beds += [(scenes[-1]["start"], scenes[-1]["end"], kind) for kind in scene.get("bed", [])]
+            if n == card_after:
                 at = len(audio) / 2 / RATE
                 audio += music.chime(book["theme"], CARD, RATE)
                 scenes.append({"start": round(at, 3), "end": round(len(audio) / 2 / RATE, 3), "reveals": [],
@@ -111,6 +125,9 @@ async def main():
     ffmpeg(["-f", "s16le", "-ac", "1", "-ar", str(RATE), "-i", "-", "-af",
             "loudnorm=I=-14:TP=-1.5:LRA=11", "-ar", str(RATE), "-b:a", "160k",
             str(public / "voice.mp3")], bytes(audio))
+    if book.get("format") == "cinema":
+        effects += [(s["start"] - 0.05, "whoosh") for s in scenes[1:]]
+        music.write_effects(effects, duration, public / "sfx.mp3", SFX_GAIN, beds)
     # Your own track wins: save it as public/<slug>/custom-music.mp3.
     track = "custom-music.mp3"
     if not (public / track).exists():
@@ -118,7 +135,7 @@ async def main():
         music.write_music(book["theme"], duration, public / track)
     chunks = chunk_words(words, max_words=8, max_chars=44)
     (public / "data.json").write_text(json.dumps({
-        "slug": slug, "theme": book["theme"], "book": book["book"], "author": book["author"],
+        "slug": slug, "format": book.get("format", "cards"), "thumb": book.get("thumb"), "shelf": book["shelf"], "theme": book["theme"], "book": book["book"], "author": book["author"],
         "duration": round(duration, 3), "music": track,
         "chapters": chapters, "scenes": scenes, "words": words, "chunks": chunks}))
 

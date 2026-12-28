@@ -21,6 +21,15 @@ scenes:
   say: >-
     In 1973, a Princeton economist made a cheeky claim. A blindfolded monkey throwing darts at the stock pages could pick shares about as well as the experts.
     The book was A Random Walk Down Wall Street, by Burton Malkiel.
+- type: remind
+  title: "Before we begin"
+  items:
+  - {do: like, at: "like"}
+  - {do: share, at: "share"}
+  - {do: subscribe, at: "subscribe"}
+  - {do: comment, at: "comment"}
+  say: >-
+    A quick reminder before we begin: like, share, subscribe, and leave a comment.
 - type: walk
   title: "What is a random walk?"
   seed: "intro"

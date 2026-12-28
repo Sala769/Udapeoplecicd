@@ -4,6 +4,8 @@
 
 A father wanted to explain money to his daughter, who had no wish to spend her life thinking about it. His letters and blog posts became a book called The Simple Path to Wealth, by JL Collins.
 
+A quick reminder before we begin: like, share, subscribe, and leave a comment.
+
 The route is short enough to fit on a postcard. Spend less than you earn. Invest what is left. Avoid debt. Do that for long enough, and you reach a point where you no longer depend on your next pay cheque.
 
 ## 1. Freedom is the goal

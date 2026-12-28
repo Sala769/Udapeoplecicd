@@ -6,13 +6,13 @@ import {
   staticFile,
   useCurrentFrame,
 } from "remotion";
-import script from "../content/script.json";
 import { Captions } from "./Captions";
+import { ShortScript, script } from "./script";
 import { C, SAFE, ZONE, fontFamily, pop } from "./theme";
 import { FPS, Props, Timing } from "./types";
 import { VISUALS } from "./visuals";
 
-type SceneSpec = (typeof script.scenes)[number];
+type SceneSpec = ShortScript["scenes"][number];
 
 const Scene: React.FC<{
   spec: SceneSpec;
@@ -22,14 +22,14 @@ const Scene: React.FC<{
   const all = timing.beats.map((t) => Math.round((t - timing.start) * FPS));
   const current = Math.max(0, all.filter((b) => frame >= b).length - 1);
   // "extra" beats only swap the headline; the animation steps on the others
-  const beats = all.filter((_, i) => !("extra" in spec.beats[i]));
+  const beats = all.filter((_, i) => !spec.beats[i].extra);
   const stage = Math.max(0, beats.filter((b) => frame >= b).length - 1);
   const headline = spec.beats[current].headline;
   // the hook headline is fully visible from the very first frame (it doubles as the thumbnail)
   const enter =
     timing.start === 0 && current === 0 ? 1 : pop(frame, all[current], 12);
   const Visual = VISUALS[spec.visualType];
-  const kicker = "kicker" in spec ? spec.kicker : null;
+  const kicker = spec.kicker;
 
   return (
     <AbsoluteFill>
