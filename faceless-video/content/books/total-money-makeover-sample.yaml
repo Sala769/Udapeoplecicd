@@ -16,66 +16,88 @@ scenes:
   open: thunder
   bed: [storm, tension]
   cues: ["thunder:creak", "door:knock", "baker:thud", "blacksmith:thud", "innkeeper:thud+thunder", "owed:paper"]
-  say: >-
-    The night the thunder shook my door, three people stood behind it. The baker. The blacksmith. The innkeeper.
-    And I owed money to every one of them.
+  say:
+  - {line: "The night the thunder shook my door, three people stood behind it.", feel: tense, pause: 0.8}
+  - {line: "The baker. The blacksmith. The innkeeper.", feel: tense, pause: 0.9}
+  - {line: "And I owed money to every one of them.", feel: wry}
 - id: credit
   bed: [wind]
   cues: ["bread:pop", "sled:splash", "room:bell", "light:paper", "piles:paper+thud", "mountain:rumble"]
-  say: >-
-    I was young, and very sure of myself. A little bread, on credit. A new sled, on credit. A warm room, on credit.
-    Each debt felt as light as snow. But snow piles up. And one day, the whole mountain moves.
+  say:
+  - {line: "I was young, and very sure of myself.", feel: wry, pause: 0.6}
+  - {line: "A little bread, on credit.", feel: warm, pause: 0.35}
+  - {line: "A new sled, on credit!", feel: excited, pause: 0.35}
+  - {line: "A warm room, on credit.", feel: warm, pause: 0.7}
+  - {line: "Every debt felt as light as snow.", feel: calm, pause: 0.7}
+  - {line: "But snow piles up.", feel: tense, pause: 0.8}
+  - {line: "And one day, the whole mountain moves.", feel: tense}
 - id: cta
   bed: [wind]
   cues: ["Like:pop+crunch", "comment:pop+crunch", "share:pop+crunch", "subscribe:bell+crunch"]
-  say: >-
-    Quick, while I dig myself out. Like, comment, share, and subscribe.
+  say:
+  - {line: "Quick, while I dig myself out.", feel: excited, pause: 0.4}
+  - {line: "Like, comment, share, and subscribe.", feel: wry}
 - id: fireside
   chapter: "The book I needed"
   bed: [fire, night]
   cues: ["Ezra:match", "book:sparkle", "fortune:paper", "bank:thud+creak", "bankrupt:break"]
-  say: >-
-    I am Ezra Wick. And the book I needed that night is The Total Money Makeover, by Dave Ramsey.
-    He learned it the hard way too. In his twenties, he built a fortune in property on borrowed money.
-    Then the bank called in the loans, and he went bankrupt.
+  say:
+  - {line: "I am Ezra Wick.", feel: warm, pause: 0.6}
+  - {line: "And the book I needed that night is The Total Money Makeover, by Dave Ramsey.", feel: warm, pause: 0.6}
+  - {line: "He learned it the hard way too.", feel: wry, pause: 0.6}
+  - {line: "In his twenties, he built a fortune in property on borrowed money.", feel: calm, pause: 0.6}
+  - {line: "Then the bank called in the loans, and he went bankrupt.", feel: sad}
 - id: starter
   bed: [wind]
   cues: ["behavior:thud", "steps:snowsteps", "thousand:coin", "surprise:smash"]
-  say: >-
-    His rule is simple. Money is mostly behavior, not maths. So he gives you small steps, in order.
-    First, save a starter fund of one thousand dollars, so that a surprise does not become a new debt.
+  say:
+  - {line: "His rule is simple.", feel: calm, pause: 0.5}
+  - {line: "Money is mostly behavior, not maths.", feel: wry, pause: 0.7}
+  - {line: "So he gives you small steps, in order.", feel: calm, pause: 0.6}
+  - {line: "First, save a starter fund of one thousand dollars, so that a surprise does not become a new debt.", feel: calm}
 - id: snowball
   chapter: "The debt snowball"
   bed: [wind]
   cues: ["snowball:sparkle", "smallest:thud", "minimum:coin", "Throw:whoosh+coin", "gone:smash", "grows:rumble"]
-  say: >-
-    Then comes the famous part, the debt snowball. List your debts from smallest to largest.
-    Pay the minimum on all of them, except the smallest. Throw everything you can at that one.
-    When it is gone, roll its payment into the next. The ball grows, and it keeps growing.
+  say:
+  - {line: "Then comes the famous part, the debt snowball.", feel: excited, pause: 0.6}
+  - {line: "List your debts from smallest to largest.", feel: calm, pause: 0.5}
+  - {line: "Pay the minimum on all of them, except the smallest.", feel: calm, pause: 0.5}
+  - {line: "Throw everything you can at that one!", feel: excited, pause: 0.7}
+  - {line: "When it is gone, roll its payment into the next.", feel: calm, pause: 0.5}
+  - {line: "The ball grows, and it keeps growing.", feel: excited}
 - id: maths
   bed: [fire, night]
   cues: ["frown:hoot", "highest:scratch", "win:match+sparkle", "going:sparkle"]
-  say: >-
-    Now, a mathematician will frown. Paying the highest interest rate first costs less, and that is true.
-    But the small win comes sooner, and people who see wins tend to keep going.
+  say:
+  - {line: "Now, a mathematician will frown.", feel: wry, pause: 0.6}
+  - {line: "Paying the highest interest rate first costs less, and that is true.", feel: calm, pause: 0.7}
+  - {line: "But the small win comes sooner, and people who see wins tend to keep going.", feel: warm}
 - id: village
   chapter: "How I got out"
   bed: [birds, wind]
   cues: ["baker:coin", "gone:paper+match", "blacksmith:hammer", "innkeeper:coin+sparkle", "knocked:knock", "supper:bell"]
-  say: >-
-    So I went back to the village. The baker first, because I owed him the least. A few weeks, and that debt was gone.
-    Then his coins went to the blacksmith. Then both went to the innkeeper.
-    By spring, the same three people knocked on my door. This time, I had invited them to supper.
+  say:
+  - {line: "So I went back to the village.", feel: calm, pause: 0.5}
+  - {line: "The baker first, because I owed him the least.", feel: calm, pause: 0.6}
+  - {line: "A few weeks, and that debt was gone.", feel: excited, pause: 0.7}
+  - {line: "Then his coins went to the blacksmith.", feel: calm, pause: 0.45}
+  - {line: "Then both went to the innkeeper.", feel: calm, pause: 0.9}
+  - {line: "By spring, the same three people knocked on my door.", feel: tense, pause: 1.0}
+  - {line: "This time, I had invited them to supper.", feel: warm}
 - id: turn
   chapter: "Your turn"
   bed: [fire, room]
   cues: ["write:scratch", "minimum:pop", "aim:coin", "cross:scratch+sparkle"]
-  say: >-
-    Now it is your turn. Tonight, write down every debt, with the smallest at the top.
-    Set the minimum on the others to pay by itself. Then aim every spare dollar at the first line, until you can cross it out.
+  say:
+  - {line: "Now it is your turn.", feel: warm, pause: 0.6}
+  - {line: "Tonight, write down every debt, with the smallest at the top.", feel: calm, pause: 0.5}
+  - {line: "Set the minimum on the others to pay by itself.", feel: calm, pause: 0.5}
+  - {line: "Then aim every spare dollar at the first line, until you can cross it out.", feel: excited}
 - id: close
   bed: [wind, night]
   cues: ["small:pop", "roll:crunch", "lantern:match+sparkle"]
-  say: >-
-    A snowball starts small enough to fit in one hand. Make yours today, and let it roll.
-    I will keep the lantern lit.
+  say:
+  - {line: "A snowball starts small enough to fit in one hand.", feel: calm, pause: 0.7}
+  - {line: "Make yours today, and let it roll.", feel: warm, pause: 0.9}
+  - {line: "I will keep the lantern lit.", feel: warm}
