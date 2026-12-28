@@ -301,7 +301,7 @@ const Fireside: React.FC<SceneP> = ({ c, dur }) => {
           <Star who="ezra" x={640} y={985} s={1.5} feel="happy" talk={f < dur - 24} look={0.7} pose={{ l: [30, 42], r: [22 + up * 74, 20 + up * 26] }} holdR={up > 0.02 ? <g transform={`translate(96 -84) scale(${up})`}><Cover s={0.62} r={5} /></g> : null} />
           {up > 0.3 ? <Glow x={860} y={560} r={360 * up} o={0.6} /> : null}
           <g transform="translate(230 720)"><path d="M0 -720V0" stroke="#8a5a2a" strokeWidth={6} /><Lantern s={1.3} /></g>
-          <Tag t={c[0]} x={1075} y={330} size={64} font="head" fill={RED} ink="#fff" out={c[1] + 60}>Ezra Wick</Tag></L>
+          <Tag t={c[0]} x={1075} y={330} size={64} font="head" fill={RED} ink="#fff" out={c[1] - 12}>Ezra Wick</Tag></L>
       </Library>
     </Stage>
   );
@@ -512,7 +512,7 @@ const Street: React.FC<SceneP> = ({ c, dur }) => {
   );
 };
 /** The same doorway as the first scene, in spring. */
-const Welcome: React.FC<SceneP> = ({ c, dur }) => {
+const Welcome: React.FC<SceneP> = ({ dur }) => {
   const f = useCurrentFrame();
   return (
     <Stage z={kf(f, [0, dur], [1.02, 1.12])} y={-10} x={kf(f, [0, dur], [-30, 20])}>

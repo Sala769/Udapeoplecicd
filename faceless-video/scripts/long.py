@@ -136,6 +136,22 @@ async def main():
     tall = book.get("shape") == "tall"
     card_after = None if tall else next((i for i, scene in enumerate(book["scenes"])
                                          if scene.get("type") == "remind" or scene.get("id") == "cta"), 0)
+    # `opening: {at: start}` plays the channel's opening before the hook, `{at: reminder}` plays it after
+    # the reminder in place of the series card. `line` is the text under the channel's name.
+    opening = book.get("opening")
+
+    def play_opening():
+        nonlocal audio
+        at = len(audio) / 2 / RATE
+        audio += b"\0" * (int(music.OPENING * RATE) * 2)  # the theme plays with the sounds, not with the voice
+        scenes.append({"start": round(at, 3), "end": round(len(audio) / 2 / RATE, 3), "reveals": [],
+                       "props": {"type": "opening", **{k: v for k, v in opening.items() if k == "line"}}})
+        effects.extend([(at, "signature"), (at + 0.2, "match"), (at + 1.0, "sparkle"), (at + 1.75, "whoosh"), (at + 2.3, "wave"),
+                        (at + 2.9, "paper"), (at + 5.3, "hoot")])
+        beds.extend([(at + 1.8, at + music.OPENING, "sea")])
+
+    if opening and opening["at"] == "start":
+        play_opening()
     performed = {} if "--draft" in sys.argv else perform(book, slug)
     with tempfile.TemporaryDirectory() as tmp:
         for n, scene in enumerate(book["scenes"]):
@@ -168,7 +184,9 @@ async def main():
                 # "word:thunder" or, for two sounds at once, "word:thunder+wave"
                 effects += [(t - 0.1, kind) for kind in (cue.split(":")[1] if ":" in cue else "pop").split("+")]
             beds += [(scenes[-1]["start"], scenes[-1]["end"], kind) for kind in scene.get("bed", [])]
-            if n == card_after:
+            if n == card_after and opening and opening["at"] == "reminder":
+                play_opening()
+            elif n == card_after:
                 at = len(audio) / 2 / RATE
                 audio += music.chime(book["theme"], CARD, RATE)
                 scenes.append({"start": round(at, 3), "end": round(len(audio) / 2 / RATE, 3), "reveals": [],
@@ -177,9 +195,14 @@ async def main():
     print()
 
     duration = len(audio) / 2 / RATE
-    ffmpeg(["-f", "s16le", "-ac", "1", "-ar", str(RATE), "-i", "-", "-af",
-            "loudnorm=I=-14:TP=-1.5:LRA=11", "-ar", str(RATE), "-b:a", "160k",
-            str(public / "voice.mp3")], bytes(audio))
+    # Level the voice without the opening's long silence, which would make the levelling drift.
+    raw = ["-f", "s16le", "-ac", "1", "-ar", str(RATE)]
+    gap = next((slice(*(int(s[k] * RATE) * 2 for k in ("start", "end")))
+                for s in scenes if s["props"].get("type") == "opening"), slice(0, 0))
+    level = ffmpeg([*raw, "-i", "-", "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", *raw, "-"],
+                   bytes(audio[:gap.start] + audio[gap.stop:]))
+    level = level[:gap.start] + bytes(audio[gap]) + level[gap.start:]
+    ffmpeg([*raw, "-i", "-", "-b:a", "160k", str(public / "voice.mp3")], level)
     if book.get("format") == "cinema":
         effects += [(s["start"] - 0.05, "whoosh") for s in scenes[1:]]
         music.write_effects(effects, duration, public / "sfx.mp3", SFX_GAIN, beds,

@@ -95,6 +95,33 @@ def chime(theme, seconds, rate):
     return (np.clip(x, -1, 1) * 32767).astype("<i2").tobytes()
 
 
+OPENING = 7.6  # seconds of the channel's opening, drawn in src/cinema/opening.tsx
+
+
+def signature(seconds):
+    """The channel's theme, the same in every video. A hush while the match is
+    struck, a rising figure as the lantern lights (1.0 s), a lift out over the bay (2.1 s) and the
+    full chord as the name lights up (4.0 s)."""
+    out, notes = np.zeros(int(seconds * SR)), np.zeros(int(seconds * SR))
+    for at, length, chord, gain in ((0.0, 2.9, (45, 52), 0.05), (2.0, 2.5, (41, 53, 57, 60, 64), 0.05),
+                                    (3.95, seconds - 3.95, (36, 48, 55, 60, 64, 67), 0.065)):
+        t = np.arange(int(length * SR)) / SR
+        swell = np.minimum(t / 0.7, 1) ** 1.5 * np.minimum((length - t) / (1.8 if at > 3 else 0.8), 1)
+        for note in chord:
+            for detune in (0.997, 1.0, 1.003):  # three slightly different strings per note
+                add(out, at, tone(hz(note) * detune, length, [(1, 1), (2, 0.45), (3, 0.25), (4, 0.12)]) * swell, gain / 3)
+    for at, note, gain in ((1.0, 69, 0.10), (1.27, 72, 0.11), (1.54, 76, 0.12), (2.08, 77, 0.15), (2.45, 76, 0.12),
+                           (2.72, 72, 0.12), (3.1, 74, 0.13), (3.55, 71, 0.12), (4.0, 72, 0.17), (4.0, 79, 0.11),
+                           (4.45, 76, 0.12), (4.75, 79, 0.13), (5.05, 84, 0.15)):
+        add(notes, at, bell(hz(note), 2.6, 0.9), gain)
+    out += echo(notes, 0.27, 0.35, 3)
+    t = np.arange(int(1.2 * SR)) / SR
+    for at, gain in ((2.02, 0.3), (3.98, 0.42)):  # a soft low drum
+        add(out, at, np.sin(2 * np.pi * (48 * t + 5 * (1 - np.exp(-t / 0.05)))) * np.exp(-t / 0.3), gain)
+    out *= np.minimum((len(out) - np.arange(len(out))) / (0.5 * SR), 1)
+    return np.tanh(out)
+
+
 def effect(kind):
     """One short sound, synthesised."""
     rng = np.random.default_rng(7)
@@ -112,6 +139,8 @@ def effect(kind):
         x = np.fft.irfft(spec, n)
         return x / np.abs(x).max() * shape(np.linspace(0, 1, n))
 
+    if kind == "signature":
+        return signature(OPENING)
     if kind == "whoosh":
         return 0.5 * noise(0.6, 300, 1800, lambda q: np.sin(np.pi * q) ** 2)
     if kind == "coin":
