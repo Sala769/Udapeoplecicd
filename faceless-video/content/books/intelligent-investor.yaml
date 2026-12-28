@@ -1,313 +1,147 @@
-theme: ledger
+format: cinema
+theme: harbor
 book: The Intelligent Investor
 author: Benjamin Graham
-voice: bm_george
-speed: "+5%"
 upload:
-  title: "Meet Mr. Market, Your Moodiest Business Partner | The Intelligent Investor"
+  title: "The Man Who Shouts Prices at Your Door | The Intelligent Investor"
   description: >
-    Benjamin Graham's classic explained in plain English: investing versus speculating, Mr. Market,
-    the defensive and enterprising investor, margin of safety, and a practical action plan.
-  hashtags: ["#TheIntelligentInvestor", "#ValueInvesting", "#BenjaminGraham", "#BookSummary", "#Investing"]
+    Every morning a man knocked on young Ezra Wick's door and shouted what his share of the harbour ferry was
+    worth. Ezra believed him, and it cost him nearly everything. Benjamin Graham's The Intelligent Investor has a
+    name for that man: Mr. Market. Investing against speculating, the defensive investor, the margin of safety and
+    why your own temper matters more than your IQ, told in our own words, with four things you can do this week.
+  hashtags: ["#TheIntelligentInvestor", "#BenjaminGraham", "#Investing", "#BookSummary", "#MrMarket"]
 shelf: 2
+opening: {at: reminder, line: "The Intelligent Investor"}
 scenes:
-- type: cover
-  chapter: "Intro: the teacher behind Buffett"
-  title: ""
-  art: scale
-  sub: "The Intelligent Investor"
-  by: "Benjamin Graham · the big ideas in 10 minutes"
-  thumb: {headline: "Meet Mr. Market", art: scale}
-  say: >-
-    In 1949, a professor and fund manager named Benjamin Graham published a book about how to invest without fooling yourself.
-    Warren Buffett, who studied under him, has called it the best book on investing ever written. It is called The Intelligent Investor.
-- type: remind
-  title: "Before we begin"
-  items:
-  - {do: like, at: "like"}
-  - {do: share, at: "share"}
-  - {do: subscribe, at: "subscribe"}
-  - {do: comment, at: "comment"}
-  say: >-
-    A quick reminder before we begin: like, share, subscribe, and leave a comment.
-- type: story
-  title: "Who was Benjamin Graham?"
-  arrows: true
-  items:
-  - {art: house, label: "His family fell into poverty when he was young"}
-  - {art: fire, label: "He lost heavily in the crash that began in 1929", color: bad}
-  - {art: book, label: "He built a method designed to survive the next one"}
-  say: >-
-    Graham knew what it was to lose money. His family fell into hardship after his father died.
-    Later, as a successful money manager, he suffered heavy losses in the crash that began in 1929.
-    So his method is not about getting rich quickly. It is about not being destroyed, and earning a satisfactory return with your eyes open.
-- type: quote
-  title: ""
-  art: brain
-  text: "Intelligence here means temperament, not IQ."
-  say: >-
-    By intelligent, Graham did not mean a high IQ. He meant patient, disciplined, willing to learn, and able to keep your emotions under control.
-    In his view, an ordinary person with that temperament can do better than a brilliant person without it.
-- type: chapter
-  chapter: "1. Investing versus speculating"
-  title: "Investing or speculating?"
-  num: "I"
-  art: magnifier
-  say: >-
-    Part one. Before anything else, know which game you are playing.
-- type: list
-  title: "Graham's test for an investment"
-  items:
-  - {art: magnifier, label: "Thorough analysis", detail: "You understand the business and its numbers"}
-  - {art: shield, label: "Safety of principal", detail: "You are protected against serious loss"}
-  - {art: coins, label: "An adequate return", detail: "Reasonable, not spectacular"}
-  say: >-
-    Graham gave a definition with three parts. An investment rests on thorough analysis. It promises safety for the money you put in. And it offers an adequate return.
-    Anything that fails that test is speculation.
-- type: compare
-  title: "Which one are you?"
-  left: {art: book, name: "Investor"}
-  right: {art: dice, name: "Speculator"}
-  rows:
-  - ["Buys part of a business", "Buys a moving price"]
-  - ["Asks what it is worth", "Asks where the price goes next"]
-  - ["A fall may be a bargain", "A fall is a disaster"]
-  say: >-
-    The investor sees a share as part ownership of a real business, and asks what that business is worth. The speculator sees a price that moves, and tries to guess where it goes next.
-    To the investor, a falling price may be a bargain. To the speculator, it is a disaster. Speculating is not forbidden. Just never call it investing, and only risk a small sum you can afford to lose.
-- type: chapter
-  chapter: "2. Mr. Market"
-  title: "Meet Mr. Market"
-  num: "II"
-  art: person
-  say: >-
-    Part two. This is the most famous idea in the book. Imagine you own a small share of a private business, and you have a very strange partner called Mr. Market.
-- type: mrmarket
-  title: "Your moody business partner"
-  items:
-  - {label: "He names a price every day", at: "day"}
-  - {label: "You are free to ignore him", at: "ignore"}
-  - {label: "Use him, don't obey him", at: "servant"}
-  say: >-
-    Every single day, Mr. Market turns up and names a price at which he will buy your share, or sell you more of his. Some days he is thrilled, sees nothing but blue skies, and asks a silly high price.
-    Other days he is terrified, and offers to sell to you for almost nothing. Meanwhile the business itself has hardly changed.
-    The beauty is that you can ignore him completely. He will be back tomorrow. He is there to be your servant, not your guide.
-- type: bars
-  title: "The grocer Mr. Market misjudged"
-  items:
-  - {label: "A and P share price, 1929 high", value: 494}
-  - {label: "Its low in 1938", value: 36}
-  say: >-
-    Graham gives a real example: the Great Atlantic and Pacific Tea Company, a huge grocery chain. Its shares reached 494 in 1929. By 1938 they had fallen to 36.
-    At that low, the market valued the whole business at less than its cash and other short term assets. In effect, the stores, the brand and the future profits came free.
-    Later the price soared again, far beyond reason in the other direction. The same company, two moods, wildly different prices.
-- type: list
-  title: "What this means for you"
-  items:
-  - {art: cross, label: "A lower price does not prove you were wrong"}
-  - {art: cross, label: "A higher price does not prove you were right"}
-  - {art: check, label: "Look at the business: earnings and dividends"}
-  - {art: check, label: "Buy more gladly when prices are low"}
-  say: >-
-    So a lower price does not prove you made a mistake, and a higher one does not prove you are a genius. Watch the business, its earnings and its dividends.
-    Treat panics as sales and manias as warnings. Graham's image, often repeated by Buffett, is that in the short run the market is a voting machine, but in the long run it is a weighing machine.
-- type: chapter
-  chapter: "3. The defensive investor"
-  title: "The defensive investor"
-  num: "III"
-  art: shield
-  say: >-
-    Part three. Graham splits investors into two types. First, the defensive investor, who wants good results with little effort and few worries.
-- type: donut
-  title: "Graham's simple split"
-  center: "50 / 50 start"
-  items:
-  - {label: "High quality bonds", value: 50}
-  - {label: "Strong common stocks", value: 50}
-  say: >-
-    For this person, Graham suggests splitting money between high quality bonds and strong stocks, starting around half and half.
-    You may shift it, but never below a quarter or above three quarters in stocks. Then you rebalance. After a big rise you sell some shares, and after a big fall you buy some.
-    That forces you to do the opposite of the crowd, without any forecasting.
-- type: compare
-  title: "The quiet enemy: inflation"
-  left: {art: bank, name: "Bonds"}
-  right: {art: chart, name: "Stocks"}
-  rows:
-  - ["Fixed payments", "Profits can rise with prices"]
-  - ["Steadier in a panic", "Swing much more"]
-  - ["Hurt by rising prices", "Some protection, no guarantee"]
-  say: >-
-    Why hold both? Bonds pay a fixed amount and are usually steadier, but rising prices quietly eat what those payments can buy. Stocks can offer some protection, because company sales and profits can rise with prices.
-    But Graham warns that the protection is far from automatic. Since neither one is safe in every world, he wants you to own some of each.
-- type: list
-  title: "Screening a stock: the business"
-  items:
-  - {art: bank, label: "Large and financially strong", detail: "Assets comfortably above short term debts"}
-  - {art: calendar, label: "A long record", detail: "Profits for 10 years, dividends for 20"}
-  - {art: chart, label: "Some growth", detail: "Earnings up by at least a third in a decade"}
-  - {art: book, label: "Diversify", detail: "Own roughly 10 to 30 companies"}
-  say: >-
-    If defensive investors pick individual stocks, Graham wants strict tests. The company should be large and financially strong. It should have earned a profit in each of the past ten years, and paid dividends without a break for twenty.
-    Its earnings should have grown by at least a third over a decade. And you should own somewhere between ten and thirty such companies, so that no single mistake can sink you.
-- type: stat
-  title: "And never overpay"
-  art: scale
-  value: 22.5
-  plain: true
-  label: "Price to earnings times price to book should stay under this"
-  say: >-
-    Then comes price. Do not pay more than about fifteen times average earnings, or more than one and a half times the company's book value.
-    As a combined rule, multiply the two, and keep the result under 22.5. The exact numbers belong to his era. The principle is that even a wonderful company can be a bad investment at a silly price.
-- type: flow
-  title: "Buy on a schedule"
-  steps:
-  - {art: calendar, label: "Same amount each month"}
-  - {art: chart, label: "Prices high: you buy fewer shares"}
-  - {art: warning, label: "Prices low: you buy more shares"}
-  - {art: piggy, label: "No forecasting required"}
-  say: >-
-    Graham also praised investing a fixed amount at regular intervals. When prices are high, your money buys fewer shares. When prices are low, it buys more.
-    You do not have to guess the best moment, and you are protected from pouring everything in at the top.
-- type: chapter
-  chapter: "4. The enterprising investor"
-  title: "The enterprising investor"
-  num: "IV"
-  art: magnifier
-  say: >-
-    Part four. The enterprising investor is willing to treat investing like a serious business, with real time and study, in the hope of doing somewhat better.
-- type: story
-  title: "Where Graham looked for bargains"
-  items:
-  - {art: umbrella, label: "Large companies that are out of favour"}
-  - {art: bag, label: "Firms selling for less than their assets justify"}
-  - {art: key, label: "Special situations such as mergers"}
-  - {art: warning, label: "Avoid: hot new issues and fashion stocks", color: bad}
-  say: >-
-    He looked in unpopular places. Large companies that had fallen out of favour. Firms trading for less than their solid assets would justify. Special situations, such as mergers.
-    And he warned against hot new share offerings and fashionable growth stocks priced for perfection, where one disappointment can be very costly. Half hearted effort is the worst choice. Either stay defensive, or do the work.
-- type: list
-  title: "Be careful who you listen to"
-  items:
-  - {art: phone, label: "Market forecasts", detail: "Confident, frequent, often wrong"}
-  - {art: briefcase, label: "Sales advice", detail: "Ask how the adviser gets paid"}
-  - {art: fire, label: "New share offerings", detail: "Sold when sellers like the price"}
-  - {art: chart, label: "Past performance", detail: "A great record can fade"}
-  say: >-
-    Graham is sceptical of easy guidance. Market forecasts sound confident and are often wrong. Ask anyone who recommends something how they are paid for it.
-    Be especially careful with new share offerings, which tend to appear when sellers think prices are generous. And remember that even well run funds find it hard to stay ahead, partly because success attracts more money than they can use well.
-- type: story
-  title: "A telling twist: GEICO"
-  arrows: true
-  items:
-  - {art: car, label: "1948: Graham's firm buys a big stake in an insurer"}
-  - {art: chart, label: "The company grows enormously"}
-  - {art: coins, label: "That one holding outearns many clever trades"}
-  say: >-
-    There is a humbling footnote. In 1948, Graham's firm put a large part of its money into a car insurer called GEICO. The company went on to grow enormously.
-    Graham admitted that this single decision earned more than many of their careful specialist operations. Even the master said that luck and preparation are hard to separate.
-- type: chapter
-  chapter: "5. Margin of safety"
-  title: "Margin of safety"
-  num: "V"
-  art: shield
-  say: >-
-    Part five. If Graham had to boil sound investing down to three words, they would be: margin of safety.
-- type: bridge
-  title: "Buy with room to be wrong"
-  items:
-  - {big: "100", label: "what you estimate it is worth"}
-  - {big: "65", label: "the price you are willing to pay"}
-  - {big: "35", label: "your cushion against mistakes"}
-  say: >-
-    A bridge that must carry ten tonnes should be built to hold far more. In the same way, if you estimate that a business is worth 100, do not pay 100. Wait until you can pay perhaps 65 or 70.
-    The gap protects you if your estimate was too hopeful, if the economy turns, or if you are simply unlucky. The cheaper you buy, the less you need the future to be kind.
-- type: stat
-  title: "A worked example"
-  art: house
-  value: 60000
-  prefix: ""
-  label: "Dollars a year earned by a bakery. At 15 times earnings, it is worth about 900,000"
-  say: >-
-    Here is an invented example. A local bakery reliably earns 60,000 dollars a year. At fifteen times earnings, you might call it worth about 900,000.
-    If the owner asks 1.5 million, you are paying for a hope that profits will soar. If a gloomy owner offers it for 600,000, you have room to be wrong. Same bakery, same ovens. Only the price has changed, and the price decides your risk.
-- type: bars
-  title: "Why avoiding big losses matters"
-  suffix: "%"
-  items:
-  - {label: "Gain needed after a 10% loss", value: 11}
-  - {label: "After a 25% loss", value: 33}
-  - {label: "After a 50% loss", value: 100}
-  - {label: "After a 75% loss", value: 300}
-  say: >-
-    Here is why that matters, in simple arithmetic. After a 10 percent loss, you need about 11 percent to recover. After 25 percent, you need 33. After losing half, you need to double your money.
-    And after losing three quarters, you need a 300 percent gain just to get back to where you began.
-- type: chapter
-  chapter: "6. The hardest part: yourself"
-  title: "You are the problem"
-  num: "VI"
-  art: brain
-  say: >-
-    Part six. Graham wrote that the investor's chief problem, and even worst enemy, is likely to be themselves.
-- type: timeline
-  title: "The crowd's cycle"
-  events:
-  - {art: chart, label: "Rise", detail: "Prices climb and people feel clever"}
-  - {art: fire, label: "Mania", detail: "Everyone buys, any price seems fine"}
-  - {art: warning, label: "Crash", detail: "Fear takes over and people sell"}
-  - {art: coins, label: "Bargains", detail: "The prepared buyer finds value"}
-  say: >-
-    The cycle repeats. Prices rise and people feel clever. The mania arrives and any price seems acceptable.
-    Then comes the crash, and people sell exactly when things are cheap. The intelligent investor tries to stand slightly apart, and is prepared to buy when others are selling in despair.
-- type: list
-  title: "Invest like you run a business"
-  items:
-  - {art: book, label: "Know what you are doing", detail: "Understand the thing you buy"}
-  - {art: magnifier, label: "Watch who runs it", detail: "You are a part owner"}
-  - {art: scale, label: "Trust calculation", detail: "Not optimism"}
-  - {art: key, label: "Have courage", detail: "Act on sound facts, even against the crowd"}
-  say: >-
-    Graham ends by saying investment is most intelligent when it is most businesslike. Know what you are doing. As a part owner, pay attention to how management treats shareholders.
-    Do not take a risk unless the numbers give you a reasonable chance of profit. And once your facts and reasoning are sound, have the courage to act, even when the crowd disagrees. You are not right or wrong because others agree with you.
-- type: compare
-  title: "What has aged, what has not"
-  left: {art: check, name: "Still powerful"}
-  right: {art: calendar, name: "Dated"}
-  rows:
-  - ["Mr. Market", "Exact price ratios"]
-  - ["Margin of safety", "Bond and tax examples"]
-  - ["Temperament first", "Cheap stocks are harder to find"]
-  say: >-
-    To be fair, parts of the book show their age. The exact ratios, bond examples and tax details belong to another time, and obvious bargains are harder to find now.
-    It is also a dense read. Look for the modern commentary by Jason Zweig, and if time is short, start with the chapters on Mr. Market and margin of safety, which Buffett has singled out.
-- type: action
-  chapter: "Your action plan"
-  title: "Set your rules"
-  kicker: "Action plan"
-  items:
-  - "Decide honestly: defensive or enterprising"
-  - "Choose a stock and bond split between 25% and 75%"
-  - "Automate a fixed monthly investment"
-  - "Pick one date a year to rebalance"
-  say: >-
-    Here is how to use this. First, decide honestly whether you are defensive or enterprising. For most people, defensive is the right answer, and a broad low cost index fund is today's easiest way to do it.
-    Second, choose your split between stocks and bonds, and write it down. Third, automate a fixed monthly amount. Fourth, pick one date each year to rebalance.
-- type: action
-  title: "Before you ever buy a single stock"
-  kicker: "Action plan"
-  items:
-  - "Read the annual report, and explain how it makes money"
-  - "Estimate what it is worth before looking at the price"
-  - "Demand a margin of safety"
-  - "Write down why you bought, and what would change your mind"
-  - "Keep speculation under 10% of your money"
-  say: >-
-    And if you buy individual companies, read the annual report and explain in two sentences how the business makes money. Estimate its worth before you look at the price. Demand a margin of safety.
-    Write down why you bought, and what would change your mind. And if you must speculate, keep it in a separate pot, no more than a tenth of your money.
-- type: quote
-  chapter: "Closing"
-  title: ""
-  art: scale
-  text: "Price is what Mr. Market shouts. Value is what you work out."
-  say: >-
-    The whole book comes down to this. Price is what Mr. Market shouts at you. Value is what you work out calmly for yourself.
-    Keep a margin between the two. This was education, not personal financial advice. Thank you for watching.
+- id: knock
+  chapter: "The man at my door"
+  lead: 1.4
+  open: knock
+  bed: [sea, birds]
+  cues: ["knocked:knock", "number:bell", "quarter:wave", "coins:coin", "happiest:sparkle", "hundred:bell+coin", "gold:sparkle", "borrowed:paper", "share:coin+thud"]
+  say:
+  - {line: "Every morning, a man knocked on my door, and shouted a number.", feel: tense, pause: 0.7}
+  - {line: "I owned a quarter of the old harbour ferry. So did he.", feel: calm, pause: 0.5}
+  - {line: "And every day he told me what my piece was worth. Sixty coins! Fifty eight! Sixty one!", feel: excited, pause: 0.7}
+  - {line: "Then came a sunny week, and he was the happiest man alive.", feel: warm, pause: 0.4}
+  - {line: "A hundred coins! This ferry will be made of gold!", feel: excited, pause: 0.6}
+  - {line: "I believed him. I borrowed what I could, and bought his share too.", feel: wry}
+- id: rain
+  bed: [rain, tension]
+  cues: ["rained:thunder", "ruined:thunder+knock", "sink:creak", "Twenty:bell", "sold:coin+thud", "harbour:steps", "same:bell", "passengers:steps", "nothing:wind", "man:knock"]
+  say:
+  - {line: "Then it rained for nine days.", feel: tense, pause: 0.6}
+  - {line: "We are ruined, he wailed. Ruined! She will sink! Twenty coins, and not one more!", feel: excited, pause: 0.7}
+  - {line: "He was so frightened that I was frightened too. So I sold it all to him. For twenty.", feel: sad, pause: 1.0}
+  - {line: "Next morning I walked down to the harbour. And there was the ferry. The same boat. The same passengers. The same coins in the box.", feel: calm, pause: 0.8}
+  - {line: "The ferry had not changed. Nothing had, except his mood.", feel: sad, pause: 0.8}
+  - {line: "So who was that man? And why on earth did I listen to him?", feel: tense}
+- id: cta
+  bed: [birds]
+  hold: 1.6
+  cues: ["Now:knock", "Like:bell+pop", "Comment:bell+pop", "Share:bell+pop", "Subscribe:bell+sparkle", "free:coin"]
+  say:
+  - {line: "Now what is he shouting?", feel: wry, pause: 0.4}
+  - {line: "Like! Comment! Share! Subscribe!", feel: excited, pause: 0.5}
+  - {line: "Well. For once his price is fair. It is free.", feel: wry}
+- id: fireside
+  chapter: "The book I needed"
+  bed: [fire, night]
+  cues: ["Ezra:match", "book:sparkle", "1949:paper", "poor:creak", "crash:break", "destroyed:thud", "Buffett:bell"]
+  say:
+  - {line: "I am Ezra Wick, and this is the book that told me who he was.", feel: warm, pause: 0.5}
+  - {line: "The Intelligent Investor, by Benjamin Graham. He published it in 1949, and he had earned every page.", feel: calm, pause: 0.6}
+  - {line: "His family turned poor after his father died. Then he lost heavily in the great crash.", feel: sad, pause: 0.6}
+  - {line: "So he did not ask how to get rich fast. He asked how never to be destroyed again.", feel: tense, pause: 0.6}
+  - {line: "Warren Buffett was his student. He calls it by far the best book on investing ever written.", feel: warm}
+- id: temper
+  chapter: "Investor or gambler"
+  bed: [room]
+  cues: ["intelligent:pop", "clever:paper", "temper:thud", "three:pop", "study:paper", "safe:knock", "fair:coin", "speculation:horn", "forbidden:pop", "name:match"]
+  say:
+  - {line: "When Graham says intelligent, he does not mean clever. He means patient, and able to hold your temper.", feel: calm, pause: 0.7}
+  - {line: "And he has a test with three parts. You study it carefully. Your money is reasonably safe. And you expect a fair return, not a miracle.", feel: calm, pause: 0.6}
+  - {line: "Miss any one of those, and it is speculation.", feel: tense, pause: 0.6}
+  - {line: "That is not forbidden. Just keep it small, and never call it by the wrong name.", feel: wry}
+- id: market
+  chapter: "Meet Mr. Market"
+  bed: [birds, room]
+  cues: ["Market:bell+knock", "partner:pop", "price:bell", "sunny:sparkle", "gloomy:thunder", "ignore:creak", "back:knock", "servant:sparkle", "guide:pop"]
+  say:
+  - {line: "Now, the man at my door. Graham gives him a name. Mr. Market.", feel: excited, pause: 0.7}
+  - {line: "He says, imagine you own part of a business, and you have a very moody partner. Every day he names a price. He will buy your piece, or sell you more of his.", feel: calm, pause: 0.6}
+  - {line: "On sunny days, the price is silly. On gloomy days, he gives it away.", feel: wry, pause: 0.7}
+  - {line: "But here is the beautiful part. You may ignore him. He will not mind. He will be back tomorrow.", feel: warm, pause: 0.7}
+  - {line: "He is there to be your servant. Not your guide.", feel: tense}
+- id: grocer
+  chapter: "The shop that cost less than its cash"
+  bed: [night]
+  cues: ["real:paper", "grocery:bell", "494:sparkle", "1938:rumble", "36:break", "whole:coin", "bills:paper", "shops:pop", "free:sparkle", "vote:pop", "weighed:thud"]
+  say:
+  - {line: "It sounds like a fairy tale, so Graham shows a real one.", feel: calm, pause: 0.5}
+  - {line: "A and P was a giant American grocery chain. In 1929, one share cost as much as 494 dollars.", feel: calm, pause: 0.5}
+  - {line: "By 1938 you could buy it for 36.", feel: tense, pause: 0.8}
+  - {line: "At that price, the whole company cost less than the cash and goods it held, after paying its bills. The shops, the name and the future came for free!", feel: excited, pause: 0.7}
+  - {line: "That is Mr. Market on a gloomy day. In the short run, people vote. In the long run, the business is weighed.", feel: calm}
+- id: defend
+  chapter: "The defensive investor"
+  bed: [birds]
+  cues: ["defensive:knock", "half:pop", "bonds:paper", "quarter:creak", "once:bell", "sell:coin", "buy:coin", "same:coin", "cheap:sparkle", "index:pop"]
+  say:
+  - {line: "So what should you own? Graham says most people should be defensive investors. Good results, little effort, few worries.", feel: calm, pause: 0.6}
+  - {line: "Start with about half in strong companies, and half in safe bonds. You may lean either way, but never go below a quarter in one of them.", feel: calm, pause: 0.6}
+  - {line: "Then, once in a while, set it level again. That makes you sell a little of what went up, and buy a little of what went down. No fortune teller needed!", feel: excited, pause: 0.6}
+  - {line: "And put in the same amount every month. When shares are cheap, your coins simply buy more of them.", feel: warm, pause: 0.5}
+  - {line: "Today, a broad index fund does most of that work for you.", feel: calm}
+- id: safety
+  chapter: "The margin of safety"
+  bed: [sea, wind]
+  cues: ["three:pop", "Margin:bell", "ferry:wave", "forty:steps", "twenty:splash", "worth:pop", "sixty:coin", "gap:sparkle", "wrong:thunder", "Lose:break", "double:thud"]
+  say:
+  - {line: "If Graham had to put his whole craft into three words, these are the three. Margin of safety.", feel: tense, pause: 0.7}
+  - {line: "A good ferry that can carry forty people sails with twenty. Not because the captain is afraid. Because the sea is the sea.", feel: warm, pause: 0.7}
+  - {line: "Prices work the same way. If you think something is worth a hundred, do not pay a hundred. Wait until you can pay sixty five.", feel: calm, pause: 0.6}
+  - {line: "That gap is there for the day you are wrong. And you will be wrong.", feel: wry, pause: 0.7}
+  - {line: "It matters, because losses are cruel. Lose half your money, and you must double what is left, just to get back to where you began.", feel: sad}
+- id: mirror
+  chapter: "Your worst enemy"
+  bed: [night, room]
+  cues: ["enemy:creak", "banker:pop", "mirror:sparkle", "clever:bell", "mad:horn", "crash:break", "bottom:thud", "luck:sparkle", "one:coin", "more:coin+sparkle", "prepared:match"]
+  say:
+  - {line: "And then the hardest page. Your worst enemy is not a banker, and not a crash. Graham says it is most likely the person in the mirror.", feel: tense, pause: 0.7}
+  - {line: "Prices rise, and we feel clever. They go mad, and we join in. Then comes the crash, and we sell at the very bottom.", feel: excited, pause: 0.7}
+  - {line: "Even the master needed some luck. In 1948 he put about a quarter of his fund into one insurance company, against his own habits. It earned more than all his other work put together.", feel: calm, pause: 0.6}
+  - {line: "He told that story on himself. Luck comes, he said, but mostly to people who are prepared.", feel: warm}
+- id: out
+  chapter: "How I answered the door"
+  bed: [sea, birds]
+  cues: ["ferry:wave", "counted:pop", "box:coin", "sixty:pop", "door:hammer", "hundred:knock+bell", "good:creak", "rain:thunder", "Twenty:knock+bell", "margin:pop", "take:coin+sparkle", "lantern:match", "tea:pop"]
+  say:
+  - {line: "So this is what I did. I did not go back to the door. I went back to the ferry.", feel: calm, pause: 0.5}
+  - {line: "For a month I counted the passengers. I counted the coins in the box. And I worked out what a quarter was really worth. About sixty coins.", feel: calm, pause: 0.6}
+  - {line: "I wrote that number down, and nailed it to the inside of my door.", feel: tense, pause: 0.8}
+  - {line: "Then he came. A hundred coins! I looked at my number, and I wished him a good morning.", feel: wry, pause: 0.7}
+  - {line: "Autumn came, and the rain, and there he was again, soaked and weeping. Twenty! Take it, take it all!", feel: excited, pause: 0.7}
+  - {line: "Sixty, said my door. Twenty, said the man. That is a fine margin of safety.", feel: wry, pause: 0.6}
+  - {line: "I will take it, I said. And the lantern in my window caught light.", feel: warm, pause: 0.7}
+  - {line: "He still knocks, you know. These days I make him tea.", feel: warm}
+- id: turn
+  chapter: "Your turn"
+  bed: [fire, room]
+  cues: ["turn:pop", "One:pop", "Two:pop", "Three:pop", "Four:pop", "single:paper", "price:coin", "exact:creak", "easy:sparkle"]
+  say:
+  - {line: "Now it is your turn. Four small things.", feel: warm, pause: 0.6}
+  - {line: "One. Decide how much you want in shares and how much in something steadier, and write it down.", feel: calm, pause: 0.6}
+  - {line: "Two. Set up the same small amount every month, on a day you never have to think about.", feel: calm, pause: 0.6}
+  - {line: "Three. Pick one day a year to set it level. Put it in your calendar now.", feel: calm, pause: 0.6}
+  - {line: "Four. Look at prices less often. If he shouts, you do not have to open.", feel: wry, pause: 0.7}
+  - {line: "And if you ever buy a single company, write down what you think it is worth, before you look at the price.", feel: tense, pause: 0.6}
+  - {line: "The book is old, and its exact numbers have aged. The temper has not. And I will be fair with you, none of this makes you rich by Friday. It only makes it easy to stay.", feel: calm}
+- id: close
+  bed: [sea, night]
+  hold: 3.4
+  cues: ["Price:bell", "Value:sparkle", "margin:pop", "knock:knock", "lantern:match"]
+  say:
+  - {line: "Price is what he shouts. Value is what you count for yourself.", feel: calm, pause: 0.7}
+  - {line: "Keep a margin between the two.", feel: calm, pause: 0.7}
+  - {line: "And let him knock. I will keep the lantern lit.", feel: warm}

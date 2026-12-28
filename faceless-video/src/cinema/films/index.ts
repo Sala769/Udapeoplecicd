@@ -2,6 +2,7 @@ import type { SceneP } from "../Film";
 import ezra from "./ezra";
 import makeover from "./makeover";
 import makeoverSample from "./makeover-sample";
+import intelligent from "./intelligent";
 import nextDoor from "./next-door";
 import zero from "./zero";
 import oneUp from "./one-up";
@@ -14,6 +15,7 @@ export type Film = Record<string, React.FC<SceneP>>;
 export const FILMS: Record<string, Film> = {
   "meet-ezra": ezra,
   "psychology-of-money": psychology,
+  "intelligent-investor": intelligent,
   "rich-dad-poor-dad": richDad,
   "total-money-makeover": makeover,
   "total-money-makeover-sample": makeoverSample,

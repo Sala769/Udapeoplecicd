@@ -25,7 +25,7 @@ const boyB: Outfit = { skin: "#E3AE88", hair: "#4A3428", style: "part", top: "#C
 /** A few iron links, for the ball called debt. */
 const Chain: React.FC<{ n: number }> = ({ n }) => <g fill="none" stroke="#5A4E70" strokeWidth={13}>{range(n).map((i) => <ellipse key={i} cx={i * 44} rx={30} ry={i % 2 ? 9 : 19} />)}</g>;
 const SMALL: C3 = ["#141B45", "#38507E", "#E0A47A"];
-const Wood: React.FC<{ c?: string }> = ({ c = "#4B2F33" }) => <L d={0.3}><rect x={-500} y={-400} width={3000} height={2000} fill={c} />{range(14).map((i) => <path key={i} d={`M-500 ${-60 + i * 104}H2500`} stroke={dark(c, 0.25)} strokeWidth={7} opacity={0.7} />)}</L>;
+export const Wood: React.FC<{ c?: string }> = ({ c = "#4B2F33" }) => <L d={0.3}><rect x={-500} y={-400} width={3000} height={2000} fill={c} />{range(14).map((i) => <path key={i} d={`M-500 ${-60 + i * 104}H2500`} stroke={dark(c, 0.25)} strokeWidth={7} opacity={0.7} />)}</L>;
 const Cover: React.FC<{ x?: number; y?: number; s?: number; r?: number }> = ({ x = 0, y = 0, s = 1, r = 0 }) => <Book x={x} y={y} s={s} r={r} c="#1F3F6E" title="The Psychology of Money" by="Morgan Housel" art={<g transform="translate(0 22)"><path d="M-54 56Q-60 30 -44 14Q-74 -26 -34 -62Q14 -92 52 -54Q72 -30 60 2L74 28L56 32V52Q50 62 30 58V72H-54Z" fill="#F6E7C5" /><Coin x={6} y={-18} s={0.9} /></g>} />;
 
 /* ================= 4. the book I needed ================= */
@@ -513,7 +513,7 @@ const Morning: React.FC<SceneP> = ({ c, dur }) => {
 };
 
 /* ================= 12. your turn ================= */
-const Point: React.FC<SceneP> = ({ dur }) => {
+export const Point: React.FC<SceneP> = ({ dur }) => {
   const f = useCurrentFrame();
   return (
     <Stage z={kf(f, [0, dur], [1.02, 1.14])}>
@@ -521,20 +521,22 @@ const Point: React.FC<SceneP> = ({ dur }) => {
     </Stage>
   );
 };
-const STEPS: [string, string, React.ReactNode][] = [
+/** Four steps for a notebook page: the line, a small note and an icon. */
+export type Steps = [string, string, React.ReactNode][];
+const STEPS: Steps = [
   ["For me, enough is...", "one sentence", <g key="a"><Paper d="M-50 -40H50V26H0L-26 52V26H-50Z" fill="#7C52D9" lift={5} dir={1} /><path d="M-28 -16H28M-28 4H12" stroke="#fff" strokeWidth={8} strokeLinecap="round" /></g>],
   ["How much did I keep?", "last month", <g key="b" transform="scale(.8)"><Coin s={1.3} /></g>],
   ["Send some on payday", "even a little", <g key="c"><Paper d={rr(-52, -44, 104, 92, 12)} fill="#fff" lift={5} dir={1} /><path d="M-52 -18V-32Q-52 -44 -40 -44H40Q52 -44 52 -32V-18Z" fill={RED} /><Coin y={18} s={0.6} /></g>],
   ["Fill the winter jar", "1, then 3, then 6 months", <g key="d" transform="translate(0 46)"><Paper d="M-44 0V-76Q-44 -90 -30 -90H30Q44 -90 44 -76V0Z" fill="#BFE0EC" lift={5} dir={1} /><Coin x={-16} y={-22} s={0.45} /><Coin x={18} y={-22} s={0.45} /><Coin x={0} y={-52} s={0.45} /></g>],
 ];
-const Notebook: React.FC<SceneP> = ({ c, dur }) => {
+export const Notebook: React.FC<SceneP & { steps: Steps }> = ({ c, dur, steps }) => {
   const f = useCurrentFrame();
   const cur = f < c[2] - 8 ? 0 : f < c[3] - 8 ? 1 : f < c[4] - 8 ? 2 : 3;
   const y = [330, 510, 690, 870];
   return (
     <Stage z={kf(f, [0, c[2], c[3], c[4], dur], [1.16, 1.12, 1.12, 1.14, 1.04])} x={kf(f, [0, dur], [-30, 10])} y={kf(f, [0, c[2] - 8, c[2] + 12, c[3] - 8, c[3] + 12, c[4] - 8, c[4] + 12, dur], [-70, -70, -20, -20, 40, 40, 70, 10])}>
       <Wood c="#5E3A2A" /><L><Glow x={1650} y={200} r={1300} o={0.75} flicker /><g transform="rotate(-1.2 860 560)"><Paper d="M270 90H1480V1060H270Z" fill="#FFF9EA" lift={22} dir={1} /><path d="M430 90V1060" stroke="#F0B0A8" strokeWidth={5} />{range(6).map((i) => <path key={i} d={`M270 ${240 + i * 180 - 0}H1480`} stroke="#D8E3EE" strokeWidth={4} />)}<T x={900} y={170} size={92} font="hand" fill="#4A2A2E">This week</T>
-        {STEPS.map(([a, b, art], i) => { const t = c[i + 1] - 2, w = R(f, t + 4, 26); return f > t ? <g key={a}><Pop t={t} x={350} y={y[i]} spin={-60}>{art}</Pop><clipPath id={`ps${i}`}><rect x={440} y={y[i] - 90} width={1040 * w} height={180} /></clipPath><g clipPath={`url(#ps${i})`}><T x={480} y={y[i] - 22} size={84} font="hand" anchor="start" fill="#33304E">{a}</T><T x={484} y={y[i] + 46} size={44} font="body" anchor="start" fill="#8A6A5E">{b}</T></g>{i < cur ? <Check x={1390} y={y[i]} t={c[i + 2] - 10} s={0.9} /> : null}</g> : null; })}</g>
+        {steps.map(([a, b, art], i) => { const t = c[i + 1] - 2, w = R(f, t + 4, 26); return f > t ? <g key={a}><Pop t={t} x={350} y={y[i]} spin={-60}>{art}</Pop><clipPath id={`ps${i}`}><rect x={440} y={y[i] - 90} width={1040 * w} height={180} /></clipPath><g clipPath={`url(#ps${i})`}><T x={480} y={y[i] - 22} size={84} font="hand" anchor="start" fill="#33304E">{a}</T><T x={484} y={y[i] + 46} size={44} font="body" anchor="start" fill="#8A6A5E">{b}</T></g>{i < cur ? <Check x={1390} y={y[i]} t={c[i + 2] - 10} s={0.9} /> : null}</g> : null; })}</g>
         <g transform={`translate(${kf(f, [c[cur + 1], c[cur + 1] + 30], [480, 1120])} ${y[cur] + 10 + osc(f, 6, f < c[cur + 1] + 30 ? 7 : 0)}) rotate(36)`}><Paper d="M-16 -40H16V-420H-16Z" fill="#F2B632" lift={16} dir={1} /><path d="M-16 -40L0 6L16 -40Z" fill="#F6E0B8" /><path d="M-6 -12L0 6L6 -12Z" fill="#231a2b" /><rect x={-16} y={-454} width={32} height={36} fill="#E8879A" /></g><g transform="translate(1690 560)"><Star who="otto" y={440} s={0.95} feel="happy" look={-0.8} /></g></L><L d={0}><Embers n={14} /></L>
     </Stage>
   );
@@ -587,7 +589,7 @@ const film: Film = {
   stay: (p) => <Cuts {...p} shots={[[0, Livermore], [p.c[5] - 24, Bridge], [p.c[7] - 22, Shelter], [p.c[9] - 44, Ride]]} />,
   hidden: (p) => <Cuts {...p} shots={[[0, Blush], [p.c[1] - 50, Hotel], [p.c[5] - 78, Ghost], [p.c[7] - 14, Iceberg], [p.c[10] - 116, Gap], [p.c[11] - 70, Morning]]} />,
   out: (p) => <Cuts {...p} shots={[[0, FishCart], [p.c[3] - 84, Lesson], [p.c[4] - 50, EnoughWall], [p.c[8] - 52, Fifth], [p.c[10] - 44, ThreeBoats], [p.c[12] - 76, SecondWinter], [p.c[13] - 34, Hearth]]} />,
-  turn: (p) => <Cuts {...p} shots={[[0, Point], [p.c[1] - 14, Notebook], [p.c[5] - 60, Later], [p.c[8] - 150, OneCoin]]} />,
+  turn: (p) => <Cuts {...p} shots={[[0, Point], [p.c[1] - 14, (q) => <Notebook {...q} steps={STEPS} />], [p.c[5] - 60, Later], [p.c[8] - 150, OneCoin]]} />,
   close: (p) => <Cuts {...p} shots={[[0, GoldOff], [p.c[2] - 14, Three], [p.c[5] - 50, Night]]} />,
   thumb: () => (
     <Stage z={1.02}>

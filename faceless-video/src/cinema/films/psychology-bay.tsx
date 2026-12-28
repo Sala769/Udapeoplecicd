@@ -351,16 +351,17 @@ export const GoldOff: React.FC<SceneP> = ({ c, dur }) => {
     </Stage>
   );
 };
-export const Night: React.FC<SceneP> = ({ c, dur }) => {
+export const Night: React.FC<SceneP & { children?: React.ReactNode }> = ({ c, dur, children }) => {
   const f = useCurrentFrame();
-  const on = S(f, c[5] - 2, 12);
+  const lit = c[c.length - 1];
+  const on = S(f, lit - 2, 12);
   return (
     <Stage z={kf(f, [0, dur], [1.2, 1])} x={kf(f, [0, dur], [-90, 0])} y={kf(f, [0, dur], [70, 0])}>
       <L d={0}><Sky c={NIGHT} /><Stars n={130} h={760} /></L><L d={0.1}><Moon x={330} y={210} r={70} /></L><L d={0.4}><Town y={850} c="#2C2F5E" lit={0.3 + on * 0.5} s={0.5} x={-60} n={12} /><Haze y={850} c="#8FB0DC" o={0.5} /></L>
       <L d={0.7}><Water y={850} a={8} n={3} c={["#31608E", "#1C3C6A"]} /><Shine x={330} y={870} n={8} c="#F4EBCB" /></L>
-      <L><Lighthouse x={1500} y={960} s={1.12} lit={on} a={190 - R(f, c[5], dur - c[5]) * 34} /><Paper d="M-500 1010Q700 930 1270 950T2600 990V1700H-500Z" fill="#23264A" lift={12} />
-        <Glow x={960} y={780} r={620 * on} o={0.85} flicker /><Star who="ezra" x={800} y={1000} s={1.36} feel="happy" talk={f < c[5] + 24} look={0.4} pose={{ l: [18, 8], r: [f > c[5] - 12 ? 104 : 50, 16] }} holdR={<Lantern s={1.2} lit={on} />} /><Star who="otto" x={500} y={1005} s={0.82} feel={on > 0.5 ? "joy" : "calm"} look={0.8} />
-        <g opacity={R(f, c[5] + 40, 14)}><T x={960} y={84} size={36} fill="#C6D4F4">This is education, not personal financial advice.</T></g></L>
+      <L><Lighthouse x={1500} y={960} s={1.12} lit={on} a={190 - R(f, lit, dur - lit) * 34} /><Paper d="M-500 1010Q700 930 1270 950T2600 990V1700H-500Z" fill="#23264A" lift={12} />
+        <Glow x={960} y={780} r={620 * on} o={0.85} flicker /><Star who="ezra" x={800} y={1000} s={1.36} feel="happy" talk={f < lit + 24} look={0.4} pose={{ l: [18, 8], r: [f > lit - 12 ? 104 : 50, 16] }} holdR={<Lantern s={1.2} lit={on} />} /><Star who="otto" x={500} y={1005} s={0.82} feel={on > 0.5 ? "joy" : "calm"} look={0.8} />
+        <g opacity={R(f, lit + 40, 14)}><T x={960} y={84} size={36} fill="#C6D4F4">This is education, not personal financial advice.</T></g>{children}</L>
       <L d={0}><Embers n={26} /></L>
     </Stage>
   );

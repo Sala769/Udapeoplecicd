@@ -3,14 +3,16 @@ import { Cheeks, Eye, Feel, Mouth, P2, Skull, Stance, Tube, seg } from "./cast";
 import { Paper, Shadow, dark, light, osc, range, rnd } from "./lib";
 
 /** The people around young Ezra, on the same skeleton as him: the three he owes in the village above
- * Lantern Bay, and Marta, who sweeps the quay ("sweep"). */
-export type Villager = "baker" | "smith" | "inn" | "sweep";
+ * Lantern Bay, Marta, who sweeps the quay ("sweep"), and Mr. Market, who shouts prices ("market"). His hat
+ * stands tall on a good day and crumples on a bad one. */
+export type Villager = "baker" | "smith" | "inn" | "sweep" | "market";
 type Kit = { skin: string; iris: string; brow: string; top: string; front: string; leg: string; shoe: string; sleeve: string; sh: number; hip: number; hem: number };
 const KIT: Record<Villager, Kit> = {
   baker: { skin: "#EDB08C", iris: "#6B4A2E", brow: "#7A4526", top: "#F6EFE2", front: "#FFFFFF", leg: "#6E7FA6", shoe: "#4A3B45", sleeve: "#F6EFE2", sh: 66, hip: 84, hem: 34 },
   smith: { skin: "#8A5436", iris: "#3B2418", brow: "#22161A", top: "#4E6B8C", front: "#7A4A2C", leg: "#3B3148", shoe: "#2B2230", sleeve: "#8A5436", sh: 74, hip: 56, hem: 44 },
   inn: { skin: "#F0C3A0", iris: "#4B7A4E", brow: "#A9A4A0", top: "#F4EBDC", front: "#2F7A5E", leg: "#54425E", shoe: "#3A2A30", sleeve: "#F4EBDC", sh: 54, hip: 52, hem: 14 },
   sweep: { skin: "#B97F5C", iris: "#4A6B3E", brow: "#8F8892", top: "#5F7F6A", front: "#EAD9B4", leg: "#54425E", shoe: "#3B2A33", sleeve: "#5F7F6A", sh: 56, hip: 82, hem: 62 },
+  market: { skin: "#F2B596", iris: "#7A4FA3", brow: "#B5522E", top: "#7A3F8F", front: "#F2C14A", leg: "#3E3560", shoe: "#231B33", sleeve: "#7A3F8F", sh: 74, hip: 82, hem: 22 },
 };
 
 const Head: React.FC<{ who: Villager; feel: Feel; look: number; talk?: boolean; seed: number }> = ({ who, feel, look, talk, seed }) => {
@@ -50,6 +52,20 @@ const Head: React.FC<{ who: Villager; feel: Feel; look: number; talk?: boolean; 
         <path d="M-22 82Q0 70 22 82L34 108L6 96L-20 112Z" fill="#D99A2E" />
       </g>
     );
+  if (who === "market") {
+    const low = feel === "sad" || feel === "worry", up = feel === "joy" || feel === "happy";
+    const h = low ? 62 : up ? 142 : 116, c = "#5B2E70";
+    return (
+      <g>
+        <path d="M-82 -40Q-104 -6 -88 40Q-74 58 -62 40V-44ZM82 -40Q104 -6 88 40Q74 58 62 40V-44Z" fill={k.brow} />
+        <Skull skin={k.skin} />
+        <g transform={`translate(${lx} 0)`}><Cheeks y={30} x={50} /><Cheeks y={30} x={50} /><Cheeks y={30} x={50} />{eyes}<Mouth y={62} feel={feel} talk={talk} s={0.95} seed={seed} />
+          <path d={low ? "M0 38Q-30 32 -50 56Q-60 78 -52 88M0 38Q30 32 50 56Q60 78 52 88" : "M0 38Q-30 30 -52 44Q-76 48 -76 28Q-68 18 -60 26M0 38Q30 30 52 44Q76 48 76 28Q68 18 60 26"} stroke={k.brow} strokeWidth={15} strokeLinecap="round" fill="none" />{nose(16)}</g>
+        <g transform={`translate(0 -56) rotate(${low ? 9 : -5})`}><Paper d={`M-62 0L${low ? -76 : -70} ${-h * 0.5}L-66 ${-h}Q0 ${-h - 16} 66 ${-h}L${low ? 54 : 70} ${-h * 0.5}L62 0Z`} fill={c} lift={6} dir={1} />{low ? <path d="M-72 -34Q0 -14 58 -32M-60 -50Q10 -36 60 -48" stroke={dark(c, 0.4)} strokeWidth={6} fill="none" /> : <path d={`M-50 -30L-54 ${-h + 14}`} stroke="#fff" strokeWidth={9} strokeLinecap="round" opacity={0.2} />}
+          <path d="M-64 -6L-68 -30Q0 -14 68 -30L64 -6Q0 8 -64 -6Z" fill="#F2C14A" /><Paper d="M-112 4Q0 -22 112 4Q100 24 0 18Q-100 24 -112 4Z" fill={c} lift={4} dir={1} /></g>
+      </g>
+    );
+  }
   return (
     <g>
       <path d="M-78 -44Q-112 -30 -96 22Q-88 42 -66 40ZM78 -44Q112 -30 96 22Q88 42 66 40Z" fill="#CFCBC6" />
@@ -105,6 +121,8 @@ export const Folk: React.FC<{ who: Villager; x?: number; y?: number; s?: number;
           <><path d={`M-36 ${sy + 18}H36L50 ${hy + 42}Q0 ${hy + 56} -50 ${hy + 42}Z`} fill={k.front} /><path d={`M-36 ${sy + 18}L-46 ${sy - 14}M36 ${sy + 18}L46 ${sy - 14}`} stroke={dark(k.front, 0.2)} strokeWidth={10} /><path d={`M-24 ${hy - 16}h48v30h-48z`} fill={dark(k.front, 0.22)} /><circle cx={-36} cy={sy + 24} r={5} fill="#E9B44C" /><circle cx={36} cy={sy + 24} r={5} fill="#E9B44C" /></>
         ) : who === "sweep" ? (
           <><path d={`M-34 ${sy + 34}H34L58 ${hy + 48}Q0 ${hy + 62} -58 ${hy + 48}Z`} fill={k.front} /><path d={`M-62 ${sy + 70}Q0 ${sy + 86} 62 ${sy + 70}`} stroke="#8C5A3A" strokeWidth={9} fill="none" /><path d={`M8 ${hy - 6}h34v30h-34z`} fill="#C9853A" /><path d={`M-26 ${sy - 16}L0 ${sy + 10}L26 ${sy - 16}`} stroke="#EAD9B4" strokeWidth={9} fill="none" strokeLinejoin="round" /></>
+        ) : who === "market" ? (
+          <><path d={`M-40 ${sy - 14}L0 ${sy + 8}L40 ${sy - 14}L56 ${hy + 24}Q0 ${hy + 40} -56 ${hy + 24}Z`} fill={k.front} /><g stroke="#C9622E" strokeWidth={9}>{[-30, -10, 10, 30].map((x) => <path key={x} d={`M${x} ${sy + 12}L${x * 1.3} ${hy + 30}`} />)}</g><path d={`M-56 ${sy - 6}L-24 ${sy + 60}L-40 ${sy + 14}ZM56 ${sy - 6}L24 ${sy + 60}L40 ${sy + 14}Z`} fill={light(k.top, 0.18)} /><path d={`M0 ${sy + 4}l-40 -20v42zM0 ${sy + 4}l40 -20v42z`} fill="#D2402F" /><circle cy={sy + 4} r={9} fill={dark("#D2402F", 0.2)} /><path d={`M6 ${hy - 14}Q30 ${hy + 8} 52 ${hy - 10}`} stroke="#E9B44C" strokeWidth={5} fill="none" /></>
         ) : (
           <><path d={`M${-k.sh} ${sy + 8}Q-44 ${sy - 14} -24 ${sy - 20}L0 ${sy + 44}L24 ${sy - 20}Q44 ${sy - 14} ${k.sh} ${sy + 8}L${k.hip} ${hy + 14}Q0 ${hy + 30} ${-k.hip} ${hy + 14}Z`} fill={k.front} />{range(3).map((i) => <circle key={i} cy={sy + 62 + i * 20} r={5} fill="#E9B44C" />)}<path d={`M0 ${sy - 4}l-22 -13v26zM0 ${sy - 4}l22 -13v26z`} fill="#8E5BA6" /><g transform={`translate(38 ${hy + 14}) rotate(${osc(f, 40, 6)})`} stroke="#E9B44C" strokeWidth={5} fill="none"><circle r={9} /><path d="M-3 9L-8 34h7M4 9L10 30h-7" /></g></>
         )}
