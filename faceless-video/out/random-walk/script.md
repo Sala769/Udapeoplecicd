@@ -1,89 +1,47 @@
 # A Random Walk Down Wall Street by Burton G. Malkiel
 
-## Intro: the monkey and the experts
+## The goat
 
-In 1973, a Princeton economist made a cheeky claim. A blindfolded monkey throwing darts at the stock pages could pick shares about as well as the experts. The book was A Random Walk Down Wall Street, by Burton Malkiel.
+I once lost a whole summer's wages to a goat. His name was Bernard, and every evening the whole village made bets on where he would sleep. The others guessed. I was cleverer than that! I followed him for ninety days, with a map and a red pencil. And then I saw it. After the rain, he always turned left at the fountain. Do you know how it feels, to see the pattern that nobody else can see?
 
-A quick reminder before we begin: like, share, subscribe, and leave a comment.
+So one night it rained. And I put everything I had on left. Bernard walked up to the fountain. The whole square held its breath. He looked left. He looked right. Then he came straight to me, and he ate my map. And he fell asleep on my coat. Everybody lost, sooner or later. Only the innkeeper won every single night. He took one coin from each bet.
 
-A random walk is a path where the next step cannot be predicted from the steps before. Malkiel argues that short term share prices behave much like that. It does not mean prices are meaningless, or that markets never make mistakes. It means that in the short term, it is very hard to know which way the next move will go.
+Now, here is a safe bet. Like, before Bernard eats the button. Comment. Share. And subscribe! Left or right, you cannot miss it.
 
-## 1. Two theories of value
+## The man who explained my goat
 
-Section one. Investors have long followed two very different ideas about value.
+I am Ezra Wick, and this is the book that explained my goat. A Random Walk Down Wall Street, by Burton Malkiel. In 1973 he made a cheeky claim. A blindfolded monkey, throwing darts at the newspaper, could pick shares about as well as the experts. I do not think that he ever met Bernard. But he knew him well.
 
-The firm foundation theory says each share has a real value, based on what the business will earn and pay out. Buy when the price is below it. The castle in the air theory says a thing is worth whatever someone else will pay. So guess what the crowd will love next, and get there first.
+## The next step
 
-The economist Keynes compared the market to a newspaper beauty contest, where you win by choosing the faces that most other people will choose. So you stop judging beauty, and start guessing what others will think. Soon you are guessing what others think that others think. That works, until there is nobody left willing to pay more.
+A random walk is a path where the next step does not remember the last one. Prices are like that, he says, in the short run. What happened yesterday cannot tell you what comes next. But why? Because real news is a surprise. If everybody knew it, it would already be in the price. So nobody is hiding tomorrow from you. It is simply not there yet.
 
-## 2. The madness of crowds
+## The beautiful chart
 
-Section two. When the castles grow large enough, we call them bubbles.
+But the charts! You can see the shapes in them! So Malkiel had his students make a chart with a coin. Heads, the price goes up. Tails, it goes down. Then he showed it to an expert on charts. The man was thrilled. We must buy this at once! What is the name of the company? It was a coin. We see faces in the clouds, and we see patterns in goats. That is not stupidity. That is just being human.
 
-In the Netherlands of the 1630s, rare tulip bulbs became a craze. People borrowed and traded contracts for bulbs still in the ground. At the height, a single prized bulb could cost as much as a fine house. Then, in early 1637, the buyers vanished, and prices collapsed.
+## Castles in the air
 
-Modern professionals were not immune. In the early 1960s, a company could lift its share price with an electronic sounding name, a craze nicknamed the tronics boom. Untested firms rushed to sell shares. Around 1970, big institutions piled into the Nifty Fifty, admired companies to be bought at any price. Many stayed fine businesses, yet their shares fell heavily, because the price had assumed too much.
+So what is a share worth? Malkiel says there are two answers. One is a house on rock. You count what the business can earn. The other is a castle in the air. It is worth whatever the crowd will pay tomorrow. In Holland, in the 1630s, one rare tulip bulb could cost as much as a house. Then, in 1637, nobody came to buy. And the castle fell. It happened again with railways, and with the internet. The invention can be wonderful, and the price can still be mad.
 
-The pattern returns. In 1720, England went wild for the South Sea Company. In 1929, shares bought with borrowed money came crashing down. Japan's market peaked in 1989, and needed more than thirty years to get back there. Internet stocks collapsed in 2000, and the American housing bubble burst a few years later.
+## Ask the professionals
 
-Notice that many bubbles begin with something real: a new technology, or a new market. The internet did change the world. But a great invention can still be a terrible investment, if you pay a price that assumes perfection. Later editions apply the same scepticism to crypto assets and meme shares.
+Then leave it to the professionals! They have tall offices, and very fast computers. Over fifteen years, about nine in ten of the big American funds did worse than a simple index. There are winners, yes. But you cannot tell who they are in advance. It is not that they are stupid. The game is hard, and every guess costs a coin. Do you remember the innkeeper?
 
-## 3. Can experts see the future?
+## The umbrella and the beach
 
-Section three. Can careful study beat the random walk? Malkiel tests two schools.
+Then what can you do, if you cannot see tomorrow? Malkiel takes us to a small island. It has two businesses. One rents chairs on the beach. The other sells umbrellas. In a sunny year, the chairs make a fortune. In a rainy year, it is the umbrellas. Own only one, and you live in fear of the weather. Own both, and your road is almost smooth. It will not save you when everything falls together. But no single mistake can sink you.
 
-The first school, technical analysis, reads patterns in past price charts. Malkiel had students build a chart by flipping a coin, moving up for heads and down for tails. The result showed what looked like trends and patterns. A chart reader, shown it, wanted to buy at once. Our brains find shapes in pure chance. And after trading costs, chart rules have struggled to beat simply holding.
+## The same coins every month
 
-Malkiel examines many trading rules: moving averages, breakouts, buying recent winners. Some show small patterns on paper. But once you subtract trading costs and taxes, little reliable advantage is usually left. And someone who jumps in and out can miss the sudden rebounds, which often arrive when the news still looks terrible.
+And you do not have to guess the right day. Put in a hundred dollars every month. When a share costs ten dollars, you get ten of them. Then the price falls by half. How terrible! You get twenty. It climbs back, and you get ten more. Now you own forty, and they cost you seven dollars and fifty cents each. Then a yearly habit. If one part of your basket has grown too heavy, put it back in balance.
 
-The second school, fundamental analysis, studies the business itself. It is more sensible, but forecasting earnings is very hard. Surprising events intervene. Accounts can mislead. Analysts make mistakes. And some research is coloured by the interests of the firm that publishes it.
+## Look at the hill
 
-The result shows up in the numbers. S and P publishes regular scorecards comparing professional fund managers with plain indexes. Over fifteen years, roughly nine in ten large American stock funds have done worse than their index. Some managers do win. The problem is knowing which ones, in advance.
+That autumn I sat down on the hill, and I drew his path once more. Not to win. I only wanted to understand. One week of Bernard was a scribble. Left, right, back again. No man alive could guess it. But one whole year of Bernard went up! Slowly, crookedly, toward the better grass. All summer I had stared at his feet. I should have looked at the hill. So I stopped betting. I bought a small piece of everything. The boats, the bakery, the mill, and the farms across the water. The same few coins every month. There were storms, and there were whole years of going sideways. I let them be. And one evening at the top, with a goat asleep on my coat, my lantern caught light.
 
-## 4. Risk and diversification
+## Your turn
 
-Section four. You cannot forecast reliably, but you can manage risk.
+Now it is your turn. Four small things. One. Before anything else, keep some cash for emergencies. Two. Choose a broad and cheap index fund, with companies from home and abroad. Three. Buy the same amount every month, and let it happen without you. Four. Pick one day in the year to look at the balance. On all the other days, leave it alone. And I will be fair with you. People still argue about how wise the market is, and a few have beaten it for years. And the hill has no fixed date. Money that you need soon should not follow a goat.
 
-First, separate two risks. One belongs to a single company: a failed product, a scandal, a fire. The other hits nearly everything at once: a recession, or a panic. Owning many shares can largely remove the first, but not the second. You should not expect to be rewarded for a risk you could easily have removed. And higher long run returns generally come only with bigger swings.
-
-Malkiel imagines an island with two businesses: a beach resort and an umbrella maker. The resort does well in sunny seasons and badly in wet ones. The umbrella maker is the reverse. Own both, and your return is far steadier, whatever the weather. That is diversification: owning things that do not all fall at the same time.
-
-Time diversification is easy to see. Invest 100 dollars each month. At a price of 10, you buy ten shares. When the price halves to 5, you buy twenty. When it returns to 10, you buy ten again. You now own forty shares for 300 dollars, an average of 7.50 each, although the average price was higher. It cannot prevent losses, but it takes the guesswork out.
-
-So spread across many companies, several countries, different types of assets, and many points in time. Diversification cannot remove the risk that everything falls together, as happens in a crisis. But it removes much of the risk that comes from being wrong about any one thing.
-
-## 5. Your own brain
-
-Section five. Even with a good plan, our own minds get in the way.
-
-A second habit is rebalancing. Suppose you choose 60 percent in stocks. After a boom, they might make up 70 percent, so you are taking more risk than you intended. Move some back into bonds, or send new money there. It controls risk, and it gently has you trimming what has become expensive.
-
-Overconfidence makes us trade too much. Herding pulls us into what is already popular. Loss aversion makes us cling to losers, hoping to get even. And the illusion of control makes us see skill where there is only luck. The defence is to have rules, and to trade very little.
-
-## 6. The practical plan
-
-Section six. What should an ordinary person actually do?
-
-For those who cannot resist, he offers four rules. Buy only companies that look able to grow faster than average for at least five years. Never pay much more than a firm foundation would justify. It helps if the company has a story that others may come to love. And trade as little as possible. Even then, he treats it as a sideline to an indexed core.
-
-First protect yourself, with cash for emergencies and proper insurance. Then use whatever tax advantaged accounts you have. Then make low cost, broad index funds the core of your investing. If you enjoy picking shares, do it at the edges, with money you can afford to see do poorly.
-
-Your mix should change with your life. A young person with a steady wage has decades to recover from a fall, and can hold more in stocks. Someone about to retire has less time, and needs more that is stable. Malkiel also separates your attitude to risk from your actual ability to bear it.
-
-What about everything besides shares? Bonds give income and can cushion a fall, though inflation and rising interest rates hurt them. Property, through your own home or a low cost property fund, can add variety. Cash is for money you will need soon. Assets such as gold or crypto produce no profits or interest, which makes a firm foundation value very hard to estimate. If you hold them at all, keep the amount small.
-
-No one can time a bubble, but the warning signs rhyme. Everyone is suddenly talking about the same thing. The price has risen very quickly. You hear that this time is different, and that old ways of measuring value no longer matter. People borrow to join in. When you notice several of these together, you do not have to predict the top. You only have to decline to stake money you cannot afford to lose.
-
-Three questions often follow. Can anyone beat the market? Some do, but picking them in advance is the hard part. Should I get out before a crash? To gain, you must be right twice, when to leave and when to return. And is indexing a way of giving up? Not at all. It is deciding to stop paying for a contest you are unlikely to win, and putting your effort into saving and patience instead.
-
-To recap. Short term price moves are very hard to predict. Crowds sometimes push prices far beyond any reasonable value. Charts and forecasts rarely give a lasting edge after costs, and most professionals trail the index over long periods. What you can control is how widely you spread your money, what you pay, how you react, and how much risk fits your life. Get those right, and you do not need to guess the next move.
-
-Economists still argue about how efficient markets are. Behavioural researchers point to real mispricing, and some investors have beaten the market for long periods. But Malkiel's practical conclusion does not require markets to be perfect. It only requires that beating them is hard and costly.
-
-## Your action plan
-
-So here is your plan. Build a cash reserve and check your insurance. Use your tax advantaged accounts. Choose broad, cheap index funds covering your home market and abroad. Invest the same amount every month. Rebalance once a year, and ignore market forecasts. If you must pick shares, cap it at a small part of your money.
-
-## Closing
-
-You do not need to outguess the crowd. Own the market cheaply, stay diversified, and let time work. This was education, not personal financial advice. Thank you for watching.
+I still miss Bernard. He was the best teacher I ever had, and he only charged me one map. You cannot know the next step. But you can choose the hill. I will keep the lantern lit.
