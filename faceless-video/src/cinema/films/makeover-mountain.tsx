@@ -113,7 +113,7 @@ export const NetScene: React.FC<SceneP> = ({ c, dur }) => {
   const f = useCurrentFrame();
   const fall = R(f, c[2], 40, (t) => t * t);
   const by = 360 + fall * 330 - (f > c[2] + 40 ? Math.abs(Math.sin((f - c[2] - 40) / 7)) * 90 * Math.exp(-(f - c[2] - 40) / 26) : 0);
-  return <Stage z={kf(f, [0, c[2], dur], [1, 1.06, 1.12])} y={kf(f, [0, dur], [0, 20])}>
+  return <Stage z={kf(f, [0, c[2], dur], [1, 1.03, 1.06])} y={kf(f, [0, 60, dur], [-40, -55, -70])}>
     <Alps sky={["#4F7FC4", "#B4D6F0", "#FFEFE0"]} sun={[960, 190]} ground={900} />
     <L><Paper d="M-300 340H470L560 420L520 640L600 1200H-300Z" fill="#8FA5CE" lift={22} /><path d="M-300 340H470L540 402Q400 380 260 400Q80 420 -300 392Z" fill="#fff" /><Paper d="M2220 340H1450L1370 430L1410 640L1330 1200H2220Z" fill="#8FA5CE" lift={22} /><path d="M2220 340H1450L1386 410Q1540 384 1700 402Q1900 420 2220 392Z" fill="#fff" />
       <Hut x={210} y={352} s={0.72} /><House x={1730} y={352} s={0.95} wall="#B8784A" roof="#7A3B34" lit={1} snow smoke door="#3E5A78" />
