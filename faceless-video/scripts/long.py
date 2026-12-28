@@ -49,12 +49,13 @@ async def speak(text, book, tmp):
 def reveal_times(scene, tokens, spans):
     """When each on-screen item appears: at its cue word ("at"), otherwise spread
     over the sentences of the narration."""
-    items = next((scene[k] for k in LIST_KEYS if isinstance(scene.get(k), list)), [])
+    key = next((k for k in LIST_KEYS if isinstance(scene.get(k), list)), None)
+    items = scene[key] if key else []
     starts = [spans[0][0]] + [spans[i + 1][0] for i, t in enumerate(tokens[:-1]) if t[-1] in ".?!:;"]
     end = spans[-1][1]
     out, cursor = [], 0
     for i, item in enumerate(items):
-        cue = item.get("at") if isinstance(item, dict) else item.split(":")[0] if isinstance(item, str) else None
+        cue = item.get("at") if isinstance(item, dict) else item.split(":")[0] if key == "cues" else None
         hit = None
         if cue:
             hit = next((j for j in range(cursor, len(tokens)) if norm(tokens[j]) == norm(str(cue))), None)
