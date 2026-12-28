@@ -1,346 +1,142 @@
-theme: blueprint
+format: cinema
+theme: harbor
 book: A Random Walk Down Wall Street
 author: Burton G. Malkiel
-voice: bf_emma
-speed: "-2%"
 upload:
-  title: "Can a Monkey Beat Wall Street? | A Random Walk Down Wall Street"
+  title: "I Lost a Summer's Wages to a Goat | A Random Walk Down Wall Street"
   description: >
-    Burton Malkiel's classic explained: random walks, castles in the air, famous bubbles, why charts and
-    forecasts struggle, diversification, behaviour traps, and a practical action plan.
-  hashtags: ["#RandomWalk", "#Malkiel", "#IndexInvesting", "#BookSummary", "#StockMarket"]
+    Every evening the village bets on where Bernard the goat will sleep. Young Ezra Wick follows him for ninety days
+    with a map and a red pencil, finds the secret pattern, and bets everything on left. Burton Malkiel's A Random Walk
+    Down Wall Street explains what went wrong: why the next step is a surprise, why charts fool clever people, why most
+    experts lose to a simple index, and what you can do instead. Told in our own words, with four things for this week.
+  hashtags: ["#RandomWalk", "#BurtonMalkiel", "#IndexFunds", "#BookSummary", "#Investing"]
 shelf: 5
+opening: {at: reminder, line: "A Random Walk Down Wall Street"}
 scenes:
-- type: cover
-  chapter: "Intro: the monkey and the experts"
-  title: ""
-  art: monkey
-  sub: "A Random Walk Down Wall Street"
-  by: "Burton G. Malkiel · the big ideas in 10 minutes"
-  thumb: {headline: "Can a monkey beat Wall Street?", art: monkey}
-  say: >-
-    In 1973, a Princeton economist made a cheeky claim. A blindfolded monkey throwing darts at the stock pages could pick shares about as well as the experts.
-    The book was A Random Walk Down Wall Street, by Burton Malkiel.
-- type: remind
-  title: "Before we begin"
-  items:
-  - {do: like, at: "like"}
-  - {do: share, at: "share"}
-  - {do: subscribe, at: "subscribe"}
-  - {do: comment, at: "comment"}
-  say: >-
-    A quick reminder before we begin: like, share, subscribe, and leave a comment.
-- type: walk
-  title: "What is a random walk?"
-  seed: "intro"
-  items:
-  - {label: "Next step not set by the last"}
-  - {label: "Short term moves are very hard to predict", at: "short"}
-  say: >-
-    A random walk is a path where the next step cannot be predicted from the steps before. Malkiel argues that short term share prices behave much like that.
-    It does not mean prices are meaningless, or that markets never make mistakes. It means that in the short term, it is very hard to know which way the next move will go.
-- type: chapter
-  chapter: "1. Two theories of value"
-  title: "What is a share worth?"
-  num: "01"
-  art: scale
-  say: >-
-    Section one. Investors have long followed two very different ideas about value.
-- type: compare
-  title: "Foundations and castles"
-  left: {art: house, name: "Firm foundation"}
-  right: {art: umbrella, name: "Castle in the air"}
-  rows:
-  - ["A share has a true underlying value", "Worth is what the next buyer pays"]
-  - ["Study earnings and dividends", "Study the mood of the crowd"]
-  - ["Buy below that value", "Buy before the crowd does"]
-  say: >-
-    The firm foundation theory says each share has a real value, based on what the business will earn and pay out. Buy when the price is below it.
-    The castle in the air theory says a thing is worth whatever someone else will pay. So guess what the crowd will love next, and get there first.
-- type: story
-  title: "Keynes's beauty contest"
-  arrows: true
-  items:
-  - {art: people, label: "A newspaper contest to pick the prettiest faces"}
-  - {art: brain, label: "You win by picking what others will pick", color: alt}
-  - {art: magnifier, label: "Soon everyone guesses what everyone guesses"}
-  say: >-
-    The economist Keynes compared the market to a newspaper beauty contest, where you win by choosing the faces that most other people will choose.
-    So you stop judging beauty, and start guessing what others will think.
-    Soon you are guessing what others think that others think. That works, until there is nobody left willing to pay more.
-- type: chapter
-  chapter: "2. The madness of crowds"
-  title: "The madness of crowds"
-  num: "02"
-  art: fire
-  say: >-
-    Section two. When the castles grow large enough, we call them bubbles.
-- type: bubble
-  title: "Tulip mania, 1630s"
-  art: tulip
-  items:
-  - {label: "Rare bulbs become a craze"}
-  - {label: "Prices rival the cost of houses", at: "house"}
-  - {label: "1637: buyers vanish", at: "vanished"}
-  say: >-
-    In the Netherlands of the 1630s, rare tulip bulbs became a craze. People borrowed and traded contracts for bulbs still in the ground. At the height, a single prized bulb could cost as much as a fine house.
-    Then, in early 1637, the buyers vanished, and prices collapsed.
-- type: list
-  title: "Manias of the 1960s and 70s"
-  items:
-  - {art: phone, label: "The tronics boom", detail: "A technical sounding name lifted prices"}
-  - {art: fire, label: "New issue craze", detail: "Untested firms rushed to sell shares"}
-  - {art: shield, label: "The Nifty Fifty", detail: "Great firms bought at any price"}
-  - {art: warning, label: "The fall", detail: "Good companies, poor investments"}
-  say: >-
-    Modern professionals were not immune. In the early 1960s, a company could lift its share price with an electronic sounding name, a craze nicknamed the tronics boom. Untested firms rushed to sell shares.
-    Around 1970, big institutions piled into the Nifty Fifty, admired companies to be bought at any price. Many stayed fine businesses, yet their shares fell heavily, because the price had assumed too much.
-- type: timeline
-  title: "Same story, new costume"
-  events:
-  - {art: ship, label: "1720", detail: "South Sea Bubble in England"}
-  - {art: chart, label: "1929", detail: "Borrowed money fuels a crash"}
-  - {art: bank, label: "1989", detail: "Japan's share and land peak"}
-  - {art: phone, label: "2000", detail: "Internet stock collapse"}
-  - {art: house, label: "2008", detail: "Housing bubble bursts"}
-  say: >-
-    The pattern returns. In 1720, England went wild for the South Sea Company. In 1929, shares bought with borrowed money came crashing down. Japan's market peaked in 1989, and needed more than thirty years to get back there.
-    Internet stocks collapsed in 2000, and the American housing bubble burst a few years later.
-- type: quote
-  title: ""
-  art: warning
-  text: "A great invention can still be a terrible investment."
-  say: >-
-    Notice that many bubbles begin with something real: a new technology, or a new market. The internet did change the world. But a great invention can still be a terrible investment, if you pay a price that assumes perfection.
-    Later editions apply the same scepticism to crypto assets and meme shares.
-- type: chapter
-  chapter: "3. Can experts see the future?"
-  title: "Charts and forecasts"
-  num: "03"
-  art: chart
-  say: >-
-    Section three. Can careful study beat the random walk? Malkiel tests two schools.
-- type: walk
-  title: "A chart made from coin flips"
-  seed: "coins"
-  items:
-  - {label: "Heads: the price goes up"}
-  - {label: "Tails: it goes down", at: "tails"}
-  - {label: "Patterns appear anyway", at: "patterns"}
-  say: >-
-    The first school, technical analysis, reads patterns in past price charts. Malkiel had students build a chart by flipping a coin, moving up for heads and down for tails.
-    The result showed what looked like trends and patterns. A chart reader, shown it, wanted to buy at once. Our brains find shapes in pure chance. And after trading costs, chart rules have struggled to beat simply holding.
-- type: compare
-  title: "Chart signals versus holding"
-  left: {art: phone, name: "Trading signals"}
-  right: {art: clock, name: "Buy and hold"}
-  rows:
-  - ["Many trades", "Few trades"]
-  - ["Costs and taxes add up", "Costs stay low"]
-  - ["Can miss sharp rebounds", "Present for every rebound"]
-  say: >-
-    Malkiel examines many trading rules: moving averages, breakouts, buying recent winners. Some show small patterns on paper. But once you subtract trading costs and taxes, little reliable advantage is usually left.
-    And someone who jumps in and out can miss the sudden rebounds, which often arrive when the news still looks terrible.
-- type: list
-  title: "Why forecasts struggle"
-  items:
-  - {art: dice, label: "Random events", detail: "New laws, inventions, disasters"}
-  - {art: book, label: "Messy accounts", detail: "Reported profits can mislead"}
-  - {art: brain, label: "Human error", detail: "Analysts make mistakes too"}
-  - {art: briefcase, label: "Conflicts of interest", detail: "Research can serve the seller"}
-  say: >-
-    The second school, fundamental analysis, studies the business itself. It is more sensible, but forecasting earnings is very hard. Surprising events intervene. Accounts can mislead. Analysts make mistakes.
-    And some research is coloured by the interests of the firm that publishes it.
-- type: stat
-  title: "The scorecard"
-  art: magnifier
-  value: 9
-  suffix: " in 10"
-  label: "Roughly how many large US active funds trail the index over 15 years"
-  say: >-
-    The result shows up in the numbers. S and P publishes regular scorecards comparing professional fund managers with plain indexes. Over fifteen years, roughly nine in ten large American stock funds have done worse than their index.
-    Some managers do win. The problem is knowing which ones, in advance.
-- type: chapter
-  chapter: "4. Risk and diversification"
-  title: "The one free lunch"
-  num: "04"
-  art: umbrella
-  say: >-
-    Section four. You cannot forecast reliably, but you can manage risk.
-- type: list
-  title: "Two kinds of risk"
-  items:
-  - {art: house, label: "Company risk", detail: "Can be diversified away"}
-  - {art: warning, label: "Market risk", detail: "Cannot be diversified away"}
-  - {art: scale, label: "Risk and reward", detail: "Higher returns come with bigger swings"}
-  say: >-
-    First, separate two risks. One belongs to a single company: a failed product, a scandal, a fire. The other hits nearly everything at once: a recession, or a panic.
-    Owning many shares can largely remove the first, but not the second. You should not expect to be rewarded for a risk you could easily have removed. And higher long run returns generally come only with bigger swings.
-- type: compare
-  title: "The island economy"
-  left: {art: umbrella, name: "Umbrella maker"}
-  right: {art: ship, name: "Beach resort"}
-  rows:
-  - ["Thrives in rainy years", "Thrives in sunny years"]
-  - ["Suffers when it is dry", "Suffers when it pours"]
-  say: >-
-    Malkiel imagines an island with two businesses: a beach resort and an umbrella maker. The resort does well in sunny seasons and badly in wet ones. The umbrella maker is the reverse.
-    Own both, and your return is far steadier, whatever the weather. That is diversification: owning things that do not all fall at the same time.
-- type: bars
-  title: "Dollar cost averaging: 100 dollars a month"
-  suffix: " shares"
-  items:
-  - {label: "Month 1: price 10", value: 10}
-  - {label: "Month 2: price 5", value: 20}
-  - {label: "Month 3: price 10", value: 10}
-  say: >-
-    Time diversification is easy to see. Invest 100 dollars each month. At a price of 10, you buy ten shares. When the price halves to 5, you buy twenty. When it returns to 10, you buy ten again.
-    You now own forty shares for 300 dollars, an average of 7.50 each, although the average price was higher. It cannot prevent losses, but it takes the guesswork out.
-- type: list
-  title: "Spread your money across"
-  items:
-  - {art: people, label: "Many companies", detail: "So one failure cannot ruin you"}
-  - {art: ship, label: "Many countries", detail: "So one economy cannot sink you"}
-  - {art: scale, label: "Several asset types", detail: "Stocks, bonds, property, cash"}
-  - {art: calendar, label: "Many dates", detail: "Invest regularly over time"}
-  say: >-
-    So spread across many companies, several countries, different types of assets, and many points in time. Diversification cannot remove the risk that everything falls together, as happens in a crisis. But it removes much of the risk that comes from being wrong about any one thing.
-- type: chapter
-  chapter: "5. Your own brain"
-  title: "Behaviour traps"
-  num: "05"
-  art: brain
-  say: >-
-    Section five. Even with a good plan, our own minds get in the way.
-- type: flow
-  title: "Rebalancing in action"
-  steps:
-  - {art: scale, label: "Start at 60% stocks"}
-  - {art: chart, label: "A boom pushes it to 70%"}
-  - {art: coin, label: "Sell some stocks, buy bonds"}
-  - {art: shield, label: "Back to the risk you chose"}
-  say: >-
-    A second habit is rebalancing. Suppose you choose 60 percent in stocks. After a boom, they might make up 70 percent, so you are taking more risk than you intended.
-    Move some back into bonds, or send new money there. It controls risk, and it gently has you trimming what has become expensive.
-- type: list
-  title: "Four traps"
-  items:
-  - {art: ladder, label: "Overconfidence", detail: "We think we know more than we do"}
-  - {art: people, label: "Herding", detail: "We buy because others are buying"}
-  - {art: heart, label: "Loss aversion", detail: "Losses hurt more than gains please"}
-  - {art: dice, label: "Illusion of control", detail: "We see skill in chance"}
-  say: >-
-    Overconfidence makes us trade too much. Herding pulls us into what is already popular. Loss aversion makes us cling to losers, hoping to get even. And the illusion of control makes us see skill where there is only luck.
-    The defence is to have rules, and to trade very little.
-
-- type: chapter
-  chapter: "6. The practical plan"
-  title: "What to do"
-  num: "06"
-  art: check
-  say: >-
-    Section six. What should an ordinary person actually do?
-- type: list
-  title: "If you must pick shares"
-  items:
-  - {art: chart, label: "Look for lasting growth", detail: "Above average for five years or more"}
-  - {art: scale, label: "Do not overpay", detail: "Stay near firm foundation value"}
-  - {art: book, label: "A story others will believe", detail: "Room for castles to be built"}
-  - {art: clock, label: "Trade little", detail: "Cut costs and taxes"}
-  say: >-
-    For those who cannot resist, he offers four rules. Buy only companies that look able to grow faster than average for at least five years. Never pay much more than a firm foundation would justify.
-    It helps if the company has a story that others may come to love. And trade as little as possible. Even then, he treats it as a sideline to an indexed core.
-- type: flow
-  title: "Build from the ground up"
-  steps:
-  - {art: coins, label: "Emergency reserve"}
-  - {art: shield, label: "Proper insurance"}
-  - {art: bank, label: "Tax advantaged accounts"}
-  - {art: chart, label: "Low cost index funds"}
-  say: >-
-    First protect yourself, with cash for emergencies and proper insurance. Then use whatever tax advantaged accounts you have. Then make low cost, broad index funds the core of your investing.
-    If you enjoy picking shares, do it at the edges, with money you can afford to see do poorly.
-- type: compare
-  title: "Match risk to your life"
-  left: {art: ladder, name: "Young"}
-  right: {art: umbrella, name: "Near retirement"}
-  rows:
-  - ["Decades to recover", "Little time to recover"]
-  - ["More in stocks", "More in bonds and income"]
-  - ["Wages are your cushion", "Savings are your cushion"]
-  say: >-
-    Your mix should change with your life. A young person with a steady wage has decades to recover from a fall, and can hold more in stocks. Someone about to retire has less time, and needs more that is stable.
-    Malkiel also separates your attitude to risk from your actual ability to bear it.
-- type: list
-  title: "Where other assets fit"
-  items:
-  - {art: bank, label: "Bonds", detail: "Income and a cushion"}
-  - {art: house, label: "Property", detail: "A home, or a property fund"}
-  - {art: coins, label: "Cash", detail: "For needs that are close"}
-  - {art: warning, label: "Gold and crypto", detail: "No profits to value: go carefully"}
-  say: >-
-    What about everything besides shares? Bonds give income and can cushion a fall, though inflation and rising interest rates hurt them. Property, through your own home or a low cost property fund, can add variety.
-    Cash is for money you will need soon. Assets such as gold or crypto produce no profits or interest, which makes a firm foundation value very hard to estimate. If you hold them at all, keep the amount small.
-- type: list
-  title: "Spotting the next castle in the air"
-  items:
-  - {art: phone, label: "Everyone is talking about it"}
-  - {art: fire, label: "The price has risen very fast"}
-  - {art: brain, label: "People say the old rules no longer apply"}
-  - {art: coins, label: "Buyers borrow to get in"}
-  say: >-
-    No one can time a bubble, but the warning signs rhyme. Everyone is suddenly talking about the same thing. The price has risen very quickly. You hear that this time is different, and that old ways of measuring value no longer matter. People borrow to join in.
-    When you notice several of these together, you do not have to predict the top. You only have to decline to stake money you cannot afford to lose.
-- type: list
-  title: "Questions people ask"
-  items:
-  - {art: magnifier, label: "Can anyone beat the market?", detail: "Some do. Spotting them early is hard"}
-  - {art: clock, label: "Should I get out before a crash?", detail: "You would need to be right twice"}
-  - {art: check, label: "Is indexing giving up?", detail: "It is choosing the odds in your favour"}
-  say: >-
-    Three questions often follow. Can anyone beat the market? Some do, but picking them in advance is the hard part. Should I get out before a crash? To gain, you must be right twice, when to leave and when to return.
-    And is indexing a way of giving up? Not at all. It is deciding to stop paying for a contest you are unlikely to win, and putting your effort into saving and patience instead.
-- type: list
-  title: "The whole book in one minute"
-  items:
-  - {art: dice, label: "Short term prices are very hard to predict"}
-  - {art: umbrella, label: "Crowds build castles in the air"}
-  - {art: magnifier, label: "Most experts trail the index over time"}
-  - {art: scale, label: "Diversify and rebalance"}
-  - {art: brain, label: "Watch your own behaviour"}
-  - {art: chart, label: "Own the market at low cost"}
-  say: >-
-    To recap. Short term price moves are very hard to predict. Crowds sometimes push prices far beyond any reasonable value. Charts and forecasts rarely give a lasting edge after costs, and most professionals trail the index over long periods.
-    What you can control is how widely you spread your money, what you pay, how you react, and how much risk fits your life. Get those right, and you do not need to guess the next move.
-- type: compare
-  title: "A fair critique"
-  left: {art: check, name: "Holds up"}
-  right: {art: magnifier, name: "Debated"}
-  rows:
-  - ["Costs and diversification", "How efficient markets really are"]
-  - ["Scepticism about forecasts", "Whether some factors persist"]
-  say: >-
-    Economists still argue about how efficient markets are. Behavioural researchers point to real mispricing, and some investors have beaten the market for long periods.
-    But Malkiel's practical conclusion does not require markets to be perfect. It only requires that beating them is hard and costly.
-- type: action
-  chapter: "Your action plan"
-  title: "Your action plan"
-  kicker: "Action plan"
-  items:
-  - "Build a cash reserve and check your insurance"
-  - "Open or fill a tax advantaged account"
-  - "Choose broad index funds at home and abroad"
-  - "Invest the same amount every month"
-  - "Rebalance yearly and ignore forecasts"
-  - "Cap any stock picking at a small share"
-  say: >-
-    So here is your plan. Build a cash reserve and check your insurance. Use your tax advantaged accounts. Choose broad, cheap index funds covering your home market and abroad.
-    Invest the same amount every month. Rebalance once a year, and ignore market forecasts. If you must pick shares, cap it at a small part of your money.
-- type: quote
-  chapter: "Closing"
-  title: ""
-  art: monkey
-  text: "You do not need to beat the market. You need to own it."
-  say: >-
-    You do not need to outguess the crowd. Own the market cheaply, stay diversified, and let time work.
-    This was education, not personal financial advice. Thank you for watching.
+- id: goat
+  chapter: "The goat"
+  lead: 1.2
+  open: creak
+  bed: [birds, wind]
+  cues: ["wages:coin", "goat:bell", "Bernard:sparkle", "bets:coin", "cleverer:pop", "map:paper", "red:scratch", "rain:thunder", "left:whoosh", "pattern:sparkle"]
+  say:
+  - {line: "I once lost a whole summer's wages to a goat.", feel: wry, pause: 0.8}
+  - {line: "His name was Bernard, and every evening the whole village made bets on where he would sleep.", feel: calm, pause: 0.6}
+  - {line: "The others guessed. I was cleverer than that! I followed him for ninety days, with a map and a red pencil.", feel: excited, pause: 0.6}
+  - {line: "And then I saw it. After the rain, he always turned left at the fountain.", feel: tense, pause: 0.7}
+  - {line: "Do you know how it feels, to see the pattern that nobody else can see?", feel: excited}
+- id: bet
+  bed: [night, tension]
+  cues: ["rained:thunder", "everything:coin+thud", "walked:steps", "breath:wind", "left:creak", "right:creak", "ate:paper+crunch", "coat:thud", "lost:coin", "innkeeper:bell", "coin:coin"]
+  say:
+  - {line: "So one night it rained. And I put everything I had on left.", feel: tense, pause: 0.7}
+  - {line: "Bernard walked up to the fountain. The whole square held its breath.", feel: tense, pause: 0.8}
+  - {line: "He looked left. He looked right.", feel: tense, pause: 1.0}
+  - {line: "Then he came straight to me, and he ate my map.", feel: wry, pause: 0.8}
+  - {line: "And he fell asleep on my coat.", feel: sad, pause: 0.8}
+  - {line: "Everybody lost, sooner or later. Only the innkeeper won every single night. He took one coin from each bet.", feel: calm}
+- id: cta
+  bed: [birds]
+  hold: 1.6
+  cues: ["safe:pop", "Like:pop", "Comment:pop", "Share:pop", "subscribe:bell+sparkle"]
+  say:
+  - {line: "Now, here is a safe bet.", feel: wry, pause: 0.4}
+  - {line: "Like, before Bernard eats the button. Comment. Share. And subscribe! Left or right, you cannot miss it.", feel: excited}
+- id: fireside
+  chapter: "The man who explained my goat"
+  bed: [fire, night]
+  cues: ["Ezra:match", "Random:sparkle", "1973:paper", "monkey:pop", "darts:thud+thud", "experts:horn", "Bernard:bell"]
+  say:
+  - {line: "I am Ezra Wick, and this is the book that explained my goat.", feel: warm, pause: 0.5}
+  - {line: "A Random Walk Down Wall Street, by Burton Malkiel.", feel: calm, pause: 0.6}
+  - {line: "In 1973 he made a cheeky claim. A blindfolded monkey, throwing darts at the newspaper, could pick shares about as well as the experts.", feel: excited, pause: 0.7}
+  - {line: "I do not think that he ever met Bernard. But he knew him well.", feel: wry}
+- id: step
+  chapter: "The next step"
+  bed: [wind, birds]
+  cues: ["walk:steps", "remember:pop", "yesterday:creak", "why:pop", "news:paper", "surprise:sparkle", "already:coin", "tomorrow:wind"]
+  say:
+  - {line: "A random walk is a path where the next step does not remember the last one.", feel: calm, pause: 0.6}
+  - {line: "Prices are like that, he says, in the short run. What happened yesterday cannot tell you what comes next.", feel: calm, pause: 0.6}
+  - {line: "But why? Because real news is a surprise. If everybody knew it, it would already be in the price.", feel: warm, pause: 0.6}
+  - {line: "So nobody is hiding tomorrow from you. It is simply not there yet.", feel: wry}
+- id: coins
+  chapter: "The beautiful chart"
+  bed: [room]
+  cues: ["charts:paper", "coin:coin", "Heads:pop", "tails:pop", "expert:steps", "buy:horn", "company:pop", "coin:coin+sparkle", "faces:wind", "patterns:pop"]
+  say:
+  - {line: "But the charts! You can see the shapes in them!", feel: excited, pause: 0.6}
+  - {line: "So Malkiel had his students make a chart with a coin. Heads, the price goes up. Tails, it goes down.", feel: calm, pause: 0.6}
+  - {line: "Then he showed it to an expert on charts. The man was thrilled. We must buy this at once! What is the name of the company?", feel: excited, pause: 0.9}
+  - {line: "It was a coin.", feel: wry, pause: 0.8}
+  - {line: "We see faces in the clouds, and we see patterns in goats. That is not stupidity. That is just being human.", feel: warm}
+- id: castles
+  chapter: "Castles in the air"
+  bed: [wind, tension]
+  cues: ["two:pop", "rock:thud", "earn:coin", "castle:sparkle", "crowd:steps", "tulip:sparkle", "house:thud", "1637:paper", "nobody:wind", "fell:break", "railways:horn", "internet:pop"]
+  say:
+  - {line: "So what is a share worth? Malkiel says there are two answers.", feel: calm, pause: 0.6}
+  - {line: "One is a house on rock. You count what the business can earn.", feel: calm, pause: 0.5}
+  - {line: "The other is a castle in the air. It is worth whatever the crowd will pay tomorrow.", feel: excited, pause: 0.7}
+  - {line: "In Holland, in the 1630s, one rare tulip bulb could cost as much as a house. Then, in 1637, nobody came to buy. And the castle fell.", feel: tense, pause: 0.8}
+  - {line: "It happened again with railways, and with the internet. The invention can be wonderful, and the price can still be mad.", feel: wry}
+- id: experts
+  chapter: "Ask the professionals"
+  bed: [room, tension]
+  cues: ["professionals:horn", "offices:pop", "fifteen:bell", "nine:thud", "index:sparkle", "winners:pop", "advance:wind", "guess:coin", "innkeeper:bell+coin"]
+  say:
+  - {line: "Then leave it to the professionals! They have tall offices, and very fast computers.", feel: excited, pause: 0.6}
+  - {line: "Over fifteen years, about nine in ten of the big American funds did worse than a simple index.", feel: tense, pause: 0.8}
+  - {line: "There are winners, yes. But you cannot tell who they are in advance.", feel: calm, pause: 0.6}
+  - {line: "It is not that they are stupid. The game is hard, and every guess costs a coin. Do you remember the innkeeper?", feel: wry}
+- id: island
+  chapter: "The umbrella and the beach"
+  bed: [sea, birds]
+  cues: ["island:wave", "beach:gull", "umbrellas:pop", "sunny:sparkle", "rainy:thunder", "umbrellas:thud", "both:sparkle", "smooth:wave", "everything:thunder"]
+  say:
+  - {line: "Then what can you do, if you cannot see tomorrow? Malkiel takes us to a small island.", feel: warm, pause: 0.6}
+  - {line: "It has two businesses. One rents chairs on the beach. The other sells umbrellas.", feel: calm, pause: 0.5}
+  - {line: "In a sunny year, the chairs make a fortune. In a rainy year, it is the umbrellas.", feel: calm, pause: 0.6}
+  - {line: "Own only one, and you live in fear of the weather. Own both, and your road is almost smooth.", feel: warm, pause: 0.7}
+  - {line: "It will not save you when everything falls together. But no single mistake can sink you.", feel: tense}
+- id: drip
+  chapter: "The same coins every month"
+  bed: [birds, room]
+  cues: ["hundred:coin", "ten:pop", "half:thunder", "twenty:pop+sparkle", "ten:pop", "forty:bell", "seven:sparkle", "yearly:creak"]
+  say:
+  - {line: "And you do not have to guess the right day. Put in a hundred dollars every month.", feel: calm, pause: 0.6}
+  - {line: "When a share costs ten dollars, you get ten of them. Then the price falls by half. How terrible! You get twenty.", feel: wry, pause: 0.6}
+  - {line: "It climbs back, and you get ten more. Now you own forty, and they cost you seven dollars and fifty cents each.", feel: excited, pause: 0.6}
+  - {line: "Then a yearly habit. If one part of your basket has grown too heavy, put it back in balance.", feel: calm}
+- id: out
+  chapter: "Look at the hill"
+  bed: [wind, birds]
+  cues: ["hill:steps", "drew:scratch", "week:pop", "scribble:paper", "year:whoosh", "up:sparkle", "grass:sparkle", "feet:creak", "hill:bell", "betting:coin", "bakery:pop", "mill:creak", "across:wave", "month:coin", "storms:thunder", "lantern:match"]
+  say:
+  - {line: "That autumn I sat down on the hill, and I drew his path once more. Not to win. I only wanted to understand.", feel: calm, pause: 0.7}
+  - {line: "One week of Bernard was a scribble. Left, right, back again. No man alive could guess it.", feel: wry, pause: 0.6}
+  - {line: "But one whole year of Bernard went up!", feel: excited, pause: 0.7}
+  - {line: "Slowly, crookedly, toward the better grass.", feel: warm, pause: 0.7}
+  - {line: "All summer I had stared at his feet. I should have looked at the hill.", feel: tense, pause: 0.9}
+  - {line: "So I stopped betting. I bought a small piece of everything. The boats, the bakery, the mill, and the farms across the water. The same few coins every month.", feel: calm, pause: 0.6}
+  - {line: "There were storms, and there were whole years of going sideways. I let them be.", feel: calm, pause: 0.7}
+  - {line: "And one evening at the top, with a goat asleep on my coat, my lantern caught light.", feel: warm}
+- id: turn
+  chapter: "Your turn"
+  bed: [fire, room]
+  cues: ["turn:pop", "One:pop", "Two:pop", "Three:pop", "Four:pop", "fair:bell", "goat:pop"]
+  say:
+  - {line: "Now it is your turn. Four small things.", feel: warm, pause: 0.6}
+  - {line: "One. Before anything else, keep some cash for emergencies.", feel: calm, pause: 0.6}
+  - {line: "Two. Choose a broad and cheap index fund, with companies from home and abroad.", feel: calm, pause: 0.6}
+  - {line: "Three. Buy the same amount every month, and let it happen without you.", feel: calm, pause: 0.6}
+  - {line: "Four. Pick one day in the year to look at the balance. On all the other days, leave it alone.", feel: calm, pause: 0.7}
+  - {line: "And I will be fair with you. People still argue about how wise the market is, and a few have beaten it for years. And the hill has no fixed date. Money that you need soon should not follow a goat.", feel: wry}
+- id: close
+  bed: [sea, night]
+  hold: 3.4
+  cues: ["Bernard:bell", "map:paper", "step:steps", "hill:sparkle", "lantern:match"]
+  say:
+  - {line: "I still miss Bernard. He was the best teacher I ever had, and he only charged me one map.", feel: warm, pause: 0.8}
+  - {line: "You cannot know the next step. But you can choose the hill.", feel: calm, pause: 0.7}
+  - {line: "I will keep the lantern lit.", feel: warm}

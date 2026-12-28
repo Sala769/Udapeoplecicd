@@ -8,6 +8,7 @@ import nextDoor from "./next-door";
 import zero from "./zero";
 import oneUp from "./one-up";
 import simplePath from "./simple";
+import randomWalk from "./randomwalk";
 import psychology from "./psychology";
 import richDad from "./rich-dad";
 
@@ -20,6 +21,7 @@ export const FILMS: Record<string, Film> = {
   "intelligent-investor": intelligent,
   "common-sense-investing": commonsense,
   "simple-path-to-wealth": simplePath,
+  "random-walk": randomWalk,
   "rich-dad-poor-dad": richDad,
   "total-money-makeover": makeover,
   "total-money-makeover-sample": makeoverSample,
