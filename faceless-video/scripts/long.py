@@ -18,7 +18,7 @@ import yaml
 import music
 import narrator
 import tts
-from tts import RATE, ROOT, align, chunk_words, ffmpeg, norm, srt_time
+from tts import RATE, ROOT, align, chunk_words, decode, ffmpeg, norm, srt_time
 
 GAP, CHAPTER_GAP, REMIND_GAP, TAIL = 0.45, 0.9, 1.2, 2.5
 PAUSE = 0.5  # silence after a directed line that does not say how long
@@ -54,32 +54,38 @@ def spoken(scene):
     return " ".join((say if isinstance(say, str) else " ".join(part["line"] for part in say)).split())
 
 
-def perform(book):
+def line_key(line, feel):
+    return hashlib.sha1(json.dumps(["line", line, feel, *narrator.SETTINGS]).encode()).hexdigest()
+
+
+def perform(book, slug):
     """Record every directed line of the film: `say` as a list of {line, feel, pause}.
-    Returns {scene number: (pcm, words)}. Lines are cached, so changing one re-voices only that one."""
-    cache = ROOT / "models/cache"
-    cache.mkdir(parents=True, exist_ok=True)
+    Returns {scene number: (pcm, words)}. Lines are kept in content/recordings/<slug>, because the
+    voice never reads a line the same way twice; delete a line's two files to have it read again."""
+    kept = ROOT / "content/recordings" / slug
+    kept.mkdir(parents=True, exist_ok=True)
     directed = {n: [(" ".join(p["line"].split()), p.get("feel", "calm"), float(p.get("pause", PAUSE))) for p in scene["say"]]
                 for n, scene in enumerate(book["scenes"]) if isinstance(scene["say"], list)}
 
     def files(line, feel):
-        key = hashlib.sha1(json.dumps(["line", line, feel, *narrator.SETTINGS]).encode()).hexdigest()
-        return cache / f"{key}.pcm", cache / f"{key}.json"
+        key = line_key(line, feel)
+        return kept / f"{key}.flac", kept / f"{key}.json"
     todo = [pair for pair in dict.fromkeys((line, feel) for part in directed.values() for line, feel, _ in part)
             if not files(*pair)[1].exists()]
     for pair, (samples, rate, words) in zip(todo, narrator.speak_lines(todo) if todo else []):
         sound, times = files(*pair)
-        sound.write_bytes(ffmpeg(["-f", "f32le", "-ac", "1", "-ar", str(rate), "-i", "-",
-                                  "-f", "s16le", "-ar", str(RATE), "-"], np.asarray(samples, "<f4").tobytes()))
-        times.write_text(json.dumps([[w, float(a), float(b)] for w, a, b in words]))
+        ffmpeg(["-f", "f32le", "-ac", "1", "-ar", str(rate), "-i", "-", "-sample_fmt", "s16", str(sound)],
+               np.asarray(samples, "<f4").tobytes())
+        times.write_text(json.dumps({"line": pair[0], "feel": pair[1],
+                                     "words": [[w, round(float(a), 3), round(float(b), 3)] for w, a, b in words]}))
     out = {}
     for n, lines in directed.items():
         pcm, words = bytearray(), []
         for i, (line, feel, pause) in enumerate(lines):
             sound, times = files(line, feel)
             at = len(pcm) / 2 / RATE
-            words += [(w, at + a, at + b) for w, a, b in json.loads(times.read_text())]
-            pcm += sound.read_bytes()
+            words += [(w, at + a, at + b) for w, a, b in json.loads(times.read_text())["words"]]
+            pcm += decode(sound)
             if i < len(lines) - 1:
                 pcm += b"\0" * (int(pause * RATE) * 2)
         out[n] = bytes(pcm), words
@@ -128,7 +134,7 @@ async def main():
     # reminder: a `remind` scene in the card format, a `cta` scene in the drawn films.
     card_after = next((i for i, scene in enumerate(book["scenes"])
                        if scene.get("type") == "remind" or scene.get("id") == "cta"), 0)
-    performed = {} if "--draft" in sys.argv else perform(book)
+    performed = {} if "--draft" in sys.argv else perform(book, slug)
     with tempfile.TemporaryDirectory() as tmp:
         for n, scene in enumerate(book["scenes"]):
             text = spoken(scene)

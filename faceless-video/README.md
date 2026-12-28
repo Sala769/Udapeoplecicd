@@ -88,7 +88,8 @@ sounds at once.
 
 **Directing the voice:** `say` can be a list of lines, each with a `feel` (calm, excited, tense,
 warm, wry or sad) and a `pause` in seconds after it, as in `meet-ezra.yaml`:
-`- {line: "And then, the sky cracked.", feel: tense, pause: 1.2}`. Only changed lines are re-recorded.
+`- {line: "And then, the sky cracked.", feel: tense, pause: 1.2}`. The recordings are kept in `content/recordings/<slug>`, so a rebuild sounds the
+same; only changed lines are read again. To get another reading of a line, delete its two files.
 
 **Ezra's world:** `meet-ezra` is his introduction (`kind: intro` in the book file: no book, its own
 upload text and title card). Lantern Bay, its lighthouse, boats and sea are in
