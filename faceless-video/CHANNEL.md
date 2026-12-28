@@ -10,8 +10,9 @@ How to run the tools is in [README.md](README.md).
 - Every new video and short is told by Ezra in one voice: **the old lighthouse keeper**, option 5
   of the five Ahmed heard on 2026-12-28. It is low, weathered and calm, about 70 years old, and
   American. It replaced Voice D, "Gravel", which sounded too young for him.
-- He tells the story with feeling and natural pauses, never like a machine reading, and kept
-  light, because the videos are for adults.
+- He tells the story with natural pauses, and with excitement or other feelings where the story
+  calls for them. Never like a machine reading, but kept light, because the videos are not for
+  children. The tools give him six feelings: calm, excited, tense, warm, wry and sad.
 - It is Ezra's own voice.
 
 ### One character
@@ -35,10 +36,16 @@ How to run the tools is in [README.md](README.md).
 - Graphics should look creative, handmade and like they took time. Any graphics tools or plugins
   needed may be used.
 - Graphics and animation should come close to those of the most popular channels.
+- The graphics of Ezra's introduction video are "perfect" (Ahmed, 28 December 2026), so that film
+  is the look to match.
 - What happens on screen should be heard where possible: thunder sounds like thunder.
 
 ### Shorts
 - Vertical, about a minute, in the style of the *Richest Man in Babylon* short.
+
+### Where the code lives
+- Everything stays on the channel branch, `claude/modest-ramanujan-t8ytwy`, and is not merged
+  into `master`, which holds an unrelated app.
 
 ### Books
 | | Long videos |
