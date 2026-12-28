@@ -593,7 +593,7 @@ const film: Film = {
     <Stage z={1.02}>
       <L d={0}><Sky c={["#131A44", "#3A4C8C", "#A9BBDD"]} /></L><L d={0.3}><Hill y={700} amp={60} c="#8FA2D0" seed="th" /></L>
       <L><Paper d="M-300 850Q700 800 2300 850V1400H-300Z" fill="#E6EDFA" lift={16} /><Glow x={560} y={760} r={900} c="#FFD36B" o={0.75} /><Carriage x={500} y={1010} s={1.75} snow lamps={1} /><Glints at={[[220, 520], [470, 420], [760, 600]]} s={1.6} />
-        <Star who="young" x={1490} y={1440} s={2.7} feel="wow" look={-0.8} wind={1} pose={{ l: [112, 40], r: [112, 40] }} shadow={false} /><Big x={820} y={200} t={-99} size={230} max={20} fill="#FFE27A" world>Rich, then broke</Big></L><L d={1.6}><Snow n={70} s={1.3} /></L>
+        <Star who="young" x={1490} y={1440} s={2.7} feel="wow" look={-0.8} wind={1} pose={{ l: [112, 40], r: [112, 40] }} shadow={false} /><Big x={800} y={135} t={-99} size={182} max={20} fill="#FFE27A" world>Rich, then broke</Big></L><L d={1.6}><Snow n={70} s={1.3} /></L>
     </Stage>
   ),
 };
