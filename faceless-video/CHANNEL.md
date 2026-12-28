@@ -89,6 +89,11 @@ The stories take place in Lantern Bay, a harbour town with no dates and no phone
 | 28, days later | The lighthouse keeper gives him bread and a book. The lantern lights again. |
 | About 30 to 40 | Young Ezra, with a dark beard, makes one new mistake per book. Borrowing to start again, at about 30, is *The Total Money Makeover*. |
 | A few years after the debts | He spends everything on a golden carriage to look rich, and the bay freezes. Marta, who sweeps the quay, buys it and teaches him to live by "enough". Four winters later the bay freezes again and he is ready: *The Psychology of Money*. |
+| 30 to 40, order open | He owns a share of the harbour ferry with a partner who shouts a new price every morning, and trades on his moods: *The Intelligent Investor*. |
+| 30 to 40, order open | For eight years he pays Silas Finch, in the green coat, to pick the best fishing boat. The baker owns a piece of every boat: *Common Sense Investing*. |
+| 30 to 40, order open | He keeps the Duke's books, with a fine house and eleven hats, and must run when the bell rings. Old Tam, who mends nets, is free. He fills a jar until he can say no: *The Simple Path to Wealth*. |
+| 30 to 40, order open | He bets a summer's wages on where Bernard the goat will sleep: *A Random Walk Down Wall Street*. |
+| 30 to 40, order open | He paints boats for ten coins a week and pays everybody but himself. Tobias the thief finds nothing to steal and leaves him a coin. He starts a pot named "Ezra": *The Richest Man in Babylon*. |
 | About 70 | Old Ezra keeps the lighthouse and its books, with Otto. He tells every story in the first person. |
 
 The lantern is dark while he is wrong and lights when the lesson lands.
