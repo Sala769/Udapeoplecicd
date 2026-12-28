@@ -20,7 +20,9 @@ from tts import RATE, ROOT, align, chunk_words, ffmpeg, norm, srt_time
 
 GAP, CHAPTER_GAP, TAIL = 0.45, 0.9, 2.5
 SERIES, CARD = "The Ten-Minute Money Shelf", 3.2
-LIST_KEYS = ("items", "actors", "series", "events", "steps", "rows")
+# Drawn (cinema) books: loudness of the sound effects.
+SFX_GAIN = 0.5
+LIST_KEYS = ("cues", "items", "actors", "series", "events", "steps", "rows")
 
 
 async def speak(text, book, tmp):
@@ -49,7 +51,7 @@ def reveal_times(scene, tokens, spans):
     end = spans[-1][1]
     out, cursor = [], 0
     for i, item in enumerate(items):
-        cue = item.get("at") if isinstance(item, dict) else None
+        cue = item.get("at") if isinstance(item, dict) else item.split(":")[0] if isinstance(item, str) else None
         hit = None
         if cue:
             hit = next((j for j in range(cursor, len(tokens)) if norm(tokens[j]) == norm(str(cue))), None)
@@ -77,7 +79,7 @@ async def main():
     public.mkdir(parents=True, exist_ok=True)
     out.mkdir(parents=True, exist_ok=True)
 
-    audio, words, scenes, chapters, problems = bytearray(), [], [], [], []
+    audio, words, scenes, chapters, problems, effects = bytearray(), [], [], [], [], []
     with tempfile.TemporaryDirectory() as tmp:
         for n, scene in enumerate(book["scenes"]):
             text = " ".join(scene["say"].split())
@@ -96,10 +98,13 @@ async def main():
             words += [{"word": t, "start": round(offset + a, 3), "end": round(offset + b, 3), "scene": n}
                       for t, (a, b) in zip(tokens, spans)]
             props = {k: v for k, v in scene.items() if k not in ("say", "chapter")}
+            reveals = [round(offset + t, 3) for t in reveal_times(scene, tokens, spans)]
             scenes.append({"start": round(offset, 3), "end": round(len(audio) / 2 / RATE, 3),
-                           "reveals": [round(t, 3) for t in reveal_times(scene, tokens, spans)],
-                           "props": props})
-            if n == 0:  # series card, right after the opening hook
+                           "reveals": reveals, "props": props})
+            for cue, t in zip(scene.get("cues", []), reveals):
+                effects.append((t - 0.1, cue.split(":")[1] if ":" in cue else "pop"))
+            # Series card and chime: after the opening hook, or after its short "like and subscribe" reminder.
+            if n == (len(book["scenes"]) > 1 and book["scenes"][1].get("id") == "cta"):
                 at = len(audio) / 2 / RATE
                 audio += music.chime(book["theme"], CARD, RATE)
                 scenes.append({"start": round(at, 3), "end": round(len(audio) / 2 / RATE, 3), "reveals": [],
@@ -111,6 +116,9 @@ async def main():
     ffmpeg(["-f", "s16le", "-ac", "1", "-ar", str(RATE), "-i", "-", "-af",
             "loudnorm=I=-14:TP=-1.5:LRA=11", "-ar", str(RATE), "-b:a", "160k",
             str(public / "voice.mp3")], bytes(audio))
+    if book.get("format") == "cinema":
+        effects += [(s["start"] - 0.05, "whoosh") for s in scenes[1:]]
+        music.write_effects(effects, duration, public / "sfx.mp3", SFX_GAIN)
     # Your own track wins: save it as public/<slug>/custom-music.mp3.
     track = "custom-music.mp3"
     if not (public / track).exists():
@@ -118,7 +126,7 @@ async def main():
         music.write_music(book["theme"], duration, public / track)
     chunks = chunk_words(words, max_words=8, max_chars=44)
     (public / "data.json").write_text(json.dumps({
-        "slug": slug, "theme": book["theme"], "book": book["book"], "author": book["author"],
+        "slug": slug, "format": book.get("format", "cards"), "thumb": book.get("thumb"), "shelf": book["shelf"], "theme": book["theme"], "book": book["book"], "author": book["author"],
         "duration": round(duration, 3), "music": track,
         "chapters": chapters, "scenes": scenes, "words": words, "chunks": chunks}))
 

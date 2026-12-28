@@ -1,8 +1,9 @@
 # Faceless book explainers
 
-Animated book summaries with word-by-word captions, in two formats:
+Animated book summaries with word-by-word captions, in three formats:
 
 - **Long (1920x1080, about 10 minutes)**, one file per book in `content/books/`.
+- **Drawn film (1920x1080, about 8 minutes)**: a long video where every scene is its own illustration (`format: cinema`).
 - **Short (1080x1920, about 60 s)**, from `content/script.json`.
 
 ## Long videos
@@ -40,6 +41,36 @@ book file is its place on the card; the titles on the spines are the `SHELF` lis
 Before publishing: listen to the whole video, check facts and figures against
 the book, and follow your platform's rules on disclosing synthetic voices and
 on repetitive or mass-produced content.
+
+## Drawn films
+
+Books 7 to 11 are paper-cut films: jointed characters, a moving camera over layered
+scenery, and drawings and sound effects that land on the spoken word.
+
+```bash
+scripts/setup_kokoro.sh                          # once: offline voice
+scripts/make_films.sh rich-dad-poor-dad          # voice, render, thumbnail -> out/<slug>/
+node scripts/film_stills.mjs rich-dad-poor-dad   # two stills per scene -> out/<slug>/sheet*.jpg
+node scripts/film_stills.mjs rich-dad-poor-dad pipes cta   # only those scenes
+node scripts/film_posters.mjs rich-dad-poor-dad  # thumbnail only
+```
+
+A full render takes roughly 20 minutes on 4 cores. If Remotion cannot download its
+browser, set `BROWSER_EXECUTABLE` to a Chrome headless shell.
+
+**Book file:** each scene has an `id`, `say`, an optional `chapter`, and `cues`: words
+from the narration, in order, each with an optional sound (`"boat:splash"`; sounds are in
+`effect()` in `scripts/music.py`). `python scripts/check_cues.py <slug>` checks that every
+cue is really spoken.
+
+**Drawings:** `src/cinema/films/<book>.tsx` has one component per scene `id`, plus `thumb`.
+It receives `c` (the frame of each cue) and `dur`. Register new films in
+`src/cinema/films/index.ts`. Shared parts are `lib.tsx` (camera, layers, labels),
+`people.tsx`, `props.tsx`, and `looks.ts` (fonts and colours per world). Fonts are local
+files in `public/fonts`, all under the SIL Open Font License.
+
+The second scene, `cta`, is a short like, comment, share and subscribe reminder in the
+book's own world. It plays right after the opening, before the series card and its chime.
 
 ---
 

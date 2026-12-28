@@ -43,9 +43,10 @@ const SCENES = {
 
 export type BookData = {
   slug: string;
-  theme: Theme["name"];
+  theme: string;
   book: string;
   author: string;
+  shelf: number;
   duration: number;
   music: string;
   chapters: { at: number; name: string }[];
@@ -231,7 +232,7 @@ export const LongBook: React.FC<{ data: BookData | null; slug: string }> = ({
   const frame = useCurrentFrame();
   const pauses = useMemo(() => (data ? findPauses(data.words) : []), [data]);
   if (!data) return null;
-  const T = THEMES[data.theme];
+  const T = THEMES[data.theme as Theme["name"]];
   const total = Math.ceil(data.duration * 30);
   const chapter = [...data.chapters].reverse().find((c) => frame >= c.at * 30);
 
@@ -299,7 +300,7 @@ export const Thumbnail: React.FC<{ data: BookData | null; slug: string }> = ({
   data,
 }) => {
   if (!data) return null;
-  const T = THEMES[data.theme];
+  const T = THEMES[data.theme as Theme["name"]];
   const { headline, art } = data.scenes[0].props.thumb;
   return (
     <AbsoluteFill style={{ fontFamily: T.body }}>
