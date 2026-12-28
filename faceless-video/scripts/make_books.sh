@@ -2,7 +2,7 @@
 # Voice, render and thumbnail long book videos.
 #   scripts/make_books.sh                       every book in content/books
 #   scripts/make_books.sh random-walk ...       only these
-# Needs scripts/setup_kokoro.sh once (or set TTS_ENGINE=edge-tts).
+# Needs scripts/setup_voice.sh once (or set TTS_ENGINE=edge-tts).
 # BROWSER_EXECUTABLE=/path/to/chrome-headless-shell  skips Remotion's browser download.
 set -euo pipefail
 cd "$(dirname "$0")/.."

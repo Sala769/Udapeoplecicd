@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Voice, render and thumbnail the drawn (cinema) book films.
 #   scripts/make_films.sh rich-dad-poor-dad ...
-# Needs scripts/setup_kokoro.sh once. Set BROWSER_EXECUTABLE to skip Remotion's browser download.
+# Needs scripts/setup_voice.sh once. Set BROWSER_EXECUTABLE to skip Remotion's browser download.
 set -euo pipefail
 cd "$(dirname "$0")/.."
 [ -d node_modules ] || npm ci
