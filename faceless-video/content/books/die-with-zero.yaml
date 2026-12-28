@@ -19,6 +19,10 @@ scenes:
   say: >-
     Ten books on this shelf have told you, one way or another, to save. This one is going to argue with all of them. Imagine that your life is a train. It leaves at sunrise, and it only goes one way.
     You can load coins into the luggage car at every single station. But at the last stop, you have to get off, and the luggage stays on the train. This is Die With Zero, by Bill Perkins.
+- id: cta
+  cues: ["postcards:paper", "like:pop", "comment:paper", "share:whoosh", "subscribe:horn"]
+  say: >-
+    One quick stop for postcards. A like is the stamp. Write a comment, share it with a travel friend, and subscribe. All aboard!
 - id: waste
   chapter: "1. The hours you never spend"
   cues: ["hours:pop", "million:coin", "unspent:thud"]
@@ -57,11 +61,6 @@ scenes:
   say: >-
     He tells a small story about this. He used to watch a certain children's film with his daughter, over and over. Then one day he suggested it, and she was not interested. She had outgrown it. Nobody had announced that the last time was the last time.
     We go through many small endings like that, he says. The parent of a toddler. The person who plays football on Sundays. The doors close quietly, behind you.
-- id: cta
-  cues: ["postcards:paper", "like:pop", "comment:paper", "share:whoosh", "subscribe:horn"]
-  say: >-
-    The train has stopped at a tiny station that only sells postcards, so let's send some. A like is the stamp. In the comment, write the one thing you want to do while you still can. I would love to read those.
-    Share it with the person that you would take along. And subscribe, because this train runs every week, and there is always a seat by the window.
 - id: peak
   chapter: "4. When to stop climbing"
   cues: ["peak:pop", "45:pop", "60:pop", "down:whoosh"]

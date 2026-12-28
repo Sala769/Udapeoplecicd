@@ -69,8 +69,8 @@ It receives `c` (the frame of each cue) and `dur`. Register new films in
 `people.tsx`, `props.tsx`, and `looks.ts` (fonts and colours per world). Fonts are local
 files in `public/fonts`, all under the SIL Open Font License.
 
-Every film has a `cta` scene that asks for a like, comment, share and subscribe in the
-book's own world.
+The second scene, `cta`, is a short like, comment, share and subscribe reminder in the
+book's own world. It plays right after the opening, before the series card and its chime.
 
 ---
 

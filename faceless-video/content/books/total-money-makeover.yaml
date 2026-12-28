@@ -19,6 +19,10 @@ scenes:
   say: >-
     What if the best way to get out of debt is, on paper, the wrong way? One of the most famous plans in personal finance begins with a tiny snowball, and an answer that makes mathematicians wince.
     On a calculator, it is wrong. In real life, it often works. This is The Total Money Makeover, by Dave Ramsey.
+- id: cta
+  cues: ["snowman:thud", "Like:pop", "Comment:pop", "Share:pop", "subscribe:sparkle"]
+  say: >-
+    Quick, let's build a snowman. Like, that's the base. Comment, the middle. Share, the head. And subscribe, for the hat.
 - id: crash
   chapter: "1. How he hit the bottom"
   cues: ["property:pop", "bank:thud", "bankrupt:thud"]
@@ -72,11 +76,6 @@ scenes:
   say: >-
     And people like to win. Two researchers at the Kellogg School of Management studied almost six thousand people in a debt settlement program. Those who closed more of their accounts were more likely to finish, even when the amount of money paid off was the same.
     But be careful. That study followed people in serious trouble, and the authors say small debts first makes most sense when the interest rates are not far apart.
-- id: cta
-  cues: ["snowman:thud", "like:pop", "comment:pop", "share:pop", "subscribe:sparkle"]
-  say: >-
-    This is a good moment to build a snowman, because this channel grows exactly like a snowball. Give us a like, and that is the base. Leave a comment, that is the middle. Tell us, smallest debt first, or highest rate first?
-    Share it with someone who is climbing right now, and that is the head. Then subscribe, and you have given it a hat. Small wins. They really do roll.
 - id: net
   chapter: "4. After the debts"
   cues: ["three:pop", "six:pop", "job:thud", "caught:sparkle"]

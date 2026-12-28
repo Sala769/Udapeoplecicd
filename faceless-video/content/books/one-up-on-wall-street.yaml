@@ -19,6 +19,10 @@ scenes:
   say: >-
     You are out shopping. One little shop has a queue out of the door. Everyone who comes out is smiling, and they are all carrying the same bag. You may have just noticed something months before the professionals do.
     That is the promise of One Up On Wall Street, by Peter Lynch. The amateur, armed with nothing but open eyes, can beat Wall Street. Is it true? Let's go to the mall.
+- id: cta
+  cues: ["cash:coin", "like:pop", "comment:paper", "share:whoosh", "subscribe:sparkle"]
+  say: >-
+    First stop, the cash register, where everything is free. One like, one comment, one share, and subscribe. What a bargain.
 - id: who
   chapter: "1. The man with the record"
   cues: ["1977:pop", "million:coin", "billion:coin", "29:sparkle"]
@@ -78,11 +82,6 @@ scenes:
   say: >-
     Then comes the homework, and this is the part people skip. How does the price compare with the profits? How much debt is there? Is the growth real, or just a good year?
     And does that wonderful product even matter to the company? If you love a new gadget, but it is a tiny percentage of a giant's sales, it will not move the share. A great shop can also be a terrible investment, if it is already too expensive.
-- id: cta
-  cues: ["cash:coin", "like:pop", "comment:paper", "share:whoosh", "subscribe:sparkle"]
-  say: >-
-    You have reached the cash register, and today everything is free. One like, no charge. One comment, and make it a good one. Are you team Lynch, who picks the shops, or team index fund, who buys the whole street?
-    Share this with the friend who always spots the next big thing, and subscribe. It is the only thing in this mall with no price to earnings ratio.
 - id: boring
   chapter: "5. What to love, what to avoid"
   cues: ["boring:pop", "funerals:thud", "hottest:pop", "next:pop", "whisper:thud"]

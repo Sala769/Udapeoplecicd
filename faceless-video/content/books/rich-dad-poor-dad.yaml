@@ -19,6 +19,10 @@ scenes:
   say: >-
     Look at your home, and ask it one rude question. Do you put money in my pocket, or do you take it out?
     Because one of the best selling money books ever written says that if it takes money out, you should not call it an asset at all. That book is Rich Dad Poor Dad, by Robert Kiyosaki.
+- id: cta
+  cues: ["bottle:splash", "like:pop", "comment:paper", "share:whoosh", "subscribe:sparkle"]
+  say: >-
+    Quick, a message in a bottle! It says: like, comment, share, and subscribe. By rich dad's rules, that is pure asset.
 - id: fathers
   chapter: "1. Two fathers"
   cues: [Hawaii, "poor:paper", "rich:coin"]
@@ -89,11 +93,6 @@ scenes:
   say: >-
     My favourite lesson is, work to learn, not just to earn. Kiyosaki meets a talented writer whose novels go nowhere. He suggests a course in sales. She is insulted. So he points at his own book. It says best selling author, not best writing author.
     A rare skill plus an ordinary one, like selling, speaking, or reading a balance sheet, can be worth more than either alone. So choose a job for what it teaches you.
-- id: cta
-  cues: ["bottle:splash", "like:pop", "comment:paper", "share:whoosh", "subscribe:sparkle"]
-  say: >-
-    Now, a message in a bottle just washed up, and it is for you. It says, by rich dad's test, a like costs you nothing, so it is not a liability. Leave a comment and settle the argument. Is your home an asset, yes or no?
-    Then share this with a friend who is house hunting, and subscribe, because our little shelf of books pays out every single week.
 - id: real
   chapter: "6. Putting the book on trial"
   cues: ["exist:thud", "years:paper", "critics:thud", "parable:sparkle"]

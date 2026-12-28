@@ -103,7 +103,8 @@ async def main():
                            "reveals": reveals, "props": props})
             for cue, t in zip(scene.get("cues", []), reveals):
                 effects.append((t - 0.1, cue.split(":")[1] if ":" in cue else "pop"))
-            if n == 0:  # series card, right after the opening hook
+            # Series card and chime: after the opening hook, or after its short "like and subscribe" reminder.
+            if n == (len(book["scenes"]) > 1 and book["scenes"][1].get("id") == "cta"):
                 at = len(audio) / 2 / RATE
                 audio += music.chime(book["theme"], CARD, RATE)
                 scenes.append({"start": round(at, 3), "end": round(len(audio) / 2 / RATE, 3), "reveals": [],

@@ -19,6 +19,10 @@ scenes:
   say: >-
     Two neighbours, one quiet street. On the left, a grand house, and a gleaming new car. On the right, a plain house, and a pickup truck that has seen better days. One of them is a millionaire. Take a guess.
     If you chose the shiny one, you are in good company, and very possibly wrong. This is The Millionaire Next Door, by Thomas Stanley and William Danko.
+- id: cta
+  cues: ["neighbour:pop", "like:pop", "comment:paper", "share:whoosh", "subscribe:sparkle"]
+  say: >-
+    A quick knock from your neighbour. Drop a like in the letterbox, pin up a comment, share it over the fence, and subscribe.
 - id: party
   chapter: "1. The surprise"
   cues: ["pate:pop", "caviar:pop", "crackers:pop", "beer:sparkle"]
@@ -73,11 +77,6 @@ scenes:
   say: >-
     And about those cars. Most of the millionaires in the study had never spent a fortune on one. They bought ordinary makes, more than a third bought used, and the most popular badge on the driveway was not an exotic one. It was Ford.
     They did not hate nice things. They simply asked what else that money could become. And they never asked a car to tell the neighbours who they were.
-- id: cta
-  cues: ["neighbour:pop", "like:pop", "comment:paper", "share:whoosh", "subscribe:sparkle"]
-  say: >-
-    A quick knock on your door, from your friendly neighbour. I am not here to borrow sugar. Leave a like in the letterbox. Pin a comment to the fence. What is the oldest thing you own, that still works perfectly?
-    Share this over the garden wall with somebody who has a big hat. And subscribe, so that we can keep being neighbours. It is the cheapest thing on the whole street.
 - id: outpatient
   chapter: "5. The gift that hurts"
   cues: ["parents:pop", "deposit:coin", "school:coin", "less:thud", "fish:sparkle"]
