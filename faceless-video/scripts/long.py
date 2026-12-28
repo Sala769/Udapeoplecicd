@@ -134,6 +134,22 @@ async def main():
     # reminder: a `remind` scene in the card format, a `cta` scene in the drawn films.
     card_after = next((i for i, scene in enumerate(book["scenes"])
                        if scene.get("type") == "remind" or scene.get("id") == "cta"), 0)
+    # `opening: {at: start}` plays the channel's opening before the hook, `{at: reminder}` plays it after
+    # the reminder in place of the series card. `line` is the text under the channel's name.
+    opening = book.get("opening")
+
+    def play_opening():
+        nonlocal audio
+        at = len(audio) / 2 / RATE
+        audio += music.signature(music.OPENING, RATE)
+        scenes.append({"start": round(at, 3), "end": round(len(audio) / 2 / RATE, 3), "reveals": [],
+                       "props": {"type": "opening", **{k: v for k, v in opening.items() if k == "line"}}})
+        effects.extend([(at + 0.2, "match"), (at + 1.0, "sparkle"), (at + 1.75, "whoosh"), (at + 2.3, "wave"),
+                        (at + 2.9, "paper"), (at + 5.3, "hoot")])
+        beds.extend([(at + 1.8, at + music.OPENING, "sea")])
+
+    if opening and opening["at"] == "start":
+        play_opening()
     performed = {} if "--draft" in sys.argv else perform(book, slug)
     with tempfile.TemporaryDirectory() as tmp:
         for n, scene in enumerate(book["scenes"]):
@@ -166,7 +182,9 @@ async def main():
                 # "word:thunder" or, for two sounds at once, "word:thunder+wave"
                 effects += [(t - 0.1, kind) for kind in (cue.split(":")[1] if ":" in cue else "pop").split("+")]
             beds += [(scenes[-1]["start"], scenes[-1]["end"], kind) for kind in scene.get("bed", [])]
-            if n == card_after:
+            if n == card_after and opening and opening["at"] == "reminder":
+                play_opening()
+            elif n == card_after:
                 at = len(audio) / 2 / RATE
                 audio += music.chime(book["theme"], CARD, RATE)
                 scenes.append({"start": round(at, 3), "end": round(len(audio) / 2 / RATE, 3), "reveals": [],

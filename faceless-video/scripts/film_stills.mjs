@@ -20,7 +20,7 @@ rmSync(dir, { recursive: true, force: true });
 mkdirSync(dir, { recursive: true });
 const jobs = [];
 for (const [i, s] of data.scenes.entries()) {
-  const id = s.props.id ?? "series", from = Math.round(s.start * 30), length = Math.round((s.end - s.start) * 30);
+  const id = s.props.id ?? s.props.type, from = Math.round(s.start * 30), length = Math.round((s.end - s.start) * 30);
   if (only.size && !only.has(id)) continue;
   for (const [k, at] of (only.get(id) ?? [Math.round(length * 0.42), Math.round(length * 0.93)]).entries())
     jobs.push({ frame: from + at, output: `${dir}/${String(i).padStart(2, "0")}-${String(k).padStart(2, "0")}.jpg` });
