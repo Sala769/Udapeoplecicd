@@ -82,7 +82,7 @@ async def main():
     public.mkdir(parents=True, exist_ok=True)
     out.mkdir(parents=True, exist_ok=True)
 
-    audio, words, scenes, chapters, problems, effects = bytearray(), [], [], [], [], []
+    audio, words, scenes, chapters, problems, effects, beds = bytearray(), [], [], [], [], [], []
     with tempfile.TemporaryDirectory() as tmp:
         for n, scene in enumerate(book["scenes"]):
             text = " ".join(scene["say"].split())
@@ -105,7 +105,9 @@ async def main():
             scenes.append({"start": round(offset, 3), "end": round(len(audio) / 2 / RATE, 3),
                            "reveals": reveals, "props": props})
             for cue, t in zip(scene.get("cues", []), reveals):
-                effects.append((t - 0.1, cue.split(":")[1] if ":" in cue else "pop"))
+                # "word:thunder" or, for two sounds at once, "word:thunder+wave"
+                effects += [(t - 0.1, kind) for kind in (cue.split(":")[1] if ":" in cue else "pop").split("+")]
+            beds += [(scenes[-1]["start"], scenes[-1]["end"], kind) for kind in scene.get("bed", [])]
             # Series card and chime: after the opening hook, or after its short "like and subscribe" reminder.
             if n == (len(book["scenes"]) > 1 and book["scenes"][1].get("id") == "cta"):
                 at = len(audio) / 2 / RATE
@@ -121,7 +123,7 @@ async def main():
             str(public / "voice.mp3")], bytes(audio))
     if book.get("format") == "cinema":
         effects += [(s["start"] - 0.05, "whoosh") for s in scenes[1:]]
-        music.write_effects(effects, duration, public / "sfx.mp3", SFX_GAIN)
+        music.write_effects(effects, duration, public / "sfx.mp3", SFX_GAIN, beds)
     # Your own track wins: save it as public/<slug>/custom-music.mp3.
     track = "custom-music.mp3"
     if not (public / track).exists():
