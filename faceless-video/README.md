@@ -1,5 +1,7 @@
 # Faceless book explainers
 
+What the channel is and the rules every video follows: [CHANNEL.md](CHANNEL.md).
+
 Animated book summaries with word-by-word captions, in three formats:
 
 - **Long (1920x1080, about 10 minutes)**, one file per book in `content/books/`.

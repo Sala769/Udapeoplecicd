@@ -1,0 +1,106 @@
+# What we have agreed for the channel
+
+Channel: **Exquisitenlightenment**. Series: **The Ten-Minute Money Shelf**.
+Last updated 28 December 2026. When something here changes, change this file too.
+How to run the tools is in [README.md](README.md).
+
+## Decided by Ahmed
+
+### One voice
+- Every new video and short uses the same narrator: **Voice D, "Gravel"**. It is low, wise and
+  a little gravelly, close to the manner of Anthony Hopkins but in American English. It follows
+  that style and is not a copy of the actor's voice.
+- It is Ezra's own voice.
+
+### One character
+- The channel revolves around **Ezra Wick**, the old storyteller with a lantern. He appears in
+  the videos and the thumbnails.
+- His colours stay the same in every video, and his life story has to match from video to video.
+- He gets an introduction video that tells his background, built on the story of young Ezra
+  losing everything on one boat.
+
+### How every long video runs
+1. **Trouble:** a fictional story of how Ezra got into a problem that fits the book.
+2. **Reminder:** one short, creatively animated like, share, subscribe and comment reminder,
+   right after the opening and before the intro music. No long scene for it, and none mid-video.
+3. **Intro music** and the series card.
+4. **The book:** the summary.
+5. **The way out:** how Ezra solves his problem with the book.
+6. **Your turn:** how the viewer can use the advice.
+
+### Graphics and sound
+- Graphics should look creative, handmade and like they took time. Any graphics tools or plugins
+  needed may be used.
+- Graphics and animation should come close to those of the most popular channels.
+- What happens on screen should be heard where possible: thunder sounds like thunder.
+
+### Shorts
+- Vertical, about a minute, in the style of the *Richest Man in Babylon* short.
+
+### Books
+| | Long videos |
+|---|---|
+| 1 to 6 | The Psychology of Money, The Intelligent Investor, The Little Book of Common Sense Investing, The Simple Path to Wealth, A Random Walk Down Wall Street, The Richest Man in Babylon |
+| 7 to 11 | Rich Dad Poor Dad, The Total Money Makeover, One Up On Wall Street, The Millionaire Next Door, Die With Zero |
+
+All eleven were made before the voice and Ezra were chosen, so they have neither.
+
+## Working details we set to follow those decisions
+
+These are our choices, not Ahmed's words. He can change any of them.
+
+### Ezra's fixed colours
+Defined as `EZ` in `src/cinema/cast.tsx`. Tint the scene, never the character.
+
+| Part | Colour |
+|---|---|
+| Skin | `#C98B62` |
+| Eyes | `#4F8FA8` |
+| Coat and vest | `#27385F` |
+| Scarf | `#D2402F` |
+| Lantern brass | `#E9B44C` |
+| Shirt | `#F3E3C2` |
+| Hair, young / old | `#2A2230` / `#EFECE6` |
+
+The red scarf and blue eyes appear at every age. Otto, the owl from the logo, can appear as his
+companion: body `#7C52D9`, glasses `#EC3F5C`, belly `#F6DDB0`, bag `#15858A`.
+
+### Ezra's timeline
+The stories take place in Lantern Bay, a harbour town with no dates and no phones.
+
+| Age | What happens |
+|---|---|
+| About 10 | A boy with a scarf too big for him. His grandmother Nell lights the harbour lamps. |
+| 28 | A trader after ten lucky trips. He puts everything on one boat and loses it in a storm. He keeps only the scarf and Nell's broken lantern. |
+| 28, days later | The lighthouse keeper gives him bread and a book. The lantern lights again. |
+| About 30 to 40 | Young Ezra, with a dark beard, makes one new mistake per book. Borrowing to start again, at about 30, is *The Total Money Makeover*. |
+| About 70 | Old Ezra keeps the lighthouse and its books, with Otto. He tells every story in the first person. |
+
+The lantern is dark while he is wrong and lights when the lesson lands.
+
+### Look
+- Models: Kurzgesagt, MSA and TED-Ed. We learn from their methods and never copy their
+  characters or art.
+- Paper-cut shapes with one clear light source per scene; night blue and warm lantern gold.
+- Layers with depth, a camera that keeps moving, and something new every 2 to 4 seconds, on the
+  spoken word.
+
+### Sound
+- Visible events get their own sound, and each scene gets a background such as sea, wind or rain.
+- Sounds and music are made by `scripts/music.py`, so there is nothing to license.
+
+### Script length
+- The narrator speaks about 128 words a minute: about 1,300 words for ten minutes, and 125 to
+  150 words for a short.
+
+### Before a video is posted
+- Listen to all of it. The tools check frames and sound levels, not how the voice sounds.
+- Check facts and quotes against the book.
+- Say that the voice is machine generated; the narrator's licence requires it. The upload text
+  for long videos says so. The text for shorts does not yet, so add it by hand.
+- Use original wording, no book covers or author photos, and no copyrighted music.
+
+## Still open
+- Which book gets the first full Ezra video. *The Black Swan* was suggested.
+- Whether videos 2 to 11 are posted as they are or remade with the new voice and Ezra.
+- The posting dates. The ones discussed so far are suggestions.
