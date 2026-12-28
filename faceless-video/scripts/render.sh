@@ -7,7 +7,7 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 
 [ -d node_modules ] || npm ci
-[ -x .venv/bin/python ] || { python3 -m venv .venv && .venv/bin/pip install -q -r requirements.txt; }
+[ -f models/supertonic/voice.bin ] || scripts/setup_voice.sh
 
 .venv/bin/python scripts/tts.py "$@"
 slug=$(node -p 'require("./content/script.json").slug')

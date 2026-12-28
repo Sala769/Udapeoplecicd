@@ -15,6 +15,7 @@ from pathlib import Path
 import yaml
 
 import music
+import narrator
 import tts
 from tts import RATE, ROOT, align, chunk_words, ffmpeg, norm, srt_time
 
@@ -27,9 +28,11 @@ LIST_KEYS = ("cues", "items", "actors", "series", "events", "steps", "rows")
 
 async def speak(text, book, tmp):
     """One scene of narration, cached so that edits only re-voice what changed."""
-    engine = "draft" if "--draft" in sys.argv else os.environ.get("TTS_ENGINE", "kokoro")
-    fn = {"edge-tts": tts.edge, "elevenlabs": tts.eleven, "kokoro": tts.kokoro, "draft": tts.draft}[engine]
-    key = hashlib.sha1(json.dumps([engine, text, book.get("voice"), book.get("speed")]).encode()).hexdigest()
+    engine = "draft" if "--draft" in sys.argv else os.environ.get("TTS_ENGINE") or "narrator"
+    fn = {"narrator": tts.narrator, "edge-tts": tts.edge, "elevenlabs": tts.eleven, "kokoro": tts.kokoro, "draft": tts.draft}[engine]
+    # The narrator is the same for every book, so a book's own voice and speed only apply to other engines.
+    look = narrator.SETTINGS if engine == "narrator" else [book.get("voice"), book.get("speed")]
+    key = hashlib.sha1(json.dumps([engine, text, *look]).encode()).hexdigest()
     cache = ROOT / "models/cache"
     cache.mkdir(parents=True, exist_ok=True)
     pcm_file, words_file = cache / f"{key}.pcm", cache / f"{key}.json"
