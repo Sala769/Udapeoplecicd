@@ -18,7 +18,7 @@ import yaml
 import music
 import narrator
 import tts
-from tts import RATE, ROOT, align, chunk_words, ffmpeg, norm, srt_time
+from tts import RATE, ROOT, align, chunk_words, decode, ffmpeg, norm, srt_time
 
 GAP, CHAPTER_GAP, REMIND_GAP, TAIL = 0.45, 0.9, 1.2, 2.5
 PAUSE = 0.5  # silence after a directed line that does not say how long
@@ -54,32 +54,38 @@ def spoken(scene):
     return " ".join((say if isinstance(say, str) else " ".join(part["line"] for part in say)).split())
 
 
-def perform(book):
+def line_key(line, feel):
+    return hashlib.sha1(json.dumps(["line", line, feel, *narrator.SETTINGS]).encode()).hexdigest()
+
+
+def perform(book, slug):
     """Record every directed line of the film: `say` as a list of {line, feel, pause}.
-    Returns {scene number: (pcm, words)}. Lines are cached, so changing one re-voices only that one."""
-    cache = ROOT / "models/cache"
-    cache.mkdir(parents=True, exist_ok=True)
+    Returns {scene number: (pcm, words)}. Lines are kept in content/recordings/<slug>, because the
+    voice never reads a line the same way twice; delete a line's two files to have it read again."""
+    kept = ROOT / "content/recordings" / slug
+    kept.mkdir(parents=True, exist_ok=True)
     directed = {n: [(" ".join(p["line"].split()), p.get("feel", "calm"), float(p.get("pause", PAUSE))) for p in scene["say"]]
                 for n, scene in enumerate(book["scenes"]) if isinstance(scene["say"], list)}
 
     def files(line, feel):
-        key = hashlib.sha1(json.dumps(["line", line, feel, *narrator.SETTINGS]).encode()).hexdigest()
-        return cache / f"{key}.pcm", cache / f"{key}.json"
+        key = line_key(line, feel)
+        return kept / f"{key}.flac", kept / f"{key}.json"
     todo = [pair for pair in dict.fromkeys((line, feel) for part in directed.values() for line, feel, _ in part)
             if not files(*pair)[1].exists()]
     for pair, (samples, rate, words) in zip(todo, narrator.speak_lines(todo) if todo else []):
         sound, times = files(*pair)
-        sound.write_bytes(ffmpeg(["-f", "f32le", "-ac", "1", "-ar", str(rate), "-i", "-",
-                                  "-f", "s16le", "-ar", str(RATE), "-"], np.asarray(samples, "<f4").tobytes()))
-        times.write_text(json.dumps([[w, float(a), float(b)] for w, a, b in words]))
+        ffmpeg(["-f", "f32le", "-ac", "1", "-ar", str(rate), "-i", "-", "-sample_fmt", "s16", str(sound)],
+               np.asarray(samples, "<f4").tobytes())
+        times.write_text(json.dumps({"line": pair[0], "feel": pair[1],
+                                     "words": [[w, round(float(a), 3), round(float(b), 3)] for w, a, b in words]}))
     out = {}
     for n, lines in directed.items():
         pcm, words = bytearray(), []
         for i, (line, feel, pause) in enumerate(lines):
             sound, times = files(line, feel)
             at = len(pcm) / 2 / RATE
-            words += [(w, at + a, at + b) for w, a, b in json.loads(times.read_text())]
-            pcm += sound.read_bytes()
+            words += [(w, at + a, at + b) for w, a, b in json.loads(times.read_text())["words"]]
+            pcm += decode(sound)
             if i < len(lines) - 1:
                 pcm += b"\0" * (int(pause * RATE) * 2)
         out[n] = bytes(pcm), words
@@ -128,7 +134,23 @@ async def main():
     # reminder: a `remind` scene in the card format, a `cta` scene in the drawn films.
     card_after = next((i for i, scene in enumerate(book["scenes"])
                        if scene.get("type") == "remind" or scene.get("id") == "cta"), 0)
-    performed = {} if "--draft" in sys.argv else perform(book)
+    # `opening: {at: start}` plays the channel's opening before the hook, `{at: reminder}` plays it after
+    # the reminder in place of the series card. `line` is the text under the channel's name.
+    opening = book.get("opening")
+
+    def play_opening():
+        nonlocal audio
+        at = len(audio) / 2 / RATE
+        audio += b"\0" * (int(music.OPENING * RATE) * 2)  # the theme plays with the sounds, not with the voice
+        scenes.append({"start": round(at, 3), "end": round(len(audio) / 2 / RATE, 3), "reveals": [],
+                       "props": {"type": "opening", **{k: v for k, v in opening.items() if k == "line"}}})
+        effects.extend([(at, "signature"), (at + 0.2, "match"), (at + 1.0, "sparkle"), (at + 1.75, "whoosh"), (at + 2.3, "wave"),
+                        (at + 2.9, "paper"), (at + 5.3, "hoot")])
+        beds.extend([(at + 1.8, at + music.OPENING, "sea")])
+
+    if opening and opening["at"] == "start":
+        play_opening()
+    performed = {} if "--draft" in sys.argv else perform(book, slug)
     with tempfile.TemporaryDirectory() as tmp:
         for n, scene in enumerate(book["scenes"]):
             text = spoken(scene)
@@ -160,7 +182,9 @@ async def main():
                 # "word:thunder" or, for two sounds at once, "word:thunder+wave"
                 effects += [(t - 0.1, kind) for kind in (cue.split(":")[1] if ":" in cue else "pop").split("+")]
             beds += [(scenes[-1]["start"], scenes[-1]["end"], kind) for kind in scene.get("bed", [])]
-            if n == card_after:
+            if n == card_after and opening and opening["at"] == "reminder":
+                play_opening()
+            elif n == card_after:
                 at = len(audio) / 2 / RATE
                 audio += music.chime(book["theme"], CARD, RATE)
                 scenes.append({"start": round(at, 3), "end": round(len(audio) / 2 / RATE, 3), "reveals": [],
@@ -169,9 +193,19 @@ async def main():
     print()
 
     duration = len(audio) / 2 / RATE
-    ffmpeg(["-f", "s16le", "-ac", "1", "-ar", str(RATE), "-i", "-", "-af",
-            "loudnorm=I=-14:TP=-1.5:LRA=11", "-ar", str(RATE), "-b:a", "160k",
-            str(public / "voice.mp3")], bytes(audio))
+    # Level the voice without the opening's long silence, which would make the levelling drift.
+    raw = ["-f", "s16le", "-ac", "1", "-ar", str(RATE)]
+    gap = next((slice(*(int(s[k] * RATE) * 2 for k in ("start", "end")))
+                for s in scenes if s["props"].get("type") == "opening"), slice(0, 0))
+    level = ffmpeg([*raw, "-i", "-", "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", *raw, "-"],
+                   bytes(audio[:gap.start] + audio[gap.stop:]))
+    level = level[:gap.start] + bytes(audio[gap]) + level[gap.start:]
+    # The levelling lifts the series card's chime well above the voice, so bring it back down.
+    sound = np.frombuffer(level, "<i2").copy()
+    for card in (s for s in scenes if s["props"].get("type") == "series"):
+        part = slice(int(card["start"] * RATE), int(card["end"] * RATE))
+        sound[part] = sound[part] * 0.45
+    ffmpeg([*raw, "-i", "-", "-b:a", "160k", str(public / "voice.mp3")], sound.tobytes())
     if book.get("format") == "cinema":
         effects += [(s["start"] - 0.05, "whoosh") for s in scenes[1:]]
         music.write_effects(effects, duration, public / "sfx.mp3", SFX_GAIN, beds,

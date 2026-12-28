@@ -86,9 +86,16 @@ A scene can also have `lead` (seconds of picture and sound before the first word
 is how many seconds the picture stays after the last word, and `"word:thunder+wave"` plays two
 sounds at once.
 
+**The channel's opening:** `opening: {at: reminder, line: "Rich Dad Poor Dad"}` in a book file plays
+the 7.6 second opening (`src/cinema/opening.tsx`: Ezra lights the lantern, the lighthouse wakes, the
+channel's name lights up) after the reminder, in place of the series card. `at: start` plays it before
+the hook. `line` is the text under the name and defaults to "with Ezra Wick". Its music is
+`signature()` in `scripts/music.py` (played with the sound effects), timed to the picture and the same in every video.
+
 **Directing the voice:** `say` can be a list of lines, each with a `feel` (calm, excited, tense,
 warm, wry or sad) and a `pause` in seconds after it, as in `meet-ezra.yaml`:
-`- {line: "And then, the sky cracked.", feel: tense, pause: 1.2}`. Only changed lines are re-recorded.
+`- {line: "And then, the sky cracked.", feel: tense, pause: 1.2}`. The recordings are kept in `content/recordings/<slug>`, so a rebuild sounds the
+same; only changed lines are read again. To get another reading of a line, delete its two files.
 
 **Ezra's world:** `meet-ezra` is his introduction (`kind: intro` in the book file: no book, its own
 upload text and title card). Lantern Bay, its lighthouse, boats and sea are in

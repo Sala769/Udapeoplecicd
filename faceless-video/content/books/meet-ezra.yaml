@@ -11,6 +11,7 @@ upload:
     Each video starts with one of Ezra's troubles, opens the money book that got him out, and shows you how to use it.
   hashtags: ["#MoneyBooks", "#Storytelling", "#PersonalFinance", "#BookSummary", "#Animation"]
 shelf: 0
+opening: {at: start}
 scenes:
 - id: hook
   bed: [sea, night]
@@ -40,7 +41,8 @@ scenes:
   say:
   - {line: "I loved her.", feel: warm, pause: 0.5}
   - {line: "I did not listen.", feel: wry, pause: 0.8}
-  - {line: "At twenty eight I was a trader, and a lucky one.", feel: wry, pause: 0.4}
+  - {line: "At twenty eight, I was a trader.", feel: calm, pause: 0.25}
+  - {line: "And a lucky one.", feel: wry, pause: 0.6}
   - {line: "Ten good trips in a row!", feel: excited, pause: 0.7}
   - {line: "So I stopped keeping anything safe on shore.", feel: wry, pause: 0.4}
   - {line: "I bought more cargo, and a bigger sail!", feel: excited}
