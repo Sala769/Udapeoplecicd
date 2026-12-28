@@ -1,81 +1,47 @@
 # The Little Book of Common Sense Investing by John C. Bogle
 
-## Intro: the boring idea that won
+## Somebody got rich
 
-What if the best way to invest was also the dullest, the cheapest, and the easiest? That is the argument of The Little Book of Common Sense Investing, by John Bogle.
+For eight years, I paid a man to make my money grow. And somebody did get rich. That is his yacht. And that is me, mending my own socks. His name was Silas Finch. He had a green coat, and he knew everything about boats. Give me your coins, he said, and I will put them on the best boat in the bay! I only take two in every hundred. A trifle!
 
-A quick reminder before we begin: like, share, subscribe, and leave a comment.
+Each spring he chose the boat that had caught the most fish the year before. He was always so sure! And each autumn she came home half empty. So he sold her, bought the new champion, and took his trifle. After eight years I met the baker on the quay. We had started with the same coins. Now he had far more. How did you find the right boat, I asked him. He laughed. I never did! I own a small piece of every boat in the bay. What had he understood, that I had not?
 
-Bogle founded Vanguard, and in 1976 offered ordinary savers a fund that simply bought the stocks in the S and P 500. It did not try to be clever. Rivals mocked it as Bogle's folly, and the first sale of shares raised only a small fraction of what was hoped. Today index funds hold trillions of dollars.
+Now, here is a bill that Mr. Finch would hate. Like, no charge. Comment, no charge. Share, no charge. Subscribe? Free for life!
 
-## 1. The parable of the Gotrocks
+## A very small book
 
-Idea one. Bogle begins with a story, adapted from Warren Buffett, about a family called the Gotrocks.
+I am Ezra Wick, and the answer was in a very small book. The Little Book of Common Sense Investing, by John Bogle. In 1976, he offered ordinary savers a fund that did not hunt for winners. It simply bought a piece of five hundred big companies. People laughed. They called it Bogle's folly. Today, funds like it hold trillions of dollars.
 
-Imagine one huge family that owns every business in the country. Each year they collect all the profits and all the dividends, and grow richer together. Then clever helpers arrive, persuading some cousins that they can beat the other cousins by trading with them. The family as a whole still owns the same businesses. But now the helpers take a cut of every move, so the family keeps less.
+## The richest family in the land
 
-That is the whole logic. All investors together earn the market's return, before costs. After fees and trading costs, they must together earn less. So for every investor who beats the market, another falls behind, and both pay for the attempt. This is not an opinion. It is subtraction.
+Bogle begins with a story that he borrowed from Warren Buffett. One giant family, the Gotrocks, owns every company in the land. Each year, all the profits come home to one long table, and everybody grows richer together. Then the helpers arrive, in very good suits. You are smarter than your cousins, they whisper. Buy his shares! Sell him yours! The family still owns the same companies. But now every trade costs a slice, and the slice walks out of the door with the helpers. Until a wise old uncle stands up. Send them away, he says. And the cake is whole again.
 
-## 2. The tyranny of compounding costs
+## Only subtraction
 
-Idea two. Returns compound over time. Unfortunately, so do costs.
+That is not a theory. It is subtraction. All investors together own the whole market. So together they earn what the market earns, minus what they pay. For every winner there must be a loser. And both of them pay for the game.
 
-Picture 10,000 dollars invested once and left for fifty years, with an assumed market return of 7 percent. With no costs, it grows to nearly 295,000 dollars. Now take 2 percent a year in total costs. You earn 5 percent, and finish with around 115,000. A fee that sounded tiny has taken well over half of your final wealth.
+## The trifle that ate your future
 
-Now a saver's version, using our own numbers. Put in 500 dollars a month for forty years. With costs of a tenth of a percent, on a 7 percent market, you finish with around 1.3 million dollars. Pay just one extra percent a year, and you finish with roughly 960,000. That single percent costs hundreds of thousands of dollars. You never receive a bill for it, which is why it is so easy to ignore.
+But two in a hundred is such a small number! Is it? Watch it grow. Put away ten thousand dollars for fifty years, and say the market gives you seven percent a year. You finish with almost 295 thousand. Now pay two percent of it away each year. You finish with about 115 thousand. The trifle ate more than half of it. You put in all the money. You took all the risk. And nobody ever sent you a bill.
 
-Think of your savings as water in a bucket with holes. There is the management fee. There are sales charges paid when you buy a fund. There are trading costs inside the fund, which rarely appear in the headline fee. And there are taxes, triggered when a manager trades often. You put up all the money and take all the risk, yet the holes can drain a large share of the reward.
+## Where the champions went
 
-## 3. Why chasing winners fails
+So pick a champion, you say. Bogle counted the champions. In 1970 there were 355 American share funds. By 2016, 281 of them were gone. And the stars of one year rarely shine in the next. Luck runs out, and the crowd arrives late. That is the second leak. We buy after the good years, and we run after the bad ones. So we often earn less than the very fund we own!
 
-Idea three. Surely you can just pick the excellent funds? Bogle checked the record.
+## The tide and the splash
 
-Costs are not the only leak. Bogle shows that investors in funds often earn less than the funds themselves report. How can that be? Money tends to flood in after a strong run and flee after a fall. So the typical dollar buys high and sells low. The answer is not to be cleverer about timing. It is to stop trying, and let your money stay put.
+So where does the money really come from? Bogle says, from two places. One is the business itself. The dividends it pays, and the profits it grows. That is the tide, and it lifts the boats. The other is mood. What people feel like paying this year. That is only the splash on top. For a few years the splash can look enormous. Over many years, it is the tide that carries you.
 
-In 1970 there were 355 American stock funds. By 2016, 281 of them had disappeared, usually merged or shut after poor results. Of the survivors, only a tiny handful beat the market by a wide margin and kept doing it. Choosing those few in advance was close to impossible.
+## Buy the haystack
 
-Hot funds tend to cool. A fund has a brilliant run, and savers rush in after most of the gain has already happened. Then size, luck running out and changing markets pull it back toward average, or below. Buying last year's champion is often a way of buying high.
+And here is the heart of the book. Do not look for the needle. Just buy the haystack! One cheap fund, that owns a piece of nearly every company. The next great one is already in there, and you do not need to know its name. Make sure that it is broad. Make sure that it costs almost nothing. And then the three hard words. Stay the course. Because it still falls when everything falls. It protects you from bad picks and high costs. Not from storms.
 
-Outside tax sheltered accounts there is another drag. When a fund manager sells winners, the gains can be passed on to you, and you may owe tax this year. Money paid in tax today can never compound for you tomorrow. An index fund rarely needs to sell, so it usually creates fewer taxable gains.
+## A piece of every boat
 
-A well known test came from outside the book. Warren Buffett bet that a plain index fund would beat a selection of funds of hedge funds over ten years. The index fund gained about 126 percent. The expensive funds averaged about 36 percent.
+So I went to see Mr. Finch on his yacht. It was a short talk. Then I bought a small piece of every boat in the bay. The fat ones, the old ones, and one little blue one that leaked. It cost me one copper a year, for the clerk who keeps the list. I stopped watching the races. I mended nets, I baked terrible bread, and I slept. And one autumn, that little blue boat, the one nobody ever cheered for, came home so full of silver that her rails were under water! I did not even know her name. I did not have to. A piece of her was mine. And beside me on the pier, my lantern caught light.
 
-## 4. What really drives returns
+## Your turn
 
-Idea four. Bogle separates stock returns into two parts.
+Now it is your turn. Four small things. One. Look up the yearly cost of every fund you own. It is called the expense ratio. Two. Pay off expensive debt first, and keep some cash for emergencies. Three. Find one broad, very cheap index fund, and pay into it every month. Four. If you love to pick, keep a little money for fun. Bogle says five percent, at most. Selling an old fund can cost fees and taxes, so check that before you switch. And I will be fair with you. His numbers are mostly American. Many people like the whole world in their haystack.
 
-The first part is the investment return: dividends, plus the growth of company profits. The second is speculative: whether people are willing to pay more or less for each dollar of profit. Over a few years, mood can dominate. Over many decades, it tends to wash out, and what businesses earn is what matters. So do not expect a recent boom to continue forever.
-
-## 5. Buy the haystack
-
-Idea five, and the heart of the book.
-
-Do not search for the needle. Bogle's answer is to buy the haystack. A total market index fund owns a little of essentially every listed company. You are guaranteed to hold the great winners of the coming decades, without having to name them today. And because nobody is paid to pick, it can be extraordinarily cheap.
-
-The idea had distinguished supporters. The Nobel winning economist Paul Samuelson had called for someone to create such a fund, and later compared Bogle's creation to inventions like the wheel and the alphabet. Warren Buffett wrote that Bogle had probably done more for American investors than any other individual.
-
-Look for breadth: the total market, or close to it. Look for a very low annual expense ratio, and no sales charge. Look for low turnover, which keeps costs and taxes down. Then hold it. Bogle warned that exchange traded funds can be excellent, but that the ability to trade them every second tempts people to do exactly that.
-
-What about bonds? They usually earn less, but they cushion the falls. As a rough starting point, Bogle liked holding a share of bonds somewhere near your age, then adjusting to your circumstances. Someone aged thirty might begin around 70 percent stocks and 30 percent bonds. Use low cost index funds for both.
-
-Finally, his favourite instruction. Stay the course. There will be crashes, scary headlines and brilliant new products. Most of the damage investors suffer comes from reacting to them. Build a sensible plan, and then leave it alone long enough to work.
-
-What if you love picking things? Bogle understood the urge. He suggested keeping a small funny money account, no more than about 5 percent of your investments, and putting the serious money in index funds. Enjoy the game if you must. Just make sure that losing it would not change your life.
-
-He was also wary of fashion. Funds that bet on one narrow industry, funds that use borrowed money to magnify moves, and clever new formulas that look wonderful on past data. Many are index funds in name only. Before you buy, ask two plain questions: how broad is it, and what does it cost? And remember that in investing, doing something and making progress are not the same.
-
-Three questions come up again and again. What if the market crashes just after I buy? That is why money you need in the next few years should not be in stocks. Should I wait for a better price? Nobody rings a bell at the bottom, and waiting often costs more than it saves. And is average really good enough? Here, average is a misleading word. Getting the market's return, minus very small costs, puts you ahead of most people who paid to do better.
-
-Let us put it together. All investors together earn the market's return, minus what they pay to get it. Those costs compound, year after year. Yesterday's star funds rarely stay on top. Over long periods, what businesses earn matters far more than the market's mood. So buy the whole haystack at the lowest cost you can, choose a mix you can live with, and stay the course.
-
-A few cautions. The data are mostly American, and many investors may want international stocks too. The book repeats its point, deliberately. And an index fund protects you from high costs and bad picks, not from market crashes. Those you must be ready to sit through.
-
-## Your action plan
-
-Here is your plan. First, look up the expense ratio of every fund you already own, including in your pension. Second, clear expensive debt and keep emergency savings in cash. Third, choose a broad, low cost index fund that is available where you live. Fourth, pick a mix of stocks and bonds that would let you sleep through a fall of a third.
-
-Then automate your contributions every month. Use any tax advantaged retirement account first, especially where an employer matches you. Rebalance once a year. Ignore league tables and hot tips. And before you sell an old expensive fund, check for exit fees and taxes, so that switching does not cost more than it saves.
-
-## Closing
-
-In investing, as Bogle liked to say, you get what you do not pay for. Own the market, keep costs low, and give it decades. This was education, not personal financial advice. Thank you for watching.
+In investing, he liked to say, you get what you do not pay for. Own a piece of every boat. And let the others race. I will keep the lantern lit.

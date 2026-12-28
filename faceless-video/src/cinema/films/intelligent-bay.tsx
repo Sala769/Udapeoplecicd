@@ -105,7 +105,7 @@ export const SunnyWeek: React.FC<SceneP> = ({ c, dur }) => {
   const g = R(f, c[6] - 14, 26);
   return (
     <Stage z={kf(f, [0, c[5], dur], [1.02, 1.12, 1.06])} x={kf(f, [0, c[5], dur], [-70, 60, 120])}>
-      <Street sky={["#3A8FD8", "#9ADCF0", "#FFF0B8"]}><Market x={1000} y={1000} s={1.55} look={-0.3} /><Star who="young" x={510} y={990} s={1.14} feel={f > c[5] ? "joy" : "happy"} look={0.9} pose={{ l: [24, 20], r: f > c[5] ? [120, 10] : [44, 60] }} />
+      <Street sky={["#3A8FD8", "#9ADCF0", "#FFF0B8"]}><Market x={1000} y={1000} s={1.55} look={-0.3} /><Star who="young" x={510} y={990} s={1.36} feel={f > c[5] ? "joy" : "happy"} look={0.9} pose={{ l: [24, 20], r: f > c[5] ? [120, 10] : [44, 60] }} />
         <Price x={1390} y={330} t={c[5] - 3} n={100} s={1.45} />
         {f > c[6] - 14 ? <Pop t={c[6] - 14} x={1420} y={700}><g fill="#FFF8EA"><circle cx={-230} cy={40} r={18} /><circle cx={-280} cy={70} r={11} /><path d="M-200 40Q-250 -60 -150 -100Q-90 -170 20 -140Q140 -170 190 -90Q270 -40 200 50Q100 110 0 84Q-120 110 -200 40Z" /></g><Ferry x={0} y={40} s={0.34} gold={g} /></Pop> : null}<Glints t={c[5]} at={[[1250, 230], [1530, 260], [1420, 470]]} s={1.2} />
       </Street>
@@ -133,7 +133,7 @@ export const NineDays: React.FC<SceneP> = ({ c, dur }) => {
   return (
     <Stage z={kf(f, [0, c[1], c[3], dur], [1.0, 1.14, 1.06, 1.16])} x={kf(f, [0, c[1], dur], [-80, 80, 110]) + shake(f, c[1], 9)} y={shake(f, c[0], 7)}>
       <Street sky={STORM} rain><Market x={1010} y={1000} s={1.55} glad={false} brolly look={-0.6} />{f > c[0] - 4 && f < c[0] + 12 ? <Bolt x={1420} y={60} s={1.1} o={1} /> : null}
-        <Star who="young" x={510} y={990} s={1.14} feel="worry" look={0.9} pose={{ l: [40, 100], r: [40, 100] }} />
+        <Star who="young" x={510} y={990} s={1.36} feel="worry" look={0.9} pose={{ l: [40, 100], r: [40, 100] }} />
         {f > c[2] - 20 && f < c[3] - 10 ? <Pop t={c[2] - 20} x={1430} y={430}><g fill="#DDE3F0"><circle cx={-190} cy={130} r={20} /><circle cx={-230} cy={170} r={12} /><path d="M-220 50Q-270 -70 -160 -110Q-90 -190 30 -150Q150 -190 210 -100Q290 -40 210 60Q100 120 0 94Q-130 120 -220 50Z" /></g><g transform={`rotate(${16 + R(f, c[2] - 6, 30) * 22})`}><Ferry x={0} y={30 + R(f, c[2] - 6, 30) * 30} s={0.34} sad /></g><path d="M-200 50Q-130 26 -60 50T80 50T214 50Q120 116 0 92Q-130 116 -200 50Z" fill="#4E6E9C" /></Pop> : null}
         <Price x={1420} y={400} t={c[3] - 3} n={20} s={1.4} c="#7F8CA8" ink="#1C2340" />
       </Street><L d={0}><Rain v={1.1} o={0.6} /></L><Grade c="#FFFFFF" o={l * 0.4} blend="screen" />
@@ -258,7 +258,7 @@ export const LitWindow: React.FC<SceneP> = ({ c, dur }) => {
     </Stage>
   );
 };
-export const Tea: React.FC<SceneP> = ({ c, dur }) => {
+export const Tea: React.FC<SceneP> = ({ dur }) => {
   const f = useCurrentFrame();
   return (
     <Stage z={kf(f, [0, dur], [1.04, 1.18])}>

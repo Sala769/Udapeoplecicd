@@ -2,6 +2,7 @@ import type { SceneP } from "../Film";
 import ezra from "./ezra";
 import makeover from "./makeover";
 import makeoverSample from "./makeover-sample";
+import commonsense from "./commonsense";
 import intelligent from "./intelligent";
 import nextDoor from "./next-door";
 import zero from "./zero";
@@ -16,6 +17,7 @@ export const FILMS: Record<string, Film> = {
   "meet-ezra": ezra,
   "psychology-of-money": psychology,
   "intelligent-investor": intelligent,
+  "common-sense-investing": commonsense,
   "rich-dad-poor-dad": richDad,
   "total-money-makeover": makeover,
   "total-money-makeover-sample": makeoverSample,

@@ -62,7 +62,7 @@ const Balance: React.FC<SceneP> = ({ c, dur }) => {
     </Stage>
   );
 };
-const TwoPages: React.FC<SceneP> = ({ c, dur }) => {
+const TwoPages: React.FC<SceneP> = ({ dur }) => {
   const f = useCurrentFrame();
   return (
     <Stage z={kf(f, [0, dur], [1.02, 1.3])} y={kf(f, [0, dur], [0, 10])}>
@@ -272,7 +272,7 @@ const EnoughMoon: React.FC<SceneP> = ({ c, dur }) => {
     </Stage>
   );
 };
-const MovingLine: React.FC<SceneP> = ({ c, dur }) => {
+const MovingLine: React.FC<SceneP> = ({ c }) => {
   const f = useCurrentFrame();
   const v = f * 17, tired = R(f, c[6] - 26, 26), down = f > c[6] - 2;
   const gx = 1420 + osc(f, 46, 90) + tired * 160;
@@ -329,7 +329,7 @@ const Ages: React.FC<SceneP> = ({ c, dur }) => {
       <L><Paper d="M-500 900H2500V1700H-500Z" fill="#3F3A6E" lift={14} /><path d="M120 930H1800" stroke="#FFF3DC" strokeWidth={9} strokeLinecap="round" />
         {ages.map((a) => <g key={a}><circle cx={x(a)} cy={930} r={13} fill="#FFF3DC" /><T x={x(a)} y={980} size={42} fill="#FFF3DC">{a}</T></g>)}
         {range(30).map((i) => { const a = 13 + i * 2.65; const h = a < 65 ? 0.4 + (a / 65) ** 4 * 2.6 : (3 + ((a - 65) / 25) ** 1.5 * 34) * grow; return <Stack key={i} x={x(a)} y={915} n={h} s={0.62} />; })}
-        <path d={`M${x(65)} 930V170`} stroke={RED} strokeWidth={8} strokeDasharray="6 18" strokeLinecap="round" opacity={R(f, c[2] - 20, 12)} /><g opacity={1 - back}><Tag t={c[2] - 18} x={x(65)} y={200} size={50} font="head" fill={RED} ink="#fff">Age 65</Tag>{f > c[2] + 24 ? <Tag t={c[2] + 24} x={620} y={360} size={62} font="head" fill={BRASS} sub="of about $84 billion">$80 billion came after</Tag> : null}</g>
+        <path d={`M${x(65)} 930V170`} stroke={RED} strokeWidth={8} strokeDasharray="6 18" strokeLinecap="round" opacity={R(f, c[2] - 20, 12)} /><g opacity={1 - back}><Tag t={c[2] - 18} x={x(65)} y={200} size={50} font="head" fill={RED} ink="#fff">Age 65</Tag>{f > c[2] + 24 ? <Tag t={c[2] + 24} x={690} y={360} size={62} font="head" fill={BRASS} sub="of about $84 billion">$80 billion came after</Tag> : null}</g>
         <Glow x={1600} y={620} r={620 * grow * (1 - back)} o={0.7} flicker />
         {f < c[3] - 30 ? <Person x={kf(f, [0, c[2] - 10, c[2] + 50], [980, 1130, 1130])} y={900} s={1.1} o={investor} mood="happy" look={0.8} pose={{ l: [20, 14], r: [40, 60], walk: f < c[2] - 10 ? 0.7 : 0 }} id="wb" /> : null}
         <g opacity={back}><Person x={x(11) + 90} y={905} s={1.25} o={{ ...boyA, hair: "#5B4636", glasses: false, top: RED }} mood="happy" look={0.6} pose={{ l: [20, 14], r: [90, 20] }} holdR={<g transform="translate(4 -34)"><Coin s={0.7} spin={f / 9} /></g>} id="wbb" /><Tag t={c[3]} x={x(11) + 330} y={640} size={50} font="hand">Bought his first shares at 11</Tag></g></L><L d={0}><Embers n={16} v={0.5} /></L>
@@ -397,7 +397,7 @@ const Shelter: React.FC<SceneP> = ({ c, dur }) => {
   return (
     <Stage z={kf(f, [0, dur], [1.02, 1.12])} x={kf(f, [0, dur], [-40, 40])}>
       <Lamproom warm={0.95}><L>
-        <g transform={`translate(420 ${890 - (1 - jar) * 500})`}><Glow x={0} y={-150} r={380} o={0.6} /><Paper d="M-150 0V-300Q-150 -346 -110 -352H110Q150 -346 150 -300V0Z" fill="#BFE0EC" lift={8} dir={1} />{range(24).map((i) => <Coin key={i} x={-100 + (i % 5) * 50 + (Math.floor(i / 5) % 2) * 10} y={-36 - Math.floor(i / 5) * 52} s={0.85} spin={rnd("sj" + i, -0.8, 0.8)} />)}<rect x={-134} y={-380} width={268} height={36} rx={10} fill="#8C5A3A" /><path d="M-116 -300V-50" stroke="#fff" strokeWidth={14} strokeLinecap="round" opacity={0.55} /></g><Tag t={c[7]} x={440} y={420} size={54} font="head">Cash for winter</Tag>
+        <g transform={`translate(420 ${890 - (1 - jar) * 500})`}><Glow x={0} y={-150} r={380} o={0.6} /><Paper d="M-150 0V-300Q-150 -346 -110 -352H110Q150 -346 150 -300V0Z" fill="#BFE0EC" lift={8} dir={1} />{range(24).map((i) => <Coin key={i} x={-100 + (i % 5) * 50 + (Math.floor(i / 5) % 2) * 10} y={-36 - Math.floor(i / 5) * 52} s={0.85} spin={rnd("sj" + i, -0.8, 0.8)} />)}<rect x={-134} y={-380} width={268} height={36} rx={10} fill="#8C5A3A" /><path d="M-116 -300V-50" stroke="#fff" strokeWidth={14} strokeLinecap="round" opacity={0.55} /></g><Tag t={c[7]} x={350} y={440} size={42} font="head">Cash for winter</Tag>
         {f > c[8] - 26 ? <g transform={`translate(1510 ${890 - (1 - S(f, c[8] - 20, 11)) * 800})`}><g transform={`translate(${snap * 210} ${snap * snap * 60}) rotate(${snap * 40})`}><circle cy={-110} r={120} fill="#3B3148" /><path d="M-70 -170Q-40 -214 16 -214" stroke="#7A6E90" strokeWidth={14} strokeLinecap="round" fill="none" /><T y={-104} size={62} font="head" fill="#FFF3DC">DEBT</T></g><g transform={`translate(${-150 - snap * 90} -180) rotate(${-24 - snap * 40})`}><Chain n={4} /></g></g> : null}
         {f > c[8] + 10 ? <Check x={1700} y={420} t={c[8] + 18} s={1.5} no /> : null}<Burst x={1420} y={700} q={R(f, c[8] + 12, 24)} c="#7A6E90" n={12} />
         {f > end ? <><Glow x={960} y={560} r={620} o={0.7} flicker /><OpenBook x={960} y={600} s={0.95 * S(f, end, 12)} turn={((f - end) / 26) % 1}><path d="M-300 -130H-60M-300 -90H-60M-300 -50H-90" stroke="#6B5A78" strokeWidth={9} strokeLinecap="round" /><T x={-180} y={60} size={44} font="hand" fill={RED}>one mistake</T><T x={180} y={10} size={52} font="hand" max={10}>and the story goes on</T></OpenBook></> : <Star who="young" x={960} y={990} s={1.5} feel={f > c[8] ? "grit" : "happy"} look={f > c[8] - 20 ? 0.8 : -0.8} pose={f > c[8] - 20 ? { l: [30, 20], r: [92, 6] } : { l: [80, 20], r: [30, 20] }} />}
@@ -582,7 +582,7 @@ const film: Film = {
   freeze: (p) => <Cuts {...p} shots={[[0, IceBay], [p.c[3] - 62, Burning], [p.c[4] - 26, Sale], [p.c[7] - 92, Memory], [p.c[8] - 74, Question]]} />,
   cta: SweepSigns,
   fireside: (p) => <Cuts {...p} shots={[[0, Fireside], [p.c[2] - 88, Balance], [p.c[4] - 34, TwoPages]]} />,
-  twomen: (p) => <Cuts {...p} shots={[[0, GasStation], [p.c[2] - 14, Decades], [p.c[4] - 56, Mansion], [p.c[8] - 72, Gift]]} />,
+  twomen: (p) => <Cuts {...p} shots={[[0, GasStation], [p.c[2] - 14, Decades], [p.c[4] - 56, Mansion], [p.c[8] - 112, Gift]]} />,
   crazy: (p) => <Cuts {...p} shots={[[0, Stupid], [p.c[1] + 44, Keyhole], [p.c[2] - 28, TwoChildhoods], [p.c[4] - 20, ShopWindow], [p.c[6] + 8, School], [p.c[11] - 12, Humble]]} />,
   enough: (p) => <Cuts {...p} shots={[[0, PartyIsland], [p.c[2] - 66, TwoWriters], [p.c[4] - 18, EnoughMoon], [p.c[5] - 34, MovingLine], [p.c[7] - 24, Bet]]} />,
   time: (p) => <Cuts {...p} shots={[[0, Magic], [p.c[1] - 60, Ages], [p.c[4] - 78, TwoTrees]]} />,

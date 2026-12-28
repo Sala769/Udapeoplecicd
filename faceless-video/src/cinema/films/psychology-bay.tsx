@@ -361,8 +361,8 @@ export const Night: React.FC<SceneP & { children?: React.ReactNode }> = ({ c, du
       <L d={0.7}><Water y={850} a={8} n={3} c={["#31608E", "#1C3C6A"]} /><Shine x={330} y={870} n={8} c="#F4EBCB" /></L>
       <L><Lighthouse x={1500} y={960} s={1.12} lit={on} a={190 - R(f, lit, dur - lit) * 34} /><Paper d="M-500 1010Q700 930 1270 950T2600 990V1700H-500Z" fill="#23264A" lift={12} />
         <Glow x={960} y={780} r={620 * on} o={0.85} flicker /><Star who="ezra" x={800} y={1000} s={1.36} feel="happy" talk={f < lit + 24} look={0.4} pose={{ l: [18, 8], r: [f > lit - 12 ? 104 : 50, 16] }} holdR={<Lantern s={1.2} lit={on} />} /><Star who="otto" x={500} y={1005} s={0.82} feel={on > 0.5 ? "joy" : "calm"} look={0.8} />
-        <g opacity={R(f, lit + 40, 14)}><T x={960} y={84} size={36} fill="#C6D4F4">This is education, not personal financial advice.</T></g>{children}</L>
-      <L d={0}><Embers n={26} /></L>
+        {children}</L>
+      <L d={0}><g opacity={R(f, lit + 40, 14)}><T x={960} y={76} size={36} fill="#C6D4F4">This is education, not personal financial advice.</T></g><Embers n={26} /></L>
     </Stage>
   );
 };
