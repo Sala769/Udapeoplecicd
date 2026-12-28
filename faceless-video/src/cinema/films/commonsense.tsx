@@ -66,7 +66,7 @@ const Folly: React.FC<SceneP> = ({ c, dur }) => {
         <g transform={`translate(960 930) scale(${k})`}><Paper d="M-50 0Q-34 -260 -80 -420H80Q34 -260 50 0Z" fill="#7B4A34" lift={8} dir={1} />{[[0, -640, 250], [-230, -500, 180], [230, -500, 180], [-140, -720, 170], [150, -730, 170]].map(([x, y, r], i) => <Paper key={i} d={`M${x - r} ${y}a${r} ${r} 0 1 1 ${r * 2} 0a${r} ${r} 0 1 1 ${-r * 2} 0z`} fill={["#3F9A66", "#4FAE74", "#4FAE74", "#5DBB82", "#5DBB82"][i]} lift={8} dir={1} />)}
           {g > 0.5 ? range(22).map((i) => { const a = rnd("fa" + i, 0, 6.28), r = rnd("fr" + i, 40, 330); return <Coin key={i} x={Math.cos(a) * r} y={-600 + Math.sin(a) * r * 0.62} s={0.8 * S(f, c[6] - 4 + i, 10)} spin={Math.sin(f / 30 + i) * 0.6} />; }) : null}</g>
         {range(6).map((i) => <Person key={i} x={[220, 420, 600, 1330, 1510, 1710][i]} y={1000 + (i % 2) * 20 - (g < 0.4 ? Math.abs(osc(f + i * 5, 12, 10)) : 0)} s={1.02} o={suit(i)} mood={g > 0.4 ? "wow" : "happy"} look={i < 3 ? 0.9 : -0.9} talk={g < 0.4} pose={i < 3 ? { l: [20, 20], r: g > 0.4 ? [120, 20] : [82, 8] } : { l: g > 0.4 ? [120, 20] : [82, 8], r: [20, 20] }} id={`fs${i}`} />)}
-        <Tag t={c[5] - 16} x={960} y={620} size={62} font="head" fill={RED} ink="#fff" out={c[6] - 26}>Bogle's folly</Tag><Tag t={c[6]} x={960} y={110} size={76} font="head" fill={SUN}>Trillions of dollars</Tag></L>
+        <Tag t={c[5] - 16} x={960} y={620} size={62} font="head" fill={RED} ink="#fff" out={c[6] - 26}>Bogle's folly</Tag><Tag t={c[6]} x={960} y={225} size={76} font="head" fill={SUN}>Trillions of dollars</Tag></L>
     </Stage>
   );
 };
@@ -166,7 +166,7 @@ const WinLose: React.FC<SceneP> = ({ c, dur }) => {
         <Paper d={rr(740, 330, 440, 600, 40)} fill={RED} lift={16} dir={1} /><rect x={790} y={390} width={340} height={210} rx={18} fill="#FFF6E0" />{range(3).map((i) => <g key={i}><T x={850 + i * 110} y={496} size={130} font="head" fill={[GOOD, SUN, RED][(Math.floor(f / 5) + i) % 3]}>{["7", "$", "?"][(Math.floor(f / 5) + i) % 3]}</T></g>)}<rect x={880} y={660} width={160} height={24} rx={8} fill="#3A1020" /><T x={960} y={770} size={52} font="head" fill="#fff">The game</T>
         <g transform={`translate(430 ${960 - a * 150})`}><Paper d={rr(-130, 0, 260, 260, 10)} fill={GOOD} lift={10} dir={1} /><Person y={0} s={1.25} o={KIN[1]} mood="happy" look={0.7} pose={{ l: [130, 10], r: [f > c[7] - 10 ? 84 : 130, 10] }} id="wn" /></g>
         <g transform={`translate(1490 ${930 + b * 50})`}><Person s={1.25} o={KIN[2]} mood="sad" look={-0.7} pose={{ l: [f > c[7] - 10 ? 84 : 20, 10], r: [20, 14] }} id="ls" /></g>
-        <Tag t={c[5]} x={430} y={230} size={62} font="head" fill={GOOD} ink="#fff">Winner</Tag><Tag t={c[6]} x={1490} y={360} size={62} font="head">Loser</Tag>
+        <Tag t={c[5]} x={430} y={180} size={62} font="head" fill={GOOD} ink="#fff">Winner</Tag><Tag t={c[6]} x={1490} y={360} size={62} font="head">Loser</Tag>
         {f > c[7] - 12 ? <><Flow t={c[7] - 12} from={[560, 560]} to={[930, 668]} arc={110} n={4} v={26} s={0.8} /><Flow t={c[7] - 12} from={[1370, 680]} to={[990, 668]} arc={110} n={4} v={26} s={0.8} /></> : null}</L>
     </Stage>
   );
@@ -189,7 +189,7 @@ const Small: React.FC<SceneP> = ({ c, dur }) => {
     <Stage z={kf(f, [0, dur], [1.12, 1.0])}>
       <Room wall="#3E5A7E" floor="#6B4A3E" y={860} /><L><Glow x={960} y={600} r={800} o={0.55} /><Star who="young" x={400} y={1000} s={1.5} feel={g > 0.7 ? "wow" : "happy"} look={0.8} pose={g > 0.7 ? { l: [110, 40], r: [110, 40] } : { l: [24, 14], r: [60, 60] }} />
         <Trifle x={1120} y={960} s={g} chew={f > c[1]} />{f > c[1] - 6 ? <Flow t={c[1] - 6} from={[1780, 640]} to={[1130, 860]} arc={180} n={6} v={30} s={0.9} /> : null}
-        <Tag t={c[0]} x={1120} y={420} size={62} font="hand" out={c[1] + 6}>So small!</Tag><Tag t={c[1] + 20} x={960} y={150} size={70} font="head" fill={SUN}>Watch it grow</Tag></L>
+        <Tag t={c[0]} x={1120} y={690} size={62} font="hand" out={c[1] + 6}>So small!</Tag><Tag t={c[1] + 20} x={960} y={150} size={70} font="head" fill={SUN}>Watch it grow</Tag></L>
     </Stage>
   );
 };
@@ -218,7 +218,7 @@ const Eaten: React.FC<SceneP> = ({ c, dur }) => {
       <Room wall="#3E355E" floor="#5E3A34" y={860} /><L><Glow x={1300} y={500} r={900} c="#D9A0FF" o={0.35} />{range(7).map((k) => <Stack key={k} x={960 + k * 120} y={985 + (k % 2) * 16} n={[5, 9, 13, 15, 12, 8, 5][k]} s={1.2} />)}<Trifle x={1330} y={820} s={1.5} full chew={f < c[8] - 10} />
         <Star who="young" x={400} y={1010} s={1.45} feel="sad" look={0.8} pose={{ l: [20, 12], r: [44, 60] }} /><Stack x={660} y={1000} n={4} s={1.2} />
         <Tag t={c[7] - 2} x={1330} y={210} size={76} font="head" fill={RED} ink="#fff" out={c[8] - 10}>More than half</Tag>
-        {[["All the money: you", c[8], 150], ["All the risk: you", c[9], 280], ["The bill: never sent", c[10], 410]].map(([t, at, y], i) => <Tag key={i} t={(at as number) - 2} x={500} y={y as number} size={56} font="head" fill={i === 2 ? SUN : undefined}>{t as string}</Tag>)}</L>
+        {[["All the money: you", c[8], 105], ["All the risk: you", c[9], 210], ["The bill: never sent", c[10], 315]].map(([t, at, y], i) => <Tag key={i} t={(at as number) - 2} x={470} y={y as number} size={48} font="head" fill={i === 2 ? SUN : undefined}>{t as string}</Tag>)}</L>
     </Stage>
   );
 };
@@ -231,7 +231,7 @@ const Trophy: React.FC<SceneP> = ({ c, dur }) => {
       <L d={0}><Sky c={["#1F2B5E", "#5A4A8E", "#E8967A"]} /></L><L d={0.2}>{range(12).map((i) => <path key={i} d="M960 700L890 -900H1030Z" fill="#FFE9A8" opacity={0.08} transform={`rotate(${i * 30 + f * 0.2} 960 700)`} />)}</L>
       <L><Paper d="M-300 930H2300V1500H-300Z" fill="#3E355E" lift={12} />{[[960, 330, "1"], [640, 210, "2"], [1280, 150, "3"]].map(([x, h, n]) => <g key={n}><Paper d={rr((x as number) - 160, 940 - (h as number), 320, h as number, 8)} fill={n === "1" ? SUN : "#C9D3E6"} lift={10} dir={1} /><T x={x as number} y={940 - (h as number) / 2} size={110} font="head" fill="#3E2350">{n as string}</T></g>)}
         <g transform={`translate(960 ${610 + osc(f, 60, 6)})`}><Glow x={0} y={-130} r={420} o={0.8} /><Paper d="M-96 -260H96Q92 -110 20 -86V-30H60V0H-60V-30H-20V-86Q-92 -110 -96 -260Z" fill={BRASS} lift={9} dir={1} /><path d="M-96 -230Q-170 -236 -156 -170Q-140 -120 -74 -128M96 -230Q170 -236 156 -170Q140 -120 74 -128" stroke={BRASS} strokeWidth={17} fill="none" /></g>
-        <Person x={330} y={1010} s={1.5} o={bogle} mood="calm" look={0.8} pose={{ l: [50, 60], r: [60, 70 + osc(f, 7, 10)] }} holdL={<g transform="translate(20 0) rotate(-8)"><Paper d={rr(-60, -80, 120, 150, 8)} fill="#FFF9EA" lift={5} dir={1} />{range(4).map((i) => <path key={i} d={`M-40 ${-50 + i * 32}H40`} stroke="#8A6A5E" strokeWidth={6} strokeDasharray={1} pathLength={1} strokeDashoffset={1 - R(f, c[1] - 10 + i * 7, 8)} />)}</g>} id="tb" /><Star who="young" x={1630} y={1010} s={1.4} feel="joy" look={-0.7} pose={{ l: [110, 14], r: [24, 16] }} />
+        <Person x={345} y={1010} s={1.35} o={bogle} mood="calm" look={0.8} pose={{ l: [50, 60], r: [60, 70 + osc(f, 7, 10)] }} holdL={<g transform="translate(20 0) rotate(-8)"><Paper d={rr(-60, -80, 120, 150, 8)} fill="#FFF9EA" lift={5} dir={1} />{range(4).map((i) => <path key={i} d={`M-40 ${-50 + i * 32}H40`} stroke="#8A6A5E" strokeWidth={6} strokeDasharray={1} pathLength={1} strokeDashoffset={1 - R(f, c[1] - 10 + i * 7, 8)} />)}</g>} id="tb" /><Star who="young" x={1630} y={1010} s={1.4} feel="joy" look={-0.7} pose={{ l: [110, 14], r: [24, 16] }} />
         <Glints t={c[0]} at={[[820, 330], [1110, 380]]} s={1.2} /><Tag t={c[0] - 2} x={960} y={140} size={66} font="head">Pick a champion</Tag></L>
     </Stage>
   );
@@ -246,7 +246,7 @@ const Gone: React.FC<SceneP> = ({ c, dur }) => {
     <Stage z={kf(f, [0, dur], [1.02, 1.08])}>
       <L d={0}><Sky c={["#16204A", "#2F4F7E", "#5E8AA8"]} /></L>
       <L><Glow x={700} y={500} r={900} c="#BFD4FF" o={0.35} />{range(355).map((i) => { const x = 150 + (i % 25) * 46, y = 170 + Math.floor(i / 25) * 50, e = S(f, c[2] - 30 + (i % 25) * 0.8 + Math.floor(i / 25), 14), g = keep.has(i) ? 0 : R(f, c[3] - 16 + order(i) * 44, 14); return <g key={i} transform={`translate(${x} ${y + g * 70}) rotate(${g * 70}) scale(${e})`} opacity={1 - g * 0.86}><path d="M-17 4H17L11 15H-11Z" fill={g > 0.5 ? "#6E7FA6" : HUE[i % 8]} /><path d="M1 -17L15 1H1ZM-2 -13L-13 1H-2Z" fill={g > 0.5 ? "#6E7FA6" : "#FFF6E0"} /></g>; })}
-        <Tag t={c[2] - 20} x={1600} y={230} size={56} font="head" sub="American share funds">1970</Tag><g transform="translate(1600 500)"><T size={240} font="head" fill={cur < 355 ? "#FF9A8A" : "#FFE27A"}>{cur}</T></g><Tag t={c[3] - 2} x={1600} y={740} size={64} font="head" fill={RED} ink="#fff" sub="by 2016">281 gone</Tag></L>
+        <Tag t={c[2] - 20} x={1580} y={230} size={48} font="head" sub="American share funds">1970</Tag><g transform="translate(1600 500)"><T size={240} font="head" fill={cur < 355 ? "#FF9A8A" : "#FFE27A"}>{cur}</T></g><Tag t={c[3] - 2} x={1600} y={740} size={64} font="head" fill={RED} ink="#fff" sub="by 2016">281 gone</Tag></L>
     </Stage>
   );
 };
@@ -271,7 +271,7 @@ const TwoHoles: React.FC<SceneP> = ({ c, dur }) => {
     <Stage z={kf(f, [0, dur], [1.02, 1.1])}>
       <L d={0}><Sky c={bad ? STORM : ["#2C5A8A", "#8FC0D0", "#FFE0B0"]} /></L><L d={0.4}><Hill y={840} amp={30} c={bad ? "#46586A" : "#8FBFA0"} seed="th" /></L><L d={0.9}><Paper d="M-300 930H2300V1500H-300Z" fill={bad ? "#4A5560" : "#7FA86C"} lift={12} /></L>
       <L><Glow x={960} y={600} r={760} o={0.5} /><Bucket x={960} y={950} s={3.6} c="#3F7D8C" fill={kf(f, [0, dur], [0.95, 0.3])} water="#F2B632" />{([[1220, 700, 1, c[7] - 200], [708, 640, -1, c[7] - 6]] as const).map(([x, y, d, t], i) => f < t ? null : <g key={i}><circle cx={x} cy={y} r={26} fill="#1B1430" />{drip(x, y, d, t)}</g>)}
-        <Tag t={0} x={1530} y={620} size={60} font="head">Costs</Tag><Tag t={c[7]} x={380} y={560} size={60} font="head" fill={RED} ink="#fff">Bad timing</Tag>
+        <Tag t={0} x={1530} y={620} size={60} font="head">Costs</Tag><Tag t={c[7]} x={350} y={430} size={60} font="head" fill={RED} ink="#fff">Bad timing</Tag>
         {good || bad ? <Star who="young" x={bad ? 330 - (f - c[9]) * 5 : 60 + R(f, c[8] - 10, 26) * 270} y={1030} s={1.15} flip={bad} feel={bad ? "worry" : "joy"} look={0.8} pose={{ l: [60, 60], r: [110, 14], walk: 2.4 }} /> : null}
         <Tag t={c[8]} x={960} y={170} size={64} font="hand" out={c[9] - 8}>In after the good years...</Tag><Tag t={c[9]} x={960} y={170} size={64} font="hand" out={c[10] - 10}>...out after the bad ones</Tag><Tag t={c[10] - 4} x={960} y={180} size={70} font="head" fill={SUN}>We earn less than our own fund</Tag></L>{bad ? <L d={0}><Rain o={0.4} /></L> : null}
     </Stage>
@@ -315,13 +315,13 @@ const LongLine: React.FC<SceneP> = ({ c, dur }) => {
       <L d={0}><Sky c={["#1B3A6E", "#4A86B0", "#FFD9A8"]} /></L>
       <L d={1}><path d={`M160 ${base(0)}${pts.map((i) => `L${160 + i * 10} ${base(i)}`).join("")}V1500H160Z`} fill="#2B7F9E" /><path d={`M160 ${base(0)}${pts.map((i) => `L${160 + i * 10} ${base(i)}`).join("")}`} stroke="#BFE3EE" strokeWidth={13} fill="none" /><path d={"M" + pts.map((i) => `${160 + i * 10} ${base(i) - w(i)}`).join("L")} stroke={RED} strokeWidth={9} fill="none" strokeLinejoin="round" />
         {(() => { const i = pts[pts.length - 1]; return <Boat x={160 + i * 10} y={base(i) - 14} s={0.42} r={-14} c={RED} sail="#FFF6E0" />; })()}</L>
-      <L d={0}>{f < c[7] - 34 ? <Tag t={c[6] - 2} x={1330} y={180} size={62} font="head">A few years</Tag> : null}<Tag t={c[7] - 2} x={560} y={190} size={66} font="head" fill={SUN}>Many years</Tag><Tag t={c[7] + 10} x={1530} y={700} size={48} font="head" fill="#2B7F9E" ink="#fff">What businesses earn</Tag><Tag t={c[7] + 18} x={560} y={400} size={48} font="head" fill={RED} ink="#fff">What people feel</Tag></L>
+      <L d={0}>{f < c[7] - 34 ? <Tag t={c[6] - 2} x={560} y={190} size={62} font="head">A few years</Tag> : null}<Tag t={c[7] - 2} x={560} y={190} size={66} font="head" fill={SUN}>Many years</Tag><Tag t={c[7] + 10} x={1530} y={700} size={48} font="head" fill="#2B7F9E" ink="#fff">What businesses earn</Tag><Tag t={c[7] + 18} x={560} y={400} size={48} font="head" fill={RED} ink="#fff">What people feel</Tag></L>
     </Stage>
   );
 };
 
 /* ================= 10. buy the haystack ================= */
-const Hay: React.FC<{ x: number; y: number; s?: number; children?: React.ReactNode }> = ({ x, y, s = 1, children }) => <g transform={`translate(${x} ${y}) scale(${s})`}><ellipse rx={400} ry={26} fill="#1a1030" opacity={0.18} /><Paper d="M-390 0Q-430 -200 -270 -340Q-120 -470 10 -470Q160 -460 280 -330Q430 -190 390 0Z" fill="#E9B44C" lift={16} dir={1} />{range(70).map((i) => { const a = rnd("ha" + i, -1, 1), h = rnd("hb" + i, 0.05, 0.9), w = 370 * Math.sqrt(1 - h * h * 0.9); return <path key={i} d={`M${a * w} ${-h * 440}l${rnd("hc" + i, -40, 40)} ${rnd("hd" + i, 26, 62)}`} stroke={i % 2 ? "#C98B30" : "#F8D88A"} strokeWidth={7} strokeLinecap="round" />; })}{children}</g>;
+const Hay: React.FC<{ x: number; y: number; s?: number; children?: React.ReactNode }> = ({ x, y, s = 1, children }) => <g transform={`translate(${x} ${y}) scale(${s})`}><ellipse rx={400} ry={26} fill="#1a1030" opacity={0.18} /><Paper d="M-390 0Q-430 -200 -270 -340Q-120 -470 10 -470Q160 -460 280 -330Q430 -190 390 0Z" fill="#E9B44C" lift={16} dir={1} />{range(70).map((i) => { const a = rnd("ha" + i, -1, 1), h = rnd("hb" + i, 0.2, 0.9), w = 370 * Math.sqrt(1 - h * h * 0.9); return <path key={i} d={`M${a * w} ${-h * 440}l${rnd("hc" + i, -40, 40)} ${rnd("hd" + i, 26, 62)}`} stroke={i % 2 ? "#C98B30" : "#F8D88A"} strokeWidth={7} strokeLinecap="round" />; })}{children}</g>;
 const Needle: React.FC<SceneP> = ({ c, dur }) => {
   const f = useCurrentFrame();
   const sold = f > c[2] - 6;
@@ -341,7 +341,7 @@ const Inside: React.FC<SceneP> = ({ c, dur }) => {
   return (
     <Stage z={kf(f, [0, dur], [1.0, 1.2])} x={kf(f, [0, dur], [0, 40])} y={kf(f, [0, dur], [20, -20])}>
       <L d={0}><rect x={-300} y={-300} width={2600} height={1800} fill="#C98B30" /></L><L d={0.3}>{range(110).map((i) => <path key={i} d={`M${rnd("ia" + i, -100, 2000)} ${rnd("ib" + i, -50, 1150)}l${rnd("ic" + i, -90, 90)} ${rnd("id" + i, 40, 130)}`} stroke={i % 2 ? "#E9B44C" : "#F8D88A"} strokeWidth={11} strokeLinecap="round" />)}</L>
-      <L><Glow x={1080} y={520} r={520 * g} c="#FFF3B0" o={0.95} />{range(84).map((i) => { const x = 210 + (i % 14) * 116 + (Math.floor(i / 14) % 2) * 40, y = 250 + Math.floor(i / 14) * 118, star = i === 35; return <Tile key={i} i={i * 3} x={star ? 1080 : x + rnd("ix" + i, -14, 14)} y={star ? 520 : y + rnd("iy" + i, -14, 14)} s={(star ? 1.2 + g * 1.5 : 1.25) * S(f, (i % 14) * 1.2 + Math.floor(i / 14) * 2, 14)} r={star ? osc(f, 50, 4) : rnd("ir" + i, -14, 14)} gold={star && g > 0.3} />; })}
+      <L><Glow x={1080} y={520} r={520 * g} c="#FFF3B0" o={0.95} />{[...range(84).filter((i) => i !== 35), 35].map((i) => { const x = 210 + (i % 14) * 116 + (Math.floor(i / 14) % 2) * 40, y = 250 + Math.floor(i / 14) * 118, star = i === 35; return <Tile key={i} i={i * 3} x={star ? 1080 : x + rnd("ix" + i, -14, 14)} y={star ? 520 : y + rnd("iy" + i, -14, 14)} s={(star ? 1.2 + g * 1.5 : 1.25) * S(f, (i % 14) * 1.2 + Math.floor(i / 14) * 2, 14)} r={star ? osc(f, 50, 4) : rnd("ir" + i, -14, 14)} gold={star && g > 0.3} />; })}
         <Tag t={c[3] - 2} x={700} y={140} size={62} font="head" out={c[4] + 10}>One cheap fund</Tag><Tag t={c[4] + 4} x={1080} y={720} size={56} font="head">The next great one</Tag><Tag t={c[5]} x={1080} y={300} size={62} font="hand" fill="#FFF3DC" r={4}>Name: ?</Tag></L>
     </Stage>
   );
@@ -353,7 +353,7 @@ const Three: React.FC<SceneP> = ({ c, dur }) => {
     <Stage z={kf(f, [0, dur], [1.0, 1.06])}>
       <Wood c="#4B3A2E" /><L><Glow x={960} y={400} r={1200} o={0.6} />
         {card(400, c[6], "Broad", "#8FD0E4", <g>{range(12).map((i) => <Tile key={i} i={i * 3} x={-132 + (i % 4) * 88} y={-168 + Math.floor(i / 4) * 88} s={1} />)}</g>)}
-        {card(960, c[7], "Almost free", "#F8D88A", <g transform="translate(0 -70)"><Trifle x={-70} y={70} s={0.24} /><Coin x={80} y={20} s={1} c="#C97A46" /></g>)}
+        {card(960, c[7], "Almost free", "#F8D88A", <g transform="translate(0 -70)"><Trifle x={-70} y={100} s={0.46} /><Coin x={90} y={30} s={1.5} c="#C97A46" /></g>)}
         {card(1520, c[8], "Stay the course", "#B8D8A8", <g transform={`translate(0 -80) rotate(${osc(f, 70, 7)})`}><circle r={92} fill="none" stroke="#7B4A34" strokeWidth={24} />{range(8).map((i) => <path key={i} d="M0 -30V-140" stroke="#7B4A34" strokeWidth={17} strokeLinecap="round" transform={`rotate(${i * 45})`} />)}<circle r={34} fill={BRASS} /></g>)}</L><L d={0}><Embers n={14} /></L>
     </Stage>
   );
@@ -364,7 +364,7 @@ const Weather: React.FC<SceneP> = ({ c, dur }) => {
     <Stage z={kf(f, [0, dur], [1.04, 1.14])} x={shake(f, c[9], 16)}>
       <L d={0}><Sky c={STORM} /><CloudBank y={110} c="#1F2748" lit="#55669A" seed="cw" flip r={180} v={1.2} /></L><L d={0}><Rain v={1.3} o={0.6} /></L>
       <L><Water y={700} a={26} sharp={0.6} n={2} c={["#3F6488", "#2B4668"]} /><g transform={`translate(960 ${760 + osc(f, 46, 30)}) rotate(${osc(f, 46, 9)})`}><Boat x={0} y={0} s={1.5} c="#E9B44C" sail="#FFF6E0"><Star who="young" x={-150} y={-30} s={0.62} feel="grit" look={0.7} shadow={false} pose={{ l: [30, 40], r: [70, 40] }} />{range(8).map((i) => <Tile key={i} i={i * 3} x={-60 + (i % 4) * 50} y={-74 - Math.floor(i / 4) * 48} s={0.68} r={rnd("cx" + i, -8, 8)} />)}</Boat></g><Water y={840} a={26} sharp={0.6} n={2} k0={5} c={["#2B4668", "#1C3150"]} />
-        {[["Bad picks", c[10] - 24, 340, true], ["High costs", c[10] + 2, 960, true], ["Storms", c[11] - 4, 1580, false]].map(([n, t, x, ok], i) => <g key={i}><Tag t={t as number} x={x as number} y={230} size={64} font="head" fill={ok ? undefined : RED} ink={ok ? undefined : "#fff"}>{n as string}</Tag><Check x={(x as number) + 190} y={170} t={(t as number) + 10} s={1.1} no={!ok} /></g>)}</L>
+        {[["Bad picks", c[10] - 24, 400, true], ["High costs", c[10] + 2, 960, true], ["Storms", c[11] - 4, 1540, false]].map(([n, t, x, ok], i) => <g key={i}><Tag t={t as number} x={x as number} y={230} size={64} font="head" fill={ok ? undefined : RED} ink={ok ? undefined : "#fff"}>{n as string}</Tag><Check x={(x as number) + 190} y={170} t={(t as number) + 10} s={1.1} no={!ok} /></g>)}</L>
     </Stage>
   );
 };
@@ -413,7 +413,7 @@ const PayFor: React.FC<SceneP> = ({ c, dur }) => {
 
 const film: Film = {
   yacht: (p) => <Cuts {...p} shots={[[0, YachtReveal], [p.c[3] - 44, Socks], [p.c[4] - 34, FinchIntro], [p.c[6] - 34, TakeTwo]]} />,
-  race: (p) => <Cuts {...p} shots={[[0, SpringPick], [p.c[3] - 22, AutumnEmpty], [p.c[7] - 74, TwoPiles], [p.c[9] - 100, EveryBoat], [p.c[11] - 40, Wonder]]} />,
+  race: (p) => <Cuts {...p} shots={[[0, SpringPick], [p.c[3] - 14, AutumnEmpty], [p.c[7] - 74, TwoPiles], [p.c[9] - 100, EveryBoat], [p.c[11] - 40, Wonder]]} />,
   cta: FreeBill,
   fireside: (p) => <Cuts {...p} shots={[[0, Fireside], [p.c[2] - 22, Fund], [p.c[4] - 30, Folly]]} />,
   family: (p) => <Cuts {...p} shots={[[0, Own], [p.c[2] - 70, Together], [p.c[4] - 34, Whisper], [p.c[7] - 130, Sliced], [p.c[9] - 40, Away]]} />,
@@ -428,7 +428,7 @@ const film: Film = {
   thumb: () => (
     <Stage z={1.02}>
       <L d={0}><Sky c={["#1F6FC0", "#7CC8E8", "#FFE8B0"]} /></L><L d={0.4}><Glow x={600} y={500} r={900} o={0.7} /></L>
-      <L><Yacht x={620} y={960} s={1.25}><Finch x={-30} y={-190} s={1.55} feel="joy" look={0.6} l={[40, 110]} r={[120, 14]} shadow={false} /></Yacht><Water y={990} a={7} n={1} c={["#2B6F94", "#2B6F94"]} /><Star who="young" x={1540} y={1390} s={2.4} feel="sad" look={-0.8} pose={{ l: [30, 20], r: [24, 14] }} shadow={false} /><Big x={960} y={130} t={-99} size={170} max={24} fill="#FFE27A" world>He got rich. Not me.</Big></L>
+      <L><Yacht x={600} y={1050} s={1.25}><Finch x={-30} y={-200} s={1.2} feel="joy" look={0.6} l={[40, 110]} r={[120, 14]} shadow={false} /></Yacht><Water y={1060} a={7} n={1} c={["#2B6F94", "#2B6F94"]} /><Star who="young" x={1540} y={1390} s={2.4} feel="sad" look={-0.8} pose={{ l: [30, 20], r: [24, 14] }} shadow={false} /><Big x={960} y={130} t={-99} size={170} max={24} fill="#FFE27A" world>He got rich. Not me.</Big></L>
     </Stage>
   ),
 };

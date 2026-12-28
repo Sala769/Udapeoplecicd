@@ -58,14 +58,14 @@ const Sock: React.FC<{ s?: number }> = ({ s = 1 }) => {
 /* ================= 1. somebody got rich ================= */
 export const YachtReveal: React.FC<SceneP> = ({ c, dur }) => {
   const f = useCurrentFrame();
-  const e = R(f, c[1] - 44, 70);
+  const e = R(f, -16, c[1] + 42);
   return (
     <Stage z={kf(f, [0, c[1], dur], [1.16, 1.0, 1.12])} x={kf(f, [0, c[1], dur], [-160, 40, 90])} y={kf(f, [0, c[1], dur], [60, 0, 20])}>
       <Bay sky={DAY} town={0.8} lit={0.1} sun={[420, 220]} quay={1000} />
       <L d={0.7}><Sailer i={4} x={300} y={800} s={0.5} /><Sailer i={6} x={620} y={780} s={0.42} /></L>
       <L><Yacht x={2700 - e * 1560} y={880} s={1.18}><Finch x={-300} y={-206} s={0.98} feel="joy" talk={f > c[1]} l={[30, 110]} r={[120 + osc(f, 20, 14), 14]} shadow={false} />{range(3).map((i) => <g key={i} transform={`translate(${60 + i * 90} -216)`}><Stack x={0} y={0} n={4 + i * 3} s={0.8} /></g>)}</Yacht>
         <Water y={910} a={7} n={1} k0={5} c={["#2B6F94", "#2B6F94"]} /><path d={`M${2060 - e * 1560} 930q-60 -30 -110 0`} stroke="#fff" strokeWidth={9} fill="none" opacity={0.6} />
-        {f > c[2] - 6 ? <><Glints t={c[2] - 4} at={[[780, 520], [1420, 590], [1720, 730]]} s={1.3} /><Tag t={c[2] + 2} x={1000} y={170} size={76} font="head" fill={SUN}>His yacht</Tag></> : null}</L>
+        {f > c[2] - 6 ? <><Glints t={c[2] - 4} at={[[780, 520], [1420, 590], [1720, 730]]} s={1.3} /><Tag t={c[2] + 2} x={1420} y={210} size={76} font="head" fill={SUN}>His yacht</Tag></> : null}</L>
       <L d={0.6}><Gull x={200 + f * 2} y={300} /><Gull x={760 + f} y={210} s={0.7} seed={4} /></L>
     </Stage>
   );
@@ -78,7 +78,7 @@ export const Socks: React.FC<SceneP> = ({ c, dur }) => {
       <L d={0.75}><Yacht x={1500 - f * 1.4} y={850} s={0.42}><Finch x={-300} y={-206} s={0.98} feel="joy" r={[120, 14]} shadow={false} /></Yacht></L>
       <L><Quay y={880} c="#A9836E" /><Crate x={800} y={1020} s={1.7} /><Star who="young" x={800} y={930} s={1.4} feel={f > c[3] ? "grit" : "sad"} look={f > c[3] + 24 ? 0 : 0.8} pose={{ l: [44, 96], r: [56 + osc(f, 30, 5), 50] }} holdR={<g transform="translate(40 -30) rotate(8)"><Sock s={0.95} /></g>} />
         <Pop t={c[3] - 26} x={1280} y={1010}><Paper d="M-90 0Q-120 -70 -100 -90H100Q120 -70 90 0Z" fill="#B98046" lift={8} dir={1} />{range(5).map((i) => <g key={i} transform={`translate(${-64 + i * 32} -92) rotate(${-24 + i * 12}) scale(.5)`}><Paper d="M-34 -90H34V10H-34Z" fill={["#C8553D", "#F2C14A", "#5F7FB8", "#2E9A66", "#E8879A"][i]} lift={4} dir={1} /></g>)}</Pop>
-        <g transform="translate(420 1010)"><Lantern s={1.3} lit={0} /></g><Tag t={c[3] + 2} x={800} y={270} size={70} font="head">Me</Tag></L>
+        <g transform="translate(430 850)"><Lantern s={1.3} lit={0} /></g><Tag t={c[3] + 2} x={800} y={205} size={64} font="head">Me</Tag></L>
       <L d={0}><Drift n={12} c={["#FFF6D8"]} /></L>
     </Stage>
   );
@@ -94,7 +94,7 @@ export const FinchIntro: React.FC<SceneP> = ({ c, dur }) => {
       <L><Glow x={960} y={600} r={760} c="#FFE7A8" o={0.6} />
         {FLEET.map(([col], i) => { const a = (i / 8) * 6.283 + f / 130, e = S(f, c[5] + 10 + i * 4, 12); return <g key={i} transform={`translate(${960 + Math.cos(a) * 640} ${520 + Math.sin(a) * 300}) scale(${e})`}><Paper d={rr(-96, -86, 192, 172, 16)} fill="#FFF6E0" lift={9} dir={1} /><Boat x={0} y={42} s={0.3} c={col} sail={["#F2C14A", "#8FD0E4", "#F2A6A0"][i % 3]} /></g>; })}
         <g transform={`translate(960 1000) rotate(${(1 - sw) * -10 + osc(f, 60, 1)})`}><Finch x={0} y={0} s={2} feel="smug" look={osc(f, 80, 0.8)} l={[30, 116]} r={[70 + sw * 44, 60 - sw * 30]} holdR={<g transform="rotate(20)"><path d="M0 20V-150" stroke="#6b432a" strokeWidth={11} /><circle cy={-156} r={16} fill={BRASS} /></g>} /></g>
-        <Tag t={c[4] - 2} x={960} y={200} size={86} font="head" fill={GOOD} ink="#fff">Silas Finch</Tag></L>
+        <Tag t={c[4] - 2} x={1530} y={890} size={80} font="head" fill={SUN}>Silas Finch</Tag></L>
     </Stage>
   );
 };
@@ -114,7 +114,7 @@ export const TakeTwo: React.FC<SceneP> = ({ c, dur }) => {
       <L><Glow x={820} y={420} r={1000} o={0.6} />{range(100).map((i) => { const x = 330 + (i % 14) * 92, y = 230 + Math.floor(i / 14) * 84; const mine = i === 40 || i === 54; return mine ? null : <Coin key={i} x={x} y={y} s={0.72} />; })}
         {[40, 54].map((i, k) => { const x = 330 + (i % 14) * 92, y = 230 + Math.floor(i / 14) * 84; return <g key={i}><circle cx={x} cy={y} r={36} fill="#3A2018" opacity={tk} /><Coin x={x + (1650 - x + k * 60) * tk} y={y + (420 - y + k * 70) * tk} s={0.72 + tk * 0.5} spin={tk * 6} /></g>; })}
         <Finch x={1720} y={1160} s={1.9} flip feel="smug" look={0.7} talk={f < c[9] + 24} r={[110, 10]} />
-        <Tag t={c[8]} x={760} y={900} size={78} font="head" fill={SUN}>Only 2 in 100</Tag><Tag t={c[9]} x={1330} y={860} size={60} font="hand" r={5}>A trifle!</Tag></L>
+        <Tag t={c[8]} x={880} y={845} size={74} font="head" fill={SUN}>Only 2 in 100</Tag><Tag t={c[9]} x={1370} y={760} size={60} font="hand" r={5}>A trifle!</Tag></L>
     </Stage>
   );
 };
@@ -155,8 +155,8 @@ export const TwoPiles: React.FC<SceneP> = ({ c, dur }) => {
     <Stage z={kf(f, [0, c[8], dur], [1.04, 1.08, 1.16])}>
       <Bay sky={DUSK} town={0.8} lit={0.6} sun={[960, 420]} quay={860} />
       <L><Star who="young" x={420} y={990} s={1.4} feel={g > 0.5 ? "wow" : "calm"} look={0.8} pose={{ l: [24, 18], r: [36, 40] }} /><Folk who="baker" x={1500} y={990} s={1.4} feel="happy" look={-0.7} pose={{ l: [56, 60], r: [24, 20], walk: f < c[7] ? 1.4 : undefined }} />
-        <Stack x={760} y={985} n={5} s={1.2} />{range(5).map((k) => <Stack key={k} x={1010 + k * 74} y={985 + (k % 2) * 16} n={Math.round(5 / 5 + g * (9 + [2, 9, 14, 7, 3][k]))} s={1.2} />)}
-        <Tag t={c[7] - 2} x={760} y={690} size={48} font="head">8 years</Tag><Tag t={c[8]} x={1160} y={330} size={66} font="head" fill={SUN}>Far more</Tag></L>
+        <Stack x={760} y={925} n={5} s={1.2} />{range(5).map((k) => <Stack key={k} x={1010 + k * 74} y={925 + (k % 2) * 16} n={Math.round(5 / 5 + g * (9 + [2, 9, 14, 7, 3][k]))} s={1.2} />)}
+        <Tag t={c[7] - 2} x={760} y={650} size={48} font="head">8 years</Tag><Tag t={c[8]} x={1160} y={330} size={66} font="head" fill={SUN}>Far more</Tag></L>
     </Stage>
   );
 };
@@ -177,7 +177,7 @@ export const Wonder: React.FC<SceneP> = ({ c, dur }) => {
     <Stage z={kf(f, [0, dur], [1.04, 1.2])} x={kf(f, [0, dur], [40, -60])}>
       <Bay sky={NIGHT} night town={0.7} lit={0.5} sun={[1380, 240]} quay={900} />
       <L d={0.7}>{range(6).map((i) => <Sailer key={i} i={i} x={720 + i * 210} y={800 + (i % 2) * 26} s={0.42}><circle cx={0} cy={-110} r={16} fill="#FFD98A" /></Sailer>)}</L>
-      <L><Quay y={930} c="#4F4A74" /><Lamp x={1700} y={1010} lit={0.4} /><Star who="young" x={560} y={1010} s={1.55} feel="calm" look={0.8} pose={{ l: [20, 12], r: [70, 100] }} /><g transform="translate(860 1000)"><Lantern s={1.4} lit={0} /></g>
+      <L><Quay y={930} c="#4F4A74" /><Lamp x={1700} y={1010} lit={0.4} /><Star who="young" x={560} y={1010} s={1.55} feel="calm" look={0.8} pose={{ l: [20, 12], r: [70, 100] }} /><g transform="translate(860 830)"><Lantern s={1.4} lit={0} /></g>
         {f > c[11] - 10 ? [[760, 420, 120], [900, 330, 170], [1090, 240, 120]].map(([x, y, z], i) => <Pop key={i} t={c[11] - 10 + i * 6} x={x} y={y + osc(f, 60, 10, i / 3)} r={-10 + i * 12}><T size={z} font="head" fill={BRASS}>?</T></Pop>) : null}</L><L d={0}><Grade c="#1B1238" o={0.2} /></L>
     </Stage>
   );
@@ -202,8 +202,8 @@ export const FreeBill: React.FC<SceneP> = ({ c, dur }) => {
         <Star who="young" x={1620} y={1020} s={1.6} feel="joy" look={-0.7} pose={{ l: [100 + osc(f, 24, 8), 16], r: [28, 110] }} />
         <g transform={`translate(1000 60) rotate(${osc(f, 80, 0.8)})`}><Paper d={rr(-330, -30, 660, 60, 26)} fill="#6B3F28" lift={14} dir={1} /><Paper d={`M-290 0H290V${h}${range(10).map((i) => `L${290 - (i + 0.5) * 58} ${h + 22}L${290 - (i + 1) * 58} ${h}`).join("")}Z`} fill="#FFF9EA" lift={14} dir={1} />
           {h > 130 ? <><T y={84} size={66} font="head" fill="#33264F">The bill</T><path d="M-250 136H250" stroke="#D9CAA6" strokeWidth={5} strokeDasharray="14 10" /></> : null}
-          {ICON.map((ic, i) => { const t = c[i + 1] - 4, y = 220 + i * 150, e = S(f, t, 10), col = [RED, TEAL, "#7C52D9", "#E0932A"][i]; return e > 0 ? <g key={i} transform={`translate(0 ${y})`} opacity={Math.min(1, e)}><g transform={`translate(-208 0) scale(${e})`}><Paper d="M-58 0a58 58 0 1 1 116 0a58 58 0 1 1 -116 0z" fill={col} lift={7} dir={1} /><g transform={`scale(.82) rotate(${i === 3 ? osc(f, 9, 14) * Math.exp(-Math.max(0, f - t) / 26) : 0})`}>{ic}</g></g><T x={-126} size={60} font="head" anchor="start" fill={col}>{["Like", "Comment", "Share", "Subscribe"][i]}</T><g transform={`translate(230 0) scale(${S(f, t + 8, 8)})`}><T size={84} font="head" fill={GOOD}>0</T></g><Burst x={-208} y={0} q={R(f, t + 2, 24)} n={12} s={0.6} /></g> : null; })}</g>
-        {fin ? <g transform={`translate(1290 830) rotate(-14) scale(${1.9 - 0.9 * S(f, c[4] + 8, 9)})`} opacity={R(f, c[4] + 8, 5)}><Paper d={rr(-190, -78, 380, 156, 20)} fill={SUN} lift={12} dir={1} /><rect x={-174} y={-62} width={348} height={124} rx={14} fill="none" stroke="#5A2E1E" strokeWidth={7} /><T size={62} font="head" fill="#5A2E1E">Free for life</T></g> : null}</L>
+          {ICON.map((ic, i) => { const t = c[i + 1] - 4, y = 220 + i * 150, e = S(f, t, 10), col = [RED, TEAL, "#7C52D9", "#E0932A"][i]; return e > 0 ? <g key={i} transform={`translate(0 ${y})`} opacity={Math.min(1, e)}><g transform={`translate(-208 0) scale(${e})`}><Paper d="M-58 0a58 58 0 1 1 116 0a58 58 0 1 1 -116 0z" fill={col} lift={7} dir={1} /><g transform={`scale(.82) rotate(${i === 3 ? osc(f, 9, 14) * Math.exp(-Math.max(0, f - t) / 26) : 0})`}>{ic}</g></g><T x={-130} size={56} font="head" anchor="start" fill={col}>{["Like", "Comment", "Share", "Subscribe"][i]}</T><g transform={`translate(246 0) scale(${S(f, t + 8, 8)})`}><T size={84} font="head" fill={GOOD}>0</T></g><Burst x={-208} y={0} q={R(f, t + 2, 24)} n={12} s={0.6} /></g> : null; })}</g>
+        {fin ? <g transform={`translate(1320 875) rotate(-10) scale(${1.9 - 0.9 * S(f, c[4] + 8, 9)})`} opacity={R(f, c[4] + 8, 5)}><Paper d={rr(-190, -78, 380, 156, 20)} fill={SUN} lift={12} dir={1} /><rect x={-174} y={-62} width={348} height={124} rx={14} fill="none" stroke="#5A2E1E" strokeWidth={7} /><T size={50} font="head" fill="#5A2E1E">Free for life</T></g> : null}</L>
       {fin ? <Drift kind="petal" c={["#F2C14A", RED, "#8FD0E4", "#fff"]} n={34} /> : null}
     </Stage>
   );
@@ -216,7 +216,7 @@ export const ShortTalk: React.FC<SceneP> = ({ c, dur }) => {
   return (
     <Stage z={kf(f, [0, dur], [1.06, 1.16])} x={kf(f, [0, dur], [-30, 40])}>
       <Bay sky={DAY} town={0.7} lit={0} sun={[420, 210]} quay={1300} />
-      <L><Yacht x={860} y={960} s={1.5}><Star who="young" x={-130} y={-206} s={0.95} feel={q > 0 ? "smug" : "grit"} look={0.8} shadow={false} pose={{ l: [20, 12], r: [q > 0 ? 80 : 40, 20] }} /><Finch x={160} y={-206} s={0.95} flip feel={q > 0 ? "wow" : "smug"} look={0.8} talk={q <= 0} l={q > 0 ? [120, 50] : [30, 110]} r={q > 0 ? [110, 50] : [60, 80]} shadow={false} /></Yacht>
+      <L><Yacht x={860} y={985} s={1.22}><Star who="young" x={-130} y={-206} s={0.95} feel={q > 0 ? "smug" : "grit"} look={0.8} shadow={false} pose={{ l: [20, 12], r: [q > 0 ? 80 : 40, 20] }} /><Finch x={160} y={-206} s={0.95} flip feel={q > 0 ? "wow" : "smug"} look={0.8} talk={q <= 0} l={q > 0 ? [120, 50] : [30, 110]} r={q > 0 ? [110, 50] : [60, 80]} shadow={false} /></Yacht>
         <g transform={`translate(${1190 + q * 520} ${520 - Math.sin(q * 3.14) * 330 + q * q * 440}) rotate(${q * 500})`} opacity={q > 0 && q < 1 ? 1 : 0}><Paper d={rr(-70, -90, 140, 180, 8)} fill={GOOD} lift={6} dir={1} /><T size={30} font="head" fill="#fff" max={7}>Fees &amp; trifles</T></g>
         <Water y={985} a={7} n={1} k0={5} c={["#2B6F94", "#2B6F94"]} /><Burst x={1710} y={960} q={R(f, c[1] + 22, 24)} c="#DFF3FA" n={26} s={1.5} />
         <Tag t={c[1] + 16} x={480} y={190} size={66} font="hand" r={-4}>No, thank you.</Tag></L>
@@ -231,7 +231,7 @@ export const BuyAll: React.FC<SceneP> = ({ c, dur }) => {
     <Stage z={kf(f, [0, c[4] + 10, c[5] - 6, dur], [1.0, 1.04, 1.3, 1.5])} x={kf(f, [0, c[4] + 10, c[5] - 6, dur], [0, 0, 260, 330])} y={kf(f, [0, c[4] + 10, c[5] - 6, dur], [0, 0, 190, 240])}>
       <Bay sky={MORNING} town={0.7} lit={0} sun={[1500, 200]} quay={1060} />
       <L>{BERTH.map(([x, y], i) => <Sailer key={i} i={i} x={x} y={y} s={0.76} flag={T0[i] - 4}>{i === 7 ? range(3).map((k) => { const q = ((f + k * 11) % 33) / 33; return <circle key={k} cx={250 + q * 70} cy={-20 + q * q * 90 - q * 60} r={12} fill="#8FD0E4" opacity={1 - q * 0.5} />; }) : null}</Sailer>)}
-        <Tag t={c[2]} x={960} y={200} size={76} font="head" fill={SUN} out={c[5] - 20}>Every boat in the bay</Tag><Tag t={c[5] + 12} x={1420} y={650} size={40} font="hand" r={4}>leaks a little</Tag></L><L d={0.6}><Gull x={200 + f * 2} y={280} /></L>
+        <Tag t={c[2]} x={960} y={235} size={76} font="head" fill={SUN} out={c[5] - 20}>Every boat in the bay</Tag><Tag t={c[5] + 12} x={1420} y={650} size={40} font="hand" r={4}>leaks a little</Tag></L><L d={0.6}><Gull x={200 + f * 2} y={280} /></L>
     </Stage>
   );
 };
@@ -242,9 +242,9 @@ export const Clerk: React.FC<SceneP> = ({ c, dur }) => {
       <Room wall="#6B567E" floor="#7A4F42" y={880} />
       <L><Glow x={960} y={420} r={900} o={0.5} /><Star who="young" x={420} y={1000} s={1.45} feel="happy" look={0.8} pose={{ l: [22, 14], r: [84, 6] }} /><Folk who="inn" x={1400} y={960} s={1.45} feel="calm" look={-0.4} pose={{ l: [50, 60 + osc(f, 8, 8)], r: [34, 80] }} /><Table x={1300} y={1010} w={760} />
         <g transform="translate(1160 850) skewX(-14)"><Paper d={rr(-120, -20, 240, 30, 4)} fill="#FFF9EA" lift={5} dir={1} /></g>
-        <g transform="translate(900 380) rotate(-2)"><Paper d={rr(-250, -230, 500, 470, 12)} fill="#FFF9EA" lift={14} dir={1} /><T y={-176} size={56} font="hand" fill="#7A3E2E">The list</T>{FLEET.map(([col], i) => { const e = R(f, 8 + i * 5, 10); return <g key={i} opacity={e} transform={`translate(${i % 2 ? 60 : -170} ${-70 + Math.floor(i / 2) * 82})`}><Boat x={0} y={0} s={0.14} c={col} sail="#F2C14A" /><path d="M50 -8H110" stroke="#C9BBA0" strokeWidth={7} strokeLinecap="round" /></g>; })}</g>
+        <g transform="translate(950 380) rotate(-2)"><Paper d={rr(-250, -230, 500, 470, 12)} fill="#FFF9EA" lift={14} dir={1} /><T y={-176} size={56} font="hand" fill="#7A3E2E">The list</T>{FLEET.map(([col], i) => { const e = R(f, 8 + i * 5, 10); return <g key={i} opacity={e} transform={`translate(${i % 2 ? 60 : -170} ${-70 + Math.floor(i / 2) * 82})`}><Boat x={0} y={0} s={0.14} c={col} sail="#F2C14A" /><path d="M50 -8H110" stroke="#C9BBA0" strokeWidth={7} strokeLinecap="round" /></g>; })}</g>
         {f > c[6] - 8 ? <g transform={`translate(${kf(f, [c[6] - 8, c[6] + 16], [640, 960])} ${kf(f, [c[6] - 8, c[6] + 4, c[6] + 16], [760, 660, 846])})`}><Coin s={0.8} c="#C97A46" /></g> : null}
-        <Tag t={c[6] + 4} x={460} y={270} size={62} font="head" fill="#E9A57A" sub="for the whole year">1 copper</Tag></L>
+        <Tag t={c[6] + 4} x={400} y={215} size={56} font="head" fill="#E9A57A" sub="for the whole year">1 copper</Tag></L>
     </Stage>
   );
 };
@@ -289,7 +289,7 @@ export const Mine: React.FC<SceneP> = ({ c, dur }) => {
     <Stage z={kf(f, [0, dur], [1.02, 1.2])} x={kf(f, [0, dur], [60, -80])} y={kf(f, [0, dur], [0, 40])}>
       <Bay sky={["#23275E", "#6B4A86", "#E08A78"]} town={0.7} lit={0.7} sun={[1500, 600]} quay={960} />
       <L><Sailer i={7} x={1260} y={890} s={1.7} low={14} flag={-99}>{range(12).map((i) => <Fish key={i} x={-120 + (i % 6) * 44} y={-64 - Math.floor(i / 6) * 32} s={0.7} c="#DCE8F4" r={rnd("mf" + i, -30, 30)} />)}</Sailer><Water y={920} a={6} n={1} k0={5} c={["#4A4C84", "#4A4C84"]} /><Quay y={970} c="#6A5678" />
-        <Glow x={740} y={800} r={680 * on} o={0.85} flicker /><Star who="young" x={520} y={1040} s={1.5} feel={on > 0.4 ? "joy" : "happy"} look={0.8} pose={{ l: [22, 14], r: [f > c[12] ? 60 : 84, 30] }} /><g transform="translate(790 950)"><Lantern s={1.5} lit={on} /></g>
+        <Glow x={740} y={800} r={680 * on} o={0.85} flicker /><Star who="young" x={520} y={1040} s={1.5} feel={on > 0.4 ? "joy" : "happy"} look={0.8} pose={{ l: [22, 14], r: [f > c[12] ? 60 : 84, 30] }} /><g transform="translate(800 790)"><Lantern s={1.5} lit={on} /></g>
         <Tag t={c[12] - 2} x={1290} y={210} size={58} font="hand" r={3} fill="#FFF3DC">What is she called?</Tag><Heart x={905} y={600 + osc(f, 40, 8)} s={1.1 * S(f, c[12] + 26, 10)} c={RED} /></L>
       <L d={0}><Embers n={Math.round(8 + on * 22)} /></L>
     </Stage>
