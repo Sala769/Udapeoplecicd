@@ -7,9 +7,11 @@ How to run the tools is in [README.md](README.md).
 ## Decided by Ahmed
 
 ### One voice
-- Every new video and short uses the same narrator: **Voice D, "Gravel"**. It is low, wise and
-  a little gravelly, close to the manner of Anthony Hopkins but in American English. It follows
-  that style and is not a copy of the actor's voice.
+- Every new video and short is told by Ezra in one voice: **the old lighthouse keeper**, option 5
+  of the five Ahmed heard on 2026-12-28. It is low, weathered and calm, about 70 years old, and
+  American. It replaced Voice D, "Gravel", which sounded too young for him.
+- He tells the story with feeling and natural pauses, never like a machine reading, and kept
+  light, because the videos are for adults.
 - It is Ezra's own voice.
 
 ### One character
@@ -90,13 +92,14 @@ The lantern is dark while he is wrong and lights when the lesson lands.
 - Sounds and music are made by `scripts/music.py`, so there is nothing to license.
 
 ### Script length
-- The narrator speaks about 128 words a minute: about 1,300 words for ten minutes, and 125 to
-  150 words for a short.
+- Ezra speaks about 130 words a minute when his lines are directed with feelings and pauses:
+  about 1,300 words for ten minutes, and 125 to 150 words for a short. Undirected text runs
+  faster, about 175 words a minute.
 
 ### Before a video is posted
 - Listen to all of it. The tools check frames and sound levels, not how the voice sounds.
 - Check facts and quotes against the book.
-- Say that the voice is machine generated; the narrator's licence requires it. The upload text
+- Say that the voice is machine generated. The upload text
   for long videos says so. The text for shorts does not yet, so add it by hand.
 - Use original wording, no book covers or author photos, and no copyrighted music.
 

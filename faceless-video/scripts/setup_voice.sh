@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
-# One-time setup for the offline voices: packages plus ~430 MB of model files.
-# Supertonic is the channel's narrator; Kokoro gives its word timings and is a voice of its own.
+# One-time setup for the offline voices: about 6 GB of packages and 5 GB of model files.
+# Qwen3-TTS speaks as Ezra; Kokoro gives his word timings and is a voice of its own.
 set -euo pipefail
 cd "$(dirname "$0")/.."
 [ -x .venv/bin/python ] || python3 -m venv .venv
@@ -10,11 +10,11 @@ base=https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v
 for f in kokoro-v1.0.onnx voices-v1.0.bin; do
   [ -f "models/kokoro/$f" ] || { curl -fL -o "models/kokoro/$f.part" "$base/$f" && mv "models/kokoro/$f.part" "models/kokoro/$f"; }
 done
-if [ ! -f models/supertonic/voice.bin ]; then
-  name=sherpa-onnx-supertonic-tts-int8-2026-03-06
-  curl -fL -o models/supertonic.part "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/$name.tar.bz2"
-  tar xjf models/supertonic.part -C models
-  rm models/supertonic.part
-  rm -rf models/supertonic
-  mv "models/$name" models/supertonic
-fi
+# Pinned, so that the voice cannot change under us.
+base=https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-Base/resolve/fd4b254389122332181a7c3db7f27e918eec64e3
+for f in config.json generation_config.json preprocessor_config.json tokenizer_config.json vocab.json merges.txt model.safetensors \
+  speech_tokenizer/config.json speech_tokenizer/configuration.json speech_tokenizer/preprocessor_config.json speech_tokenizer/model.safetensors; do
+  [ -f "models/ezra/$f" ] && continue
+  mkdir -p "models/ezra/$(dirname "$f")"
+  curl -fL -o "models/ezra/$f.part" "$base/$f" && mv "models/ezra/$f.part" "models/ezra/$f"
+done
