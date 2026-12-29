@@ -3,54 +3,59 @@ theme: harbor
 book: The Intelligent Investor
 author: Benjamin Graham
 upload:
-  title: "The Man Who Shouts Prices at Your Door | The Intelligent Investor"
+  title: "How to Stay Calm When Prices Crash | The Intelligent Investor"
   description: >
-    Every morning a man knocked on young Ezra Wick's door and shouted what his share of the harbour ferry was
-    worth. Ezra believed him, and it cost him nearly everything. Benjamin Graham's The Intelligent Investor has a
-    name for that man: Mr. Market. Investing against speculating, the defensive investor, the margin of safety and
-    why your own temper matters more than your IQ, told in our own words, with four things you can do this week.
+    Prices will go mad again. This is how to stay calm, and buy when others are afraid. Every morning a man
+    knocked on young Ezra Wick's door and shouted what his share of the harbour ferry was worth. Ezra believed
+    him, and it cost him nearly everything. Benjamin Graham's The Intelligent Investor has a name for that man:
+    Mr. Market. Investing against speculating, the defensive investor, the margin of safety and why your own
+    temper matters more than your IQ, told in our own words, with four things you can do this week.
   hashtags: ["#TheIntelligentInvestor", "#BenjaminGraham", "#Investing", "#BookSummary", "#MrMarket"]
 shelf: 2
-opening: {at: reminder, line: "The Intelligent Investor"}
+opening: {at: reminder, line: "The Intelligent Investor", short: true}
 scenes:
-- id: knock
+- id: promise
   chapter: "The man at my door"
-  lead: 1.4
+  lead: 0.35
+  open: thunder
+  bed: [storm, tension]
+  cues: ["Prices:bell", "mad:break", "show:match", "calm:sparkle", "buy:coin", "afraid:thunder"]
+  say:
+  - {line: "Prices will go mad again.", feel: tense, pause: 0.45}
+  - {line: "I will show you how to stay calm, and buy when others are afraid.", feel: warm}
+- id: knock
+  lead: 0.5
   open: knock
   bed: [sea, birds]
-  cues: ["knocked:knock", "number:bell", "quarter:wave", "coins:coin", "happiest:sparkle", "hundred:bell+coin", "gold:sparkle", "borrowed:paper", "share:coin+thud"]
+  cues: ["knocked:knock", "number:bell", "quarter:wave", "did:pop", "sunny:sparkle", "hundred:bell+coin", "believed:sparkle", "borrowed:paper", "share:coin+thud"]
   say:
-  - {line: "Every morning, a man knocked on my door, and shouted a number.", feel: tense, pause: 0.7}
-  - {line: "I owned a quarter of the old harbour ferry. So did he.", feel: calm, pause: 0.5}
-  - {line: "And every day he told me what my piece was worth. Sixty coins! Fifty eight! Sixty one!", feel: excited, pause: 0.7}
-  - {line: "Then came a sunny week, and he was the happiest man alive.", feel: warm, pause: 0.4}
-  - {line: "A hundred coins! This ferry will be made of gold!", feel: excited, pause: 0.6}
-  - {line: "I believed him. I borrowed what I could, and bought his share too.", feel: wry}
+  - {line: "Every morning, a man knocked on my door, and shouted a number.", feel: tense, pause: 0.45}
+  - {line: "I owned a quarter of the old harbour ferry. So did he.", feel: calm, pause: 0.4}
+  - {line: "Then came a sunny week. A hundred coins, he cried!", feel: excited, pause: 0.35}
+  - {line: "I believed him, borrowed, and bought his share too.", feel: wry}
 - id: rain
   bed: [rain, tension]
-  cues: ["rained:thunder", "ruined:thunder+knock", "sink:creak", "Twenty:bell", "sold:coin+thud", "harbour:steps", "same:bell", "passengers:steps", "nothing:wind", "man:knock"]
+  cues: ["rained:thunder", "Ruined:thunder+knock", "wailed:creak", "Twenty:bell", "sold:coin+thud", "ferry:wave", "changed:bell", "nothing:steps", "mood:wind", "man:knock"]
   say:
-  - {line: "Then it rained for nine days.", feel: tense, pause: 0.6}
-  - {line: "We are ruined, he wailed. Ruined! She will sink! Twenty coins, and not one more!", feel: excited, pause: 0.7}
-  - {line: "He was so frightened that I was frightened too. So I sold it all to him. For twenty.", feel: sad, pause: 1.0}
-  - {line: "Next morning I walked down to the harbour. And there was the ferry. The same boat. The same passengers. The same coins in the box.", feel: calm, pause: 0.8}
-  - {line: "The ferry had not changed. Nothing had, except his mood.", feel: sad, pause: 0.8}
-  - {line: "So who was that man? And why on earth did I listen to him?", feel: tense}
+  - {line: "Then it rained for nine days.", feel: tense, pause: 0.35}
+  - {line: "Ruined, he wailed! Twenty coins, and not one more!", feel: excited, pause: 0.4}
+  - {line: "I was so frightened that I sold it all to him. For twenty.", feel: sad, pause: 0.6}
+  - {line: "The ferry had not changed. Nothing had, except his mood.", feel: sad, pause: 0.5}
+  - {line: "So who was that man?", feel: tense}
 - id: cta
   bed: [birds]
-  hold: 1.6
-  cues: ["Now:knock", "Like:bell+pop", "Comment:bell+pop", "Share:bell+pop", "Subscribe:bell+sparkle", "free:coin"]
+  hold: 0.8
+  cues: ["Like:bell+pop", "Comment:bell+pop", "Share:bell+pop", "Subscribe:bell+sparkle", "free:coin"]
   say:
-  - {line: "Now what is he shouting?", feel: wry, pause: 0.4}
-  - {line: "Like! Comment! Share! Subscribe!", feel: excited, pause: 0.5}
-  - {line: "Well. For once his price is fair. It is free.", feel: wry}
+  - {line: "Like! Comment! Share! Subscribe!", feel: excited, pause: 0.25}
+  - {line: "For once, his price is fair. It is free!", feel: wry}
 - id: fireside
   chapter: "The book I needed"
   bed: [fire, night]
-  cues: ["Ezra:match", "book:sparkle", "1949:paper", "poor:creak", "crash:break", "destroyed:thud", "Buffett:bell"]
+  cues: ["Ezra:match", "Intelligent:sparkle", "1949:paper", "poor:creak", "crash:break", "destroyed:thud", "Buffett:bell"]
   say:
-  - {line: "I am Ezra Wick, and this is the book that told me who he was.", feel: warm, pause: 0.5}
-  - {line: "The Intelligent Investor, by Benjamin Graham. He published it in 1949, and he had earned every page.", feel: calm, pause: 0.6}
+  - {line: "I am Ezra Wick, and I found him in The Intelligent Investor, by Benjamin Graham.", feel: warm, pause: 0.5}
+  - {line: "He published it in 1949, and he had earned every page.", feel: calm, pause: 0.6}
   - {line: "His family turned poor after his father died. Then he lost heavily in the great crash.", feel: sad, pause: 0.6}
   - {line: "So he did not ask how to get rich fast. He asked how never to be destroyed again.", feel: tense, pause: 0.6}
   - {line: "Warren Buffett was his student. He calls it by far the best book on investing ever written.", feel: warm}

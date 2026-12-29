@@ -3,9 +3,9 @@ import type { Film } from ".";
 import type { SceneP } from "../Film";
 import { Bulb, Lantern, Star } from "../cast";
 import { Cuts, Glints } from "../cuts";
-import { OpenBook, Shelves } from "../harbor";
+import { Bolt, OpenBook, Shelves, Town, Water } from "../harbor";
 import { Big, Check, Draw, L, Paper, Pop, R, S, Stage, T, Tag, kf, mix, osc, range, rnd, rr } from "../lib";
-import { Beam, CloudBank, Embers, Glow, Grade, Rain, shake } from "../light";
+import { Beam, CloudBank, Embers, Glow, Grade, Rain, flash, shake } from "../light";
 import { Outfit, Person } from "../people";
 import { Bag, Book, Bucket, City, Clock, Coin, Drift, Flow, Heart, Hill, House, Shop, Sky, Stack, Stars, Sun, Tree } from "../props";
 import { Folk } from "../villagers";
@@ -412,10 +412,47 @@ const PriceValue: React.FC<SceneP> = ({ c, dur }) => {
   );
 };
 
+/* ================= 0. the promise ================= */
+/** Red prices falling off a cliff, drawn from t. */
+const Plunge: React.FC<{ t: number; len?: number; w?: number }> = ({ t, len = 26, w = 34 }) => <><Draw d="M-60 250L240 170L430 330L640 210L900 560L1040 480L1330 850L1460 790L1760 1120" t={t} len={len} stroke="#5A0F1C" w={w + 20} /><Draw d="M-60 250L240 170L430 330L640 210L900 560L1040 480L1330 850L1460 790L1760 1120" t={t} len={len} stroke="#FF4B3E" w={w} /></>;
+/** Mr. Market towers over the bay in a storm, and the numbers fly. */
+const MadPrices: React.FC<SceneP> = ({ c, dur }) => {
+  const f = useCurrentFrame();
+  const l = Math.max(flash(f, 5), flash(f, c[1]));
+  return (
+    <Stage z={kf(f, [0, dur], [1.0, 1.2])} x={shake(f, 6, 14) + shake(f, c[1], 20)} y={kf(f, [0, dur], [0, -30])}>
+      <L d={0}><Sky c={["#10142E", "#33305E", "#8A4A5E"]} /></L><L d={0.2}><CloudBank y={150} c="#232B4C" lit="#5A6898" seed="mp" flip r={190} v={2} /></L>
+      <L d={0.4}><Glow x={960} y={520} r={900} c="#FF7A5A" o={0.5} /><Folk who="market" x={1360} y={1195 + osc(f, 9, 9)} s={2.75} feel="wow" talk look={osc(f, 20, 0.9)} pose={{ l: [128 + osc(f, 11, 16), 14], r: [128 + osc(f, 13, 16), 14] }} shadow={false} /></L>
+      <L d={0.6}><Bolt x={270} y={90} s={1.3} o={flash(f, 5)} /><Bolt x={1690} y={60} s={1.4} o={flash(f, c[1])} /></L>
+      <L d={0.8}><Town y={900} c="#2C2F5E" lit={0.7} s={0.95} /></L>
+      <L><Plunge t={c[0] - 4} len={Math.max(18, c[1] - c[0])} /><Water y={930} a={34} sharp={0.7} c={["#2E4E78", "#121F40"]} n={3} /><Ferry x={330} y={960} s={0.5} sad /></L>
+      <L d={1.2}>{[100, 20, 94, 38, 71, 12].map((n, i) => <Price key={n} x={[330, 1720, 760, 960, 170, 1790][i] + osc(f, 24, 26, i / 5)} y={[420, 220, 130, 330, 660, 560][i] + osc(f, 19, 22, i / 4)} t={-60} n={n} s={0.85} c={i % 2 ? "#7F8CA8" : SUN} ink={i % 2 ? "#1C2340" : undefined} />)}</L>
+      <L d={0}><Rain v={1.2} o={0.6} /></L><Grade c="#FFFFFF" o={l * 0.45} blend="screen" />
+    </Stage>
+  );
+};
+/** Old Ezra in the same storm. His lantern lights the promise. */
+const CalmOne: React.FC<SceneP> = ({ c, dur }) => {
+  const f = useCurrentFrame();
+  const lit = S(f, c[2] + 2, 11), book = S(f, c[4] - 6, 12);
+  return (
+    <Stage z={kf(f, [0, c[3], dur], [1.12, 1.03, 1.08])} x={kf(f, [0, dur], [-40, 30])}>
+      <L d={0}><Sky c={["#10142E", "#2B3160", "#5E4A74"]} /></L><L d={0.2}><CloudBank y={90} c="#232B4C" lit="#4A5688" seed="mc" flip r={170} v={1.4} /></L>
+      <L d={0.4}><Town y={840} c="#2C2F5E" lit={0.6} s={0.7} n={20} /></L><L d={0.6}><Water y={850} a={26} sharp={0.6} c={["#2E4E78", "#121F40"]} n={3} /></L>
+      <L d={0}><Rain v={1} o={0.45} /><Grade c="#0D0922" o={0.55 * (1 - lit * 0.75)} /></L>
+      <L><Glow x={860} y={690} r={1150 * lit} o={0.9 * lit} flicker /><Star who="ezra" x={450} y={1330} s={2.3} shadow={false} feel={lit > 0.5 ? "happy" : "calm"} talk={f < c[5] + 18} look={0.7} pose={{ l: [16, 8], r: [100, 34] }} holdR={<Lantern s={1.15} lit={lit} />} />
+        {book > 0.02 ? <><Glow x={1560} y={740} r={420 * book} o={0.5} /><Cover x={1560} y={730 + (1 - book) * 160} s={0.86 * book} r={6} /><Glints t={c[4] + 4} at={[[1400, 560], [1730, 600], [1700, 890]]} /></> : null}</L>
+      <Big t={c[3] - 8} x={1250} y={170} size={190} fill="#FFE27A">Stay calm</Big><Big t={c[3] + 8} x={1250} y={335} size={104}>when prices crash</Big>
+      <L d={0}><Embers n={26} v={0.8 + lit} /></L><Grade c="#FFFFFF" o={flash(f, c[5]) * 0.2} blend="screen" />
+    </Stage>
+  );
+};
+
 const film: Film = {
+  promise: (p) => <Cuts {...p} shots={[[0, MadPrices], [p.c[2] - 14, CalmOne]]} />,
   knock: (p) => <Cuts {...p} shots={[[0, DoorStep], [p.c[2] - 20, Quarters], [p.c[4] - 44, SunnyWeek], [p.c[7] - 22, BuyHigh]]} />,
   rain: (p) => <Cuts {...p} shots={[[0, NineDays], [p.c[4] - 70, SellLow], [p.c[5] - 44, SameFerry], [p.c[8] - 26, Moods]]} />,
-  cta: Shouted,
+  cta: (p) => <Shouted {...p} c={[0, ...p.c]} />, // the drawing keeps its first cue for a line spoken before the four
   fireside: (p) => <Cuts {...p} shots={[[0, Fireside], [p.c[3] - 38, HardYears], [p.c[5] - 72, Shielded], [p.c[6] - 16, Student]]} />,
   temper: (p) => <Cuts {...p} shots={[[0, Temper], [p.c[3] - 22, ThreeTests], [p.c[8] - 26, Tent]]} />,
   market: (p) => <Cuts {...p} shots={[[0, OnStage], [p.c[1] - 70, Partners], [p.c[3] - 12, Weather], [p.c[5] - 80, Ignore], [p.c[7] - 26, Servant]]} />,
@@ -428,8 +465,11 @@ const film: Film = {
   close: (p) => <Cuts {...p} shots={[[0, PriceValue], [p.c[3] - 20, (q) => <Night {...q}><Market x={1330} y={985} s={0.62} look={0.8} /></Night>]]} />,
   thumb: () => (
     <Stage z={1.02}>
-      <L d={0}><Sky c={["#1B2348", "#5A3E8E", "#FF9A6A"]} /></L><L d={0.4}><Hill y={760} amp={40} c="#4A3570" seed="ti" /></L>
-      <L><Glow x={560} y={620} r={1000} c="#FFD36B" o={0.7} /><Market x={520} y={1330} s={2.7} look={0.5} /><Price x={1010} y={480} t={-99} n={100} s={1.5} /><Star who="young" x={1510} y={1390} s={2.45} feel="wow" look={-0.8} pose={{ l: [112, 40], r: [112, 40] }} shadow={false} /><Big x={980} y={140} t={-99} size={160} max={24} fill="#FFE27A" world>Never open the door</Big></L>
+      <L d={0}><Sky c={["#0D1130", "#3A2A5E", "#D2483E"]} /></L><L d={0.2}><CloudBank y={70} c="#1B2142" lit="#5A6898" seed="th" flip r={200} /></L>
+      <L><Glow x={1330} y={560} r={1050} c="#FF6A4A" o={0.8} /><Bolt x={985} y={70} s={1.55} o={1} /><Folk who="market" x={1480} y={1440} s={2.85} feel="wow" look={-0.8} pose={{ l: [132, 16], r: [132, 16] }} shadow={false} />
+        <Water y={960} a={38} sharp={0.8} c={["#2E4E78", "#0F1A38"]} n={3} />
+        <Plunge t={-99} w={50} /><Glow x={470} y={700} r={620} c="#CFE0FF" o={0.35} /><Star who="young" x={480} y={1490} s={2.85} feel="wow" look={0.8} pose={{ l: [130, 46], r: [130, 46] }} shadow={false} />
+        <Big x={960} y={150} t={-99} size={236} fill="#FFE27A" world>Don't panic!</Big></L>
     </Stage>
   ),
 };

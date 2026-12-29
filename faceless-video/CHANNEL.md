@@ -24,6 +24,11 @@ How to run the tools is in [README.md](README.md).
   It is `content/books/meet-ezra.yaml`, about 2 minutes 40, and waits for Ahmed's review.
 
 ### How every long video runs
+From *The Intelligent Investor* (29 December 2026, Ahmed: "I like your idea") the video starts with one
+short promise of what the viewer will learn, before the trouble. It is a `promise` scene: different words
+for each book, the same place and length in every video. The trouble is then cut to about 35 seconds, and
+the reminder and the intro (`short: true`) are shorter too. The other films still have the old opening.
+
 1. **Trouble:** a fictional story of how Ezra got into a problem that fits the book.
 2. **Reminder:** one short, creatively animated like, share, subscribe and comment reminder,
    right after the opening and before the intro music. No long scene for it, and none mid-video.

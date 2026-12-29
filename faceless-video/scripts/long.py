@@ -138,15 +138,23 @@ async def main():
     card_after = next((i for i, scene in enumerate(book["scenes"])
                        if scene.get("type") == "remind" or scene.get("id") == "cta"), 0)
     # `opening: {at: start}` plays the channel's opening before the hook, `{at: reminder}` plays it after
-    # the reminder in place of the series card. `line` is the text under the channel's name.
+    # the reminder in place of the series card. `line` is the text under the channel's name, and
+    # `short: true` plays it in 4.2 seconds instead of 7.6.
     opening = book.get("opening")
 
     def play_opening():
         nonlocal audio
         at = len(audio) / 2 / RATE
-        audio += b"\0" * (int(music.OPENING * RATE) * 2)  # the theme plays with the sounds, not with the voice
+        short = bool(opening.get("short"))
+        length = music.OPENING_SHORT if short else music.OPENING
+        audio += b"\0" * (int(length * RATE) * 2)  # the theme plays with the sounds, not with the voice
         scenes.append({"start": round(at, 3), "end": round(len(audio) / 2 / RATE, 3), "reveals": [],
-                       "props": {"type": "opening", **{k: v for k, v in opening.items() if k == "line"}}})
+                       "props": {"type": "opening", **{k: v for k, v in opening.items() if k in ("line", "short")}}})
+        if short:
+            effects.extend([(at, "signature-short"), (at + 0.1, "match"), (at + 0.53, "sparkle"), (at + 0.95, "whoosh"),
+                            (at + 1.3, "wave")])
+            beds.append((at + 1, at + length, "sea"))
+            return
         effects.extend([(at, "signature"), (at + 0.2, "match"), (at + 1.0, "sparkle"), (at + 1.75, "whoosh"), (at + 2.3, "wave"),
                         (at + 2.9, "paper"), (at + 5.3, "hoot")])
         beds.extend([(at + 1.8, at + music.OPENING, "sea")])

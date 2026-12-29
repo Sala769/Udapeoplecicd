@@ -89,7 +89,7 @@ sounds at once.
 **The channel's opening:** `opening: {at: reminder, line: "Rich Dad Poor Dad"}` in a book file plays
 the 7.6 second opening (`src/cinema/opening.tsx`: Ezra lights the lantern, the lighthouse wakes, the
 channel's name lights up) after the reminder, in place of the series card. `at: start` plays it before
-the hook. `line` is the text under the name and defaults to "with Ezra Wick". Its music is
+the hook. `line` is the text under the name and defaults to "with Ezra Wick". `short: true` plays it in 4.2 seconds. Its music is
 `signature()` in `scripts/music.py` (played with the sound effects), timed to the picture and the same in every video.
 
 **Directing the voice:** `say` can be a list of lines, each with a `feel` (calm, excited, tense,

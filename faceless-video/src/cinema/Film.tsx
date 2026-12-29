@@ -88,14 +88,14 @@ export const Film: React.FC<{ data: BookData | null; slug: string }> = ({ data }
           return (
             <Sequence key={i} from={from} durationInFrames={dur + (i < data.scenes.length - 1 ? WIPE : 0)} premountFor={0}>
               <Shot look={look} i={i} dur={dur}>
-                {View ? <View c={c} dur={dur} /> : s.props.type === "opening" ? <Opening line={s.props.line} /> : Title ? <Title c={[]} dur={dur} /> : <SeriesCard shelf={data.shelf} />}
+                {View ? <View c={c} dur={dur} /> : s.props.type === "opening" ? <Opening line={s.props.line} short={s.props.short} /> : Title ? <Title c={[]} dur={dur} /> : <SeriesCard shelf={data.shelf} />}
               </Shot>
             </Sequence>
           );
         })}
         <Img src={staticFile("paper.png")} style={{ position: "absolute", width: VW, height: VH }} />
         {/* chapter ribbon, shown as a chapter opens */}
-        {chapter && since < 130 && frame > 60 ? (
+        {chapter && since < 130 && frame > 60 && !(chapter.at === 0 && data.scenes[0].props.id === "promise") ? (
           <div style={{ position: "absolute", left: 0, top: 44, transform: `translateX(${-110 + 110 * (R(since, 8, 14) - R(since, 112, 14))}%)`, background: look.accent, color: "#fff", fontWeight: 900, fontSize: 34, padding: "13px 58px 13px 44px", clipPath: "polygon(0 0,100% 0,calc(100% - 26px) 50%,100% 100%,0 100%)" }}>
             {chapter.name}
           </div>

@@ -7,10 +7,12 @@ import { LOOKS } from "./looks";
 import { Sky, Stars, Sun } from "./props";
 
 /** Frames of the big moments. `signature()` in scripts/music.py plays to the same ones. */
-const MATCH = 8, LIT = 30, DIVE = 62, NAME = 120;
+const FULL = { MATCH: 8, LIT: 30, DIVE: 62, NAME: 120 };
+/** The same moments in the 4.2 second version. */
+const SHORT = { MATCH: 3, LIT: 16, DIVE: 36, NAME: 64 };
 const NIGHT: [string, string, string] = ["#0E1436", "#23356B", "#4E6E9C"];
 
-const Name: React.FC<{ x: number; y: number; size: number; children: string }> = ({ x, y, size, children }) => {
+const Name: React.FC<{ x: number; y: number; size: number; NAME: number; children: string }> = ({ x, y, size, NAME, children }) => {
   const f = useCurrentFrame();
   const k = useLook();
   const p = { x, y, textAnchor: "middle" as const, dominantBaseline: "central" as const };
@@ -32,7 +34,8 @@ const Name: React.FC<{ x: number; y: number; size: number; children: string }> =
 
 /** The channel's opening: Ezra lights the lantern, the lighthouse wakes and the name lights up.
  * The same in every video; only `line`, under the name, changes. */
-const Scene: React.FC<{ line: string }> = ({ line }) => {
+const Scene: React.FC<{ line: string; short?: boolean }> = ({ line, short }) => {
+  const { MATCH, LIT, DIVE, NAME } = short ? SHORT : FULL;
   const f = useCurrentFrame();
   const flare = R(f, MATCH, 5) * (1 - R(f, LIT + 4, 12)), lit = S(f, LIT, 10), warm = Math.max(flare * 0.4, lit);
   const dive = R(f, DIVE - 16, 20);
@@ -58,7 +61,7 @@ const Scene: React.FC<{ line: string }> = ({ line }) => {
         <L d={0.35}><Town y={850} c="#2C2F5E" lit={0.25 + wake * 0.5} s={0.62} x={-120} n={22} /><Haze y={850} c="#8FB0DC" o={0.5} /></L>
         <L d={0.6}><Water y={846} a={8} n={3} c={["#31608E", "#1A3866"]} /></L>
         <L><Lighthouse x={1650} y={985} s={1.16} lit={wake} a={212 - R(f, DIVE + 14, 74) * 38 - (f - DIVE) * 0.03} /></L>
-        <L>{range(6).map((i) => { const e = R(f, DIVE + 24 + i * 7, 78); return e > 0 && e < 1 ? <g key={i} transform={`translate(${1600 - e * (1500 + i * 60)} ${640 - Math.sin(e * Math.PI) * (330 + rnd("ob" + i, -60, 90)) + i * 26}) rotate(${osc(f, 34, 12, i / 6)}) scale(${0.16 + 0.3 * Math.sin(e * Math.PI)}) scale(1 ${1 + osc(f, 11, 0.22, i / 6)})`}><Glow x={0} y={0} r={330} o={0.5} /><OpenBook x={0} y={0} /></g> : null; })}</L>
+        <L>{range(short ? 3 : 6).map((i) => { const e = short ? R(f, DIVE + 2 + i * 4, 44) : R(f, DIVE + 24 + i * 7, 78); return e > 0 && e < 1 ? <g key={i} transform={`translate(${1600 - e * (1500 + i * 60)} ${640 - Math.sin(e * Math.PI) * (330 + rnd("ob" + i, -60, 90)) + i * 26}) rotate(${osc(f, 34, 12, i / 6)}) scale(${0.16 + 0.3 * Math.sin(e * Math.PI)}) scale(1 ${1 + osc(f, 11, 0.22, i / 6)})`}><Glow x={0} y={0} r={330} o={0.5} /><OpenBook x={0} y={0} /></g> : null; })}</L>
         <L>
           <Paper d="M-500 1000Q100 900 620 968Q820 1000 900 1130V1700H-500Z" fill="#171B3C" lift={12} />
           <Glow x={490} y={850} r={360} o={0.6} flicker />
@@ -67,7 +70,7 @@ const Scene: React.FC<{ line: string }> = ({ line }) => {
         </L>
         <L d={0}>
           <Glow x={800} y={400} r={900} o={0.4 * R(f, NAME, 20)} />
-          <Name x={800} y={380} size={118}>Exquisitenlightenment</Name>
+          <Name x={800} y={380} size={118} NAME={NAME}>Exquisitenlightenment</Name>
           <g opacity={R(f, NAME + 26, 14)} transform={`translate(0 ${(1 - R(f, NAME + 26, 14)) * 24})`}><T x={800} y={510} size={62} font="hand" fill="#FFF3DC">{line}</T></g>
           <Embers n={30} /><rect width={1920} height={1080} fill="#FFE9B0" opacity={1 - R(f, DIVE + 2, 18)} />
         </L>
@@ -77,6 +80,6 @@ const Scene: React.FC<{ line: string }> = ({ line }) => {
 };
 
 /** Always drawn in the harbor look, whatever the look of the film around it. */
-export const Opening: React.FC<{ line?: string }> = ({ line = "with Ezra Wick" }) => (
-  <LookCtx.Provider value={LOOKS.harbor}><Scene line={line} /></LookCtx.Provider>
+export const Opening: React.FC<{ line?: string; short?: boolean }> = ({ line = "with Ezra Wick", short }) => (
+  <LookCtx.Provider value={LOOKS.harbor}><Scene line={line} short={short} /></LookCtx.Provider>
 );

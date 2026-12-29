@@ -87,8 +87,7 @@ export const Quarters: React.FC<SceneP> = ({ c, dur }) => {
   return (
     <Stage z={kf(f, [0, c[3], dur], [1.04, 1.1, 1.0])} x={kf(f, [0, dur], [-50, 50])}>
       <Bay sky={MORNING} town={0.75} lit={0.2} sun={[1500, 220]} quay={980} />
-      <L><Ferry x={940} y={840} s={1.2} load={8} quarter={q} /><Tag t={c[2]} x={790} y={590} size={62} font="head" fill="#4FA3E0" ink="#fff">Mine</Tag><Tag t={c[2] + 26} x={1080} y={590} size={62} font="head" fill={SUN}>His</Tag>
-        {[60, 58, 61].map((n, i) => <Price key={n} x={520 + i * 420} y={250} t={c[3] - 8 + i * 28} n={n} s={0.95} c={["#FFF3DC", "#BFE0EC", SUN][i]} />)}</L>
+      <L><Ferry x={940} y={840} s={1.2} load={8} quarter={q} /><Tag t={c[2]} x={790} y={590} size={62} font="head" fill="#4FA3E0" ink="#fff">Mine</Tag><Tag t={c[3] - 4} x={1080} y={590} size={62} font="head" fill={SUN}>His</Tag></L>
       <L d={1.2}><Gull x={kf(f, [0, dur], [200, 1100])} y={360} s={0.9} /></L>
     </Stage>
   );

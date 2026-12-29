@@ -2,15 +2,17 @@
 
 ## The man at my door
 
-Every morning, a man knocked on my door, and shouted a number. I owned a quarter of the old harbour ferry. So did he. And every day he told me what my piece was worth. Sixty coins! Fifty eight! Sixty one! Then came a sunny week, and he was the happiest man alive. A hundred coins! This ferry will be made of gold! I believed him. I borrowed what I could, and bought his share too.
+Prices will go mad again. I will show you how to stay calm, and buy when others are afraid.
 
-Then it rained for nine days. We are ruined, he wailed. Ruined! She will sink! Twenty coins, and not one more! He was so frightened that I was frightened too. So I sold it all to him. For twenty. Next morning I walked down to the harbour. And there was the ferry. The same boat. The same passengers. The same coins in the box. The ferry had not changed. Nothing had, except his mood. So who was that man? And why on earth did I listen to him?
+Every morning, a man knocked on my door, and shouted a number. I owned a quarter of the old harbour ferry. So did he. Then came a sunny week. A hundred coins, he cried! I believed him, borrowed, and bought his share too.
 
-Now what is he shouting? Like! Comment! Share! Subscribe! Well. For once his price is fair. It is free.
+Then it rained for nine days. Ruined, he wailed! Twenty coins, and not one more! I was so frightened that I sold it all to him. For twenty. The ferry had not changed. Nothing had, except his mood. So who was that man?
+
+Like! Comment! Share! Subscribe! For once, his price is fair. It is free!
 
 ## The book I needed
 
-I am Ezra Wick, and this is the book that told me who he was. The Intelligent Investor, by Benjamin Graham. He published it in 1949, and he had earned every page. His family turned poor after his father died. Then he lost heavily in the great crash. So he did not ask how to get rich fast. He asked how never to be destroyed again. Warren Buffett was his student. He calls it by far the best book on investing ever written.
+I am Ezra Wick, and I found him in The Intelligent Investor, by Benjamin Graham. He published it in 1949, and he had earned every page. His family turned poor after his father died. Then he lost heavily in the great crash. So he did not ask how to get rich fast. He asked how never to be destroyed again. Warren Buffett was his student. He calls it by far the best book on investing ever written.
 
 ## Investor or gambler
 
